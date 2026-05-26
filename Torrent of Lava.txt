@@ -1,0 +1,96 @@
+TORRENT OF LAVA
+===============
+
+CARD DETAILS
+------------
+Name:        Torrent of Lava
+Mana Cost:   {X}{R}{R}
+Type:        Sorcery
+Oracle Text: Torrent of Lava deals X damage to each creature without flying.
+             As long as Torrent of Lava is on the stack, each creature has "{T}: Prevent the next 1 damage that would be dealt to this creature by Torrent of Lava this turn."
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Torrent of Lava is an X-cost red sorcery ({X}{R}{R}) that deals X damage
+to each creature without flying. The unusual rider is that while Torrent of
+Lava is on the stack, every creature on the battlefield gains "{T}: Prevent
+the next 1 damage that would be dealt to this creature by Torrent of Lava
+this turn." In practice, untapped creatures can each "shield" 1 point of
+the incoming damage by tapping in response.
+
+The math: an untapped creature can prevent 1 damage; a creature tapped before
+Torrent resolves cannot. For Torrent for X, an untapped creature effectively
+sees (X - 1) damage instead of X. Already-tapped creatures (attackers from
+the previous turn, creatures used to ramp, etc.) eat the full X. Fliers are
+completely unaffected.
+
+Strategically this means Torrent of Lava is most effective against ground
+boards that have already tapped out -- after a big attack, after the opponent
+has tapped creatures to activate abilities, or during a turn the opponent
+spent on a Cryptolith Rite-style mana dump. Against an untapped board, every
+creature gets 1 free damage prevention, which means an X of 4 actually only
+deals 3 damage to each prepared blocker.
+
+Key strengths:
+  * Scalable X-damage sweeper -- the bigger X, the deeper the wipe.
+  * Free-cast fliers are punished -- this is great in a ground-focused meta.
+  * Untapped-creature prevention is only 1 damage, so a big X still kills
+    almost everything on the ground.
+  * Punishes tapped boards severely: a board after a big swing-out is a free
+    sweep.
+
+Mechanical drawbacks:
+  * Sorcery speed.
+  * Does nothing to fliers -- bad in a meta full of dragons, angels, sphinxes.
+  * Symmetric: your own non-flying creatures get hit too (and your tapped
+    ones can't shield).
+  * Each opponent's untapped creature gets a free 1-damage prevention, so the
+    actual damage dealt is X minus 1 per untapped blocker.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In mono-red Commander, Torrent of Lava is an off-meta X-cost sweeper that
+shares the design space with Earthquake (deals X to each creature without
+flying AND each player), Fault Line ({X}{R}, instant, no-flying clause),
+and Pyrohemia (repeatable). Compared to those, Torrent of Lava has two
+quirks: the {R}{R} double-red cost (color-intensive), and the per-creature
+1-damage-prevention rider that softens the wipe against untapped boards.
+
+Earthquake is generally a strict upgrade for the same role: it deals X to
+each non-flying creature AND each player, with no prevention rider, and
+costs {X}{R} (only one red mana). Fault Line offers instant speed. The only
+reason to play Torrent of Lava over those today is Reserved List flavor /
+collector reasons.
+
+In a Neheb, the Eternal deck where you make tons of mana post-combat, an
+X-sized Torrent for 10+ is a plausible finisher -- but Earthquake or
+Blasphemous Act fill the same slot more efficiently.
+
+In cEDH, no role.
+
+CONCLUSION
+----------
+Torrent of Lava is a flavorful X-cost red sweeper that hits non-flying
+creatures with a per-creature 1-damage-prevention rider while it's on the
+stack. Outclassed in raw efficiency by Earthquake and Fault Line, it is
+primarily a Reserved List collectible and a thematic include rather than a
+competitive choice. The "untapped creatures shield 1" interaction is a
+charming bit of old-Magic design but not a real upside in modern play.
+
+Sources
+-------
+  * Scryfall, Torrent of Lava:
+    https://scryfall.com/search?q=%21%22Torrent+of+Lava%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

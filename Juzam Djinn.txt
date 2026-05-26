@@ -1,0 +1,88 @@
+JUZAM DJINN
+===========
+
+CARD DETAILS
+------------
+Name:        Juzam Djinn
+Mana Cost:   {2}{B}{B}
+Type:        Creature — Djinn
+Oracle Text: At the beginning of your upkeep, this creature deals 1 damage to you.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Juzam Djinn is a 5/5 creature for {2}{B}{B} (four mana) with the drawback
+that it deals 1 damage to its controller at each upkeep. In 1993 this was
+a revelation -- the rate of "five power for four mana" was unprecedented,
+and Juzam Djinn was considered one of the strongest creatures in Magic for
+years. It defined the black aggro archetype of the era.
+
+Mechanically simple: a 5/5 attacker with a self-damage trigger. The 1
+damage per upkeep is a steady but small tax, especially in a deck that
+generates incidental life gain or that intends to win quickly. There is
+no evasion -- the Djinn must connect through ground blockers -- and no
+protection, so it dies to any removal: Swords to Plowshares, Doom Blade,
+Lightning Bolt + a follow-up, Wrath of God, etc.
+
+The damage is "deals damage" not "lose life," which means it can be
+prevented or redirected with effects like Words of Worship, Stuffy Doll
+redirection, or Boros Reckoner-style reflection. It also triggers "whenever
+a player is dealt damage" effects you control (Spiteful Visions, etc.).
+
+Key strengths:
+  * 5/5 for four mana -- premium rate even by 2026 standards.
+  * Iconic flavor; centerpiece of black aggressive history.
+  * The damage trigger can be redirected, prevented, or exploited for
+    damage-trigger synergies.
+
+Mechanical drawbacks:
+  * No evasion -- a 5/5 ground body is meaningful but blockable.
+  * Self-damage adds up over long games (Commander).
+  * No keyword protection -- dies to common removal.
+  * No ETB, no death trigger, no synergy beyond raw stats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Juzam Djinn's rate has been completely eclipsed by 30 years of creature-
+power inflation. A 5/5 vanilla-ish body for four mana is now Magic's
+baseline (Gurmag Angler, Tarmogoyf, Tombstalker, and many more) rather
+than its ceiling, and most are cheaper or have keyword protection. In
+Commander specifically, a 4-mana 5/5 with no relevant ability and an
+upkeep drawback rarely earns a slot when Sheoldred, the Apocalypse,
+Murderous Rider, and Massacre Girl exist for the same mana.
+
+Niche homes for Juzam Djinn today:
+- Djinn/Efreet tribal Commander decks (Kaervek, the Spiteful and other
+  mono-black generals can support tribal-style builds).
+- Old-school 93/94 format, where Juzam Djinn remains a centerpiece.
+- Pure flavor / nostalgia decks paying tribute to Arabian Nights.
+
+Price: as one of the most iconic Arabian Nights cards and a Reserved List
+black rare, Juzam Djinn carries a heavy collector premium -- low four
+figures for played copies, mid four figures for clean ones.
+
+CONCLUSION
+----------
+Juzam Djinn is a historically iconic card whose mechanical role in modern
+Commander is essentially obsolete. The card belongs in old-school formats,
+flavor decks, and display binders. For competitive Commander play, modern
+black creatures provide better rates with relevant abilities and no
+upkeep drawback. A magnificent piece of Magic history, not a competitive
+card today.
+
+Sources
+-------
+  * Scryfall, Juzam Djinn:
+    https://scryfall.com/search?q=%21%22Juzam+Djinn%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

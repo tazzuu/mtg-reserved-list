@@ -1,0 +1,81 @@
+GRAVITY SPHERE
+==============
+
+CARD DETAILS
+------------
+Name:        Gravity Sphere
+Mana Cost:   {2}{R}
+Type:        World Enchantment
+Oracle Text: All creatures lose flying.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gravity Sphere is a three-mana red World Enchantment that strips every creature
+on the battlefield of flying. The effect is static, ongoing, and applies to
+all creatures regardless of color or controller. It's the original "no
+flying" effect, predating Hall of Gemstone, Linvala-style ability shutdowns,
+and modern "creatures lose all abilities" sweepers.
+
+The card is genuinely one-sided in mono-red and red-x decks because red
+historically has very few flyers (Dragon Whelp, Mahamoti Djinn is blue, etc.).
+For the controller, Gravity Sphere just turns off the opponents' aerial
+threats while leaving the controller's ground game intact.
+
+Key strengths:
+  * Shuts down flying entirely -- no Dragons, no Angels, no spirits, no
+    bird tokens.
+  * Asymmetric in mono-red because red has few flyers historically.
+  * Cheap at three mana.
+  * World Enchantment -- one in play at a time.
+
+Mechanical drawbacks:
+  * Affects YOUR flying creatures too. If you play a deck with any flyers,
+    Gravity Sphere hits them.
+  * World Enchantment can be replaced by another World card.
+  * Doesn't stop other forms of evasion (menace, unblockable, shadow,
+    trample, horsemanship).
+  * Modern Commander has many ways to remove enchantments.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Gravity Sphere is a niche hate piece for red decks that
+want to neutralize flying-heavy boards. Angel tribal (Kaalia, Liesa), Dragon
+tribal (Karrthus, Ramos), and Spirit tribal (Kaito, the Inkmaster) are all
+common archetypes that get crushed by Gravity Sphere.
+
+Compared to other anti-flying tools, Gravity Sphere is unique in being red
+and in being permanent rather than a one-shot effect. White has Hurricane
+(no, that's green), Earthbind ({1}{R} enchantment, kills target flier),
+Gravity Vise, Glare-Stalker -- but most red anti-flying effects target a
+single creature or burn the flyer dead.
+
+The Reserved-List version sees occasional play in stax / pillowfort red
+decks (Norin the Wary, Krenko, Mob Boss for token swarm) and in old-school
+93/94 mono-red lists. Compared to Sandstorm or Spite of Mogis as flying
+hosers, Gravity Sphere is the only permanent answer in red.
+
+CONCLUSION
+----------
+Gravity Sphere is a solid, focused red hate piece against flying-heavy decks.
+It is one of the few red Reserved-List cards that has a clear, identifiable
+role in Commander, particularly against Angel, Dragon, and Spirit tribal
+decks. A real include in any red sideboard or main-deck slot in metas where
+flying dominates. World Enchantment status means careful play around it.
+
+Sources
+-------
+  * Scryfall, Gravity Sphere:
+    https://scryfall.com/search?q=%21%22Gravity+Sphere%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

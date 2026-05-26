@@ -1,0 +1,95 @@
+TEEKA'S DRAGON
+==============
+
+CARD DETAILS
+------------
+Name:        Teeka's Dragon
+Mana Cost:   {9}
+Type:        Artifact Creature — Dragon
+Oracle Text: Flying; trample; rampage 4 (Whenever this creature becomes blocked, it gets +4/+4 until end of turn for each creature blocking it beyond the first.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Teeka's Dragon is a nine-mana colorless artifact Dragon with three
+keyword abilities: flying, trample, and rampage 4. Rampage is a Legends-
+era keyword that grants +4/+4 until end of turn for each blocker beyond
+the first. Combined with flying and trample, the result is a giant
+evasive finisher that rapidly snowballs against any attempt to gang-
+block it.
+
+Combat math: against a single blocker the Dragon attacks as its printed
+6/4 body, dealing trampling damage. Against two blockers it becomes a
+10/8, against three blockers a 14/12, and so on. Because flying limits
+its blockers to other fliers or creatures with reach, opponents will
+frequently be unable to assemble enough fliers to safely block at all
+-- and any "safe" group block triggers rampage and gets carved by
+trample anyway.
+
+The card is colorless and an artifact, meaning it can slot into any
+deck regardless of color identity. That is unusual for a creature with
+this much built-in combat heft.
+
+Key strengths:
+  * Nine-mana colorless creature -- splashable into any color identity.
+  * Flying + trample + rampage 4 is an enormous combat package.
+  * Rampage makes ganging blockers actively counterproductive for the
+    defender.
+  * Dragon creature type for tribal builds (Tiamat, The Ur-Dragon,
+    Miirym).
+  * Artifact subtype enables artifact-recursion lines (Goblin Welder,
+    Daretti, Scrap Savant, Inventors' Fair).
+
+Mechanical drawbacks:
+  * Nine mana is a very expensive cast cost outside dedicated ramp or
+    artifact-cost-reduction shells.
+  * No haste -- summoning sickness costs a turn.
+  * Vulnerable to non-targeted removal, board wipes, and exile effects.
+  * Modern dragons of similar cost (Hellkite Tyrant, Atarka, Bladewing
+    the Risen) have more synergies, ETBs, or evasion modes.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Dragon tribal Commander led by Tiamat, Miirym, or The Ur-Dragon,
+Teeka's Dragon is an unusual but real inclusion. Its colorless cost
+means it can be a Dragon in any color identity -- including builds led
+by colors that lack big dragons (mono-white or mono-blue, for example).
+In an artifact-themed deck (Karn, Silver Golem; Urza, Lord High
+Artificer; Bosh, Iron Golem; Daretti, Ingenious Iconoclast) Teeka's
+Dragon doubles as an artifact creature with substantial combat presence.
+
+In a Miirym, Sentinel Wyrm deck, the token copy clone trigger applies
+to non-token dragons entering -- doubling Teeka's into two trampling
+flying rampage 4 bodies is a finishing play.
+
+The nine-mana cost is the real obstacle. Without ramp, cost reduction
+(Urza's Incubator, Herald's Horn, Etherium Sculptor), or cheating into
+play (Quicksilver Amulet, Belbe's Portal, reanimator effects),
+hardcasting Teeka's Dragon is rare. In a Sunforger or Show and Tell
+shell, free entry sidesteps the cost.
+
+CONCLUSION
+----------
+Teeka's Dragon is a flavorful colorless Dragon with a brutal flying-
+trample-rampage finishing kit. Its colorless cost lets it splash into
+any deck, and its artifact subtype opens artifact-synergy lines. The
+nine-mana price tag relegates it to ramp-heavy or cheat-into-play
+shells, but in those contexts it is a genuine threat. A real, if
+expensive, Reserved List inclusion for Dragon and artifact decks.
+
+Sources
+-------
+  * Scryfall, Teeka's Dragon:
+    https://scryfall.com/search?q=%21%22Teeka%27s+Dragon%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

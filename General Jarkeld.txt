@@ -1,0 +1,91 @@
+GENERAL JARKELD
+===============
+
+CARD DETAILS
+------------
+Name:        General Jarkeld
+Mana Cost:   {3}{W}
+Type:        Legendary Creature — Human Soldier
+Oracle Text: {T}: Choose two target blocked attacking creatures. If each of those creatures could be blocked by all creatures that the other is blocked by, each creature that's blocking exactly one of those attacking creatures stops blocking it and is blocking the other attacking creature. Activate only during the declare blockers step.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+General Jarkeld is a four-mana Legendary Human Soldier with a unique
+combat-redirection activated ability that may only be activated during
+the declare blockers step. The ability targets two blocked attacking
+creatures and, if each could legally have been blocked by the OTHER's
+blockers, reassigns the blockers: any creature blocking exactly one of
+those two attackers stops blocking that attacker and blocks the other
+one instead. In effect, blockers are swapped between two attacking
+creatures.
+
+The activation is surprisingly powerful in 1995 design space: after
+blockers are declared, you can reshuffle them to put a small blocker in
+front of a large attacker (which then trades against your strong blocker
+the opponent thought was elsewhere) or vice versa. Critically, the new
+templating doesn't restrict the attacking creatures to a single opponent
+or even to attackers aimed at you -- in multiplayer Commander, you can
+manipulate blocks in fights between two other players, which is a real
+politics tool.
+
+Key strengths:
+  * Repeatable combat manipulation, with new blocking assignments
+    determined after declare blockers.
+  * Cost is only the tap -- no mana per activation.
+  * In a multiplayer game, can be aimed at any combat in progress,
+    including combats between other players.
+
+Mechanical drawbacks:
+  * Requires two blocked attacking creatures, AND the legality clause
+    (each must be blockable by the other's blockers) means matchups
+    with protection, evasion, or color-restrictions can shut the
+    ability down.
+  * Restricted to the declare blockers step -- no sneaking it in on
+    your main phase.
+  * Modest body for four mana, fragile to removal.
+  * Legendary, so multiples are dead in hand.
+  * Doesn't interact with unblocked attackers (which is most of them in
+    typical Commander combat).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+General Jarkeld is genuinely interesting in a controlling Commander deck
+that wants combat manipulation -- think Brago, Roon, Aminatou, or
+Derevi-style soft-control builds where you actively want opponents to swing
+into you and lose creatures. As a 99 in a Soldier or Human tribal list
+(Adriana, Captain of the Guard) he's a flavor pick.
+
+The bigger competition is from cheaper, stronger combat-manipulation cards.
+Master Warcraft (one-shot, but takes full control of attacks AND blocks),
+Settle the Wreckage (instant kill on attackers), Boros Charm or Comeuppance
+for damage redirection, and Disrupt Decorum or Goad effects to reshape
+attacks all do similar jobs more decisively.
+
+As a four-mana 1/1 Legendary, General Jarkeld is also fragile and a removal
+magnet. He's more curiosity than competitive piece in 2026 Commander.
+
+CONCLUSION
+----------
+General Jarkeld is a unique 1995 combat-redirection legend with an ability
+that exists on essentially no other card in Magic. He's outclassed by
+modern combat tricks but remains a flavor and pet-card pick for old-school
+soldier and Voltron decks. Reserved List ensures his price stays elevated;
+his power level does not.
+
+Sources
+-------
+  * Scryfall, General Jarkeld:
+    https://scryfall.com/search?q=%21%22General+Jarkeld%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

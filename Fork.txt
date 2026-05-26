@@ -1,0 +1,99 @@
+FORK
+====
+
+CARD DETAILS
+------------
+Name:        Fork
+Mana Cost:   {R}{R}
+Type:        Instant
+Oracle Text: Copy target instant or sorcery spell, except that the copy is red. You may choose new targets for the copy.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Fork is a two-mana red instant that copies any instant or sorcery spell on the
+stack -- yours or an opponent's -- and lets you redirect the copy. The "except
+its color is red" clause is mostly a relic of the original color-pie design;
+the copy resolves with all of the original spell's effects, costs zero
+additional mana to "cast" (it's a copy, it bypasses the cast step), and you
+get to choose new targets where applicable.
+
+In practice, Fork is at its best when copying a spell that is much more
+expensive or more impactful than two red mana. Copying an opponent's Cyclonic
+Rift overload, copying your own Time Spiral / Wheel of Fortune, copying a
+big X-spell like Comet Storm or Exsanguinate, or copying a tutor like Demonic
+Tutor (yes -- Fork copies any instant or sorcery regardless of color) all turn
+{R}{R} into a two-for-one or better. Copying countermagic on the stack is also
+a fun mode: copy your own Counterspell to counter two things in one stack
+exchange.
+
+The "you may choose new targets" clause is important. It means a Fork on an
+opponent's Lightning Bolt can redirect the copy back at them, or that a Fork
+on your own Vampiric Tutor can search for a second card. There is no
+restriction that the copy be legal in color identity for Commander purposes --
+the original spell is the cast spell that matters for deck-construction
+legality.
+
+Key strengths:
+  * Copies any instant or sorcery in the game, including non-red spells -- a
+    huge effect for a red two-mana spell.
+  * Choose new targets, so it can redirect or extend the effect.
+  * Instant speed, so it can fire on opponents' turns or in response to a
+    stack-based combo.
+  * Particularly strong against high-value spells like Cyclonic Rift, Time
+    Stretch, Expropriate, Insurrection, or Tooth and Nail.
+
+Mechanical drawbacks:
+  * {R}{R} is a real color restriction -- needs to be in a red-source deck.
+  * Card-disadvantage if you're forced to use it on a small spell; copying a
+    Lightning Bolt is technically fine but rarely worth the slot.
+  * Has no effect if no instant or sorcery is on the stack to copy; this is a
+    reactive card, so it can sit dead in hand.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fork is legal and surprisingly playable in red-heavy spellslinger Commander
+decks. Its closest legal analogues are Reverberate ({R}{R}, identical effect
+without the color-change clause), Reiterate ({1}{U}{R}, with buyback {3} --
+arguably the strongest of the cycle because buyback makes it a recursive copy
+engine, especially with High Tide / Mana Geyser / Seething Song chains), and
+Twincast ({U}{U}, the blue version that copies non-red).
+
+Among these, Reverberate is functionally a reprint of Fork at the same cost
+without the Reserved List baggage, so the practical question is "do you want
+to play more than one Fork-equivalent in a deck?" In a Krark, the Thumbless /
+Sakashima of a Thousand Faces partner shell, the answer is absolutely yes --
+Krark's coin-flip ability copies instants and sorceries, and decks built
+around copying spells happily run all of Fork, Reverberate, Twincast,
+Reiterate, Pyromancer's Goggles, and Increasing Vengeance to maximize
+copy-density.
+
+Outside of dedicated spell-copy archetypes, Fork is replaceable with
+Reverberate at a fraction of the price. The Reserved List version commands a
+premium for collectors but offers no mechanical edge over the cheaper reprint.
+
+CONCLUSION
+----------
+Fork is legal, useful, and at its best in dedicated copy-spell Commander decks
+(Krark / Sakashima, Mizzix of the Izmagnus, Veyran Voice of Duality). Outside
+of those decks it is replaceable by Reverberate at a fraction of the price.
+Reserved List status makes it a collector's pick rather than a competitively
+necessary one. Solid card, but rarely the marginal include over its modern
+analogues.
+
+Sources
+-------
+  * Scryfall, Fork:
+    https://scryfall.com/search?q=%21%22Fork%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

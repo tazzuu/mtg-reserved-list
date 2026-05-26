@@ -1,0 +1,101 @@
+MEMORY JAR
+==========
+
+CARD DETAILS
+------------
+Name:        Memory Jar
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {T}, Sacrifice this artifact: Each player exiles all cards from their hand face down and draws seven cards. At the beginning of the next end step, each player discards their hand and returns to their hand each card they exiled this way.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Memory Jar is a five-mana artifact that, on activation, replaces every
+player's hand with a brand-new seven-card hand. The current hand is exiled
+face down; at the next end step, the new hand is discarded and the old hand
+returns. So functionally, every player gets one extra hand of seven cards
+for one turn cycle, with the original hand preserved.
+
+Read straight, that is a symmetric "everyone draws seven" effect, similar
+to Wheel of Fortune. But Memory Jar's interaction with the rest of Magic
+quickly breaks the symmetry. Crucially, the cards from the new hand that you
+cast before the end step are not "in hand" anymore -- they have already
+gone to the stack and resolved -- so they are not discarded. Then you get
+your original hand back. You effectively get to play a free seven-card hand
+of spells while losing nothing.
+
+In combo, this is catastrophic. Memory Jar plus any way to recur or untap it
+(Goblin Welder, Tinker chains, Voltaic Key, etc.) means you cast it, play
+a fast mana suite plus a finisher (Tendrils of Agony, Yawgmoth's Will,
+Megrim/Underworld Dreams kills), and then -- because your original hand
+returns -- you do it again. In 1999 Standard, Memory Jar + Megrim + various
+artifact accelerants was so dominant that it became the first card ever
+emergency-banned in Standard, less than two months after release.
+
+Even without combo, "every player draws seven, you get to play the best
+five of them, then keep your original hand" is one of the most powerful
+single-card effects ever printed.
+
+Key strengths:
+  * Effectively a one-sided draw seven once you account for spells cast
+    before the end-step trigger.
+  * Sacrifice plus tap can be circumvented by Goblin Welder, Daretti, and
+    other artifact-recursion engines for repeatable Jars.
+  * Symmetric on paper means it can be politically framed at multiplayer
+    tables, but the player who cast it controls the timing.
+  * Combos catastrophically with Megrim/Liliana's Caress-style discard
+    punishers (opponents discard their new hands at end step).
+
+Mechanical drawbacks:
+  * Five mana is non-trivial without acceleration.
+  * Opponents also see seven new cards; if you do not have a payoff queued
+    up, you may simply hand them a counterspell or a board wipe.
+  * Single-use without recursion.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+               Standard, the first card to receive that treatment).
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Memory Jar is unplayable in Commander as a matter of rules: it has been on
+the Commander banned list since the format's early days, alongside other
+"free draw seven and break the symmetry" effects like Yawgmoth's Bargain
+and Time Vault. The Rules Committee's stated rationale tracks with the
+card's history -- mass card draw effects that can be exploited by even
+modest combo engines tend to produce non-games, and Memory Jar in particular
+is trivially recurred or untapped.
+
+If the card were unbanned -- it will not be -- it would be a cEDH staple
+on the strength of being a tutorable "draw seven" for an artifact deck.
+In casual Commander it would be a polarizing chaos card that occasionally
+benefits the controller and occasionally hands an opponent a game-winning
+hand.
+
+Even setting aside the ban, Memory Jar is on the Reserved List, so no
+functional reprint will exist; physical copies remain scarce and expensive.
+
+CONCLUSION
+----------
+Memory Jar is one of the most historically infamous cards in Magic. It was
+emergency-banned in Standard in 1999, it is restricted in Vintage, banned
+in Legacy, and banned in Commander. For Commander players the answer is
+simple: it is not legal, and there is no realistic path to it being legal.
+For collectors and Vintage players, it remains a powerful one-of and a
+notable piece of Magic's design history -- a cautionary example of what
+happens when "draw seven" effects meet artifact recursion.
+
+Sources
+-------
+  * Scryfall, Memory Jar:
+    https://scryfall.com/search?q=%21%22Memory%20Jar%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

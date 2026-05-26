@@ -1,0 +1,88 @@
+INTUITION
+=========
+
+CARD DETAILS
+------------
+Name:        Intuition
+Mana Cost:   {2}{U}
+Type:        Instant
+Oracle Text: Search your library for three cards and reveal them. Target opponent chooses one. Put that card into your hand and the rest into your graveyard. Then shuffle.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Intuition is one of the most powerful tutors ever printed. At three mana
+instant speed, you find three cards from your library; an opponent picks
+which one you actually get to your hand, and the other two go to your
+graveyard. On the surface this looks like a tutor with a downside, but in
+practice the "downside" is the engine: dumping two cards into the graveyard
+is a HUGE benefit in any deck with graveyard recursion, reanimator, dredge,
+or delve mechanics.
+
+The classic Intuition pile is three copies of the same card -- which makes
+the opponent's choice irrelevant. In Commander (singleton), this is
+impossible to do directly with non-basic-land cards, so the natural pile is
+three functionally-interchangeable cards from the same effect group. The
+most famous Intuition pile is Life from the Loam plus two dredge enablers
+or two lands -- you get Loam in hand or graveyard either way, and a starting
+graveyard for it to dredge.
+
+Key strengths:
+  * Three-mana instant-speed three-card tutor + graveyard fill.
+  * Perfect for reanimator (any of three big creatures in graveyard, then
+    Reanimate).
+  * Top-tier with Life from the Loam, Worldgorger Dragon combo, Cabal
+    Therapy plus flashback fodder.
+  * Instant speed -- can be held up alongside countermagic.
+
+Mechanical drawbacks:
+  * Opponent picks which card you get -- requires careful pile construction.
+  * In singleton formats you can't run three copies of any one card.
+  * Costs three mana, not cheap by tutor standards.
+  * Reveals three cards from your library, telegraphing your plan.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Intuition is an elite Commander card in graveyard-centric decks. It is a
+staple of reanimator builds (Sedris, the Traitor King; Karador, Ghost
+Chieftain; Muldrotha, the Gravetide; Meren of Clan Nel Toth), where every
+card in the pile is a strong reanimation target. With careful construction,
+the "opponent chooses" clause becomes near-irrelevant -- if all three
+options are great, the choice doesn't matter.
+
+In cEDH, Intuition appears in Doomsday-adjacent piles, Worldgorger Dragon
+combo packages, and any blue deck that values graveyard interactions. Its
+instant-speed cost lets you hold up countermagic and tutor at end of turn,
+which is a major tempo advantage over sorcery-speed alternatives like
+Diabolic Tutor or Demonic Tutor.
+
+Intuition is also genuinely a teaching card -- learning to construct an
+Intuition pile is one of the more advanced deckbuilding skills in
+Commander, requiring you to consider every angle of how an opponent might
+choose, and to build redundancy into your engine. For graveyard-recursive
+decks, it's a premier engine piece and very much worth the build-around.
+
+CONCLUSION
+----------
+Intuition is one of the best blue tutors ever printed and a defining card
+for graveyard-based Commander strategies. Instant-speed, three-mana,
+three-card-search, with built-in graveyard fill, it is a centerpiece of any
+reanimator or recursion build. Legal in Commander, available (if pricey) on
+the secondary market, and one of the more skill-testing cards in the format.
+
+Sources
+-------
+  * Scryfall, Intuition:
+    https://scryfall.com/search?q=%21%22Intuition%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

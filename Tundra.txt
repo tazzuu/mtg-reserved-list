@@ -1,0 +1,107 @@
+TUNDRA
+======
+
+CARD DETAILS
+------------
+Name:        Tundra
+Mana Cost:   --
+Type:        Land — Plains Island
+Oracle Text: ({T}: Add {W} or {U}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tundra is one of the ten original "dual lands" from Alpha. Because it
+carries the basic land types Plains and Island, it inherits the intrinsic
+mana abilities of those basic types -- it can be tapped for {W} or {U} --
+without itself being a basic land. Critically, it has no other text: it
+enters the battlefield untapped, it does not deal damage to its controller,
+it does not require a condition to produce colored mana, and it has no
+activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic.
+Because Tundra has the subtypes Plains and Island, it is a legal target for
+every "search your library for a Plains" effect and every "search your
+library for an Island" effect. That makes Tundra fetchable by every Azorius-
+pair fetch land (Flooded Strand primarily, plus Polluted Delta, Marsh
+Flats, Arid Mesa), as well as by tutors like Land Tax (white) and ramp
+pieces like Cultivate that look for basic types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Azorius fetch lands grab it at instant speed, enable
+    landfall, and dodge shuffle effects.
+  * Multiple basic land subtypes interact positively with Island-matters
+    cards (High Tide, Tolarian Academy synergies via blue mana) and Plains-
+    matters cards (Land Tax, Emeria, the Sky Ruin).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon (turns it into a Mountain, removing both
+    colors) and Magus of the Moon. Also vulnerable to Back to Basics
+    (nonbasic lands don't untap -- catastrophic for blue-based decks
+    relying on Tundra to tap for both colors).
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tundra is one of the single best Azorius (white/blue) mana fixers ever
+printed, and it is the gold standard for two-color manabases in Commander.
+Compared to the legal alternatives, the trade-offs look like this:
+
+  * Hallowed Fountain (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $10-15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Glacial Fortress (check land): enters tapped unless you control a
+    Plains or Island. Fine on turn 2+, awkward on turn 1.
+  * Seachrome Coast (fast land): comes in untapped on turns 1-2 only.
+  * Adarkar Wastes (pain land): untapped, but {W} or {U} costs 1 life and
+    it only taps for colorless without paying.
+  * Hengegate Pathway (modal dual): enters untapped as Plains or Island;
+    flexible but commits you to one color choice per game.
+
+Tundra is strictly better than every one of those on rate -- untapped, no
+life cost, no condition. The reason it isn't an auto-include in every
+Azorius deck is price, not power: even moderately-played copies are
+several hundred dollars and pristine Alpha copies run into five figures.
+
+In Commander specifically, Tundra's two basic land types matter. The Island
+subtype enables blue-specific synergies: Back to Basics is a card you cast
+yourself (where Tundra losing untap is a downside, but the same applies to
+all your nonbasics), Quicken, and similar Island-matters effects. The
+Plains subtype enables Land Tax-style finds.
+
+Verdict: Maximally viable. If price weren't a barrier, every Azorius
+Commander deck would play Tundra. Players who cannot source one should
+default to the Revised reprint (also Reserved List, but typically cheaper
+than Alpha/Beta) or fall back to Hallowed Fountain + Glacial Fortress +
+Seachrome Coast + Adarkar Wastes.
+
+CONCLUSION
+----------
+Tundra is among the most playable Reserved List cards in Commander --
+legal, unbanned, and a strict upgrade over every Azorius dual that has been
+printed since. Its only "drawback" is its market price, which exists
+precisely because the Reserved List guarantees it will never receive a
+functional reprint.
+
+Sources
+-------
+  * Scryfall, Tundra (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Tundra%22+s%3Alea
+  * Scryfall, Tundra (Revised):
+    https://scryfall.com/search?q=%21%22Tundra%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

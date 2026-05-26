@@ -1,0 +1,101 @@
+CALL TO ARMS
+============
+
+CARD DETAILS
+------------
+Name:        Call to Arms
+Mana Cost:   {1}{W}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose a color and an opponent.
+             White creatures get +1/+1 as long as the chosen color is the most common color among nontoken permanents the chosen player controls but isn't tied for most common.
+             When the chosen color isn't the most common color among nontoken permanents the chosen player controls or is tied for most common, sacrifice this enchantment.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Call to Arms is a conditional anthem enchantment. On entry you name a
+color and an opponent. While that opponent's nontoken permanents are
+dominated by the chosen color (more of that color than any other,
+without a tie), all white creatures globally get +1/+1. If the chosen
+color stops being the strict most-common color among the chosen
+player's nontoken permanents -- or becomes tied -- Call to Arms is
+sacrificed.
+
+For two mana, +1/+1 to every white creature on the battlefield is a
+genuinely strong rate -- better than Honor of the Pure on cost
+(though Honor doesn't have a sacrifice clause and isn't conditional).
+The anthem is global, meaning your opponents' white creatures get it
+too, but in practice the cost-and-condition tradeoff usually points
+this at a white anthem deck attacking a color-themed opponent.
+
+The sacrifice clause makes this an unstable anthem -- if the chosen
+opponent removes their permanents of the chosen color, swaps to a
+different color identity, or simply matches the count with another
+color, Call to Arms falls off. Choosing the color and player at ETB
+asks you to predict your opponent's deck composition, which works
+best when the table has clear mono- or two-color identities.
+
+Key strengths:
+  * Two-mana +1/+1 anthem for ALL white creatures globally when active.
+  * Strong rate when the condition holds -- many anthems cost more for
+    less.
+  * Color-hate flavor that scales with how committed the chosen opponent
+    is to the chosen color.
+
+Mechanical drawbacks:
+  * Anthem is symmetric for ANY white creatures, including opponents'.
+  * Conditional: if the chosen opponent's color distribution shifts,
+    the enchantment is sacrificed.
+  * Choosing the right color/opponent at ETB requires reading the table
+    correctly.
+  * In multicolor metas, the "strict most-common, not tied" requirement
+    is fragile and often fails.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Call to Arms is a quirky conditional anthem that is rate-competitive when
+it stays on the battlefield. At two mana for a global +1/+1 to white
+creatures, it matches or beats Honor of the Pure on cost while taking the
+condition-and-sacrifice risk in return. Crusade is the closest comparable
+two-mana global white anthem; Honor of the Pure offers an unconditional
++1/+1 to your white creatures only at the same cost.
+
+The sacrifice clause makes Call to Arms unreliable in metas where opponents
+play multicolor or splashy strategies. It works best in pods where you can
+correctly identify a heavily mono-color opponent at the moment Call to Arms
+enters -- a mono-red goblin deck, a mono-green ramp deck, or a mono-black
+zombie list, for example. Against such opponents the enchantment stays put
+and pumps your whole white team.
+
+For mono-white anthem builds (Heliod, Sun-Crowned; Sram, Senior Edificer
+voltron; Light-Paws Equipment voltron), this card has a real but optional
+slot if the meta supports it. In a more typical multicolor pod, the
+sacrifice clause makes it too fragile to rely on, and you would rather
+play Crusade, Honor of the Pure, Glorious Anthem, or any of the unconditional
+modern anthems.
+
+CONCLUSION
+----------
+Call to Arms is a 1995 design that has aged surprisingly well at the cost
+line -- two mana for a global white anthem is competitive with modern
+options -- but the conditional sacrifice clause makes it unstable in
+multicolor Commander pods. Reserved List status keeps its price up. Best
+used in mono-white anthem builds aimed at a known mono-color opponent;
+otherwise leave it in the binder.
+
+Sources
+-------
+  * Scryfall, Call to Arms:
+    https://scryfall.com/search?q=%21%22Call+to+Arms%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

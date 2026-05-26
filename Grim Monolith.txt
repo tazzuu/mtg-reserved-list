@@ -1,0 +1,111 @@
+GRIM MONOLITH
+=============
+
+CARD DETAILS
+------------
+Name:        Grim Monolith
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: This artifact doesn't untap during your untap step.
+             {T}: Add {C}{C}{C}.
+             {4}: Untap this artifact.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Grim Monolith is a two-mana artifact that taps for three colorless mana. The
+"catch" is that it does not untap normally during your untap step; instead
+you pay {4} to untap it. Naively that means each activation cycle costs you
+4 mana to get 3 mana back, a one-mana loss. So in a vacuum it looks
+unimpressive. The trick is that the first activation is essentially free
+-- under the current oracle wording it does not enter tapped, so on the turn
+you cast it you can immediately tap it for {C}{C}{C} (assuming you have
+summoning-sickness-style restrictions aside, which don't apply to non-
+creature artifacts). That nets +1 mana the turn it comes down.
+
+Where Grim Monolith becomes broken is when you can untap it for free or for
+less than {4}. Power Artifact reduces its untap cost from {4} to {2}, which
+means each cycle is "spend {2}, get {C}{C}{C}" -- infinite colorless mana.
+Voltaic Key untaps it for {1}, which is a net +2 mana per cycle (and itself
+infinite with sufficient enablers). Tezzeret the Seeker can fetch and untap
+it. In storm and high-power Vintage shells it powers out turn-one Tinker,
+Time Vault, or Mishra's Workshop-style plays.
+
+Even outside infinite combos, Monolith functions as a "second Mana Crypt" --
+fast colorless acceleration that bridges from turn one into turn-three big
+plays. In Vintage it has historically been the engine of MUD/Workshop and
+Tezzeret combo decks.
+
+Key strengths:
+  * Net +1 mana on the turn it enters, since it no longer enters
+    tapped under the current oracle wording.
+  * Produces three colorless on activation -- more than Sol Ring's
+    two on a raw tap.
+  * Goes infinite trivially with Power Artifact and near-infinite
+    with Voltaic Key / Rings of Brighthearth / various untap effects.
+  * Tutorable by every standard artifact tutor (Transmute Artifact,
+    Whir of Invention, Reshape, Tinker, Trinket-style chains via
+    Tezzeret).
+
+Mechanical drawbacks:
+  * Does not untap during your untap step -- without external help,
+    each cycle costs {4} to untap and only refunds {C}{C}{C}, a
+    one-mana loss.
+  * {4} to untap is brutally inefficient without an enabler.
+  * Produces only colorless mana, so it does not directly cast colored
+    spells without a Chromatic Lantern, City of Brass-style fixer, or other
+    mana-fixing artifact.
+  * The Reserved List makes acquisition expensive.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Grim Monolith is one of the defining mana rocks of competitive Commander.
+In cEDH it sits in the same tier as Mana Crypt, Mana Vault, and Sol Ring as
+a turn-one-or-two acceleration piece that enables explosive turns. Most
+blue/artifact cEDH commanders (Urza, Lord High Artificer; Kinnan, Bonder
+Prodigy; Thrasios; Rhys/Tymna shells; Najeela) run it as an auto-include.
+
+The two key Commander synergies:
+  1) Power Artifact + Grim Monolith = infinite colorless mana, which then
+     wins through an X-spell, Walking Ballista, Comet Storm, or simply by
+     channeling into Urza/Kinnan-style payoffs.
+  2) Kinnan, Bonder Prodigy turns the {T} ability into {C}{C}{C}{C}, which
+     means each untap cycle is "spend {4}, get {C}{C}{C}{C}" -- net 0 mana,
+     but it produces infinite mana with any free untap effect (Freed from
+     the Real on Kinnan is not the line, but the principle is similar; the
+     real Kinnan line uses Basalt Monolith). Even outside combos, three or
+     four colorless per tap is huge for Kinnan.
+
+At more casual tables, Grim Monolith is still excellent as a generic mana
+rock for any deck that can either ignore the untap clause (use it once per
+turn cycle for {C}{C}{C} -- still rate-competitive with Worn Powerstone) or
+that has cheap untap effects. The main barriers are price and table
+expectations: at lower power tables, running Monolith plus Power Artifact
+signals "I am playing a combo deck."
+
+CONCLUSION
+----------
+Grim Monolith is one of the best mana rocks ever printed and a cornerstone
+of competitive Commander. Even ignoring its combos with Power Artifact and
+Kinnan, three colorless on tap for a two-mana investment is a strong rate;
+with combo enablers it is a top-tier win condition. It is legal in Commander
+and restricted in Vintage, and its only real obstacles to play are price
+(Reserved List) and the social calibration of running combo mana in casual
+pods.
+
+Sources
+-------
+  * Scryfall, Grim Monolith:
+    https://scryfall.com/search?q=%21%22Grim%20Monolith%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

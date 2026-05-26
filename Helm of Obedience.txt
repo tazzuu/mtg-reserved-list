@@ -1,0 +1,83 @@
+HELM OF OBEDIENCE
+=================
+
+CARD DETAILS
+------------
+Name:        Helm of Obedience
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {X}, {T}: Target opponent mills a card, then repeats this process until a creature card or X cards have been put into their graveyard this way, whichever comes first. If one or more creature cards were put into that graveyard this way, sacrifice this artifact and put one of them onto the battlefield under your control. X can't be 0.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Helm of Obedience is a four-mana artifact with one of the most famous combos
+in Magic: pair it with Leyline of the Void (or Rest in Peace) for an instant
+"mill the opponent's entire library out" win. The interaction: Helm puts cards
+into the graveyard, but Leyline of the Void replaces "put into graveyard" with
+"exile." Because no creature card is EVER put into the graveyard, the "until a
+creature card is put into that graveyard" condition can never be met -- and
+Helm continues milling forever, until the library is empty. Crucially, X can be
+1, so the entire combo costs five mana and a tap.
+
+Outside the Leyline combo, Helm is a slow, expensive reanimator effect: pay X,
+mill the opponent until a creature lands in their graveyard, then steal that
+creature. In a multiplayer pod with creature-heavy opponents, it is a usable
+finisher; it is also self-sacrificing, so you get one steal per Helm.
+
+Key strengths:
+  * Two-card "mill the deck" win combo with Leyline of the Void / Rest in Peace.
+  * Steals a creature from the opponent's library (not graveyard, so it bypasses
+    graveyard hate).
+  * Colorless: combo runs in any deck with white or black access for Leyline /
+    Rest in Peace, but the Helm itself is splashless.
+
+Mechanical drawbacks:
+  * Slow without the combo: minimum five mana to use.
+  * Self-sacrificing: one shot per Helm.
+  * Depends on X chosen; if no creature is in the top X cards, mills X then
+    stops with no creature stolen.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Helm of Obedience is one of the most powerful Alliances cards in modern
+Commander, almost entirely because of the Leyline of the Void / Rest in Peace
+combo. Five mana, a tap, and a graveyard-replacement effect produces an
+instant kill of one opponent (their library is exiled, they lose on next
+draw). With Leyline of the Void on the battlefield, the combo also functions
+as graveyard hate, locking out reanimator and dredge opponents.
+
+Commanders that especially want Helm + Leyline: Tymna the Weaver / Tymna
+partner pairings; Kaalia of the Vast (Mardu has both colors); Karlov of the
+Ghost Council; Yawgmoth, Thran Physician (mono-B with tutor support); and any
+cEDH shell with black for tutors and white for the graveyard hate.
+
+The combo is widely played, well-known, and considered a high-power finisher
+in cEDH. Single-Helm play -- as a generic mill-and-steal threat -- is also
+acceptable in slower Commander pods, where milling 15+ cards off an opponent
+and stealing their best creature is a strong single-card play.
+
+CONCLUSION
+----------
+Helm of Obedience is an iconic Reserved List combo piece. Paired with Leyline
+of the Void or Rest in Peace, it forms a two-card "mill an opponent out"
+finisher that is a defining tool in cEDH and high-power Commander. Even
+without the combo, it is a usable steal-and-mill effect. One of the best
+cards in Alliances.
+
+Sources
+-------
+  * Scryfall, Helm of Obedience:
+    https://scryfall.com/search?q=%21%22Helm+of+Obedience%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

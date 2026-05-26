@@ -1,0 +1,98 @@
+SILVER WYVERN
+=============
+
+CARD DETAILS
+------------
+Name:        Silver Wyvern
+Mana Cost:   {3}{U}{U}
+Type:        Creature — Drake
+Oracle Text: Flying
+             {U}: Change the target of target spell or ability that targets only this creature. The new target must be a creature.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Silver Wyvern is a 2/4 flying Drake for {3}{U}{U} with a defensive activated
+ability: for one blue mana, change the target of any single-target spell or
+ability that was aimed at it -- and the new target MUST be a creature. The
+redirection works on opposing removal (Lightning Bolt, Path to Exile, Doom
+Blade), on combat tricks targeting the Wyvern, and on activated/triggered
+abilities -- anything that targets Silver Wyvern and only Silver Wyvern --
+as long as a legal creature target is available.
+
+The effect is one of the earliest examples of "spell redirection" stapled
+to a creature, predating later designs like modern hexproof variants. It
+is strictly worse than hexproof or shroud in the sense that the opponent's
+spell still resolves -- it just hits a different creature, ideally one of
+your own throwaway tokens or, in multiplayer, an opposing creature you'd
+like removed. The "must be a creature" rider is a real restriction: you
+cannot redirect a Path to Exile onto a planeswalker, an opponent's player
+target, or a noncreature artifact even when the spell technically allows
+those targets in its template.
+
+Key strengths:
+  * Flying 2/4 body is a respectable evasive threat.
+  * Cheap, repeatable redirection effectively makes the Wyvern very hard
+    to kill with single-target removal aimed at it alone.
+  * Politically interesting in multiplayer -- redirected removal can be
+    used to clear an opposing creature.
+
+Mechanical drawbacks:
+  * Five mana is a steep cost for a 2/4 flyer with no immediate impact.
+  * Only protects itself -- doesn't extend to the rest of your board.
+  * Only redirects spells/abilities targeting ONLY Silver Wyvern; multi-
+    target sweepers and effects like Wrath of God ignore it entirely.
+  * Requires a legal alternate creature target to be useful; with no
+    other creatures in play, the spell simply resolves on the Wyvern.
+  * The new-target-must-be-a-creature clause closes off redirection to
+    planeswalkers, artifacts, lands, players, or battles even when the
+    incoming spell would normally accept those target types.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Silver Wyvern is a deeply niche inclusion. The format has long
+since moved past 2/4 flyers for five mana as competitive threats, and the
+redirection ability -- while clever -- is largely outclassed by simply running
+hexproof creatures, protection spells like Heroic Intervention, or recursion
+that recovers from removal entirely. A creature like Vesuvan Shapeshifter,
+Aetherling, or any modern protection-laden five-drop blue creature offers more
+value per mana.
+
+There are a few flavor builds where it earns a slot. Drake tribal (Talrand,
+Sky Summoner) decks may run it for tribal count alone. Voltron-style strategies
+that want to protect a specific creature (Zur, Bruna, Light of Alabaster, Geist
+of Saint Traft) may consider it as part of a "protection package" -- though
+even there, Lightning Greaves and Swiftfoot Boots usually do the job more
+efficiently. The redirection trick also has a subtle combo application:
+redirecting an opposing Sacrifice/Edict effect... no, those aren't targeted, so
+that doesn't work. The actual list of useful redirections is short.
+
+Pricing is modest -- usually under $15 -- because demand is very thin even
+among Reserved List collectors. The card is unlikely ever to see a functional
+reprint and equally unlikely to need one.
+
+CONCLUSION
+----------
+Silver Wyvern is a charming, mechanically unusual Stronghold-era design that
+has not aged well into modern Commander. It is legal in Commander but rarely
+strong enough to displace the dozens of better five-drop flyers and
+self-protection options now available. Its best home is in a flavor-focused
+Drake-tribal or blue-control build that values the redirection joke more than
+raw power.
+
+Sources
+-------
+  * Scryfall, Silver Wyvern:
+    https://scryfall.com/search?q=%21%22Silver%20Wyvern%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

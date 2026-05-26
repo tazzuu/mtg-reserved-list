@@ -1,0 +1,97 @@
+KARN, SILVER GOLEM
+==================
+
+CARD DETAILS
+------------
+Name:        Karn, Silver Golem
+Mana Cost:   {5}
+Type:        Legendary Artifact Creature — Golem
+Oracle Text: Whenever Karn blocks or becomes blocked, it gets -4/+4 until end of turn.
+             {1}: Target noncreature artifact becomes an artifact creature with power and toughness each equal to its mana value until end of turn.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Karn, Silver Golem is a 4/4 colorless legendary artifact creature for five mana
+with two relevant abilities. First, whenever Karn blocks or becomes blocked,
+he gets -4/+4 until end of turn -- so in combat he is effectively a 0/8
+defensive wall, dealing no damage but absorbing huge hits and surviving most
+trades. Second, for {1} he animates any target noncreature artifact into an
+artifact creature with power and toughness each equal to its mana value
+until end of turn. The animation is temporary (until end of turn) but
+extremely cheap -- one mana per activation, no limit on the number of
+activations per turn. Karn turns every Mox, every Sol Ring, and every utility
+artifact in your deck into a potential attacker or blocker, and the resulting
+creatures' power/toughness scales with mana value, so animating a Mox Diamond
+(1) is mediocre but animating an Aetherflux Reservoir (4) or a Mindslaver
+(6) is a real clock.
+
+Karn is also notable as the first version of the planeswalker character Karn,
+who has since had numerous planeswalker printings (Karn Liberated, Karn
+Scion of Urza, Karn, the Great Creator). Silver Golem is the only Commander-
+legal artifact-creature version and is the natural commander for mono-colorless
+artifact decks.
+
+Key strengths:
+  * Repeatable artifact animation for one mana each.
+  * Strong colorless commander identity (only colorless cards in the 99).
+  * Body is sizeable at baseline (4/4) and effectively a 0/8 wall in
+    combat -- very hard to kill through damage thanks to the -4/+4 swing.
+  * Synergizes with artifact tribal payoffs (Steel Overseer, Cranial Plating,
+    Coat of Arms).
+
+Mechanical drawbacks:
+  * Five-mana legendary, so slow to cast.
+  * Animations end at end of turn (no permanent threat density on his own).
+  * Animated 1-cost artifacts are 1/1 -- not always meaningful.
+  * The -4/+4 combat swing means Karn personally deals zero damage when
+    blocking or being blocked, so he can never win a race directly.
+  * Mono-colorless commander deckbuilding is restrictive.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Karn, Silver Golem is the classic budget-friendly mono-colorless artifact
+commander. While higher-power tables have largely moved to commanders like Urza,
+Lord High Artificer; Traxos; or Bosh, Iron Golem, Karn remains popular for
+midpower artifact decks that want a flexible animation engine and a colorless
+identity. The deck-building constraint -- only colorless cards in the 99 --
+is significant in Commander, since it cuts off all colored tutors, removal,
+and card draw, but it opens the door to all five colors of artifacts and Eldrazi.
+
+Karn's animation ability has unique synergies. Mycosynth Lattice turns every
+permanent into an artifact, so Karn can animate lands; combined with a haste
+enabler, the deck swings with land-creatures. With March of the Machines on
+the battlefield, all artifacts are already creatures, which double-dips with
+Coat of Arms. The deck also functions as one of the few commanders that can
+realistically use Mindslaver as a creature finisher.
+
+The main limit is power. In a cEDH meta dominated by efficient blue, Karn does
+not produce the explosive turns of Urza, Lord High Artificer or the lock pieces
+of Teferi, Temporal Archmage. He's a midrange artifact commander, not a combo
+commander.
+
+CONCLUSION
+----------
+Karn, Silver Golem is a beloved Reserved List card and a fully Commander-legal
+mono-colorless commander. He won't be winning cEDH tournaments, but in casual
+and midpower artifact builds he's one of the most flavorful and flexible legends
+ever printed. The animation ability scales with the format's wealth of cheap
+utility artifacts, making Karn an enduring multiplayer commander twenty-plus
+years after his debut.
+
+Sources
+-------
+  * Scryfall, Karn, Silver Golem:
+    https://scryfall.com/search?q=%21%22Karn%2C+Silver+Golem%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

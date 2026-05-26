@@ -1,0 +1,114 @@
+WARPING WURM
+============
+
+CARD DETAILS
+------------
+Name:        Warping Wurm
+Mana Cost:   {2}{G}{U}
+Type:        Creature — Wurm
+Oracle Text: Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             At the beginning of your upkeep, this creature phases out unless you pay {2}{G}{U}.
+             Whenever this creature phases in, put a +1/+1 counter on it.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Warping Wurm is a four-mana ({2}{G}{U}) Simic Wurm that arrives as a
+1/1 with phasing and a +1/+1-counter growth engine tied to phasing in.
+The setup is unusual: phasing normally toggles a permanent in and
+out on each of your untap steps, but the Wurm has an upkeep trigger
+that ALSO phases it out unless you pay {2}{G}{U}. If you do pay,
+it stays in; if you don't, it phases out and won't phase back in
+until your next untap step.
+
+Whenever the Wurm phases in (whether by the normal phasing cycle or
+because it had been phased out and came back), it gets a +1/+1
+counter. So the basic loop is:
+  - Turn 1 (after casting): 1/1, on the battlefield.
+  - Each upkeep, either pay {2}{G}{U} to keep it in, or let it phase
+    out for the turn.
+  - Each time it phases back in, it picks up another +1/+1 counter.
+
+If you simply let the phasing happen on its natural schedule (no
+upkeep payment, the upkeep phase-out condition is the one that
+matters since you didn't pay), the Wurm spends every other turn off
+the battlefield, picking up a +1/+1 counter each phase-in. If you
+DO pay {2}{G}{U} every upkeep, the Wurm stays put -- but you've now
+paid four mana to recast the same Simic creature every turn, and
+the +1/+1 trigger only fires on phase-in, which happens only after
+periods of being phased out.
+
+The card is a slow, expensive engine that grows steadily but
+sacrifices either tempo (every other turn phased out) or mana (four
+mana every upkeep to stay) to do so.
+
+Key strengths:
+  * Phasing makes the Wurm extremely difficult to remove permanently;
+    while phased out, it can't be targeted.
+  * Each phase-in adds a +1/+1 counter, so the Wurm scales over
+    multiple cycles into a meaningful threat.
+  * Simic colors fit naturally into +1/+1-counter / proliferate
+    shells that further accelerate the growth.
+
+Mechanical drawbacks:
+  * 1/1 base stats are unimpressive for a four-mana creature.
+  * The upkeep "pay {2}{G}{U} or phase out" tax is enormous -- four
+    mana every turn just to keep an under-stat creature on the
+    battlefield.
+  * If you don't pay the upkeep, the Wurm spends every other turn
+    phased out and unable to attack, block, or be targeted.
+  * Simic two-color requirement (green and blue) restricts inclusion
+    to Simic-identity decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Warping Wurm fits two narrow niches: phasing-themed
+decks and +1/+1-counter / proliferate shells in Simic colors. In a
+Taniwha- / Teferi's Imp- / Teeka's Dragon-flavored phasing build,
+the Wurm is on-theme and benefits from any phasing-matters payoffs
+(though such payoffs are rare in modern Magic). In a Simic counters
+shell (Roalesk, Apex Hybrid; Ezuri, Claw of Progress; Pir, Imaginative
+Rascal + Toothy, Imaginary Friend), proliferate or counter-doubling
+can amplify each phase-in trigger -- though you still need the Wurm
+to actually phase in repeatedly, which requires either letting it
+phase out naturally or interacting with phase manipulation.
+
+Wurm tribal Commander (The Gitrog Monster, Multani, Maro-Sorcerer)
+generally prefers cheaper, more reliable Wurms; the upkeep tax on
+Warping Wurm makes it a poor topdeck.
+
+The +1/+1 counter growth pairs reasonably with Hardened Scales,
+Doubling Season, and Branching Evolution, which transform each
+phase-in into +2 or +3 stats per cycle. With proliferate from
+Karn's Bastion, Inexorable Tide, or Atraxa (which is BGUW and so
+shares the Simic colors), the Wurm becomes a serious threat over
+many turns.
+
+In cEDH the Wurm has no role; the upkeep cost and every-other-turn
+availability are non-starters.
+
+CONCLUSION
+----------
+Warping Wurm is a flavor-heavy, mechanically clever Reserved List
+Simic Wurm whose phasing-plus-counter engine demands either heavy
+ongoing mana investment or patience. Best home is a phasing-themed
+or Simic +1/+1-counter shell with proliferate support; outside those
+narrow contexts, the upkeep tax and 1/1 base body make it a slow,
+fragile inclusion.
+
+Sources
+-------
+  * Scryfall, Warping Wurm:
+    https://scryfall.com/search?q=%21%22Warping+Wurm%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,110 @@
+SECOND CHANCE
+=============
+
+CARD DETAILS
+------------
+Name:        Second Chance
+Mana Cost:   {2}{U}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, if you have 5 or less life, sacrifice this enchantment and take an extra turn after this one.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Second Chance is a three-mana blue enchantment ({2}{U}) that converts
+being at very low life into an extra turn. The trigger is on YOUR upkeep,
+it checks whether you are at 5 or less life at that point, and -- under
+the current templating -- the sacrifice and extra turn are MANDATORY: if
+the condition is met, you sacrifice Second Chance and take an extra turn
+after this one. There is no opt-out. Because the extra turn is generated
+from the upkeep trigger, it slots in BEFORE your normal turn's draw
+step -- you finish the current turn, take your bonus turn, and
+effectively get two consecutive full turns from the same battlefield
+position.
+
+The 5-or-less-life trigger is the build-around. In a vacuum, dropping to
+5 life and casting a three-mana enchantment is a desperation play, but
+combined with cards that PUT you at low life by choice the card becomes
+an extra-turn engine. Classic enablers include Lich's Mirror, Phyrexian
+Unlife, Forsaken Wastes, Tree of Perdition, Glistening Oil, Wound Reflection
+on yourself, and direct self-damage like Pain's Reward or Lich. Most
+notoriously, in a Lich's Mirror loop you can repeatedly lose the game,
+have your life reset to 20 (with a new hand and a shuffled library), then
+self-damage back down to 5 -- and Second Chance keeps producing extra
+turns each cycle.
+
+Key strengths:
+  * One of the cheapest extra-turn enchantments printed -- {2}{U} for a
+    repeatable (re-cast / recurred / blinked) extra turn under the right
+    life-total conditions.
+  * No "exile" or "skip your next turn" rider, unlike modern extra-turn
+    spells (Temporal Manipulation rate WITHOUT the one-shot drawback).
+  * Single-blue casting cost ({2}{U}) makes it splashable into nearly
+    any Bant/Esper/Sultai shell, or even off-color rocks.
+
+Mechanical drawbacks:
+  * Requires you to be at 5 or fewer life, which in non-combo decks is a
+    near-loss state.
+  * The trigger is mandatory -- if you are at 5 or less life on upkeep,
+    you WILL sacrifice Second Chance, even if it is no longer convenient
+    (e.g., empty hand, no board to take advantage of the extra turn).
+  * Triggers only on your upkeep, so the turn you cast it you do NOT
+    immediately get the extra turn.
+  * Enchantment -- vulnerable to Disenchant, Nature's Claim, Force of
+    Vigor, and any commander-staple enchantment removal.
+  * No tutorable type beyond "enchantment"; not searchable by Mystical
+    Tutor (sorcery) etc.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Second Chance is a beloved combo piece in Commander, specifically in decks
+that can manipulate their own life total downward on demand. The signature
+shell pairs it with Lich's Mirror: enter the loop at 5 or less life,
+trigger Second Chance on upkeep, sacrifice it for an extra turn, and use
+that turn to either find more copies (Archaeomancer, Mnemonic Wall,
+Regrowth) or simply close out the game. A more compact version pairs it
+with Phyrexian Unlife and Solemnity-style hate, or with Near-Death
+Experience-style "I want to be at 1 life" payoffs.
+
+Even outside a dedicated combo, it can show up in 60-card Lantern-style or
+Solemnity decks in casual play, and in Commander it is a serviceable
+inclusion in Oloro, Ageless Ascetic-style lifegain/loss decks where you
+have tools to push your own life total around. It is not, however, a
+generally-applicable extra-turn spell -- if your deck doesn't WANT to be
+at 5 life, the card just rots in your hand.
+
+In cEDH the card is largely passed over; Time Warp, Temporal Manipulation,
+Nexus of Fate, and Time Stretch are all easier to cast and don't require
+a life-total setup. The drop to {2}{U} narrows the cost gap with those
+sorceries somewhat, but the life-total prerequisite remains the deciding
+factor. Second Chance is firmly a casual/mid-power combo piece, beloved
+for its flavor (you literally get a second chance after nearly dying)
+and for the puzzle of building around its drawback.
+
+CONCLUSION
+----------
+Second Chance is a quirky, beloved build-around extra-turn enchantment that
+rewards decks willing to engineer their own near-death experiences. Outside
+a dedicated Lich's Mirror, Phyrexian Unlife, or self-damage shell it is a
+poor extra-turn spell; inside one it is one of the most flavorful and
+powerful pieces available. Its Reserved-List status keeps original copies
+modestly priced (it has never been a chase mythic), and it remains a fun,
+legal Commander option for players who enjoy the "lose the game on purpose,
+then win" archetype.
+
+Sources
+-------
+  * Scryfall, Second Chance:
+    https://scryfall.com/search?q=%21%22Second%20Chance%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

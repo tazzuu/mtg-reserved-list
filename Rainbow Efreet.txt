@@ -1,0 +1,86 @@
+RAINBOW EFREET
+==============
+
+CARD DETAILS
+------------
+Name:        Rainbow Efreet
+Mana Cost:   {3}{U}
+Type:        Creature — Efreet
+Oracle Text: Flying
+             {U}{U}: This creature phases out. (While it's phased out, it's treated as though it doesn't exist. It phases in before you untap during your next untap step.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rainbow Efreet is a four-mana 3/1 flier that can pay {U}{U} to phase out.
+Phasing is a tempo-protect mechanic: while phased out, the creature is treated
+as not existing until its controller's next untap step, when it phases back
+in. Phased-out creatures cannot be targeted, blocked, attacked, or affected
+by spells or abilities.
+
+This makes Rainbow Efreet nearly impossible to remove. Hold up {U}{U} after
+each attack and phase it out in response to removal. The creature returns
+next turn, ready to attack again. It is, effectively, a 3/1 flier with
+built-in "Time Walk-style" evasion against any spot removal.
+
+Key strengths:
+  * 3-power flying evasion for four mana with built-in protection.
+  * Phasing dodges hexproof-breakers, ward-style triggers, and indestructible-
+    bypassing edicts.
+  * Reusable -- {U}{U} per phase-out is repeatable each turn cycle.
+  * Phasing dodges board wipes if activated in response.
+
+Mechanical drawbacks:
+  * Fragile 1 toughness -- dies to any 1-damage ping (Goblin Bombardment,
+    Pyroclasm, even Soul-Scar Mage pings) before you can react.
+  * Requires {U}{U} held up each turn to be safe -- a real mana tax that
+    locks up two blue sources.
+  * Phased out, the Efreet is not on the battlefield and contributes nothing.
+  * Cannot phase out at instant speed in response to effects with split
+    second or that don't use the stack (e.g., state-based actions).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rainbow Efreet has a niche but real home in blue control and Voltron-style
+shells. It is one of the few self-protecting blue beaters: a Voltron deck
+that suits up Rainbow Efreet with Auras like Curiosity (card draw on combat
+damage) or equipment can have a recurring evasive threat that is very hard
+to remove permanently.
+
+The card is especially good in Yuriko, the Tiger's Shadow Ninjutsu decks
+where evasive bodies are king and self-protection is welcome. It is also
+useful in any blue commander build that wants a sticky finisher.
+
+Phasing itself has grown more relevant since Time Spiral introduced the
+mechanic to a new generation, and the rules have been cleaned up over time.
+
+Compared to modern alternatives -- Spellseeker, Nimble Obstructionist, or
+hexproof-equipped suits -- Rainbow Efreet is a fair but unique option. The
+key selling point is recurring built-in protection without needing equipment
+or auras.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Rainbow Efreet is one of the more interesting Reserved List blue creatures.
+A 4/4 flier with built-in phasing-protection is a flexible Voltron and
+control finisher. Best in blue Voltron, Yuriko-style ninjutsu, or any deck
+that wants a near-untouchable evasive threat.
+
+Sources
+-------
+  * Scryfall, Rainbow Efreet:
+    https://scryfall.com/search?q=%21%22Rainbow%20Efreet%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

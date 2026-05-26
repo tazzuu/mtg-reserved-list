@@ -1,0 +1,95 @@
+URBORG JUSTICE
+==============
+
+CARD DETAILS
+------------
+Name:        Urborg Justice
+Mana Cost:   {B}{B}
+Type:        Instant
+Oracle Text: Target opponent sacrifices a creature of their choice for each creature put into your graveyard from the battlefield this turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Urborg Justice is a two-mana double-black instant that forces a single
+target opponent to sacrifice a creature of their choice for each
+creature put into your graveyard from the battlefield this turn. There
+is no longer a timing restriction on when you can cast it, and no
+creature of yours needs to have died first for the spell to be legal --
+but if zero of your creatures died from the battlefield this turn, the
+opponent simply sacrifices zero creatures and the spell does nothing.
+
+The card is brilliantly designed for board-stall and dying-anyway
+scenarios. Wrath of God hits the board; you cast Urborg Justice in
+response (or shortly after) and your opponent must sacrifice multiple
+creatures of their own. It functions as a hybrid removal / counter-
+sweeper / multi-target Diabolic Edict.
+
+Key strengths:
+  * Edict effect that bypasses hexproof, indestructibility, and
+    protection from black.
+  * Scales with how many of your creatures died -- a single sweeper that
+    kills four of your creatures forces a four-creature sacrifice from
+    one opponent.
+  * Two mana ({B}{B}) is an excellent rate for an edict that can hit
+    multiple creatures.
+  * Instant speed, with no special timing window, lets you fire it at
+    the most punishing moment.
+
+Mechanical drawbacks:
+  * The opponent chooses which creatures to sacrifice, so it cannot
+    pick off their best threat the way targeted removal can.
+  * Only one opponent is affected, limiting upside in multiplayer.
+  * Effectively does nothing unless one or more of your creatures has
+    died from the battlefield earlier in the turn.
+  * Double-black mana cost locks it to black-heavy decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Urborg Justice is a beautiful piece of tech in black aristocrats /
+sacrifice / token-go-wide Commander decks. Decks like Korvold, Fae-
+Cursed King; Yawgmoth, Thran Physician; Meren of Clan Nel Toth; or
+Teysa Karlov regularly send creatures to the graveyard through
+sacrifice outlets, Bitterblossom tokens, and other death triggers.
+With at-instant-speed casting and no end-step restriction, Urborg
+Justice fires whenever you want, forcing a single opponent to give up
+real creatures.
+
+In a tokens deck, it's especially brutal: lose three 1/1 tokens to a
+wrath, then make your opponent sacrifice three of their best creatures
+(their choice, but every option still hurts). That's a one-for-many
+trade in your favor for only two mana.
+
+The card pairs especially well with sacrifice payoffs (Dictate of
+Erebos, Grave Pact, Butcher of Malakir) -- after Urborg Justice
+resolves, those sacrifice triggers chain into further sacrifices from
+every opponent.
+
+In cEDH, the edict-on-opponent's-choice mode and single-opponent
+targeting make it too narrow for the format's speed, though the
+two-mana cost is at least within reach.
+
+CONCLUSION
+----------
+Urborg Justice is an underrated Reserved List instant that anchors black
+aristocrats / sacrifice Commander decks. The updated templating makes
+it a clean, instant-speed, two-mana edict that scales with your own
+creature deaths -- a single sweeper can become an opponent's
+catastrophe. A flavorful and genuinely strong niche pick.
+
+Sources
+-------
+  * Scryfall, Urborg Justice:
+    https://scryfall.com/search?q=%21%22Urborg+Justice%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

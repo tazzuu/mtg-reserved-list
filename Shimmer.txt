@@ -1,0 +1,104 @@
+SHIMMER
+=======
+
+CARD DETAILS
+------------
+Name:        Shimmer
+Mana Cost:   {2}{U}{U}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose a land type.
+             Each land of the chosen type has phasing. (It phases in or out before its controller untaps during each of their untap steps. While it's phased out, it's treated as though it doesn't exist.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Shimmer is a four-mana ({2}{U}{U}) blue enchantment with an "as it
+enters, choose a land type" rider. The chosen type is locked in for the
+life of the enchantment, and every land of that type -- ALL of them,
+yours and your opponents' -- permanently gains the phasing keyword.
+Phasing causes a land to phase in or out before its controller's untap
+step each turn, alternating presence every other upkeep, with the
+phased-out land being treated as though it does not exist.
+
+The effect is asymmetric only by deckbuilding: if you pick a land type
+your opponents play heavily and you don't (Island in a Gruul deck, or
+Mountain in a mono-blue deck), Shimmer is a one-sided alternating
+land-disabler. The chosen type is set on ETB and cannot be changed,
+which is a significant commitment.
+
+Phasing is the meaningful technical detail. A phased-out land is not
+destroyed, exiled, or sacrificed -- it simply doesn't exist for a turn,
+returns next untap, then phases out again. Opponents cannot replay or
+recur the land; it remains a permanent they control, just unavailable
+every other turn. This effectively halves the mana output of every
+affected land for as long as Shimmer remains on the battlefield, with
+no upkeep cost from you.
+
+Key strengths:
+  * Permanent, ongoing land disablement -- no upkeep tax to maintain.
+  * Affects ALL lands of the chosen type, including duals/shocks/
+    fetchable lands with that type.
+  * Phasing means the lands "don't exist" while phased -- they can't be
+    targeted, can't tap, and don't contribute to any count.
+  * One-time {2}{U}{U} cost is competitive with other stax pieces.
+
+Mechanical drawbacks:
+  * Only one chosen type per Shimmer -- you commit on ETB and cannot
+    change it.
+  * Symmetric on the chosen type: if YOU play that type of land, your
+    own lands phase out too.
+  * Useless against non-basic-typed lands (Wastes, Mishra's Workshop,
+    typeless utility lands).
+  * Lands only phase out every other turn; they are available on
+    alternating cycles, not permanently locked.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Shimmer is a stax-flavored mono-blue land-hate piece.
+Against an opponent whose mana base is heavily concentrated in one
+basic type, it can effectively halve their mana output for the rest of
+the game (their lands phase in/out every other turn). In a multi-color
+pod it picks off whatever single type is most-played at the table.
+
+The "no upkeep cost" version of Shimmer is meaningfully stronger than
+the older templating would suggest -- once resolved, it stays online
+forever without further investment, and the alternating-phasing pattern
+applies to every land of that type, including duals, shocks, and
+fetchable basics.
+
+It pairs with Back to Basics (taxes nonbasics), Blood Moon (in blue-red
+splashes), and other "lands matter" hate pieces. As a stax tool in a
+mono-blue or Esper / Bant control list -- particularly any deck that
+runs Wastes or off-type lands so its own manabase is immune -- Shimmer
+is a real role-player.
+
+The Reserved List status keeps original printings scarce. Shimmer is a
+genuine nostalgia card for blue stax players, with the modern templating
+actually upgrading its impact compared to the original upkeep-cost
+version.
+
+CONCLUSION
+----------
+Shimmer is a one-and-done blue stax enchantment that puts permanent
+alternating phasing on every land of a chosen type. With no upkeep tax
+to maintain and a one-time {2}{U}{U} cost, it can effectively halve an
+opponent's mana production for the rest of the game. Strong in
+dedicated mono-blue or Bant stax shells where your own manabase avoids
+the chosen type; situational elsewhere.
+
+Sources
+-------
+  * Scryfall, Shimmer:
+    https://scryfall.com/search?q=%21%22Shimmer%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

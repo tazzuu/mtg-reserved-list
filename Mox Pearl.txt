@@ -1,0 +1,101 @@
+MOX PEARL
+=========
+
+CARD DETAILS
+------------
+Name:        Mox Pearl
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Add {W}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Pearl is the white member of the original Mox cycle -- a zero-mana
+artifact that taps for one white mana, with no drawback, no condition, and no
+upkeep. It is one of the Power Nine, alongside Black Lotus, the other four
+Moxen, Time Walk, Timetwister, and Ancestral Recall, and it represents the
+white-color form of free-mana acceleration that the cycle was designed to
+provide across all five colors.
+
+Mox Pearl's place in Vintage is somewhat quieter than its sibling Moxen
+because white historically lacks the explosive one-mana payoffs that black,
+blue, and red have. White's turn-one plays are typically Hierarch / Mother of
+Runes / Cathar Commando-level creatures or Swords to Plowshares removal; the
+extra {W} on turn one rarely enables a one-shot game-ending combo the way Mox
+Sapphire enables a turn-one Ancestral Recall plus Counterspell. It is still a
+free permanent that produces a colored mana, however, and in white-centric
+shells like Death and Taxes, Mox Pearl provides genuine acceleration into
+disruption pieces (Thalia, Guardian of Thraben on turn one; Aether Vial on
+turn one with the extra W available).
+
+Key strengths:
+  * Free to cast, free to maintain, produces {W} forever.
+  * Enables turn-one Mother of Runes, Thalia, Aether Vial, or Swords to
+    Plowshares hold-up plays.
+  * Plays well with white tutors and white-pip ramp spells.
+
+Mechanical drawbacks:
+  * Restricted in Vintage and banned in Commander.
+  * Reserved List, so functionally unreprintable; prices are astronomical.
+  * White's turn-one payoffs are less explosive than blue/black/red, so Mox
+    Pearl is the "quietest" Mox in terms of competitive use.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mox Pearl is banned in Commander as part of the Power Nine prohibition. The
+Commander rules committee considers all nine Power Nine cards categorically
+unfit for the format due to their explosive acceleration potential, their
+prohibitive prices, and the multiplayer-fairness considerations of single-player
+versus three-opponent games.
+
+Legal substitutes for the "free white mana on turn one" effect:
+  * Mox Diamond: discard a land, taps for any color. Closest Mox-rate
+    replacement.
+  * Mox Opal: free if metalcraft active.
+  * Chrome Mox: imprint a card to enable.
+  * Mox Amber: free, taps for colors of your legendary permanents -- useful
+    in white-commander decks where the commander is your turn-one tap target.
+  * Lotus Petal: {0}, one-shot any color.
+  * Mana Crypt: {0}, taps for {2} colorless, 3 random damage.
+  * Sol Ring: {1}, taps for {2}. Auto-include.
+  * Land Tax: {W}, a white-specific accelerant that fixes your hand with three
+    basic Plains each upkeep -- arguably white's most format-defining ramp
+    card.
+  * Smothering Tithe: {3}{W}, treasure tokens per opponent's draw step. Not
+    free, but generates dramatic colored mana in white.
+
+For mono-white Commander decks (Heliod, Sun-Crowned; Sigarda, Heron's Grace;
+Avacyn, Angel of Hope), the combination of Sol Ring + Mana Crypt + Land Tax +
+Smothering Tithe + Mox Diamond covers most of what Mox Pearl would have
+provided.
+
+Pricing: Mox Pearl tends to be slightly cheaper than Mox Sapphire and Mox Jet
+but is still firmly in the low-five-figure range for played copies, and
+pristine Alpha copies are well into the five figures.
+
+CONCLUSION
+----------
+Mox Pearl is a banned-in-Commander, restricted-in-Vintage Power Nine card
+that, while powerful, is also the "quietest" of the Mox cycle because white's
+turn-one payoff curve is less explosive than the other colors. Reserved
+List status, the Commander ban, and the price all preclude actual play in
+the format. Closest legal substitutes are Mox Diamond, Mox Opal, Land Tax,
+and Sol Ring.
+
+Sources
+-------
+  * Scryfall, Mox Pearl:
+    https://scryfall.com/search?q=%21%22Mox+Pearl%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,90 @@
+KOBOLD OVERLORD
+===============
+
+CARD DETAILS
+------------
+Name:        Kobold Overlord
+Mana Cost:   {1}{R}
+Type:        Creature — Kobold
+Oracle Text: First strike
+             Other Kobold creatures you control have first strike.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kobold Overlord is a two-mana ({1}{R}) red Kobold that has first
+strike itself and grants first strike to your other Kobold creatures.
+Kobolds are a quirky tribal group from Legends, with cards like
+Crookshank Kobolds (0/1 for {0}), Kobolds of Kher Keep (0/1 for {0}),
+Crimson Kobolds (0/1 for {0}), and Rohgahh of Kher Keep (the Kobold
+"boss").
+
+The fascination with Kobolds is their cost -- many are 0-mana 0/1
+creatures. First strike does not change their power or toughness, but
+it does meaningfully improve combat: a swarm of 0/1 Kobolds with first
+strike can pick off attacking or blocking 1-toughness creatures before
+taking damage, and the Overlord himself is a small first-striking
+beater.
+
+Key strengths:
+  * Cheap two-mana tribal anchor that grants first strike to the whole
+    Kobold board.
+  * Combos well with anthems (Coat of Arms, Crusade) that actually add
+    power -- first strike is far more relevant once the Kobolds have
+    real stats.
+  * Single-red pip is easy to cast.
+
+Mechanical drawbacks:
+  * First strike alone does not turn 0/1 Kobolds into a threat -- it
+    is purely a combat upgrade, not a power buff.
+  * The Overlord himself has a small body for the era.
+  * Kobold tribal is a real but small archetype outside dedicated
+    builds.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kobold Overlord is a niche Kobold-tribal piece in Commander. The
+Kobold-tribal Commander archetype is led by Rohgahh of Kher Keep,
+Prossh, Skyraider of Kher (Jund Kobolds and Goblins), or Wort,
+Boggart Auntie (Goblin/Kobold combo). With a swarm of 0-mana Kobolds
+(Crimson Kobolds, Crookshank Kobolds, Kobolds of Kher Keep), the
+Overlord grants the swarm first strike -- a combat upgrade that
+matters mainly when paired with an anthem that gives the Kobolds
+real power.
+
+The classic Kobold combat package is to stack the Overlord's first
+strike with Coat of Arms, Door of Destinies, Beastmaster Ascension,
+or Crusade -- only then do 0/1 Kobolds become genuine attackers.
+Combined with Goblin Bombardment (sacrifice Kobolds for damage) and
+free-Kobold generators, Kobold tribal is a real but obscure archetype.
+
+For most Commander decks, Kobold Overlord is irrelevant -- the tribe is
+too narrow to matter outside dedicated builds. In a Kobold-tribal deck
+he's a cheap two-mana tribal lord whose first-strike grant has real
+utility next to a power-boosting anthem.
+
+CONCLUSION
+----------
+Kobold Overlord is the cheap first-strike-granting lord for Kobold
+tribal Commander. He's outclassed in any non-Kobold deck, but in a
+dedicated Kobold build (Rohgahh of Kher Keep, Prossh, or similar), he's
+a fine include that pairs well with anthem effects to make a 0-mana
+swarm into a real combat threat. Reserved-List status preserves the
+card's scarcity; flavor and tribal value are his primary appeal.
+
+Sources
+-------
+  * Scryfall, Kobold Overlord:
+    https://scryfall.com/search?q=%21%22Kobold+Overlord%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

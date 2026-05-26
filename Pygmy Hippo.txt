@@ -1,0 +1,102 @@
+PYGMY HIPPO
+===========
+
+CARD DETAILS
+------------
+Name:        Pygmy Hippo
+Mana Cost:   {G}{U}
+Type:        Creature — Hippo
+Oracle Text: Whenever this creature attacks and isn't blocked, you may have defending player activate a mana ability of each land they control and lose all unspent mana. If you do, this creature assigns no combat damage this turn and at the beginning of your next main phase this turn, you add an amount of {C} equal to the amount of mana that player lost this way.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Pygmy Hippo is a two-mana Simic ({G}{U}) creature whose combat ability is
+a unique mana-burn-style tax on an unblocked attack. When it attacks and
+isn't blocked, you may force the defending player to activate a mana
+ability of each land they control AND then lose all unspent mana. If you
+do, Pygmy Hippo assigns no combat damage this turn -- you forgo the swing
+-- and at the beginning of your next main phase you add {C} equal to the
+amount of mana the defender lost this way.
+
+The mechanic is no longer a "bidding war." It is a one-shot tap-out of
+the defender's lands for the turn, executed by attacking with an
+unblockable-by-coincidence (because nobody chose to block a 2/2 Hippo)
+and choosing to use the trigger. You skip the 2 damage you would have
+dealt, but the defender taps all their lands and floats whatever mana
+their lands would generate -- which then evaporates because they cannot
+hold mana through phases without specific effects. You then collect {C}
+equal to that lost mana on your next main phase.
+
+In Commander where every player runs 30-40 lands, this can tap an
+opponent out of 10+ mana of value -- enormous tempo loss for them -- and
+hand you a pile of colorless mana to spend on rocks or X spells.
+
+Key strengths:
+  * Forces a single opposing land tap-out for a turn -- an enormous tempo
+    swing if it connects.
+  * Returns the lost mana to you as {C} on your next main phase, so the
+    Hippo is also a ramp piece in addition to a tax.
+  * Only two mana ({G}{U}) -- vastly cheaper than the older templating
+    implied.
+  * Simic colors fit standard ramp / draw shells.
+
+Mechanical drawbacks:
+  * 2/2 body for two mana with no evasion -- very easy to block, and the
+    ability only triggers when unblocked.
+  * Skips combat damage, so it never attacks for face damage when the
+    trigger is used.
+  * No trample, no flying, no evasion -- requires opponents to actively
+    let it through.
+  * Effect only fires once per attack; opponents can simply chump-block to
+    deny the trigger.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Pygmy Hippo is a casual-tier curiosity in Simic ramp and tempo decks. The
+{G}{U} cost lets it deploy on turn two, and any enabler that makes it
+unblockable -- Whispersilk Cloak, Aqueous Form, Rogue's Passage, Spirit
+Mantle, Slip Through Space -- converts its trigger into a reliable
+single-opponent "Vortex of Aether" / "Stunning Reversal" mana tax. As a
+political wrench in a multiplayer pod, repeatedly tapping one opponent
+out is genuinely powerful, and the colorless mana refund supports
+Goreclaw, Eldrazi, or X-spell strategies.
+
+Outside of flavor and Reserved List collectability, the card has limited
+Commander value. Better Simic two-drops exist for pure ramp (Birds of
+Paradise + Llanowar Elves still attack mana economy; Wood Elves and
+Farhaven Elf grab lands; Sylvan Caryatid blocks). Pygmy Hippo's niche is
+specifically the disruptive "tap an opponent out" interaction, which not
+many decks actively need.
+
+Hippo tribal is essentially nonexistent. The card is mostly a flavor
+piece, salvaged somewhat by its unusual mana-stripping ability.
+
+cEDH does not use it.
+
+CONCLUSION
+----------
+Pygmy Hippo is a Reserved List Simic curiosity with a unique mana-tap
+attack trigger that drains a defending player's mana and refunds it to
+you as {C}. It is fun, flavorful, and only viable for serious Commander
+play in build-arounds that pair it with unblockable enablers. A collector
+and casual pod choice. Note: the Oracle wording on this card has been
+errata'd multiple times; check Scryfall for the current authoritative
+text.
+
+Sources
+-------
+  * Scryfall, Pygmy Hippo:
+    https://scryfall.com/search?q=%21%22Pygmy%20Hippo%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

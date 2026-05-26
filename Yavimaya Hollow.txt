@@ -1,0 +1,94 @@
+YAVIMAYA HOLLOW
+===============
+
+CARD DETAILS
+------------
+Name:        Yavimaya Hollow
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: {T}: Add {C}.
+             {G}, {T}: Regenerate target creature.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Yavimaya Hollow is a legendary utility land that taps for colorless mana and
+has an activated ability: pay one green and tap, and regenerate target
+creature. Regeneration in modern rules is a replacement effect -- the next time
+the creature would be destroyed this turn, instead tap it, remove it from
+combat, and remove all damage from it. The Hollow protects against most
+single-target destruction (Murder, Doom Blade, Swords to Plowshares being a
+notable exception since it's exile rather than destroy) and against
+combat-damage destruction during one combat per activation.
+
+Because the activation is an ability of a land rather than a spell, it can't
+be Counterspelled, and because it requires only one colored mana, it is
+trivially affordable to leave up. A single Hollow can save your commander
+multiple times across a single turn cycle if you have access to untap effects,
+and it remains active across the whole game.
+
+Key strengths:
+  * Cannot be Counterspelled (activated land ability).
+  * Repeatable protection -- once per turn, every turn, for one green mana.
+  * Slots into any mono-green or green-heavy manabase as essentially a
+    "free" utility slot.
+  * Legendary, but only matters if you try to run two; in Commander you
+    only get one copy anyway.
+  * Combines well with untap effects (Argothian Elder, Patron of the Orochi).
+
+Mechanical drawbacks:
+  * Taps for colorless only -- it doesn't help cast green spells.
+  * Regeneration doesn't stop exile, sacrifice, "destroy and can't be
+    regenerated," -X/-X effects that drop toughness below one, or bounce.
+  * Needs to be untapped and able to spend one green mana -- if you're
+    tapped out, it doesn't help.
+  * Legendary, so you can't run multiples effectively.
+  * Costs you a colored-source slot if you don't have many basic Forests.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Yavimaya Hollow is one of the most quietly powerful utility lands in
+Commander. In a format defined by commander damage, recurring board wipes,
+and targeted removal aimed at value creatures, having a land that says "your
+commander survives one removal spell per turn" is enormous. It is an
+auto-include in essentially every mono-green or G-heavy Commander deck that
+isn't on an aggressively low-budget build.
+
+Specific homes include Azusa, Lost But Seeking; Yeva, Nature's Herald; Omnath,
+Locus of Mana; Marwyn, the Nurturer; Selvala, Heart of the Wilds; and the
+various Elf tribal generals. Reki, the History of Kamigawa decks especially
+love it because the Hollow is itself a legendary card that triggers Reki's
+draw on entry and protects whatever legendary creature you're piloting. It is
+also great in Yavimaya-themed flavor builds, including the new Yavimaya, Cradle
+of Growth nonbasic, which it pairs with thematically.
+
+The downsides are price (Reserved List, and one of the more expensive utility
+lands because it sees real play) and the specific regeneration-vs-exile
+weakness. Against a removal suite of Swords to Plowshares, Path to Exile, and
+Anguished Unmaking, the Hollow saves you from none of it. But against the
+broader sea of "destroy target creature" effects, it's a quiet powerhouse.
+
+CONCLUSION
+----------
+Yavimaya Hollow is the rare Reserved List card that is both genuinely
+playable and broadly correct to include -- a strict upgrade over a basic
+Forest in any mono-green or G-heavy Commander build that values protecting
+specific creatures. Price is the only real obstacle. If you have access to a
+copy, run it.
+
+Sources
+-------
+  * Scryfall, Yavimaya Hollow:
+    https://scryfall.com/search?q=%21%22Yavimaya+Hollow%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

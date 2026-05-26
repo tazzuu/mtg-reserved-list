@@ -1,0 +1,108 @@
+DELIF'S CUBE
+============
+
+CARD DETAILS
+------------
+Name:        Delif's Cube
+Mana Cost:   {1}
+Type:        Artifact
+Oracle Text: {2}, {T}: This turn, when target creature you control attacks and isn't blocked, it assigns no combat damage this turn and you put a cube counter on this artifact.
+             {2}, Remove a cube counter from this artifact: Regenerate target creature.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Delif's Cube is a one-mana artifact with two linked activated abilities. The
+first ability ({2}, {T}) targets a creature you control; the next time that
+creature attacks and isn't blocked this turn, it deals no combat damage and
+the Cube stores a cube counter. The second ability ({2}, remove a cube
+counter) regenerates a target creature. In effect, the Cube converts an
+unblocked attack -- specifically, the damage you would have dealt -- into a
+"battery" of stored regeneration shields you can spend later.
+
+The mechanics make Delif's Cube an unusual hybrid of an attack-replacement
+and a regeneration engine. The cost is steep: three mana ({1} to cast plus
+{2} to activate) to bank a single cube counter that itself costs {2} to
+spend on a regeneration. The total to bank-and-spend one shield is {2} cast
++ {2} bank + {2} spend = {6} (plus the lost damage from one unblocked
+attacker), which is wildly inefficient compared to just casting a regen
+spell like Murderous Cut's era equivalents.
+
+Key strengths:
+  * Cheap to cast at {1}, so it slips into early-game artifact builds.
+  * Converts unwanted or low-impact unblocked attacks (e.g., a 1/1 token
+    swinging in unblocked) into stored regeneration shields.
+  * Repeatable: each turn you can bank another counter, building a stockpile
+    of regeneration "charges" for a key creature.
+  * Colorless, so any deck can run it.
+  * Regeneration ignores destruction-based removal (Doom Blade, Swords to
+    Plowshares does still exile, but Murder, Hero's Downfall, board wipes
+    via destroy are all answered).
+
+Mechanical drawbacks:
+  * Trading combat damage for a single regeneration shield is rarely a good
+    rate -- one unblocked attacker's damage is worth more than one regen.
+  * Requires the targeted creature to actually attack and be unblocked,
+    which is opponent-controlled.
+  * Regeneration is a dated mechanic that doesn't stop exile, "destroy and
+    can't be regenerated," or sacrifice effects.
+  * Two activated abilities both cost {2}, so you need consistent mana
+    investment across multiple turns.
+  * The first ability is sorcery-speed-ish in practice: you activate it
+    before declaring attackers, and you only get a counter if that creature
+    swings in unblocked.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Delif's Cube is a deeply obscure Fallen Empires artifact whose effect has
+been comprehensively outclassed. The "regenerate a target creature" half
+costs {2} per shot and requires setup; modern Commander has far better
+options:
+
+  * Mother of Runes / Giver of Runes: one mana, repeatable protection from
+    a chosen color (better than regen, since it dodges exile in many cases).
+  * Asceticism: one big enchantment, hexproof + regenerate for all your
+    creatures, no setup.
+  * Heroic Intervention: two mana, indestructible + hexproof for your whole
+    board at instant speed.
+  * Teferi's Protection: phases out your entire board.
+
+The "attack but deal no damage to bank a counter" half is genuinely
+unique, but it actively works against the goal of most Commander decks
+(dealing combat damage). The only plausible angle is in a deck that
+already wants to keep a key creature alive at all costs and is willing to
+forgo one unblocked-attack's damage to bank a regen shield -- a vanishingly
+small overlap.
+
+Compared to artifact-slot competition at one mana, Delif's Cube is dwarfed
+by Sol Ring, Mana Crypt, Lotus Petal, Lion's Eye Diamond, Skullclamp, and
+dozens of other one-drop staples.
+
+Verdict: Strictly a flavor pick. The card is a Reserved List curiosity
+with no practical Commander home.
+
+CONCLUSION
+----------
+Delif's Cube is a Fallen Empires-era artifact with a unique but feeble
+"sacrifice your attacker's damage for a regeneration shield" loop. The
+regeneration mechanic itself is outdated, the conversion rate is poor, and
+modern Commander has dramatically better protection tools at every price
+point. The Reserved List status sustains the card's collector value; its
+gameplay relevance is essentially zero.
+
+Sources
+-------
+  * Scryfall, Delif's Cube:
+    https://scryfall.com/search?q=%21%22Delif%27s+Cube%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

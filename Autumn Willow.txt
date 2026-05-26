@@ -1,0 +1,90 @@
+AUTUMN WILLOW
+=============
+
+CARD DETAILS
+------------
+Name:        Autumn Willow
+Mana Cost:   {4}{G}{G}
+Type:        Legendary Creature — Avatar
+Oracle Text: Shroud (This creature can't be the target of spells or abilities.)
+             {G}: Until end of turn, Autumn Willow can be the target of spells and abilities controlled by target player as though it didn't have shroud.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Autumn Willow is a 4/4 legendary Avatar for six mana ({4}{G}{G}) with
+straight shroud -- she cannot be the target of spells or abilities at all,
+not even her own controller's. The activated ability ({G}: target player
+can target her this turn as if she didn't have shroud) is on YOU, not on
+opponents. You pay {G} to let yourself (or a teammate, or even an opponent)
+target Willow for the rest of the turn. The natural use is to pay {G} each
+time you want to enchant her with an Aura or buff her with a pump spell.
+
+In modern rules terms, this is a 4/4 with shroud you can selectively turn
+off, one player at a time, for {G} per turn. Four power and four toughness
+on a six-mana mono-green legend is poor by 2026 standards -- compare
+Yavimaya Wurm, Steel Leaf Champion, or Vorinclex in the same colors. The
+unique thing she brings is real shroud (not hexproof) with a built-in
+override for your own targeting needs.
+
+Key strengths:
+  * True shroud -- dodges Swords to Plowshares, Path to Exile, Pongify,
+    Rapid Hybridization, edict spells that target, etc.
+  * The {G} activation lets you turn shroud off for yourself when you want
+    to pump her or attach Auras -- so shroud isn't a hard barrier to your
+    own gameplan.
+  * Legendary creature -- can be a Commander.
+  * Avatar creature type pairs with the small but real avatar payoffs in
+    Commander.
+
+Mechanical drawbacks:
+  * Six mana for a vanilla-ish 4/4 body is a poor rate.
+  * No evasion, no trample, no protection from sweepers.
+  * Vulnerable to edicts, board wipes, and -X/-X effects that don't target.
+  * Shroud (as opposed to hexproof) means you must pay {G} every turn you
+    want to attach an Aura or cast a targeted buff -- a small but real tax
+    on Voltron play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Autumn Willow has a narrow niche in Commander as a mono-green Voltron
+commander or a hard-to-remove finisher in the 99. Pay {G} on your turn,
+attach Rancor or a Cloak, and she becomes a problem opponents have to
+answer non-targeted (Wrath of God, Cyclonic Rift, edicts that say
+"sacrifice a creature"). Compared to Uril, the Miststalker -- the gold
+standard untargetable Voltron commander -- Willow has shroud rather than
+hexproof, is mono-green (no enchantment redundancy from white or red),
+lacks Uril's self-anthem, and asks for a {G} tax every turn you want to
+buff her.
+
+The six-mana cost is the biggest problem. In a format where the best green
+commanders (Yeva, Selvala, Azusa lines) are deploying on turn three or
+four, Willow doesn't enter until turn six, and then needs another mana to
+attach anything. As a flavor pick or budget Voltron build she still works.
+As a power pick she loses to nearly every modern green legend.
+
+CONCLUSION
+----------
+Autumn Willow is one of the more memorable Homelands legends. The current
+oracle keeps her as a true-shroud mono-green Voltron piece, but the six-
+mana cost and the per-turn {G} targeting tax leave her firmly outclassed
+by modern alternatives. Reserved List status keeps her unique in the
+mono-green shroud-commander slot, but she is squarely a casual / nostalgia
+pick rather than a competitive choice.
+
+Sources
+-------
+  * Scryfall, Autumn Willow:
+    https://scryfall.com/search?q=%21%22Autumn%20Willow%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

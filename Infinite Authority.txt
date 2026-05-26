@@ -1,0 +1,96 @@
+INFINITE AUTHORITY
+==================
+
+CARD DETAILS
+------------
+Name:        Infinite Authority
+Mana Cost:   {W}{W}{W}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             Whenever enchanted creature blocks or becomes blocked by a creature with toughness 3 or less, destroy the other creature at end of combat. At the beginning of the next end step, if that creature was destroyed this way, put a +1/+1 counter on the first creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Infinite Authority is a triple-white three-mana Aura that destroys any
+creature with toughness 3 or less that blocks or is blocked by the
+enchanted creature, at end of combat. Additionally, at the beginning of
+the next end step, if a creature was destroyed this way, the enchanted
+creature gets a +1/+1 counter. The destruction is delayed to end of
+combat, so combat damage resolves normally first -- the destroyed
+creature still deals its damage if it survived combat.
+
+This is a "limited deathtouch" Aura: it only kills the small stuff
+(toughness 3 or less), but it grows the enchanted creature each combat it
+trades into one of those small creatures. Over time, the enchanted
+creature becomes a permanent, hard-to-handle threat whose own toughness
+climbs out of range of similar effects.
+
+Key strengths:
+  * Functionally adds toughness-3-or-less deathtouch to the enchanted
+    creature, which kills most utility creatures, mana dorks, and small
+    blockers.
+  * Permanent +1/+1 counters accumulate across combats -- so the
+    enchanted creature grows as it kills small attackers/blockers.
+  * Three mana, all-white, easy to cast in a white deck.
+  * Repeatable each combat for as long as small creatures keep crossing
+    its path.
+
+Mechanical drawbacks:
+  * Triple-white cost makes it a mono- or heavy-white-only card.
+  * Toughness 4+ creatures are immune and continue to trade or kill the
+    enchanted creature normally.
+  * Doesn't kill creatures that don't block or aren't blocked by the
+    enchanted creature.
+  * Doesn't prevent regeneration anymore -- a regenerating creature with
+    toughness 3 or less can survive the end-of-combat destruction.
+  * Vulnerable to enchantment removal AND to the enchanted creature being
+    removed -- a two-card combo that falls apart if either piece is
+    answered.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Infinite Authority is an outdated and conditional
+"deathtouch-like" Aura. Modern deathtouch creatures (Vampire Nighthawk,
+Glissa, the Traitor, Acidic Slime indirectly) are cheaper, more efficient,
+work against any toughness, and don't require Aura attachment. Equipment
+like Basilisk Collar (deathtouch + lifelink for one mana to equip) is a
+strict upgrade. The +1/+1 counter accumulation on Infinite Authority is a
+real but narrow upside that doesn't quite compensate for the toughness
+restriction.
+
+For mono-white decks that want to deny opposing combats, the better tools
+are Pacifism / Arrest (lock a creature out of combat entirely), Maze of Ith
+(prevent damage from one attacker per turn), or just running a Wrath effect.
+
+Infinite Authority's primary appeal is flavorful: the Aura name and art
+suggest a divine command of certainty, and the "destroy what touches you"
+fantasy is satisfying. In a Voltron-control build with a key creature
+(Sigarda, Sram, Bruna), the Aura adds combat-defense, but a Sigarda's Aid +
+Equipment package is more efficient.
+
+CONCLUSION
+----------
+Infinite Authority is a flavorful but outdated triple-white Aura that
+grants conditional deathtouch (toughness 3 or less only) plus a +1/+1
+counter accumulation rider. Outclassed by deathtouch-granting Equipment
+and by inherent deathtouch creatures, neither of which has the toughness
+ceiling. A casual flavor inclusion only; not a serious Commander build
+piece.
+
+Sources
+-------
+  * Scryfall, Infinite Authority:
+    https://scryfall.com/search?q=%21%22Infinite+Authority%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

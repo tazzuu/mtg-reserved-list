@@ -1,0 +1,92 @@
+KOSKUN FALLS
+============
+
+CARD DETAILS
+------------
+Name:        Koskun Falls
+Mana Cost:   {2}{B}{B}
+Type:        World Enchantment
+Oracle Text: At the beginning of your upkeep, sacrifice this enchantment unless you tap an untapped creature you control.
+             Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Koskun Falls is a four-mana ({2}{B}{B}) black World Enchantment with a
+recurring upkeep cost (tap an untapped creature you control or sacrifice
+it) that taxes opponents' attacks against you by {2} per attacking
+creature. This is one of the earliest "propaganda" effects in Magic,
+predating Propaganda itself (Tempest, 1997) and Ghostly Prison
+(Champions of Kamigawa, 2004).
+
+The tax is directional (it stops attacks on you specifically -- not
+attacks on other players or planeswalkers). In Commander multiplayer,
+this makes Koskun Falls a pillow-fort tool: opponents can still attack
+each other freely, but attacking you specifically becomes prohibitive
+at {2} per attacker.
+
+The World Enchantment supertype means only one World permanent can exist
+on the battlefield at a time -- any other World permanent that enters
+causes all of them (the new one and any existing ones) to be put into
+their owners' graveyards under "the legend rule"-style cleanup that
+applies to World permanents.
+
+Key strengths:
+  * Effective pillow-fort effect, taxing {2} per attacking creature.
+  * Single-target effect (attackers vs you specifically), so opponents
+    will redirect aggression to easier targets.
+  * Stacks with other propaganda effects (Ghostly Prison, Propaganda,
+    Norn's Annex, Windborn Muse) for an effective "untouchable" lock.
+
+Mechanical drawbacks:
+  * Recurring upkeep cost: every turn you must tap an untapped creature
+    or lose the enchantment. With no creatures untapped, you lose it.
+  * The {2}-per-attacker tax has no tap-a-creature alternative for the
+    opponent, but it also stops scaling -- a creature-heavy attacker can
+    still pay through it.
+  * Black does not naturally clone propaganda effects.
+  * Doesn't stop attacks at planeswalkers.
+  * The World supertype is a real drawback: an opposing World permanent
+    (Eye of Singularity, Nether Void, etc.) blows up your Koskun Falls.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Koskun Falls is one of the few Reserved List Homelands cards that actively
+earns a slot in modern Commander, specifically in mono-black or black-
+inclusive pillow-fort decks. As one of the only black-colored propaganda
+effects in the entire game (alongside the more recent No Mercy and Crawling
+Sensation-adjacent deterrents), it gives mono-black access to an effect
+that is normally locked into white and blue.
+
+The recurring upkeep cost is best paid in decks that produce expendable
+creatures (Bitterblossom, Endrek Sahr, Pawn of Ulamog, Reassembling
+Skeleton, Bloodghast) or have plentiful creatures that can spare a tap.
+Token decks shrug off the upkeep cost trivially, since "tap an untapped
+creature" is cheap when you have ten of them, and the {2}-per-attacker
+tax is highly disruptive against single-big-creature decks (Voltron,
+Eldrazi, big-mana ramp).
+
+CONCLUSION
+----------
+Koskun Falls is the rare Homelands card that is legitimately good in a
+specific archetype. As one of black's only propaganda effects, it earns a
+spot in mono-black pillow-fort Commander decks. Reserved List status keeps
+it as a sought-after sideboard-grade piece for black pillow-fort
+specialists.
+
+Sources
+-------
+  * Scryfall, Koskun Falls:
+    https://scryfall.com/search?q=%21%22Koskun%20Falls%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

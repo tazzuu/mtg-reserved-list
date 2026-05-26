@@ -1,0 +1,119 @@
+WELLSPRING
+==========
+
+CARD DETAILS
+------------
+Name:        Wellspring
+Mana Cost:   {1}{G}{W}
+Type:        Enchantment — Aura
+Oracle Text: Enchant land
+             When this Aura enters, gain control of enchanted land until end of turn.
+             At the beginning of your upkeep, untap enchanted land. You gain control of that land until end of turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wellspring is a three-mana ({1}{G}{W}) Selesnya Aura that enchants a
+land and steals it from its controller for one turn per cycle. On
+entry, you gain control of the enchanted land until end of turn; on
+each of your upkeeps thereafter, you untap the enchanted land and
+gain control of it for that turn as well.
+
+The crucial limitation is the "until end of turn" duration on each
+control grant. Wellspring does NOT permanently steal the land --
+control snaps back to the original controller at the end of your
+turn. So the practical effect is: each of your turns, you get to tap
+the enchanted land for its mana ability (whatever it is -- a basic
+mana, a utility ability like Maze of Ith's "untap and remove from
+combat," or a payoff like Cabal Coffers / Gaea's Cradle / Mishra's
+Workshop), and on the opponent's turn the land returns to their
+control already untapped.
+
+The Aura can target any land, including your own. Targeting your own
+land does almost nothing (you already control it), so the real
+purpose is to enchant a high-value opposing land and effectively
+borrow its mana ability or utility once per turn cycle. Critically,
+during your turn while you control the land, you also benefit from
+its color identity restrictions for mana purposes -- so enchanting an
+opponent's Cabal Coffers in a deck that runs Swamps yourself can
+yield a huge mana spike.
+
+Key strengths:
+  * Borrows the mana ability or utility of any land once per turn,
+    forever (as long as Wellspring stays in play).
+  * Three-mana cost is reasonable for a recurring land-borrow.
+  * In multiplayer, can be aimed at any opponent's best land --
+    Cabal Coffers, Gaea's Cradle, Mishra's Workshop, Bazaar of
+    Baghdad, Maze of Ith, etc.
+  * Selesnya (GW) colors give it access to Aura tutoring (Heliod's
+    Pilgrim, Three Dreams) and Aura recursion (Hall of Heliod's
+    Generosity).
+
+Mechanical drawbacks:
+  * Only lets you use the land on your turns; you don't permanently
+    steal it.
+  * Standard Aura vulnerabilities: if the enchanted land is bounced,
+    blinked, or destroyed, Wellspring goes to the graveyard.
+  * The opponent still untaps and uses the land on their turn (after
+    your end step it returns to them, and you've just untapped it
+    for free, so they get a fresh tap on their next turn too).
+  * Requires both green AND white mana to cast, restricting it to
+    Selesnya (or larger) color identities.
+  * If you enchant your own land, the card does nothing useful.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wellspring is a niche political / land-borrow tool for Selesnya
+Commander decks. Its best use is in pods where an opponent runs a
+high-value mana land or utility land you'd love access to: Cabal
+Coffers (in mono-black opponents), Gaea's Cradle (in elf-tribal
+green opponents), Bazaar of Baghdad (rare in Commander, but flavor
+brutal in Vintage-flavored builds), or Maze of Ith (turn off their
+defensive untap-and-remove-from-combat).
+
+Commanders that fit: Estrid, the Masked (Bant Aura-tribal, with
+direct synergy on enchanted-permanent untapping); Sram, Senior
+Edificer (Aura draw); Light-Paws, Emperor's Voice (Aura tutor).
+Bant or four-color shells can splash for the {G}{W} requirement.
+
+Compared to true land-theft staples (Annex, Hostage Taker for
+permanents, the various "untap opponent's land" niche cards), the
+Wellspring is unique in that it doesn't permanently take the land
+-- it just borrows it on your turn. That makes it less political
+than outright theft (the opponent still has their land most of the
+game) but more sustainable (they're less likely to remove the Aura
+since they still get their land back each turn).
+
+In group-hug or politics decks the borrow-but-not-keep design fits
+the table dynamic well. In ramp / value Commander it competes with
+proper ramp (Cultivate, Kodama's Reach, Three Visits, Nature's
+Lore) that adds real lands rather than borrowing one.
+
+In cEDH the Wellspring has no role; the format is too fast for a
+three-mana Aura that borrows one land per turn.
+
+CONCLUSION
+----------
+Wellspring is a Reserved List Selesnya Aura whose updated Oracle text
+turns it into a recurring land-borrow tool rather than the mana-
+doubler suggested by its older templating. Best used in Aura-themed
+Selesnya / Bant Commander decks to siphon mana abilities or utility
+from an opponent's key land once per turn cycle. Niche but
+mechanically distinctive.
+
+Sources
+-------
+  * Scryfall, Wellspring:
+    https://scryfall.com/search?q=%21%22Wellspring%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

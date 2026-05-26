@@ -1,0 +1,95 @@
+KUKEMSSA PIRATES
+================
+
+CARD DETAILS
+------------
+Name:        Kukemssa Pirates
+Mana Cost:   {3}{U}
+Type:        Creature — Human Pirate
+Oracle Text: Whenever this creature attacks and isn't blocked, you may gain control of target artifact defending player controls. If you do, this creature assigns no combat damage this turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kukemssa Pirates is a four-mana ({3}{U}) Human Pirate with an attack-
+triggered artifact-stealing ability. Whenever it attacks and isn't
+blocked, you may gain control of a target artifact the defending player
+controls; if you do, the Pirate assigns no combat damage that turn.
+The steal is permanent (it lasts as long as you control Kukemssa
+Pirates -- standard "gain control" durations apply unless the steal is
+worded otherwise; either way, it is a real swap of card advantage on
+hit).
+
+The body is unimpressive for four mana, but the ability is unique.
+Every successful unblocked attack can convert into an artifact steal
+at the cost of that combat's damage. Against Commander tables full of
+Sol Rings, Mana Crypts, signets, swords, and various tournament-tier
+artifacts, each landed hit is a major swing.
+
+The "isn't blocked" clause means evasion is the key enabler. With
+Rogue's Passage, Whispersilk Cloak, or Aqueous Form, every attack
+becomes a candidate for a steal. Because the trigger is conditional on
+not being blocked, the opponent can also choose to chump-block in
+order to deny the steal entirely.
+
+Key strengths:
+  * Free artifact theft on every unblocked attack -- no mana cost on
+    the trigger itself.
+  * Unique effect in blue -- few cards offer permanent artifact steal.
+  * Scales: in long games, multiple steals add up.
+  * Synergizes with evasion effects.
+
+Mechanical drawbacks:
+  * Modest body for four mana.
+  * Must be unblocked to trigger -- any blocker shuts off the steal.
+  * Foregoing combat damage that turn means it makes no offensive
+    progress while stealing.
+  * Triggered ability uses the stack and can be countered by abilities
+    like Stifle or Disallow.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kukemssa Pirates is a sleeper-tier inclusion in mono-blue or Dimir
+artifact-theft Commander decks. With evasion granted via Rogue's
+Passage, Whispersilk Cloak, Cloak and Dagger, or Tetsuko Umezawa,
+Fugitive (anti-power-1 / power-3-or-less effects), each turn the
+Pirate connects can steal an artifact.
+
+In a Tetsuko Umezawa or Yuriko, the Tiger's Shadow deck, low power
+helps make the Pirate hard to block. Pair with Thada Adel, Acquisitor
+(steals artifacts on hit) for an artifact-theft tribal-style deck.
+
+The competition is real. Memnarch ({1}{U}{U}{U}{U}{U}, expensive
+activated steal) and Treachery (steal one creature) do similar things
+at different costs. Kukemssa's edge is the free-trigger rate -- the
+steal costs no mana on the steal itself, only the upfront investment
+of the body plus an evasion enabler.
+
+Reserved List status keeps Kukemssa Pirates as a niche pick. It is
+more playable than most Mirage Reserved List cards but still narrow.
+A "Pirates of Kukemssa" or Mirage-nostalgia themed Commander deck
+could include it.
+
+CONCLUSION
+----------
+Kukemssa Pirates is an underrated mono-blue artifact-theft creature
+with real Commander applications in blue/Dimir steal-tribal decks
+running evasion enablers. Reserved List status preserves it as a
+specialty pick. More playable than its 2/2 body suggests.
+
+Sources
+-------
+  * Scryfall, Kukemssa Pirates:
+    https://scryfall.com/search?q=%21%22Kukemssa+Pirates%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

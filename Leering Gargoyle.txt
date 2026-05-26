@@ -1,0 +1,87 @@
+LEERING GARGOYLE
+================
+
+CARD DETAILS
+------------
+Name:        Leering Gargoyle
+Mana Cost:   {1}{W}{U}
+Type:        Creature — Gargoyle
+Oracle Text: Flying
+             {T}: This creature gets -2/+2 and loses flying until end of turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Leering Gargoyle is a three-mana ({1}{W}{U}) Azorius-colored flying
+Gargoyle. Its activated ability lets it tap to swap its profile: gaining
++2 toughness and losing 2 power, while also losing flying, until end of
+turn. The activation has no mana cost beyond the tap.
+
+The mode change is a defensive trick: tap the Gargoyle to convert it
+from an aerial attacker into a sturdier ground blocker. It can no
+longer block fliers in this state, but it has greater toughness to
+absorb ground attacks. The tradeoff is one-way in the sense that the
+ability requires tapping the creature, so a Gargoyle that has already
+attacked cannot also activate this defensive form on the same turn
+unless it has vigilance from another source.
+
+Because the new statline keeps the Gargoyle's total stats (power +
+toughness) the same, the activation is best read as "trade evasion
+and offense for survivability on this turn." There is no cumulative
+upkeep on the modern oracle.
+
+Key strengths:
+  * Three-mana flier in Azorius colors.
+  * Flexible mode -- attack as a flier, or convert to a ground wall on
+    a turn you need toughness.
+  * No upkeep cost or other recurring tax.
+
+Mechanical drawbacks:
+  * Modest stats for a three-mana flier in modern formats.
+  * The activation costs the creature its own attack that turn (it's
+    tapped) and its flying.
+  * Two colors required ({W}{U}) limits splashing.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Leering Gargoyle is a Reserved List footnote. The body and ability are
+reasonable for the era but unimpressive in modern Commander, where
+three-mana fliers compete with Mulldrifter, Brazen Borrower, Glasspool
+Mimic, and similar value-engine creatures that come with built-in
+card advantage or ETB triggers.
+
+The defensive mode is genuinely flexible -- few cards in Azorius
+colors let a flier moonlight as a ground wall -- but a deck wanting
+that effect can get more out of Wall of Denial, Wall of Omens, or
+Baird, Steward of Argive at a similar mana investment.
+
+The card's best home is a Mirage-era nostalgia Azorius deck, or a
+flicker shell where a three-mana flier is just fine as a body. There
+is no serious competitive role.
+
+For Reserved List collectors, Leering Gargoyle is a low-value pick.
+Its mechanical weakness has historically kept the price modest.
+
+CONCLUSION
+----------
+Leering Gargoyle is a mediocre Azorius flier with a flexible-but-modest
+defensive activation. A Reserved List footnote outclassed by virtually
+every three-mana white-or-blue creature printed in the last twenty
+years. Nostalgia inclusion only.
+
+Sources
+-------
+  * Scryfall, Leering Gargoyle:
+    https://scryfall.com/search?q=%21%22Leering+Gargoyle%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

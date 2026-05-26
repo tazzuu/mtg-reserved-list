@@ -1,0 +1,72 @@
+WINTER SKY
+==========
+
+CARD DETAILS
+------------
+Name:        Winter Sky
+Mana Cost:   {R}
+Type:        Sorcery
+Oracle Text: Flip a coin. If you win the flip, Winter Sky deals 1 damage to each creature and each player. If you lose the flip, each player draws a card.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Winter Sky is a one-mana red sorcery with a coin-flip outcome: heads, it's a
+mini-Pyroclasm dealing 1 damage to each creature and each player; tails,
+every player draws a card. Both outcomes are symmetric (the damage hits all
+creatures and all players; the draw helps everyone).
+
+The card is one of red's many flip-the-coin designs, but rare among them in
+producing a useful effect on both outcomes. The damage side is a baby
+board wipe (1 damage kills X/1s, planeswalkers with 1 loyalty, and ramp
+mana dorks) plus chip damage to opponents. The draw side is symmetric card
+advantage -- which red usually doesn't get access to at all.
+
+Key strengths:
+  * Both outcomes are useful.
+  * One mana is extremely cheap.
+  * Sweeps small-toughness creatures (mana dorks, weenies, tokens).
+  * Provides red with a draw-card mode (rare).
+
+Mechanical drawbacks:
+  * 50/50 coin flip is unreliable.
+  * Damage mode is small -- 1 damage doesn't kill many creatures.
+  * Draw mode is fully symmetric -- opponents get a card too.
+  * Damage hits your own creatures and yourself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Winter Sky has a niche home in coin-flip-matters Commander decks, the most
+popular of which is Okaun, Eye of Chaos / Zndrsplt, Eye of Chaos (Krark's
+Thumb, Frenetic Efreet, Krark, the Thumbless). In those decks, every coin
+flip matters; the choose-your-outcome interaction with Krark's Thumb (flip
+two, pick one) makes Winter Sky an effective one-mana toolbox card that
+chooses the favorable outcome.
+
+Outside coin-flip-themed decks, Winter Sky is too weak: the damage mode is
+small and the draw mode is symmetric. It is a flavor and coin-flip-tribal
+pick. Reserved List status keeps it as one of the original "useful on
+both sides" coin-flip designs.
+
+CONCLUSION
+----------
+Winter Sky is a flavorful and genuinely playable coin-flip sorcery in
+Commander decks that care about coin flips, most notably Okaun/Zndrsplt and
+Krark, the Thumbless lists. Outside of those, a flavor and curio pick.
+
+Sources
+-------
+  * Scryfall, Winter Sky:
+    https://scryfall.com/search?q=%21%22Winter%20Sky%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

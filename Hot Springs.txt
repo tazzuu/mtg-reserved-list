@@ -1,0 +1,104 @@
+HOT SPRINGS
+===========
+
+CARD DETAILS
+------------
+Name:        Hot Springs
+Mana Cost:   {1}{G}
+Type:        Enchantment — Aura
+Oracle Text: Enchant land you control
+             Enchanted land has "{T}: Prevent the next 1 damage that would be dealt to any target this turn."
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hot Springs is a two-mana green Aura that enchants a land you control and
+grants that land an activated tap ability: prevent the next 1 damage that
+would be dealt to any target this turn. The Aura must enchant a land you
+control (not an opponent's), and the activation is a tap on the land
+itself -- meaning each activation costs the land's mana production for the
+turn.
+
+The effect is a tiny but repeatable damage prevention shield. Each turn,
+you can choose to tap the enchanted land for either mana or for 1-damage
+prevention. The damage prevention can target anything: yourself, your
+creatures, opponents (though that's rarely useful), opponent's creatures
+(to fizzle their own anthems / lifelink), or planeswalkers.
+
+The big strategic note is that "any target" is unusually flexible. Most
+1-damage-prevention pingers target only creatures or only you; Hot Springs
+covers planeswalker damage too, which is a real upside in Commander. It
+also works against burn pings: a Lightning Bolt at face can have 1 of its
+3 damage shaved off, leaving you at 2 less damage (still 2 incoming, but
+the prevention shaves 1).
+
+Key strengths:
+  * Repeatable 1-damage prevention every turn -- effectively a Refreshing
+    Rain on a permanent.
+  * Targets any creature, player, or planeswalker -- highly flexible.
+  * Cheap two-mana entry cost.
+  * Stacks with multiple copies of Hot Springs on different lands for
+    multiple shields per turn.
+
+Mechanical drawbacks:
+  * Only 1 damage prevented per activation -- against meaningful damage
+    sources (Lightning Bolt's 3, attacking creatures), the shield is a
+    rounding error.
+  * Each activation taps the land -- you give up a mana to prevent 1 damage.
+  * Aura, so it dies if the enchanted land is destroyed.
+  * Easily removed by enchantment removal.
+  * Doesn't prevent any other game action -- only damage, not -X/-X,
+    destruction, or exile.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hot Springs is a charming flavor card with marginal Commander utility. It
+works as a soft damage-prevention piece in green decks that don't want to
+spend a creature slot on a Spike Weaver or Spike Feeder. The flexibility
+of "any target" is the main selling point: you can ping a Manabarbs
+trigger to zero, save a planeswalker from a final point of damage, or
+shave a hit off a creature in combat.
+
+The card is below the curve for serious Commander play. Stronger damage-
+prevention tools include Spike Weaver (repeatable Fog), Story Circle
+(picks a color and prevents arbitrary damage of that color), Worship and
+Solitary Confinement (near-untouchable damage shields), and Sphere of
+Safety (discourages attacks altogether). Hot Springs doesn't compete on
+rate.
+
+Where Hot Springs has a unique angle is in slot count and stackability:
+multiple Hot Springs on multiple lands give you multiple per-turn 1-
+damage shields, and they don't take up creature or major enchantment
+slots. In a pillow-fort Selesnya or Bant build with land-doubling effects
+(Wilderness Reclamation lets you tap both for the damage prevention and
+later for mana on opponents' turns), the activation cost is mitigated.
+
+Lifegain shells (Trostani, Soul Sisters, Karlov) and proliferate /
+counter-doubling decks don't get much from Hot Springs since it doesn't
+generate counters under modern oracle -- the older "accumulate healing
+counters" templating is gone.
+
+CONCLUSION
+----------
+Hot Springs is a flavorful, marginal damage-prevention Aura with a small
+home in green pillow-fort or land-utility decks. Modern oracle simplifies
+the card into a clean "tap enchanted land to prevent 1 damage" effect, but
+the rate is too small to justify a slot in serious Commander. Reserved
+List status preserves its scarcity. Pet card territory.
+
+Sources
+-------
+  * Scryfall, Hot Springs:
+    https://scryfall.com/search?q=%21%22Hot+Springs%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

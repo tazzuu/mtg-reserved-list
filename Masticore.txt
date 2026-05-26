@@ -1,0 +1,93 @@
+MASTICORE
+=========
+
+CARD DETAILS
+------------
+Name:        Masticore
+Mana Cost:   {4}
+Type:        Artifact Creature — Masticore
+Oracle Text: At the beginning of your upkeep, sacrifice this creature unless you discard a card.
+             {2}: This creature deals 1 damage to target creature.
+             {2}: Regenerate this creature.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Masticore is one of the most influential artifact creatures of the 1990s. A
+colorless 4/4 for four mana was already strong by 1999 standards -- and it
+came stapled to a built-in removal ability (ping target creature for {2})
+and a recurring regeneration shield ({2}). The upkeep "discard or sacrifice"
+clause is the real cost: each turn you must pitch a card from hand or lose
+the Masticore entirely. Most Masticore decks of the era leaned into the
+upkeep cost rather than around it (Squee, Goblin Nabob was specifically
+designed to recur from the graveyard to feed Masticore's upkeep discard).
+
+The card is a Swiss-army-knife threat: a clock, a board sweeper against
+small creatures, a regenerating blocker, and a graveyard fueler. Note that
+the ping targets a creature only, not any target -- the modern Oracle
+narrowed the old "any target" wording, so Masticore no longer pings
+players or planeswalkers. In Standard during 1999--2000 Masticore
+dominated, and the design has been revisited multiple times (Razormane
+Masticore, Molder Slug, later "core" variants); Masticore itself remains
+the iconic version.
+
+Key strengths:
+  * Hard to remove: regeneration plus an artifact body sidesteps a lot of
+    targeted removal.
+  * Self-contained removal package: kills mana dorks and X/1s over time.
+  * Colorless, so playable in any deck.
+  * Synergistic with discard-matters effects (madness, flashback, reanimator)
+    via the upkeep discard requirement.
+
+Mechanical drawbacks:
+  * Forced-discard upkeep eventually empties an unprotected hand.
+  * Each ability costs {2}, so it is mana-hungry to actually use.
+  * Ping targets creatures only -- doesn't hit players or planeswalkers, so
+    it is not a finisher or a planeswalker answer.
+  * Doesn't have evasion, haste, or trample -- can be chump-blocked or raced.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Masticore is a solid but not top-tier inclusion. Its ceiling is
+limited by the format's scale: pinging for 1 at {2} is not a meaningful clock
+when opponents start at 40 life, and a 4/4 body, while fine, is not a deck-
+warping threat at multiplayer tables. That said, it has legitimate homes in
+several archetypes.
+
+In artifact decks (Urza, Lord High Artificer; Breya, Etherium Shaper; Bosh,
+Iron Golem) Masticore is a flexible piece of interaction that scales with mana
+production. In discard-matters or madness decks (Anje Falkenrath, Tergrid, God
+of Fright), the upkeep cost is a feature: actively wanting to discard cards
+turns Masticore's downside into an engine. In Karn, Silver Golem or similar
+"colorless matters" shells, it is a fine colorless beater and removal stick.
+
+Masticore is one of the more accessible Reserved List cards: it had a
+non-Reserved foil printing in Beatdown Box Set, so collectors and players can
+acquire it without paying the premium of cards like Metalworker or Yawgmoth's
+Bargain. Its 1999 dominance does not fully translate to 2026 Commander, but it
+is still a respectable inclusion in the right deck.
+
+CONCLUSION
+----------
+Masticore is a piece of Magic's design DNA -- a 4/4 for four with built-in
+removal and regeneration that defined an era of Standard. In modern Commander
+it is a useful role-player rather than a powerhouse, best in artifact decks
+and discard-matters shells. It is fully legal and reasonably accessible despite
+its Reserved List status.
+
+Sources
+-------
+  * Scryfall, Masticore:
+    https://scryfall.com/search?q=%21%22Masticore%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

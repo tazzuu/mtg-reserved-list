@@ -1,0 +1,82 @@
+BUBBLE MATRIX
+=============
+
+CARD DETAILS
+------------
+Name:        Bubble Matrix
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: Prevent all damage that would be dealt to creatures.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bubble Matrix is a symmetrical four-mana enchantment-style global combat
+shield. Once it's out, no creature on the board (yours or theirs) can be
+killed by damage -- combat damage, burn spells, Pyroclasm, Wildfire, Toxic
+Deluge (wait, that's -X/-X, not damage)... it shuts down damage-based
+removal entirely, but leaves "destroy target creature," -X/-X, sacrifice,
+and exile effects fully functional.
+
+The "symmetrical" nature is a big asterisk. Bubble Matrix prevents damage to
+EVERY creature, so your own creatures can no longer kill anything in combat
+or push damage through, either. In a deck built around the prevention --
+say, a creatures-stay-down stax deck or a deathtouch / Lure / poison build
+that doesn't need damage -- the asymmetry can be engineered.
+
+Key strengths:
+  * Total shutdown of damage-based removal (Lightning Bolt, Wrath via Blasphemous
+    Act-style, burn).
+  * Colorless artifact, fits any deck.
+  * Cheap relative to permanent damage prevention -- Worship and Story Circle
+    are conditional / one-color, while Bubble Matrix is unconditional.
+
+Mechanical drawbacks:
+  * Symmetrical -- shuts down your own combat damage too.
+  * Doesn't stop -X/-X, destroy effects, sacrifice, or exile.
+  * Four mana is medium-fast but not stax-fast (no Sphere effect).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bubble Matrix's best home is a creature-based stax or pillow-fort Commander
+deck that doesn't rely on combat damage as a win condition. Decks like
+Phelddagrif, Ghostly Prison-style stax, or any "go-tall infect/poison"
+build where you want your big creature to be unkillable by chump-block-and-
+burn. Pair with Lure or Trailblazer's Boots for forced-block scenarios, or
+use a poison/infect engine where +1/+1 counters and -1/-1 are the win
+condition rather than damage.
+
+It also pairs hilariously with cards that have "deals damage to" triggers
+that DON'T require the damage to land -- for example, infect's poison
+counters are dealt as damage and would be prevented, so Bubble Matrix
+actually breaks infect, not enables it. Wither and infect both deal damage
+that gets prevented, so the synergy is more nuanced than it first appears.
+
+In Commander, more flexible cards crowd it out. Solitary Confinement,
+Worship, Ghostly Prison, Propaganda, Sphere of Safety -- all are more
+asymmetrical or interactive. Bubble Matrix is the bluntest possible solution
+and is rarely the best one. Niche.
+
+CONCLUSION
+----------
+Bubble Matrix is a powerful, symmetrical damage prevention artifact that
+finds homes only in carefully constructed decks that don't need combat
+damage to win. In most builds, the symmetry makes it self-defeating. A
+Reserved List card with a real, but narrow, niche.
+
+Sources
+-------
+  * Scryfall, Bubble Matrix:
+    https://scryfall.com/search?q=%21%22Bubble+Matrix%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

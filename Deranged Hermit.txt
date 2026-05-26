@@ -1,0 +1,100 @@
+DERANGED HERMIT
+===============
+
+CARD DETAILS
+------------
+Name:        Deranged Hermit
+Mana Cost:   {3}{G}{G}
+Type:        Creature — Elf
+Oracle Text: Echo {3}{G}{G} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)
+             When this creature enters, create four 1/1 green Squirrel creature tokens.
+             Squirrel creatures get +1/+1.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Deranged Hermit is a five-mana 1/1 creature that, on entry, immediately turns
+into a five-body package: the Hermit itself plus four 1/1 Squirrel tokens, all
+of which get +1/+1 from the Hermit's anthem. So the actual board state on cast
+is one 2/2 Hermit (1/1 base, lord-buffed by itself? -- no, the lord clause says
+"Other Squirrels," so the Hermit stays 1/1) and four 2/2 Squirrels. That is
+nine power and nine toughness across five bodies for five mana, which on rate
+is excellent, particularly for 1999-era green.
+
+The catch is Echo. At the beginning of your next upkeep you must pay an
+additional {3}{G}{G} or sacrifice the Hermit. Losing the Hermit doesn't lose
+the tokens, but it does shrink each Squirrel from 2/2 back to 1/1. So the
+"real" cost of keeping the full anthem online is ten mana split across two
+turns. In a vacuum that is a lot, but it is paid in two installments and the
+first installment already puts a wide board down.
+
+For Squirrel tribal specifically, Deranged Hermit is the single most important
+historical payoff: it is simultaneously a token producer and a lord. Modern
+Squirrel commanders (Chatterfang, Squirrel General; Toski, Bearer of Secrets)
+treat it as a key piece.
+
+Key strengths:
+  * Massive immediate board presence -- five bodies on entry.
+  * Functions as both a token generator and a tribal lord for Squirrels.
+  * Synergizes with sacrifice outlets, "enters the battlefield" triggers, and
+    token doublers (Doubling Season, Parallel Lives, Anointed Procession).
+  * Echo can be sidestepped by flickering, by sacrificing on the upkeep, or
+    just by accepting the loss after extracting value.
+
+Mechanical drawbacks:
+  * Echo {3}{G}{G} is a real tax on subsequent turns.
+  * The Hermit itself is only a 1/1 -- fragile to almost any removal.
+  * Tokens shrink if the Hermit dies (the anthem is tied to the Hermit being
+    in play).
+  * Five mana is a slow start in fast formats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Deranged Hermit is essentially a tribal staple of one of the
+format's quirkier tribes. Chatterfang, Squirrel General (released in Modern
+Horizons 2) made Squirrel tribal a real archetype, and Deranged Hermit slots
+in as the format's premier Squirrel anthem-plus-token-maker. With Chatterfang
+out, every nontoken creature you make also gets a Squirrel copy, which means
+the Hermit's four tokens become eight, and Chatterfang itself can sacrifice
+Squirrels to shrink opponents' creatures.
+
+It also plays well in any go-wide green shell that doesn't care about the
+"Squirrel" subtype specifically: token doublers turn the four tokens into
+eight or twelve, and sacrifice-payoff decks (Korvold, Meren, Grist) appreciate
+a five-for-one body that can be ground up.
+
+Echo is much less punishing in Commander than it was in 1999 Standard,
+because (a) Commander games are mana-rich, (b) blink and reanimator effects
+sidestep Echo entirely, and (c) often you are happy to let the Hermit die
+after one turn of payoff if you already got four Squirrels and a trigger.
+
+Cost is the main practical barrier: as a Reserved List card from a small,
+old expansion, original copies are not cheap, and the card has not been
+functionally reprinted.
+
+CONCLUSION
+----------
+Deranged Hermit is a niche but excellent card: in Squirrel tribal it is a
+near-mandatory inclusion, and in generic green go-wide or sacrifice strategies
+it is a strong if unspectacular five-drop. Echo is real but manageable, and
+the immediate five-body board state is exactly the kind of effect green
+Commander decks want. The card's main weakness in 2026 is availability rather
+than power level -- Reserved List status keeps supply tight, but the card is
+fully legal in Commander and sees genuine play in Chatterfang-led builds.
+
+Sources
+-------
+  * Scryfall, Deranged Hermit:
+    https://scryfall.com/search?q=%21%22Deranged%20Hermit%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

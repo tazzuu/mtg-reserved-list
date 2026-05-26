@@ -1,0 +1,96 @@
+ZIRILAN OF THE CLAW
+===================
+
+CARD DETAILS
+------------
+Name:        Zirilan of the Claw
+Mana Cost:   {3}{R}{R}
+Type:        Legendary Creature — Lizard Shaman
+Oracle Text: {1}{R}{R}, {T}: Search your library for a Dragon permanent card, put that card onto the battlefield, then shuffle. That Dragon gains haste until end of turn. Exile it at the beginning of the next end step.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Zirilan of the Claw is a five-mana ({3}{R}{R}) legendary Lizard Shaman
+that tutors and "reanimates" Dragons for a turn. Activating costs
+{1}{R}{R} plus tap, fetching any Dragon permanent card from your
+library directly to the battlefield with haste, exiled at the next end
+step.
+
+Because the tutor pulls a "Dragon permanent card" rather than only a
+Dragon creature card, the search can grab non-creature Dragon
+permanents as well -- though in practice nearly every Dragon-typed
+card in the game is a creature, so the broader template mostly
+matters for edge cases (e.g., Hall of the Dragon Lord-style
+hypotheticals, or non-creature Dragon-typed cards from later sets).
+
+The card combines a tutor effect with reanimation timing -- you can
+drop a Lathliss, Dragon Queen for {1}{R}{R}+tap, swing for 7 plus the
+trigger spawning a Dragon token, and exile Lathliss at end of turn
+while keeping the token. Hellkite Tyrant for {1}{R}{R}+tap can attack
+for 6 trample with the artifact-steal threat. The Dragon exiles at
+end of turn, but the ETB and attack triggers go off.
+
+Key strengths:
+  * Tutors any Dragon permanent card directly onto the battlefield,
+    no Dragon mana cost to pay.
+  * Abuses ETB and attack triggers (Lathliss tokens, Utvara Hellkite
+    copies, Hellkite Tyrant artifact theft).
+  * Repeatable each turn for {1}{R}{R} plus tap.
+  * Activated-haste means the chosen Dragon attacks the turn it
+    arrives.
+  * Strong commander for Dragon-tribal Reserved List flavor builds.
+
+Mechanical drawbacks:
+  * Five-mana commander cost is a turn slower than four-mana tribal
+    leaders.
+  * Activation cost of {1}{R}{R} plus tap is a real per-turn
+    investment on top of casting Zirilan.
+  * Dragon is exiled at end step, so you do not keep the body.
+  * Vulnerable to removal before the first tap-activation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Zirilan of the Claw is a recognized dragon-tribal commander in mono-red. The
+tutor effect lets you grab the right dragon for the situation: Hellkite
+Tyrant against artifact decks, Lathliss for token generation, Steel Hellkite
+for board control, Utvara Hellkite for copies. The end-of-turn exile is a
+real downside, but ETB and attack triggers still resolve.
+
+Combos with effects that prevent the exile:
+  * Sundial of the Infinite (activate before end step to skip the exile
+    trigger).
+  * Conjurer's Closet (flicker before exile).
+  * Token-copy effects (Mirror Gallery for legendary copies, then they exile
+    but Mirror Gallery is for legendary rule, not exile).
+  * Various blink effects to make the dragon "leave" before the exile
+    trigger triggers (since the exile trigger is delayed and references the
+    specific creature, a blink may break the link).
+
+Mono-red dragon tribal is a legitimate budget commander archetype with
+Zirilan at the helm. The Reserved List status keeps original printings
+scarce.
+
+CONCLUSION
+----------
+Zirilan of the Claw is one of the strongest Reserved List dragon-tribal
+commanders. A repeatable dragon tutor with haste on the activation, abusable
+through Sundial of the Infinite or similar tricks, it earns real
+competitive consideration in mono-red dragon shells.
+
+Sources
+-------
+  * Scryfall, Zirilan of the Claw:
+    https://scryfall.com/search?q=%21%22Zirilan+of+the+Claw%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

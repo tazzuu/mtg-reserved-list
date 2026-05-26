@@ -1,0 +1,85 @@
+LODESTONE BAUBLE
+================
+
+CARD DETAILS
+------------
+Name:        Lodestone Bauble
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: Put up to four target basic land cards from a player's graveyard on top of their library in any order. That player draws a card at the beginning of the next turn's upkeep.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lodestone Bauble is a zero-mana artifact whose ability returns up to four
+basic lands from a target player's graveyard to the top of that player's
+library in any order. That player then draws a card at the beginning of the
+next turn's upkeep -- a delayed replacement draw rather than an immediate one.
+The card costs nothing to play and one mana to activate; on its own, it is a
+niche library-rearrangement tool.
+
+The historic use of Lodestone Bauble is in milling decks: stack basics on top
+of an opponent's library to prevent them from drawing useful cards, while
+they only draw lands. Because the bonus draw is delayed to the next turn's
+upkeep, the opponent's normal draw step in between is locked into pulling
+the top basic you just stacked -- so the Bauble effectively converts up to
+four of their next draws into lands. In a mill or control deck, the Bauble
+buys multiple turns of pseudo-Wheel-of-Fortune-style draw denial.
+
+More importantly, it is a free artifact -- which means it triggers metalcraft,
+affinity, Improbable Alliance, Inventors' Fair, Sai, Master Thopterist, and
+all the "artifacts matter" payoffs in modern Commander. As a zero-cost
+artifact with a tap effect, it is a chassis for many synergy-driven decks.
+
+Key strengths:
+  * Zero mana to cast -- free artifact for "artifacts matter" decks.
+  * Effective draw-denial against milled opponents.
+  * Forces an opponent to draw lands instead of relevant cards.
+
+Mechanical drawbacks:
+  * On its own does nothing impactful.
+  * Self-sacrificing -- one shot per Bauble.
+  * Requires basic lands in a graveyard to function.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lodestone Bauble's modern Commander niche is "free artifact" enablement. In
+Urza, Lord High Artificer; Breya, Etherium Shaper; Sai, Master Thopterist; or
+Jhoira, Weatherlight Captain decks, the Bauble is a free Mox-equivalent in
+terms of artifact count -- it casts for zero, triggers Jhoira's "cast a
+historic artifact" draw, fuels Urza's mana, and counts toward metalcraft and
+affinity payoffs.
+
+The mill angle is also genuinely playable in dedicated mill decks like
+Phenax, God of Deception or Bruvac the Grandiloquent. Setting up four basics
+on top of an opponent's library effectively turns the next four turns into
+land-only draws -- a major tempo win in a creature-heavy or combo-heavy
+opponent.
+
+It is also a niche anti-mill tool for self-protection: stack your own basics
+on top of your library to dodge an opponent's mill attempt at your decklist.
+This is rarely needed but real.
+
+CONCLUSION
+----------
+Lodestone Bauble is a quiet utility piece -- a free artifact with a
+situational ability. Its main value in modern Commander is enabling artifact
+synergies (Urza, Breya, Jhoira) and as a mill-deck tempo tool. Niche, but
+genuinely useful in the right shell.
+
+Sources
+-------
+  * Scryfall, Lodestone Bauble:
+    https://scryfall.com/search?q=%21%22Lodestone+Bauble%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

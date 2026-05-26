@@ -1,0 +1,98 @@
+ANVIL OF BOGARDAN
+=================
+
+CARD DETAILS
+------------
+Name:        Anvil of Bogardan
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: Players have no maximum hand size.
+             At the beginning of each player's draw step, that player draws an additional card, then discards a card.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Anvil of Bogardan is a two-mana symmetric card-selection engine paired with
+a no-hand-size rider. For {2} it removes the seven-card maximum hand size
+for every player AND triggers each player's draw step to add an extra
+draw followed by a discard. Net card count per turn is unchanged (you
+draw two and discard one, instead of drawing one), but every player gets
+to look at an extra card and pitch their worst card. That is meaningfully
+better card selection than nothing, and the no-maximum-hand-size clause
+means cards you keep aren't lost at cleanup.
+
+The discard half is critical and easy to overlook. This is not a Howling
+Mine effect that gives everyone an extra net card -- it is a "loot once
+per draw step" effect. The asymmetry comes from decks that want to dump
+specific cards into the graveyard: reanimator, madness, flashback,
+delirium, and dredge-adjacent strategies treat the mandatory discard as
+upside, not downside.
+
+Key strengths:
+  * Cheap (two mana) for an effect this powerful.
+  * Symmetric in raw card count but heavily asymmetric in payoff -- decks
+    that want cards in the graveyard (reanimator, madness, flashback) get
+    a free enabler each turn, while opponents must pitch real resources.
+  * Stacks with Howling Mine, Font of Mythos, Temple Bell, etc. -- once
+    other effects are giving everyone more raw cards, the Anvil's
+    discard becomes a smaller proportional cost.
+  * Removes the hand-size cap, so it pairs with reanimation, Reliquary
+    Tower, Spellbook, etc.
+
+Mechanical drawbacks:
+  * The mandatory discard cuts into any "draw-go" control player's
+    counterspell reserve.
+  * Symmetric, so it accelerates opposing combo decks just as well as your
+    own -- though the discard half partially neutralizes the storm/wheel
+    upside relative to true card-advantage engines.
+  * Two mana with no further effect on the turn it enters can be slow in
+    aggressive metas.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Anvil of Bogardan has a Commander home in two distinct archetypes. The
+first is graveyard-matters decks -- reanimator, madness, dredge-adjacent
+flashback shells, and delirium-style strategies in colors that don't have
+cheap looting effects. The mandatory discard each turn is exactly what
+those decks want, and the extra draw on top means you actually see more
+cards while you fill the graveyard. The second is wheel/storm-style
+decks (Nekusar, the Mindrazer; Locust God; Niv-Mizzet, Parun) where the
+extra draw triggers a payoff -- though the symmetric discard does reduce
+the wheel-style upside relative to engines that grant a pure extra card.
+
+Compared to Howling Mine, Font of Mythos, and Temple Bell, Anvil is the
+"selection-and-no-discard-window" option. Howling Mine is one mana cheaper
+and gives a clean extra card. Font of Mythos draws two extra at four mana
+with no discard. Anvil's pricing is fair, and the no-maximum-hand-size
+rider plus the loot-on-each-draw effect is genuinely powerful in the
+right shells.
+
+The card is on the Reserved List, so it will never see a functional reprint.
+Prices have risen as Commander has grown but it remains far more affordable than
+most Reserved List staples.
+
+CONCLUSION
+----------
+Anvil of Bogardan is one of the more "naturally Commander-compatible" Reserved
+List cards. It is a cheap, powerful, symmetric draw-and-discard engine with a
+clear home in graveyard-matters and wheel decks. It is not a card every blue
+deck wants -- it helps opponents too, and the discard is mandatory -- but in
+the decks that want it, it is a flavorful piece of card selection that
+doubles as a graveyard filler.
+
+Sources
+-------
+  * Scryfall, Anvil of Bogardan:
+    https://scryfall.com/search?q=%21%22Anvil%20of%20Bogardan%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

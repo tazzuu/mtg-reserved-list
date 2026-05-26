@@ -1,0 +1,96 @@
+EUREKA
+======
+
+CARD DETAILS
+------------
+Name:        Eureka
+Mana Cost:   {2}{G}{G}
+Type:        Sorcery
+Oracle Text: Starting with you, each player may put a permanent card from their hand onto the battlefield. Repeat this process until no one puts a card onto the battlefield.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Eureka is a four-mana green sorcery that allows each player, in turn order
+starting with the controller, to drop a permanent card from hand directly
+onto the battlefield -- no mana cost, no targeting restrictions, just put it
+into play. The process repeats until everyone passes, dumping arbitrarily
+many permanents from hand into play.
+
+This is one of the most powerful "cheat into play" effects ever printed. For
+four mana, you can put an Eldrazi Titan, a Worldspine Wurm, a Blightsteel
+Colossus, or any other massive permanent into play -- and so can each
+opponent. The asymmetry is in setup: a deck built around Eureka stacks its
+hand with huge creatures (or game-winning permanents like Omniscience,
+Doubling Season, etc.), while opponents can also drop their best card. The
+deck-building edge is what makes Eureka one-sided in practice.
+
+Key strengths:
+  * Four-mana cost to cheat ANY permanent into play -- creatures, artifacts,
+    enchantments, planeswalkers, lands (yes, lands; permanent cards include
+    lands).
+  * Bypasses mana costs entirely, including X-spells like Emrakul, the
+    Aeons Torn (well, an X-spell cast pays X, but Eureka's "put onto
+    battlefield" doesn't cast, so X is just 0 -- though Eldrazi titans
+    don't have an X cost).
+  * Foundation of the "Eureka deck" archetype, a Reanimator-adjacent strategy.
+  * Repeats until all players pass, so you can put multiple permanents in
+    play.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents also get to cheat in their biggest threats.
+  * Doesn't trigger ETBs from "cast" triggers (Emrakul, the Aeons Torn's
+    "annihilator 6" still triggers because it's an ETB, but the "extra turn
+    when cast" trigger does NOT, since Eureka doesn't cast).
+  * Sorcery speed.
+  * No tutor effect attached -- you need huge permanents in hand already.
+  * Vulnerable to counterspells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Eureka is a true Commander build-around and the foundation of the "Eureka
+decks" archetype, a flavorful and powerful strategy that uses Eureka and
+its cousins (Hypergenesis, Show and Tell, Sneak Attack, Through the Breach,
+Quicksilver Amulet) to cheat huge creatures into play. The most popular
+versions are mono-green or Sultai (BUG), pairing Eureka with Sneak Attack,
+Show and Tell, and Elvish Piper for redundancy.
+
+The deck-building win is in hand selection. You want big payoffs (Blightsteel
+Colossus, Worldspine Wurm, Emrakul the Aeons Torn, Avacyn the Purifier,
+Omniscience, Iona, Shield of Emeria) and tutors (Worldly Tutor, Sylvan
+Tutor, Survival of the Fittest, Vampiric Tutor, Demonic Tutor) to put them
+in hand. Eureka becomes a four-mana "everyone puts their biggest threat in
+play, but mine is bigger and more game-ending."
+
+Modern Commander alternatives include Hypergenesis (suspend 3, free cascade,
+banned in Modern -- legal in Commander), Show and Tell (each player puts ONE
+artifact, creature, enchantment, or land card from hand into play; two
+mana), and Sneak Attack (red, repeatable single-target). Eureka is uniquely
+green and uniquely repeats until everyone passes, which is meaningful for
+multi-permanent setups.
+
+CONCLUSION
+----------
+Eureka is one of the most impactful Reserved-List cards in modern Commander.
+It anchors a real archetype, has been the subject of dozens of competitive
+brews, and remains a legitimately powerful four-mana spell. Reserved-List
+status makes physical copies pricey, but the card delivers on its promise:
+free cheats into play, repeated until everyone passes. A genuine top-tier
+include for any Commander deck built around it.
+
+Sources
+-------
+  * Scryfall, Eureka:
+    https://scryfall.com/search?q=%21%22Eureka%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

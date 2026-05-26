@@ -1,0 +1,102 @@
+GOLGOTHIAN SYLEX
+================
+
+CARD DETAILS
+------------
+Name:        Golgothian Sylex
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {1}, {T}: Each nontoken permanent with a name originally printed in the Antiquities expansion is sacrificed by its controller.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Golgothian Sylex is the Antiquities sibling of City in a Bottle: a
+narrow set-hate artifact that wipes every nontoken permanent originally
+printed in the Antiquities expansion. The cost is {4} to cast plus {1}
+and a tap to activate -- five total mana for the first wipe, then one
+mana per subsequent activation.
+
+Critically, the modern oracle wording is "is sacrificed by its
+controller" -- NOT "destroy." Sacrifice bypasses both regeneration and
+indestructible. Darksteel Forge, Darksteel Citadel, Darksteel Reactor,
+or any other indestructible Antiquities permanent still gets sacrificed.
+Few mass-removal effects in Magic are this absolute.
+
+The "originally printed in Antiquities" wording is critical: it catches
+any card whose first printing was in the Antiquities set, regardless of
+later reprints. This includes Mishra's Workshop, Mishra's Factory, the
+Urza-tron lands (Urza's Mine, Urza's Power Plant, Urza's Tower), the
+Mishra artifacts cycle, Su-Chi, Argivian Archaeologist, Powerleech,
+Citanul Druid, and many other Antiquities staples -- as well as
+Golgothian Sylex itself, since the modern oracle no longer excludes
+the Sylex from its own ability. Activating the Sylex sacrifices the
+Sylex too.
+
+Historically, the Sylex was used to clear the board of Antiquities
+artifacts in 93/94 metagames where Workshop decks and Su-Chi-based
+artifact decks dominated. Today its target pool is narrow but
+significant in certain pods.
+
+Key strengths:
+  * Asymmetric in pods where one player runs Antiquities-printed cards.
+  * Destroys lands (Mishra's Workshop, Urza-tron) -- a rare effect on
+    an artifact.
+  * "Sacrifice" wording bypasses both regeneration AND indestructible.
+  * Cheap activation cost ({1}, {T}).
+
+Mechanical drawbacks:
+  * Five total mana for the first activation (4 + 1).
+  * Narrow target restriction -- useless against decks not running
+    Antiquities cards.
+  * The Sylex sacrifices itself when it activates -- subsequent
+    activations are impossible without recurring the artifact.
+  * Modern meta has relatively few Antiquities cards in widespread play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Golgothian Sylex is a niche meta-call card in modern Commander. The
+target pool includes Mishra's Workshop, Mishra's Factory, the Urza-tron
+lands (which are legal in Modern but not relevant in most Commander
+manabases), Su-Chi, and the rest of Antiquities. Few of these are
+played outside of high-budget or eternal-themed Commander decks.
+
+Niche use case: at a high-budget Commander table where one or more
+players run Mishra's Workshop, Library of Alexandria (Arabian Nights,
+not Antiquities -- wrong set), the Urza-tron lands, or Antiquities
+combo pieces, the Sylex becomes a meaningful answer. In any other
+meta, the Sylex is a dead five-mana artifact.
+
+Compared to alternatives: Vandalblast, Bane of Progress, and Austere
+Command provide broader artifact / permanent destruction at comparable
+mana costs. The Sylex's niche is the specific Antiquities target pool;
+it's not competitive as a generic answer.
+
+Price: Reserved List Antiquities uncommon, typically low- to mid-three-
+figure dollars for played copies. Collector premium dominates.
+
+CONCLUSION
+----------
+Golgothian Sylex is a flavor / meta-call hate piece whose target pool
+is narrow but meaningful at high-budget Commander tables. Outside of
+specific anti-Antiquities pod metagame, it is a dead card. Generic
+artifact removal (Vandalblast, Bane of Progress) handles the same job
+more flexibly. Recommended only for meta-specific Workshop hate or
+Antiquities tribute decks.
+
+Sources
+-------
+  * Scryfall, Golgothian Sylex:
+    https://scryfall.com/search?q=%21%22Golgothian+Sylex%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

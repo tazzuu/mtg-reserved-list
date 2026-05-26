@@ -1,0 +1,93 @@
+MARTYR'S CRY
+============
+
+CARD DETAILS
+------------
+Name:        Martyr's Cry
+Mana Cost:   {W}{W}
+Type:        Sorcery
+Oracle Text: Exile all white creatures. For each creature exiled this way, its controller draws a card.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Martyr's Cry is a two-mana mass-exile spell with a color restriction and a
+card-draw "refund" attached. It exiles every white creature on the
+battlefield -- which sidesteps regenerate, indestructibility, death-trigger
+effects, and graveyard-recursion shells -- and refunds each affected
+controller with a card per creature their player lost.
+
+The card-draw clause is an unusual piece of design -- it is intended to make
+the exile less painful for the affected player, but it also means that the
+caster (if they had white creatures) draws cards too. Against a White Weenie
+deck flooding the board with 1/1 Soldiers, Martyr's Cry can be a game-ending
+two-mana board sweep that ALSO refills the casting player's hand through
+their own exiled tokens, or simply hands the opposing white player 3+ cards
+in compensation. Because the spell exiles rather than destroys, opponents
+running Reveillark, Karmic Guide, or Sun Titan-style reanimator engines lose
+those creatures entirely -- there is no graveyard to recur from.
+
+Key strengths:
+  * Two-mana sorcery-speed mass white-creature exile.
+  * Exile sidesteps regenerate, indestructibility, and graveyard recursion.
+  * Card-draw clause turns the spell into self-replacement for a deck that
+    sacrifices its own white creatures.
+  * Color hate that's strong against soldier/cleric/angel decks.
+  * Excellent against token swarms (Lingering Souls, Spectral Procession).
+
+Mechanical drawbacks:
+  * Narrow: dead against decks without white creatures.
+  * The card-draw clause helps opponents recover. Against a White Weenie
+    deck, you exile their board but hand them 5-6 cards.
+  * Doesn't hit planeswalkers, enchantments, artifacts, or non-white
+    creatures.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Martyr's Cry is a narrow but real sideboard-style piece for a white-color-hate
+deck. In Commander, where sideboards do not exist, it's a maindeck slot only
+if the pod is dominated by white token strategies (Heliod, Sun-Crowned;
+Adeline, Resplendent Cathar; Elesh Norn, Mother of Machines).
+
+Comparable legal options:
+
+  * Wrath of God ({2}{W}{W}): unconditional creature destroy.
+  * Damnation ({2}{B}{B}): unconditional creature destruction, no
+    regeneration.
+  * Toxic Deluge ({2}{B}{B}, X life): scales to wipe everything.
+  * Path to Exile / Swords to Plowshares: single-target white exile.
+  * Final Parting / Anguished Unmaking-style targeted exile in white.
+
+Martyr's Cry's two-mana cost is excellent rate, and its exile clause is a
+genuine upgrade over destruction in a graveyard-heavy meta. The card's
+restriction to white creatures only and its card-refund clause to opponents
+make it strictly narrower than generic Wraths, but in a pod with white
+reanimator or aristocrat shells the exile is meaningfully better than
+destruction. Niche if pod-aware; otherwise a flavor pick.
+
+CONCLUSION
+----------
+Martyr's Cry is an unusual two-mana white-creature exile spell with a card-
+draw refund. It is a Reserved List sideboard-flavored card with niche
+application in Commander pods where white creature swarms dominate. The
+shift from "destroy" to "exile" in the modern Oracle gives it real teeth
+against graveyard-heavy white decks, but it remains narrower than
+unconditional mass removal in most matchups.
+
+Sources
+-------
+  * Scryfall, Martyr's Cry (The Dark):
+    https://scryfall.com/search?q=%21%22Martyr%27s+Cry%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

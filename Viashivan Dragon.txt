@@ -1,0 +1,83 @@
+VIASHIVAN DRAGON
+================
+
+CARD DETAILS
+------------
+Name:        Viashivan Dragon
+Mana Cost:   {2}{R}{R}{G}{G}
+Type:        Creature — Dragon
+Oracle Text: Flying
+             {R}: This creature gets +1/+0 until end of turn.
+             {G}: This creature gets +0/+1 until end of turn.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Viashivan Dragon is a six-mana 4/4 flier in Gruul colors with two
+mana-pump abilities: {R} for +1/+0 and {G} for +0/+1, each until end
+of turn. The pumps are stackable -- with enough mana, Viashivan can
+become arbitrarily large in either dimension. The mana cost
+{2}{R}{R}{G}{G} requires a double-red, double-green commitment, so
+this is a Gruul-anchored card rather than a casual splash.
+
+In an aggressive Gruul deck, the pumps function as a mana sink for
+late-game mana excess. Combined with trample (which Viashivan does
+not natively have) or evasion (it has flying, which is the evasion),
+the pumps can push through huge damage in a single attack.
+
+Key strengths:
+  * 4/4 flying with two scalable mana sinks.
+  * Mana sink for excess mana late in the game.
+  * Stackable pumps in both directions.
+  * Dragon typing for tribal payoffs (Ur-Dragon, Tiamat, Scion of the
+    Ur-Dragon, Miirym).
+  * Gruul color identity fits many ramp commanders.
+
+Mechanical drawbacks:
+  * No trample, so big pumps can be chump-blocked.
+  * Six mana for a 4/4 flier is a poor base rate before the activated
+    abilities are factored in.
+  * Pumps are temporary (end of turn).
+  * Mana sink is slow -- one mana per +1.
+  * Double-red plus double-green requires deep two-color fixing.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Viashivan Dragon is a casual-tier Dragon for Dragon tribal decks. In a Ur-
+Dragon, Tiamat, or Miirym shell it earns a Gruul Dragon slot, especially in
+decks with deep mana production (Gaea's Cradle, Cabal Coffers, Nyxbloom
+Ancient) where the mana sink scales.
+
+Compared to modern five- and six-mana Dragons -- Stormbreath Dragon,
+Glorybringer, Thundermaw Hellkite, Goldspan Dragon, Atarka, World
+Render -- Viashivan is generally outclassed on rate. The mana-sink
+ability is nice but rarely as impactful as a 5/5 hasty trampler or a
+Treasure-generating Dragon.
+
+In Gruul ramp/stompy without Dragon synergy, the card is unlikely to make
+the cut.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Viashivan Dragon is a casual-tier Reserved List Gruul Dragon with a mana-
+sink pump suite. Best home is Dragon tribal where the body and the mana
+sink are both welcome. Outclassed by modern Dragons but fills a flavor slot.
+
+Sources
+-------
+  * Scryfall, Viashivan Dragon:
+    https://scryfall.com/search?q=%21%22Viashivan%20Dragon%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

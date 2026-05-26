@@ -1,0 +1,96 @@
+SIDAR JABARI
+============
+
+CARD DETAILS
+------------
+Name:        Sidar Jabari
+Mana Cost:   {3}{W}
+Type:        Legendary Creature — Human Knight
+Oracle Text: Flanking (Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.)
+             Whenever Sidar Jabari attacks, tap target creature defending player controls.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sidar Jabari is a four-mana ({3}{W}) 2/2 mono-white legendary Human
+Knight with flanking and an attack trigger that taps target creature
+the defending player controls. Flanking is a Mirage-block evasion-
+adjacent keyword: whenever a creature without flanking blocks Sidar
+Jabari, that blocker gets -1/-1 until end of turn. Combined with the
+tap-on-attack trigger, Sidar Jabari can effectively neutralize one
+blocker pre-combat by tapping it down, then punch through whatever
+remains while shrinking any non-flanking blocker that does step in.
+
+Note that the tap trigger fires when Sidar Jabari ATTACKS, so it
+resolves before blockers are declared -- you tap an opposing creature
+to remove it from the blocking pool. This makes Jabari functionally
+unblockable by one creature per combat, plus the flanking pressure
+on whatever non-flanking blocker is left.
+
+The "defending player" wording on the tap means the trigger only hits
+creatures controlled by the player Sidar Jabari is attacking that
+turn, not any opponent's creatures.
+
+Key strengths:
+  * Flanking shrinks non-flanking blockers, often killing X/1s outright
+    and pre-damaging X/2s.
+  * Attack trigger taps a defending player's creature -- effectively
+    one-shot removes a blocker from each combat.
+  * Legendary, so eligible as a commander.
+  * Knight typing for Knight tribal builds.
+  * Mono-white casting cost is splashable in any white-inclusive build.
+
+Mechanical drawbacks:
+  * 2/2 body is fragile for four mana.
+  * No native evasion -- a non-flanking flier or first-striker can
+    block through the trigger.
+  * Tap trigger targets one creature; multiple blockers still get
+    through.
+  * Trigger only affects the defending player's creatures, not all
+    opponents' creatures in a multiplayer pod.
+  * Needs to actually attack to be useful.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a commander, Sidar Jabari is mono-white and modest. Knight tribal in
+Commander has stronger options (Aryel, Knight of Windgrace as a Knight
+lord; Syr Alin, the Lion's Claw for white-aligned aggression). Jabari
+can serve as a 99 in mono-white Knight tribal decks for flanking
+redundancy and recurring tap-removal, or as a budget commander in
+low-power pods.
+
+He synergizes with other tap-based pieces: pair with Opposition or
+Glare of Subdual for board lockdowns, with Brago, King Eternal for
+extra attack triggers via blink, or with Aurelia, the Warleader-style
+extra-combats to fire the trigger twice per turn. Goad effects
+(Disrupt Decorum, Marisi, Breaker of the Coil) also pair well, since
+goaded creatures attacking elsewhere leave Sidar Jabari's targets
+relatively undefended.
+
+Outside of these specific lines he is a fair but unspectacular
+legendary creature. Modern white four-drops do far more.
+
+CONCLUSION
+----------
+Sidar Jabari is a flavorful flanking Knight with an attack-trigger tap
+on a defending player's creature. Useful in tap-control shells and
+Knight tribal redundancy slots, but outclassed by modern white Knight
+legends and four-drops generally. A nostalgia or budget pick in
+mono-white Commander.
+
+Sources
+-------
+  * Scryfall, Sidar Jabari:
+    https://scryfall.com/search?q=%21%22Sidar+Jabari%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

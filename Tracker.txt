@@ -1,0 +1,98 @@
+TRACKER
+=======
+
+CARD DETAILS
+------------
+Name:        Tracker
+Mana Cost:   {2}{G}
+Type:        Creature — Human
+Oracle Text: {G}{G}, {T}: This creature deals damage equal to its power to target creature. That creature deals damage equal to its power to this creature.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tracker is a three-mana ({2}{G}) green Human creature with a "fight"-style
+activated ability: for {G}{G} and a tap, Tracker and a target creature each
+deal damage equal to their respective powers to each other. The exchange
+is what modern Magic calls a fight, and the activation cost is just two green
+mana plus the tap.
+
+Tracker's printed power and toughness (3/3 in the original Dark printing)
+determine both how much damage it deals and how much it can absorb. Pumping
+Tracker before activating is the standard play: Berserk, Giant Growth,
+Ranger's Guile, or equipment that raises power lets Tracker punch up in the
+exchange.
+
+Because both the activation cost and the casting cost are cheap, Tracker is
+a repeatable green removal threat -- one per turn, but at only {G}{G} per
+activation. Compared to one-shot fight cards like Prey Upon or Hunt the
+Hunter, Tracker is a permanent fight engine you can rebuy turn after turn.
+
+Key strengths:
+  * Cheap casting cost ({2}{G}) and cheap activation ({G}{G}, tap).
+  * Repeatable removal on a body, one per turn.
+  * Scales with pump effects, equipment, and +1/+1 counters that raise
+    Tracker's power.
+  * Mono-green, so easy to slot into any green Commander deck.
+  * Synergizes with vigilance / untap effects (Seedborn Muse, Wilderness
+    Reclamation-style untaps, Quirion Ranger) to fight multiple times per
+    turn cycle.
+
+Mechanical drawbacks:
+  * The fight is symmetric: Tracker takes damage equal to the target's power,
+    so trading into a same-power-or-larger creature kills Tracker.
+  * Activation is sorcery-speed in feel (creature damage on the stack from
+    a tap ability) -- opponents can respond.
+  * Without pump, Tracker only fights creatures of its own power or smaller
+    safely.
+  * Outclassed in pure removal-rate by modern green options (Beast Within,
+    Reclamation Sage, Ravenous Chupacabra).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tracker is a budget-friendly green fight creature in concept, but its
+Reserved List status (and consequent price) cuts against the casual-deck
+profile. Compared to legal green removal-on-a-body alternatives:
+
+  * Polukranos, World Eater: 5/5 for {2}{G}{G}{G}, fight-X-creatures finisher.
+  * Acidic Slime: deathtouch, destroy artifact/enchantment/land on ETB.
+  * Reclamation Sage / Ravenous Chupacabra: instant ETB removal.
+  * Pathbreaker Ibex: anthem-fight finisher.
+  * Beast Within: instant-speed destroy any permanent for {2}{G}.
+  * Wilt-Leaf Liege / +1/+1 counter shells: pump Tracker arbitrarily large.
+
+Tracker's distinguishing feature is its repeatable, mana-cheap activation
+in a small body. In a +1/+1 counter / Polukranos-style deck, or in a green
+Voltron deck where Tracker is wearing equipment, it can be a build-around
+piece. Pair Tracker with deathtouch granting effects (Bow of Nylea, Gorgon
+Flail) and it kills any creature regardless of power while only taking
+damage equal to the target's power.
+
+In cEDH, no role -- the format does not lean on creature-based fight
+removal.
+
+CONCLUSION
+----------
+Tracker is a three-mana green Human with a cheap, repeatable fight ability.
+Reserved List status keeps the price high, but the card is mechanically
+solid for casual / mid-power green Commander decks that can pump it
+or grant it deathtouch. Outside those shells, generic green removal does
+the job more efficiently. A flavorful niche pick rather than a staple.
+
+Sources
+-------
+  * Scryfall, Tracker (The Dark):
+    https://scryfall.com/search?q=%21%22Tracker%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,91 @@
+SORROW'S PATH
+=============
+
+CARD DETAILS
+------------
+Name:        Sorrow's Path
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Choose two target blocking creatures controlled by the same opponent. If each of those creatures could block all creatures that the other is blocking, remove both of them from combat. Each one then blocks all creatures the other was blocking.
+             Whenever this land becomes tapped, it deals 2 damage to you and each creature you control.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sorrow's Path is famous, even legendary, in Magic circles as one of the
+worst cards ever printed. It is a land that produces no mana and offers
+an ability that redirects an opponent's blockers in an extraordinarily
+narrow situation -- AND deals 2 damage to you and each creature you
+control every time it becomes tapped.
+
+The ability requires that two of your opponent's creatures are blocking
+specific other creatures, and that they could legally swap blocking
+assignments. Reading the conditions reveals how often the ability is
+actually castable: nearly never. Even in the rare moment when the conditions
+are met, the activation deals 2 damage to your face and 2 to every creature
+you control, killing your small attackers and dealing meaningful damage to
+yourself.
+
+In every relevant comparison -- as a land, as a combat trick, as a creature
+removal piece -- Sorrow's Path is dominated by literally any other option.
+It is the textbook example of a misprint-quality design that nevertheless
+made it to publication.
+
+Key strengths:
+  * Reserved List collectible value. The card has cult status precisely
+    because of how bad it is.
+  * Genuine novelty for "worst card" jokes and self-imposed challenge
+    decks.
+
+Mechanical drawbacks:
+  * Produces no mana.
+  * Ability conditions are nearly never met (requires two of an
+    opponent's creatures simultaneously blocking, with blocks that
+    could be legally swapped).
+  * Deals 2 damage to you and each creature you control every time
+    it becomes tapped -- including when you tap it to use the
+    ability itself.
+  * One of the most consistently cited "worst card in Magic" candidates.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Never played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sorrow's Path is famously unplayable. Magic content creators including Mark
+Rosewater have repeatedly cited it as one of the worst cards in the history
+of the game -- bad enough that it eventually inspired the Penny Dreadful
+"Worst Card Ever" lists.
+
+There is no Commander deck where Sorrow's Path is a real inclusion. Even
+in a self-damage build (Heartless Hidetsugu; Repercussion; Spiteful Visions),
+the card's effect is too unreliable to count on. The "damage to creatures
+when tapped" clause might theoretically combine with Furnace of Rath /
+Quest for Pure Flame for symmetric damage doublers, but any setup that uses
+Sorrow's Path as part of a combo is dramatically worse than equivalent setups
+using City of Brass + Manabarbs or simple Pestilence-style effects.
+
+The card's only realistic home in Commander is as a "challenge" inclusion or
+a Reserved List collectible held as a curiosity.
+
+CONCLUSION
+----------
+Sorrow's Path is widely regarded as one of the worst Magic cards ever
+printed. Reserved List status preserves it as a collectible curiosity, but
+it has no competitive role in any format. Include only as a meme or
+historical artifact.
+
+Sources
+-------
+  * Scryfall, Sorrow's Path (The Dark):
+    https://scryfall.com/search?q=%21%22Sorrow%27s+Path%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

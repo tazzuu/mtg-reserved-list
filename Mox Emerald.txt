@@ -1,0 +1,102 @@
+MOX EMERALD
+===========
+
+CARD DETAILS
+------------
+Name:        Mox Emerald
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Add {G}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Emerald is the green member of the original Mox cycle -- a zero-mana
+artifact that taps for one green mana. It is one of the Power Nine, the
+nine most-format-warping cards from Alpha (Black Lotus, the five Moxen, Time
+Walk, Timetwister, Ancestral Recall). Its rate is staggering: a free permanent
+that produces a colored mana every turn, with no drawback, no condition, and
+no upkeep.
+
+The card is best understood as a one-card mana ramp that costs nothing to
+deploy. On turn one you can drop a land, drop Mox Emerald, and have two mana
+to cast a one-drop creature plus a green-pip spell -- effectively a turn ahead
+of a normal manabase. Across a full game, the Mox is half-a-card-worth of
+permanent mana acceleration with zero opportunity cost in casting (it is
+literally free).
+
+The historical importance of the Moxen is that they enable the explosive
+turn-one plays that define Vintage. Mox Emerald specifically enables green
+ramp shells -- it accelerates into turn-one Sylvan Library, turn-one Birds of
+Paradise / Llanowar Elves into turn-two big creatures, and feeds the green
+side of Bant or Sultai combo manabases. In a vacuum it is somewhat less
+explosive than Mox Sapphire or Mox Jet (which power the strongest spells in
+their colors), but it is still drastically beyond any modern fixing.
+
+Key strengths:
+  * Free to cast, free to maintain, generates one mana per turn forever.
+  * Enables turn-one ramp creatures into turn-two haymakers.
+  * Format-defining in Vintage; would be Commander-defining if legal.
+
+Mechanical drawbacks:
+  * As a Power Nine card, it is restricted in Vintage (one copy per deck) and
+    banned in Commander.
+  * Reserved List, so functionally unreprintable; prices are astronomical.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mox Emerald is banned in Commander, full stop. The Commander rules committee
+has banned the entire Power Nine since the format's inception, on the grounds
+that they are too cheap, too explosive, and too rarely owned by the average
+player to be fair in a casual multiplayer environment. There is no path to
+legalizing it -- the Reserved List guarantees no functional reprint, and the
+ban is policy.
+
+Legal substitutes that approximate the effect:
+  * Mox Diamond: discard a land to put into play, taps for any color the land
+    could produce. Closest to the Mox effect on rate, though it costs you a
+    land from hand.
+  * Mox Opal: free artifact that taps for any color if you have metalcraft
+    (three or more artifacts). Strong in dedicated artifact decks.
+  * Chrome Mox: imprint a non-artifact, non-land card from hand to enable it.
+    Costs a card.
+  * Mox Amber: free artifact that taps for colors of legendary creatures /
+    planeswalkers you control. Strong in legendary-heavy decks.
+  * Mox Tantalite: free, suspend 3, then taps for any color. Slow.
+  * Lotus Petal: one-shot {G} (or any color) for {0}.
+  * Mana Crypt: free artifact that taps for {2} (any colorless) but pings 3
+    damage half the time. Often the best "free mana rock" legal substitute.
+  * Sol Ring: {1} to cast, taps for {2}. The gold standard for Commander
+    ramp; auto-include in every deck.
+
+In green specifically, Birds of Paradise, Llanowar Elves, Elvish Mystic, Fyndhorn
+Elves, Arbor Elf, and Avacyn's Pilgrim all produce {G} for {G} as one-drop
+creatures, providing the closest "free turn-one green mana" effect. None of
+them are zero-mana, but in singleton format the card slot rather than the mana
+cost is usually the binding constraint.
+
+CONCLUSION
+----------
+Mox Emerald is the most-format-warping green mana source ever printed, and it
+is banned in Commander for exactly that reason. It is also on the Reserved
+List, which puts pristine copies in the tens of thousands of dollars and
+played copies in the four-to-low-five-figure range. Banned, unreprintable,
+and unobtainable for the typical player. The closest legal equivalents in a
+green deck are Mox Diamond, Mox Opal, Chrome Mox, Mana Crypt, and Sol Ring.
+
+Sources
+-------
+  * Scryfall, Mox Emerald:
+    https://scryfall.com/search?q=%21%22Mox+Emerald%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

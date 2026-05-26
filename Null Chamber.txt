@@ -1,0 +1,95 @@
+NULL CHAMBER
+============
+
+CARD DETAILS
+------------
+Name:        Null Chamber
+Mana Cost:   {3}{W}
+Type:        World Enchantment
+Oracle Text: As this enchantment enters, you and an opponent each choose a card name other than a basic land card name.
+             Spells with the chosen names can't be cast and lands with the chosen names can't be played.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Null Chamber is a symmetrical naming effect on a World Enchantment. On entry,
+you and one opponent each name a card (anything except a basic land), and
+for as long as the Chamber is on the battlefield neither spell with those
+names can be cast and neither land with those names can be played. Costing
+{3}{W} -- four mana total -- the effect locks two named cards out of the
+game simultaneously.
+
+The "World" supertype is critical: only one World permanent can exist at
+once, so if any player casts another World enchantment (including a second
+Null Chamber), the older one is put into its owner's graveyard. This makes
+the lock fragile against any opponent willing to bring their own World
+card.
+
+Note also that the named cards can be ANY non-basic-land card, including
+lands like Gaea's Cradle or Ancient Tomb -- "lands with the chosen names
+can't be played" gives the card real range beyond just spell denial.
+
+Key strengths:
+  * Locks two specific named cards out of play for four mana on a permanent.
+  * Cheap, color-light answer to known threats: a commander, a combo piece,
+    or a hated nonbasic land.
+  * Affects lands as well as spells -- can shut down a Bazaar of Baghdad or
+    similar.
+  * Stays on the battlefield, so the ongoing replacement effect cannot be
+    Stifled like an ETB trigger would.
+
+Mechanical drawbacks:
+  * You lock yourself out of a card too, so you must name something you do
+    not plan to cast.
+  * Symmetric -- the chosen opponent names a card YOU might want to cast,
+    effectively functioning as a one-card Cabal Therapy in reverse.
+  * World supertype makes the Chamber easy to evict by casting another World
+    enchantment.
+  * Four mana is steep for a naming effect when Meddling Mage (2 mana) and
+    Pithing Needle (1 mana) exist.
+  * Only one opponent participates, so in multiplayer the other opponents
+    are unaffected.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Null Chamber is a curiosity. The format has dramatically better
+naming effects -- Meddling Mage, Pithing Needle, Sanctum Prelate,
+Grafdigger's Cage -- that are cheaper, one-sided, or both. The symmetric
+self-naming clause is a real cost in a deck that wants to play efficient
+spells of its own, and the World supertype is an additional liability since
+it can be removed simply by another World card hitting the field.
+
+That said, the land-restriction clause is genuinely unusual: very few cards
+can prevent a specific land from being played. In a stax or denial deck
+that wants to lock out a Cradle, a Bazaar, or a Maze of Ith, Null Chamber
+is one of the few options that addresses both a spell and a land at once.
+The political angle of choosing which opponent participates can also be
+leveraged in group play.
+
+For most pods, Meddling Mage and Pithing Needle remain the right answers.
+Null Chamber is a flavor pick or a deep-cut stax inclusion at best.
+
+CONCLUSION
+----------
+Null Chamber is a four-mana symmetrical naming effect with a unique land
+clause and a fragile World-supertype frame. The combination of self-lockout,
+World-rule vulnerability, and cost makes it markedly worse than modern
+naming staples. Legal in Commander but rarely the correct card to run over
+Meddling Mage or Pithing Needle.
+
+Sources
+-------
+  * Scryfall, Null Chamber:
+    https://scryfall.com/search?q=%21%22Null+Chamber%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

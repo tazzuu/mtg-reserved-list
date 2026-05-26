@@ -1,0 +1,90 @@
+ABOROTH
+=======
+
+CARD DETAILS
+------------
+Name:        Aboroth
+Mana Cost:   {4}{G}{G}
+Type:        Creature — Elemental
+Oracle Text: Cumulative upkeep—Put a -1/-1 counter on this creature. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aboroth is a six-mana 9/9 with a built-in death clock. The cumulative
+upkeep cost is to put a -1/-1 counter on Aboroth itself for each age
+counter, so the creature literally eats its own stats every upkeep. The
+turn Aboroth enters it is a clean 9/9; the next upkeep it gets one age
+counter and one -1/-1 counter, leaving it an 8/8. The turn after, it
+gets a second age counter and must take two more -1/-1 counters or be
+sacrificed, dropping to 6/6, and so on. The total reduction stacks
+quadratically -- after four upkeeps Aboroth has eaten 1 + 2 + 3 + 4 = 10
+counters of stat loss and is dead.
+
+The interesting design space is to interrupt the death spiral. -1/-1
+counters and +1/+1 counters cancel each other as state-based actions, so
+any source of +1/+1 counters (Hardened Scales, Ozolith, proliferate after
+loading +1/+1 counters from another source, Vigor's replacement effect)
+can keep Aboroth alive. Vigor in particular is brutal -- it prevents the
+-1/-1 counters from ever landing because the damage-replacement clause
+does not apply, so this requires care, but Solemnity (which prevents
+counters entirely) is the cleanest fix and turns Aboroth into a permanent
+9/9 for six mana with no downside.
+
+Key strengths:
+  * Raw 9/9 body for six mana is excellent rate.
+  * Trivially neutralized by Solemnity, Melira, Sylvok Outcast, or any
+    +1/+1 counter generator that cancels the -1/-1s.
+  * Can be sacrificed to a free outlet (Greater Gargadon, Yawgmoth,
+    Ashnod's Altar) before it shrinks too far to extract value.
+
+Mechanical drawbacks:
+  * Cumulative upkeep escalates fast -- without support, Aboroth is dead
+    in four to five turns.
+  * No evasion, no trample, no protection.
+  * Six mana is a real ask in green, where you compete with Craterhoof
+    Behemoth, Avenger of Zendikar, and Vorinclex at the same slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Aboroth is a niche, flavorful pick for a Solemnity / "counters off" build
+or a Hardened Scales-themed counters Commander deck. With Solemnity in play
+the cumulative upkeep cannot place age counters or -1/-1 counters at all,
+and Aboroth becomes a permanent six-mana 9/9 vanilla. With Melira or
+Vigor-style replacements in play, the -1/-1 counters never stick. Without
+that support, even strong +1/+1 counter generators like Hardened Scales
+only delay the inevitable -- the upkeep cost ramps up faster than passive
+counter generation can compensate for.
+
+Outside of counters-matters or "counters off" decks Aboroth is largely
+unplayable. Even in green ramp shells, the field of six-mana fatties
+(Craterhoof Behemoth, Avenger of Zendikar, Vorinclex, Old-Growth Troll)
+all have more impact and no shrink clock. Aboroth's value is as a cute,
+on-theme inclusion for a Reserved-List flavored counters deck.
+
+In cEDH, Aboroth has no role -- six-mana vanilla creatures with no ETB
+trigger or interaction never make the cut.
+
+CONCLUSION
+----------
+Aboroth is a flavorful and mechanically interesting Reserved List creature
+that has a real home in +1/+1 counters Commander decks. Outside of that
+niche, the cumulative upkeep makes it dead weight against other five-mana
+green threats. It is a fun build-around, not a competitive staple.
+
+Sources
+-------
+  * Scryfall, Aboroth:
+    https://scryfall.com/search?q=%21%22Aboroth%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

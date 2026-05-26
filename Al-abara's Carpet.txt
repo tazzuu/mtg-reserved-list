@@ -1,0 +1,87 @@
+AL-ABARA'S CARPET
+=================
+
+CARD DETAILS
+------------
+Name:        Al-abara's Carpet
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {5}, {T}: Prevent all damage that would be dealt to you this turn by attacking creatures without flying.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Al-abara's Carpet is a five-mana artifact whose activated ability also costs
+five mana and a tap to prevent all damage you would take from ground attackers
+this turn. The total mana investment to set up (5) plus first use (5) is ten
+mana, which is enormous, and each subsequent activation still costs five plus
+the tap. In return, you get a Fog-style effect that only ignores fliers (and
+trample-over excess to player, which the ability does still prevent because
+it's "damage dealt to you by attacking creatures without flying").
+
+The card was designed in an era when fliers were narrow specialists and ground
+creatures dominated combat. Today, evasion is everywhere -- flying, menace,
+unblockable, trample, shadow, fear, intimidate (historically), skulk, horsemanship,
+ninjutsu, prowess-with-evasion -- so the carpet only solves a small subset of
+combat problems.
+
+Key strengths:
+  * Repeatable damage prevention each turn against ground attackers.
+  * Colorless, so any deck can run it.
+  * Prevents all damage, not just combat damage, from those sources -- so it
+    also blanks Trample-over to player.
+
+Mechanical drawbacks:
+  * Outrageously expensive at 5 + 5 to deploy and first activate, then 5
+    plus a tap each turn after -- effectively unplayable in a tempo-driven
+    format.
+  * Does nothing against flying creatures, evasive creatures, direct damage
+    spells, or pingers.
+  * Doesn't prevent damage to your planeswalkers or other permanents.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Al-abara's Carpet is a curio. The pillowfort and
+damage-prevention niche it ostensibly fills is now served by vastly better
+cards: Ghostly Prison, Propaganda, Sphere of Safety, Crawlspace, Norn's
+Annex, Solitary Confinement, Story Circle, Circle of Protection: Red, etc.
+For a similar artifact-only solution, Maze of Ith protects you each turn for
+zero mana and recurs forever.
+
+The Carpet's specific failure mode is the activation cost -- ten mana to
+deploy and first-activate, with five-plus-tap every subsequent turn, is a
+fortune in Commander, where keeping mana up to interact is already a heavy
+ask. By the time you can afford to activate the Carpet, you likely have
+enough mana to play almost any superior pillowfort piece or simply a
+sweeper (Wrath of God, Cyclonic Rift, Toxic Deluge).
+
+Where the Carpet finds a home is exclusively casual, flavor-driven, 93/94
+old-school decks or Carpet/Arabian Nights flavor builds. Even there, players
+typically prefer Forcefield -- another Reserved-List artifact -- for similar
+defensive theming because Forcefield is more efficient per use.
+
+CONCLUSION
+----------
+Al-abara's Carpet is a flavorful Reserved-List relic with little practical use
+in 2026 Commander. Its activation cost is too high, its protection too narrow,
+and the alternatives too numerous. Keep it for old-school flavor decks and
+casual pillowfort builds where the aesthetic of the Arabian Nights / Legends
+era matters; reach for Ghostly Prison, Propaganda, or Sphere of Safety when
+you actually need to survive combat.
+
+Sources
+-------
+  * Scryfall, Al-abara's Carpet:
+    https://scryfall.com/search?q=%21%22Al-abara%27s+Carpet%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,75 @@
+MORINFEN
+========
+
+CARD DETAILS
+------------
+Name:        Morinfen
+Mana Cost:   {3}{B}{B}
+Type:        Legendary Creature — Phyrexian Horror
+Oracle Text: Flying
+             Cumulative upkeep—Pay 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Morinfen is a 5/4 flying Demon Horror for five mana with a life-payment
+cumulative upkeep. The stat line of 5/4 flying for five mana is genuinely
+strong -- comparable to Skinrender's evasive cousins or other premium
+black flyers. The upkeep is paid in 2 life per age counter, so by turn
+four after casting it's costing you 8 life per turn.
+
+Compared to Gallowbraid (4/4 trample, same upkeep, also Weatherlight),
+Morinfen trades trample for flying and a +1/-0 stat change. Flying is
+usually more valuable than trample in Commander, so Morinfen is the
+slightly better of the two.
+
+Key strengths:
+  * 5/4 flying for five mana is a premium evasive threat.
+  * Cumulative upkeep paid in life, not mana -- preserves resources.
+  * Black creature with flying -- good evasion in a color that
+    historically struggles.
+
+Mechanical drawbacks:
+  * Cumulative upkeep stacks fast -- 2, 4, 6, 8 life over four turns =
+    20 life total, half your Commander life.
+  * No on-cast or death trigger.
+  * No protection against removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Morinfen finds homes in life-pay-matters Commander decks: K'rrik, Son of
+Yawgmoth; Vito, Thorn of the Dusk Rose; Karlov of the Ghost Council. In
+K'rrik especially, the life-payment upkeep is trivially affordable and
+his 5/4 flying threat is real pressure. Pair with Sanguine Bond, Defiant
+Bloodlord, or Vito himself to turn the life payments into life drain --
+or with Children of Korlis to reset all the lost life in one turn.
+
+Outside of those decks, Morinfen is outclassed by modern black flyers:
+Sheoldred, the Apocalypse, Drana, the Last Bloodchief, and many others
+provide more value per mana with no shrink clock.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Morinfen is a serviceable Reserved List black flyer that finds homes in
+K'rrik-style life-pay-matters Commander decks. Its 5/4 flying body is
+genuinely good, but the cumulative life loss caps its longevity in non-
+lifegain shells. A flavorful and slightly underrated Demon Horror.
+
+Sources
+-------
+  * Scryfall, Morinfen:
+    https://scryfall.com/search?q=%21%22Morinfen%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

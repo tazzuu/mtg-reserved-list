@@ -1,0 +1,112 @@
+RASPUTIN DREAMWEAVER
+====================
+
+CARD DETAILS
+------------
+Name:        Rasputin Dreamweaver
+Mana Cost:   {4}{W}{U}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: Rasputin enters with seven dream counters on it.
+             Remove a dream counter from Rasputin: Add {C}.
+             Remove a dream counter from Rasputin: Prevent the next 1 damage that would be dealt to Rasputin this turn.
+             At the beginning of your upkeep, if Rasputin started the turn untapped, put a dream counter on it.
+             Rasputin can't have more than seven dream counters on it.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rasputin Dreamweaver is a quirky six-mana ({4}{W}{U}) Azorius legendary
+that enters with seven dream counters on him. The counters serve dual
+purposes:
+  1. Each counter can be removed to add {C} (colorless mana), effectively
+     a built-in seven-mana battery.
+  2. Each counter can alternatively be removed to prevent the next 1
+     damage that would be dealt to Rasputin this turn -- a per-point
+     damage shield activated as needed.
+
+Crucially, the modern Oracle adds a self-replenishing clause: at the
+beginning of your upkeep, if Rasputin started the turn untapped, you put
+a dream counter on him -- up to the hard cap of seven. This means that
+as long as Rasputin survives a turn without tapping (no mana production,
+no attack-tap), he refills himself one counter at a time. Decks that
+leave him back to defend can sustain his mana battery indefinitely.
+
+In practice, Rasputin is a flexible ramp / utility commander. Drop him
+on turn six, and you have an attacker with effectively seven colorless
+mana banked across future turns -- or seven points of damage prevention
+to be spent surgically. The choice between the two modes is made one
+counter at a time and can be split freely.
+
+The 4/1 statline means he is fragile to any combat damage or burn over
+one point if you have not preallocated prevention, but the prevention
+ability stacks per activation and can keep him alive through significant
+burn or combat damage so long as counters remain.
+
+Key strengths:
+  * Built-in seven-counter mana / damage-prevention engine.
+  * Self-recharging: untapped upkeeps replace spent counters up to seven.
+  * Azorius legend -- viable face commander for niche brews.
+  * Proliferate (Atraxa, Contagion Engine, Karn's Bastion) interacts
+    with the cap but cannot push him over seven; counter-doubling and
+    counter-redistribution effects can still accelerate the engine.
+
+Mechanical drawbacks:
+  * 4/1 body is fragile once counters are spent and no prevention has
+    been pre-activated.
+  * Six mana before he produces any mana himself.
+  * Only produces colorless mana, limiting his ramp to generic costs and
+    colorless spells.
+  * The hard cap of seven means he cannot be "supercharged" beyond his
+    starting allotment.
+  * Tapping him to attack or to use other tap effects forfeits that
+    upkeep's free counter.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rasputin Dreamweaver is one of the more genuinely interesting Reserved List
+Legends-set commanders. Because the modern Oracle gives him a self-recharge
+trigger, he does not strictly require proliferate support to function as a
+sustained mana battery -- he simply needs to be left untapped on upkeep.
+That said, his colorless-only mana output and six-mana entry cost mean
+that he plays as a slow ramp tool rather than an explosive engine.
+
+Counter-themed shells (Brago, King Eternal blinking him to reset, or
+Doubling Season-style effects to multiply his entering counters) push him
+further. Note that Doubling Season would double his entering counters,
+but the "can't have more than seven" clause caps the final total at
+seven regardless -- the over-allotment is simply lost.
+
+In the 99 he is essentially never run -- his usefulness depends on
+build-around support, and his colorless mana is a poor fit for tuned
+Azorius shells. As a flavor commander he is one of the more "weird and
+cool" Legends-era options, with a real mechanical engine behind him.
+
+Compared to modern Azorius commanders (Brago, Derevi, Geist of Saint
+Traft, Hokori), Rasputin offers an idiosyncratic angle rather than raw
+power.
+
+CONCLUSION
+----------
+Rasputin Dreamweaver is a quirky and interesting Reserved List Azorius
+commander with a built-in mana/prevention battery and a self-recharging
+upkeep trigger. Legal in Commander. Worth a build for players who enjoy
+unusual mana engines or counter themes, though his colorless-only output,
+six-mana cost, and seven-counter cap mean tuned Azorius shells have
+stronger options.
+
+Sources
+-------
+  * Scryfall, Rasputin Dreamweaver:
+    https://scryfall.com/search?q=%21%22Rasputin%20Dreamweaver%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

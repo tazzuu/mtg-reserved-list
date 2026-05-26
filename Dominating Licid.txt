@@ -1,0 +1,90 @@
+DOMINATING LICID
+================
+
+CARD DETAILS
+------------
+Name:        Dominating Licid
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Licid
+Oracle Text: {1}{U}{U}, {T}: This creature loses this ability and becomes an Aura enchantment with enchant creature. Attach it to target creature. You may pay {U} to end this effect.
+             You control enchanted creature.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dominating Licid is part of the Exodus "Licid" cycle, a strange creature type
+that can transform itself into an Aura attached to another creature. For
+{1}{U}{U} and a tap, Dominating Licid becomes an Aura that grants the
+controller of the Licid control over the enchanted creature -- in effect, a
+repeatable Control Magic that can be detached at instant speed by paying {U}.
+
+The combination of stats and abilities is awkward: a 1/1 for three mana is
+below curve for a creature, and the activation cost requires the Licid to be
+untapped, so it generally cannot steal a creature the turn it enters the
+battlefield. However, the ability to detach -- and thus re-steal a different
+creature later -- is genuinely unique. Combined with effects that untap
+creatures or with sacrifice outlets, the Licid can be used to permanently
+steal multiple creatures over the course of a game, or to dodge removal aimed
+at the "Aura" form by detaching in response.
+
+Key strengths:
+  * Repeatable, movable Control Magic effect -- unique in the game.
+  * Can detach in response to removal targeting the enchanted creature.
+  * Interacts well with untap effects (Seedborn Muse, Wilderness Reclamation) to
+    steal a new creature each turn.
+
+Mechanical drawbacks:
+  * Three mana to cast plus {1}{U}{U} to activate is expensive for the
+    effect -- effectively six mana total before stealing anything.
+  * 1/1 body is irrelevant in combat.
+  * Cannot steal a creature the turn it is cast (summoning sickness blocks the
+    tap activation).
+  * Vulnerable to enchantment removal once attached.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Dominating Licid is firmly a niche card. It is too slow and too expensive for
+Vintage or Legacy, which have far better theft effects (Treachery, Bribery,
+Dack Fayden) and far better removal. In Commander, however, the Licid finds a
+modest home in dedicated theft-tribal builds and in untap-engine decks. Pairing
+the Licid with Seedborn Muse or Awakening lets you steal one creature per turn
+cycle across the table, which is genuinely backbreaking in a multiplayer game.
+
+The card also has appeal as a singleton tool in blue Commander decks looking
+for unusual interaction. Because the Licid becomes an Aura on activation, it
+dodges sorcery-speed creature removal that has already been cast, and detaching
+in response to Disenchant lets you preserve the body. That said, the body is
+basically irrelevant, and any blue deck that can run Dominating Licid can also
+run Control Magic, Confiscate, Mind Control, Treachery, or Captivating Crew --
+all of which are more efficient at the core function.
+
+Reserved List status keeps the price relatively low compared to other Exodus
+Reserved cards because demand is low, but it still means no future reprint and
+limited supply.
+
+CONCLUSION
+----------
+Dominating Licid is a flavorful curiosity with a unique repeatable-theft
+ability, but its costing and stat line make it strictly worse than mainstream
+Commander theft effects in nearly every situation. It is a fine inclusion in
+a dedicated Licid/Aura/untap-tribal deck, and its niche interaction with
+untap effects can be genuinely powerful, but it is not a card to seek out for
+power reasons. Reserved List status means it will never be reprinted, but the
+card's low demand keeps it affordable.
+
+Sources
+-------
+  * Scryfall, Dominating Licid:
+    https://scryfall.com/search?q=%21%22Dominating+Licid%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

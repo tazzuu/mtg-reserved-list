@@ -1,0 +1,100 @@
+XANTHIC STATUE
+==============
+
+CARD DETAILS
+------------
+Name:        Xanthic Statue
+Mana Cost:   {8}
+Type:        Artifact
+Oracle Text: {5}: Until end of turn, this artifact becomes an 8/8 Golem artifact creature with trample.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Xanthic Statue is a colorless eight-mana artifact that costs an
+additional {5} to turn into an 8/8 Golem artifact creature with
+trample until end of turn. The total mana commitment is brutal --
+thirteen mana across two turns to deploy and fire it once (eight to
+cast, five to animate) -- for a single trampling 8/8 body that
+reverts to an inert artifact at end of turn.
+
+The activated ability does grant trample, which is a meaningful
+upside over a vanilla beater of the same size: an 8/8 trampler is
+hard to chump-block away. It still has no haste, no protection, and
+no evasion beyond trample. It is a creatureland-style "summon a body
+when you need it" piece, but the casting and activation costs are
+both far above modern man-land rates (Mishra's Factory at 2 mana to
+animate, Mutavault at 1 mana, Inkmoth Nexus at 1 mana to animate as
+a 1/1 with infect, Blinkmoth Nexus and Hangarback Walker for
+artifact-creature beats).
+
+Key strengths:
+  * Colorless body that survives creature sweepers when not animated.
+  * Single 8/8 trampling body is a real threat once active -- only
+    two hits at Commander life totals.
+  * Becomes an artifact creature on activation -- triggers Cranial
+    Plating, Tempered Steel, Karn, Silver Golem-style payoffs, and
+    affinity / Metallic Mimic Golem-tribal lines.
+  * Trample built into the activation, not a separate boost.
+
+Mechanical drawbacks:
+  * Eight mana to cast is a massive commitment by itself.
+  * Five-mana activation per turn is a punishing rate on top of that.
+  * Animation isn't a creature when cast (no ETB triggers from
+    creature-care effects) and doesn't grant haste -- must wait or
+    rely on outside haste enablers to attack the turn it animates.
+  * Trample only, no evasion past blockers and no protection.
+  * Below modern creatureland rates and well behind most eight-mana
+    artifact threats (Wurmcoil Engine, Triplicate Titan, Blightsteel
+    Colossus with ramp).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Xanthic Statue is almost entirely outclassed in modern Commander. The
+thirteen-mana effective cost to deploy a single 8/8 trampling beater
+for one turn is beyond what most decks can justify, especially when
+eight-mana artifact threats like Wurmcoil Engine and Blightsteel
+Colossus exist. Modern alternatives like Inkmoth
+Nexus, Mishra's Factory, Mishra's Foundry, Tomb of the Spirit Dragon, or
+even Karn, Silver Golem (animates artifacts as creatures) all do similar
+work for less mana.
+
+Its niche, if any, is in colorless / Eldrazi-themed Commander decks
+where mana is abundant and you want extra finishers. Kozilek, the Great
+Distortion; Karn, Silver Golem; or any high-mana colorless build can
+afford the activation. In an artifact-themed deck (Urza, Lord High
+Artificer; Breya, Etherium Shaper), the artifact-creature status
+triggers payoffs like Cranial Plating's equip and Steel Overseer's
+counter.
+
+In casual / flavor decks the Statue is a fine Reserved List nostalgia
+piece. In any optimized list it's dead weight.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Xanthic Statue is an overpriced, outclassed Reserved List artifact-
+animator that finds homes only in colorless or artifact-themed
+Commander decks with surplus mana. Eight mana to cast plus a
+five-mana per-turn activation -- even for an 8/8 trampler -- is far
+above modern creatureland rates and competes poorly with cheaper
+eight-mana artifact finishers. A nostalgia / collector pick more
+than a power-level choice.
+
+Sources
+-------
+  * Scryfall, Xanthic Statue:
+    https://scryfall.com/search?q=%21%22Xanthic+Statue%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

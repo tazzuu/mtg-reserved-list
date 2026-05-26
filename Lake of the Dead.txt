@@ -1,0 +1,81 @@
+LAKE OF THE DEAD
+================
+
+CARD DETAILS
+------------
+Name:        Lake of the Dead
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice a Swamp instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {B}.
+             {T}, Sacrifice a Swamp: Add {B}{B}{B}{B}.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lake of the Dead is the black member of the Alliances "ETB sacrifice a basic"
+land cycle and is widely considered the most powerful card in the cycle. It
+costs a Swamp on entry, taps for black, and -- crucially -- can sacrifice
+another Swamp for {B}{B}{B}{B}, a net of three extra black mana per turn.
+
+For mono-black decks, this is genuinely extraordinary ramp. The mana burst is
+larger than Cabal Coffers requires turns to scale into; it is immediate,
+available on the turn Lake comes down (you can sacrifice a Swamp the turn the
+Lake enters, since it only sacrificed a Swamp to enter, not to activate).
+Combined with Crucible of Worlds, Ramunap Excavator, or Lord Windgrace, the
+Swamp-sacrifice cost becomes a renewable engine.
+
+Key strengths:
+  * Massive black-mana burst: {B}{B}{B}{B} for a Swamp and a tap.
+  * Enables huge X-spells (Exsanguinate, Torment of Hailfire, Profane Command)
+    on turns three and four.
+  * Synergizes with land recursion to recover the sacrificed Swamps.
+
+Mechanical drawbacks:
+  * Drains your lands quickly without recursion.
+  * Mono-black only -- not a generalist card.
+  * The ETB-sacrifice cost is real card disadvantage on entry.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lake of the Dead is one of the strongest mono-black Commander ramp tools in
+existence. In a Crypt Ghast, Magus of the Coffers, or Cabal Coffers shell, the
+Lake's {B}{B}{B}{B} stacks on top of the Coffers' "{B} per Swamp" output to
+produce truly absurd black-mana turns. K'rrik, Son of Yawgmoth particularly
+loves the Lake because all those black sources translate directly into life-
+mana for K'rrik's casts.
+
+In Yawgmoth, Thran Physician decks, in Toxrill, the Corrosive, in Sheoldred,
+the Apocalypse value shells, and in Mikaeus the Unhallowed reanimator builds,
+the Lake provides the explosive black-mana turns that finish games. Pair with
+Urborg, Tomb of Yawgmoth (every land is a Swamp), and the Lake becomes
+sacrificable from any nonbasic land slot.
+
+The card is widely considered one of the better "must-have if you can afford
+it" Reserved List inclusions for mono-black. Its only real downside is that
+it eats Swamps -- which Crucible of Worlds, Ramunap Excavator, Constant Mists
+chains, and Splendid Reclamation all solve.
+
+CONCLUSION
+----------
+Lake of the Dead is the premier mono-black ramp land of the Alliances cycle.
+A four-mana burst from a single land slot, combined with land recursion to
+restore the cost, makes it a defining card in mono-black Commander. A
+Reserved List standout and an auto-include where the budget permits.
+
+Sources
+-------
+  * Scryfall, Lake of the Dead:
+    https://scryfall.com/search?q=%21%22Lake+of+the+Dead%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

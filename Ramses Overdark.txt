@@ -1,0 +1,88 @@
+RAMSES OVERDARK
+===============
+
+CARD DETAILS
+------------
+Name:        Ramses Overdark
+Mana Cost:   {2}{U}{U}{B}{B}
+Type:        Legendary Creature — Human Assassin
+Oracle Text: {T}: Destroy target enchanted creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ramses Overdark is a six-mana 2/3 Dimir (blue/black) legendary Human
+Assassin whose tap ability destroys any creature that has at least one Aura
+attached to it. The ability has no mana cost beyond the tap, so once Ramses
+is on the battlefield he can repeatedly destroy enchanted creatures with no
+incremental investment.
+
+The key constraint is the "enchanted" rider: targets must have at least one
+Aura on them. In Commander, plenty of creatures wear Auras -- voltron
+commanders (Bruna, Light of Alabaster; Uril, the Miststalker; Sigarda
+heroic shells), bestow-creature builds, and many ramp-style auras (Rancor,
+Curiosity, Bear Umbra). Against such decks, Ramses is a recurring
+single-target removal engine.
+
+You can also force the issue by attaching your own Auras to opposing
+creatures. Cards like Aura of Silence, Faith's Fetters, Pacifism, Norn's
+Annex, Spreading Plague, or even an opponent's-own-Animate Dead lets you
+enable Ramses targets. Animate Dead specifically is fun: attach to a graveyard
+creature, Ramses destroys it again. The colors (Dimir) include all the
+relevant aura-attachment tools.
+
+Key strengths:
+  * Repeatable creature removal with no per-activation cost.
+  * Self-enable via Aura attachments (Animate Dead, Pacifism, Faith's Fetters,
+    Treachery-style).
+  * Dimir-aligned legend -- viable Commander or 99 in voltron-hate decks.
+
+Mechanical drawbacks:
+  * Only hits enchanted creatures -- against non-enchanted boards Ramses is
+    a 2/3 vanilla legend.
+  * 2/3 for six mana is well below modern rate.
+  * Six-mana commitment with a heavy color pip spread ({2}{U}{U}{B}{B}),
+    and tap-required so summoning sickness applies.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ramses Overdark is a real, if narrow, Commander tool. He shines in Dimir
+control or voltron-hate shells, particularly metas with multiple Aura-based
+decks. As a Commander, he leads a "destroy enchanted things" hate deck that
+runs Aura of Silence, Pacifism, Faith's Fetters, Treachery, Control Magic,
+and similar effects to enable his ability.
+
+Modern Dimir alternatives for repeatable removal include Royal Assassin
+(tap-kills tapped creatures), Avatar of Woe (tap-kill any creature for {2}),
+Visara the Dreadful (tap-kill any creature for {T}). All three are more
+flexible than Ramses since they hit any creature -- but they cost more or
+have higher conditions. Ramses' niche is the SELF-enable plus the cheaper
+activation.
+
+For Commander voltron-meta hate, Ramses is a legitimate sleeper pick. In
+non-Aura-heavy pods he is just a 2/3 with conditional removal.
+
+CONCLUSION
+----------
+Ramses Overdark is a flavorful and mechanically interesting Dimir hate
+commander or 99-card inclusion. Legal in Commander, niche but real in
+Aura-heavy metas. Outside of those metas, modern Dimir removal options
+(Royal Assassin, Visara, simple instants like Murder/Go for the Throat)
+outclass him.
+
+Sources
+-------
+  * Scryfall, Ramses Overdark:
+    https://scryfall.com/search?q=%21%22Ramses%20Overdark%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

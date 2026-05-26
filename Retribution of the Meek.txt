@@ -1,0 +1,80 @@
+RETRIBUTION OF THE MEEK
+=======================
+
+CARD DETAILS
+------------
+Name:        Retribution of the Meek
+Mana Cost:   {2}{W}
+Type:        Sorcery
+Oracle Text: Destroy all creatures with power 4 or greater. They can't be regenerated.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Retribution of the Meek is a targeted board wipe that destroys only creatures
+with power 4 or greater. For three mana it asymmetrically punishes big-creature
+decks while leaving smaller creatures untouched. The "can't be regenerated"
+clause closes off old-school green/black defense.
+
+In Commander, where commanders and high-impact threats are usually 4+ power
+(Dragons, Eldrazi, Hydras, Voltron commanders), this wipes the heavy hitters
+while sparing utility 1/1s, 2/2s, and 3/3s. It is one of the best "weenie's
+revenge" sweepers in white.
+
+Key strengths:
+  * Cheap (three mana) for a board wipe.
+  * Asymmetric -- in weenie/token decks, the controller's own creatures
+    usually survive.
+  * Catches most commanders and big-mana threats.
+  * "Can't be regenerated" handles old-school defensive abilities.
+
+Mechanical drawbacks:
+  * Sorcery speed.
+  * Doesn't hit indestructible creatures (Avacyn, Darksteel Colossus, etc.).
+  * Doesn't hit creatures with power 3 or less, including most utility
+    creatures and tokens (which is sometimes a feature, sometimes a bug).
+  * Useless if no opponents are running big creatures.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Retribution of the Meek is a real Commander tool in white weenie and token
+strategies. Decks like Lyra Dawnbringer Angel tribal (where most of your
+creatures are 4+ power so it doesn't fit), no -- better fits are Hokori,
+Dust Drinker stax; Alela, Artful Provocateur tokens; Roon of the Hidden
+Realm flicker (the smaller creatures survive); Akiri, Line-Slinger equipment
+weenies; or Sram, Senior Edificer Voltron decks where the deck mostly
+plays small bodies and one big commander.
+
+The card is especially strong against Voltron, Dragon, and Eldrazi decks
+where most threats are 4+ power. As a four-of in an anti-big-creature
+toolbox, it earns slot consideration in any white deck.
+
+Compared to modern alternatives -- Settle the Wreckage, Farewell, Wrath of
+God -- it is more asymmetric but also narrower. Where it shines is the
+"my weenies live, their fatties die" use case.
+
+In cEDH it has no role (cEDH is rarely big-creature-based).
+
+CONCLUSION
+----------
+Retribution of the Meek is a niche but legitimately strong asymmetric board
+wipe for white weenie and small-creature shells. Powerful against Voltron,
+Dragon, Angel, and other big-creature decks; dead against small-creature
+strategies. A flavorful Reserved List inclusion in the right white deck.
+
+Sources
+-------
+  * Scryfall, Retribution of the Meek:
+    https://scryfall.com/search?q=%21%22Retribution%20of%20the%20Meek%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

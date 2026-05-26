@@ -1,0 +1,84 @@
+ELVISH FARMER
+=============
+
+CARD DETAILS
+------------
+Name:        Elvish Farmer
+Mana Cost:   {1}{G}
+Type:        Creature — Elf
+Oracle Text: At the beginning of your upkeep, put a spore counter on this creature.
+             Remove three spore counters from this creature: Create a 1/1 green Saproling creature token.
+             Sacrifice a Saproling: You gain 2 life.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Elvish Farmer is a two-mana 0/2 green Elf with a slow spore-counter
+mechanic. It accumulates a spore counter every upkeep (mandatory, not
+optional) and can convert three spore counters into a 1/1 Saproling
+token. It also has a Saproling-sacrifice mode for 2 life. The card is a
+long-game token generator in the Fungus/Saproling lineage of Fallen
+Empires.
+
+The pace is glacial: three turns to accumulate three counters, one
+Saproling created, then start over. Over ten turns, that's three or four
+Saprolings -- a poor rate compared to modern token generators. The
+lifegain mode (sac a Saproling for 2) is incidental upside.
+
+Key strengths:
+  * Two-mana Elf for tribal counts (Marwyn, Ezuri, Lathril).
+  * Long-game token generator.
+  * Lifegain rider.
+  * Synergizes with Saproling tribal (Slimefoot, the Stowaway; Ghave,
+    Guru of Spores).
+
+Mechanical drawbacks:
+  * One token per three upkeeps is extremely slow.
+  * 0/2 body for two mana is a poor stat-line that can't attack.
+  * Token rate loses badly to Bitterblossom, Squirrel Nest, or any
+    modern token engine.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a Saproling or Fungus tribal Commander deck (Slimefoot, the Stowaway;
+Ghave, Guru of Spores; Verdeloth the Ancient; Sporeback Troll), Elvish
+Farmer adds a slow token-generation engine and the Elf creature type.
+The Saproling-token output is the main appeal.
+
+Compared to legal alternatives:
+  * Sporecrown Thallid ({G} 1/1 Fungus -- better Saproling/Fungus rate).
+  * Sporemound (4-mana landfall Saproling generator).
+  * Verdeloth the Ancient (kicker creates Saproling tokens en masse).
+  * Slimefoot, the Stowaway (Sap-tribal commander with drain).
+  * Tendershoot Dryad (5-mana 3/3 with Saproling token generation).
+
+Tendershoot Dryad and Verdeloth provide far better token rates. Elvish
+Farmer's glacial pace -- one Saproling every three turns -- is too slow
+to matter in a Commander game that often ends by turn 10.
+
+The Elf creature type matters for Marwyn's mana generation and for elf
+tribal lords, but elf decks have many better-rate Elves. The lifegain
+rider is too small (2 life) to be relevant in 40-life Commander.
+
+CONCLUSION
+----------
+Elvish Farmer is a flavorful but profoundly slow Saproling token
+generator that is outclassed by modern Fungus and token-tribal options.
+A niche flavor pick in Saproling Commander; not competitive.
+
+Sources
+-------
+  * Scryfall, Elvish Farmer:
+    https://scryfall.com/search?q=%21%22Elvish+Farmer%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

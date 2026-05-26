@@ -1,0 +1,97 @@
+RAPID FIRE
+==========
+
+CARD DETAILS
+------------
+Name:        Rapid Fire
+Mana Cost:   {3}{W}
+Type:        Instant
+Oracle Text: Cast this spell only before blockers are declared.
+             Target creature gains first strike until end of turn. If it doesn't have rampage, that creature gains rampage 2 until end of turn. (Whenever the creature becomes blocked, it gets +2/+2 until end of turn for each creature blocking it beyond the first.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rapid Fire is a Legends-era white instant that functions as a combat trick.
+For {3}{W}, it must be cast before blockers are declared, and it gives a
+single target creature both first strike and rampage 2 until end of turn
+(unless the creature already has rampage, in which case only first strike
+is granted).
+
+The two effects pair well thematically. First strike protects the attacking
+creature from any single blocker, while rampage 2 punishes the defender for
+gang-blocking -- each extra blocker beyond the first grants the creature
++2/+2 until end of turn. With first strike, those rampage pumps apply
+before the blockers can deal damage back, allowing a modest attacker to
+potentially crush an entire blocking pack.
+
+The drawbacks are stark: at four mana it is expensive for a combat trick,
+its timing is restricted to the declare-attackers step (you cannot cast it
+in response to blockers, only before), it is in white rather than a more
+combat-trick-friendly color, and it requires the controller to attack into
+gang blocks to extract maximum value. Against an opponent who simply
+single-blocks or doesn't block at all, you are paying four mana for first
+strike on one creature for one turn.
+
+Key strengths:
+  * Combines first strike with rampage 2 -- offense and defense in one
+    combat trick.
+  * First strike resolves rampage's pump before blockers deal damage,
+    creating a strong "punish the gang block" play pattern.
+  * Instant speed (within its timing window) allows reactive use after
+    blocks are signaled but before they are declared.
+
+Mechanical drawbacks:
+  * Four mana ({3}{W}) is steep for a one-creature, one-turn combat trick.
+  * Restricted casting window -- must be cast before blockers are declared,
+    so it cannot answer a multi-blocker surprise after the fact.
+  * Single target -- buffs only one creature per cast.
+  * White is not the traditional home of rampage; the card sits awkwardly
+    in its color identity.
+  * Does nothing if the opponent doesn't gang-block (rampage stays dormant).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rapid Fire is essentially unplayable in modern Commander. As a four-mana
+single-creature combat trick, it competes with dramatically more efficient
+alternatives. White alone offers Brave the Elements, Make a Stand, and
+Unbreakable Formation as broader, cheaper combat tricks; for first-strike
+granting specifically, equipment like Sword of Vengeance or even simple
+auras outperform a one-shot spell.
+
+The card's most charming hook -- rampage punishing gang blocks -- is a
+mechanic from a bygone era. Modern decks rarely gang block, and Commander
+tables tend to swing into open boards or chump-block with one creature.
+Rampage 2 only matters if the defender commits multiple creatures, which
+is precisely the situation a savvy opponent will avoid once Rapid Fire
+sits in your graveyard as a known threat.
+
+A rampage-themed or Legends-themed flavor deck (Sir Shandlar of Eberyn,
+Craw Giant, Durkwood Boars and other rampage creatures) could include
+Rapid Fire as a thematic tutor target, but even there it is a curiosity
+rather than a tuned inclusion.
+
+CONCLUSION
+----------
+Rapid Fire is a Legends-era white instant combining first strike and
+rampage 2 for {3}{W}. It is legal in Commander but expensive, narrow in
+its casting window, and reliant on opponents gang-blocking to deliver
+full value. It survives as a flavor pick for rampage-themed brews or
+collectors of Reserved List oddities, not as a competitive inclusion.
+
+Sources
+-------
+  * Scryfall, Rapid Fire:
+    https://scryfall.com/search?q=%21%22Rapid%20Fire%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

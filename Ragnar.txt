@@ -1,0 +1,101 @@
+RAGNAR
+======
+
+CARD DETAILS
+------------
+Name:        Ragnar
+Mana Cost:   {G}{W}{U}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: {G}{W}{U}, {T}: Regenerate target creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ragnar is a three-mana Bant ({G}{W}{U}) legendary Human Cleric whose
+activated ability regenerates a target creature for the cost of {G}{W}{U}
+plus a tap. Regeneration sets up a replacement effect: the next time the
+target creature would be destroyed this turn, it is instead tapped,
+removed from combat, and any damage on it is removed. Regeneration does
+not save a creature from exile, sacrifice, "destroy and can't be
+regenerated," -X/-X effects that drop toughness to 0, or zero-toughness
+state-based effects.
+
+The ability has no controller restriction on the target, so Ragnar can
+regenerate any creature on the battlefield -- yours, a teammate's, or
+even an opponent's. The realistic play pattern is using it to save your
+own creatures (or Ragnar himself, since the ability can target him) from
+combat damage or destruction effects each turn.
+
+The activation cost is steep: {G}{W}{U} requires every color of Ragnar's
+identity, plus the tap. That makes it a per-turn shield rather than a
+multi-use protection engine. Ragnar himself is a legendary three-mana
+creature, which is cheap for a Bant legend but means his body is small
+and fragile.
+
+Key strengths:
+  * Three-mana legendary Bant creature -- a relatively cheap face for a
+    three-color command zone slot.
+  * Repeatable regeneration shield, usable each turn cycle as long as
+    Ragnar untaps.
+  * Targets any creature -- political utility in multiplayer Commander
+    to protect a teammate's threat in exchange for goodwill.
+  * Cleric type for Cleric tribal synergies.
+
+Mechanical drawbacks:
+  * Triple-color activation ({G}{W}{U}) requires Bant mana on demand,
+    which can be tight in early turns.
+  * Regeneration is a weaker shield in modern Magic: exile-based removal
+    (Path to Exile, Swords to Plowshares, Anguished Unmaking) bypasses
+    it, as do sacrifice and -X/-X effects.
+  * Ragnar's body is small and unprotected -- he dies to almost any
+    removal himself.
+  * One activation per untap cycle limits how many threats he can save.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ragnar is a flavor pick in modern Commander. As a Bant legend he competes
+with a deep bench of three-color leaders (Derevi, Empyrial Tactician;
+Roon of the Hidden Realm; Rafiq of the Many; Chulane, Teller of Tales),
+each of which offers dramatically more game impact than a repeatable
+regeneration shield.
+
+The bigger issue is that regeneration as a protection mechanic has aged
+poorly. The dominant Commander removal suite -- Swords to Plowshares,
+Path to Exile, Cyclonic Rift, Toxic Deluge, Damnation, planeswalker
+abilities, sacrifice triggers -- mostly bypasses regeneration entirely.
+Modern protection effects (Heroic Intervention, Teferi's Protection,
+Lightning Greaves, Asceticism, indestructibility from gods or
+counter-based effects) all cover broader threat profiles than a
+regeneration shield.
+
+Ragnar's most plausible home is a Cleric tribal Bant shell or a
+Legends-era nostalgia commander build where every Reserved List legend
+is included for flavor. Even in those decks his activation cost and
+narrow protection make him a minor inclusion rather than a centerpiece.
+
+In the 99 of a tuned Bant deck, Ragnar is essentially never run -- his
+slot is better spent on broader protection or stronger Cleric payoffs.
+
+CONCLUSION
+----------
+Ragnar is a flavor and tribal-niche legendary Cleric. Legal in
+Commander but mechanically outclassed by modern Bant legends and
+broader protection effects. Worth the slot only for theme, Cleric
+tribal completeness, or Legends-era nostalgia.
+
+Sources
+-------
+  * Scryfall, Ragnar:
+    https://scryfall.com/search?q=%21%22Ragnar%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

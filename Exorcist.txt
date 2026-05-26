@@ -1,0 +1,79 @@
+EXORCIST
+========
+
+CARD DETAILS
+------------
+Name:        Exorcist
+Mana Cost:   {W}{W}
+Type:        Creature — Human Cleric
+Oracle Text: {1}{W}, {T}: Destroy target black creature.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Exorcist is a 1/1 utility creature that taps and pays {1}{W} to destroy a
+black creature. It is the white counterpart to a long line of color-hate
+utility creatures from early Magic -- Karma, Gloom, and so on -- but rendered
+as a repeatable creature-removal piece rather than a passive enchantment.
+
+In a vacuum, the rate is mediocre: a {W}{W} body that then asks for an
+additional {1}{W} every time you want to point its ability at a black
+creature. The catch beyond the cost is the colored-target restriction.
+Against decks without black creatures the Exorcist is a 1/1 vanilla blocker.
+
+Key strengths:
+  * Repeatable removal against the right opponent, even if each activation
+    asks for {1}{W} and the tap.
+  * Cheap to deploy and protect with white's suite of creature defense
+    (Swords to Plowshares, Path to Exile, Brave the Elements).
+  * Hard-counters black-creature strategies (Reanimator, Bloodghast/aristocrats,
+    Sengir Vampire-style stompy).
+
+Mechanical drawbacks:
+  * Only hits BLACK creatures -- a narrow hate band.
+  * 1/1 body dies to any combat or removal.
+  * Activation cost of {1}{W} plus the tap means a full Path to Exile's worth
+    of mana each use, only with a much narrower target restriction.
+  * Sorcery-speed-feel: tapping during your turn means no flash removal at
+    instant speed unless paired with an untap effect.
+  * Useless against tokens that aren't black, artifact creatures, or any
+    non-black threat.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Exorcist is a color-hate sideboard piece in a format that does not have
+sideboards. In Commander, a card that only works against black creatures
+will be dead against an entire half of the typical pod. Compared to
+Swords to Plowshares (1 mana, exiles any creature) or Path to Exile, the
+Exorcist's repeatability is not worth its color restriction, especially
+given that each activation costs {1}{W} on top of the tap.
+
+The only realistic homes are themed Cleric tribal decks (where it slots in
+alongside Mother of Runes, Soltari Priest, and similar) or a pure flavor
+"anti-Reanimator" build. Even there, Karmic Justice, Rest in Peace, and
+Leyline of the Void all do more to disrupt black strategies.
+
+CONCLUSION
+----------
+Exorcist is a charming but obsolete piece of 1990s color hate. As a Reserved
+List card it has no functional reprint, but its narrow effect makes it a
+flavor inclusion for Cleric tribal at best. Modern white removal is
+dramatically more flexible.
+
+Sources
+-------
+  * Scryfall, Exorcist (The Dark):
+    https://scryfall.com/search?q=%21%22Exorcist%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

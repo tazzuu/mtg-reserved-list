@@ -1,0 +1,84 @@
+BLACK CARRIAGE
+==============
+
+CARD DETAILS
+------------
+Name:        Black Carriage
+Mana Cost:   {3}{B}{B}
+Type:        Creature — Horse
+Oracle Text: Trample
+             This creature doesn't untap during your untap step.
+             Sacrifice a creature: Untap this creature. Activate only during your upkeep.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Black Carriage is a five-mana ({3}{B}{B}) 4/4 trampling Horse with a built-in
+upkeep sacrifice cost. It does not untap normally; you must pay "sacrifice
+a creature" each upkeep to untap it. That means every time you want to use
+the Carriage on offense or defense, you are also losing a creature. The
+rate is steep: five mana, plus a creature per turn, for a 4/4 trampler.
+
+Read charitably, the design is a sacrifice-outlet-on-a-stick that also gives
+you a recurring beater. In a deck full of tokens or value-on-death creatures
+(Bloodghast, Reassembling Skeleton, Bitterblossom, Endrek Sahr) the upkeep
+sacrifice becomes an upside rather than a cost. Trample is also relevant on
+a 4-power body.
+
+The "doesn't untap" line, combined with optional upkeep untap, means you
+can intentionally leave Black Carriage tapped to skip the cost on turns
+you do not need it. That flexibility is genuinely useful.
+
+Key strengths:
+  * Built-in sacrifice outlet that recurs every turn.
+  * Trample on a 4-power body.
+  * Can be skipped (left tapped) on turns where you don't want to pay the
+    cost.
+  * Excellent flavor (skeletal horse pulling a carriage of corpses).
+
+Mechanical drawbacks:
+  * Five mana for a 4/4 is mediocre rate by modern standards.
+  * Requires a constant stream of expendable creatures.
+  * Without a sacrifice engine to feed it, the card simply taps and never
+    comes back.
+  * Black removal magnets a 4/4 quickly.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Black Carriage has a niche but real home in modern sacrifice / aristocrats
+Commander decks. Commanders like Korvold, Fae-Cursed King; Meren of Clan
+Nel Toth; Teysa Karlov; and Marchesa, the Black Rose all want recurring
+sacrifice outlets that also serve as threats. The Carriage's "free" sacrifice
+trigger pairs cleanly with Blood Artist, Zulaport Cutthroat, Korvold's draw
+trigger, and Marchesa's +1/+1 counter rebuy.
+
+The downside is that better sacrifice outlets exist (Viscera Seer, Carrion
+Feeder, Phyrexian Altar) and better five-drop threats exist. The Carriage
+is a flavor pick that occasionally earns its slot in a tribal Horse deck
+(none of which are competitive) or an aristocrats deck wanting more
+sacrifice redundancy. Its Reserved List status preserves it as a unique
+piece but copies are inexpensive.
+
+CONCLUSION
+----------
+Black Carriage is one of the more flavorful and salvageable Homelands cards.
+It is overcosted for its body, but the built-in sacrifice trigger makes it a
+defensible inclusion in aristocrats and reanimator-adjacent Commander builds.
+Niche but legitimate.
+
+Sources
+-------
+  * Scryfall, Black Carriage:
+    https://scryfall.com/search?q=%21%22Black%20Carriage%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

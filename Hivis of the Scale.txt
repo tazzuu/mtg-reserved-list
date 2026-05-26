@@ -1,0 +1,109 @@
+HIVIS OF THE SCALE
+==================
+
+CARD DETAILS
+------------
+Name:        Hivis of the Scale
+Mana Cost:   {3}{R}{R}
+Type:        Legendary Creature — Lizard Shaman
+Oracle Text: You may choose not to untap Hivis during your untap step.
+             {T}: Gain control of target Dragon for as long as you control Hivis and Hivis remains tapped.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hivis of the Scale is a five-mana legendary mono-red Lizard Shaman with a
+Dragon-stealing activated ability that locks him into a tapped state for as
+long as he holds the stolen creature. The ability is simply {T}: gain
+control of target Dragon. The catch is that the control effect lasts only
+"as long as you control Hivis and Hivis remains tapped." To keep the
+Dragon, Hivis must stay on the battlefield and stay tapped indefinitely.
+
+The "you may choose not to untap Hivis during your untap step" clause is
+the engine that makes this work -- you simply opt out of untapping each
+turn to keep the Dragon. If you untap Hivis (or he is untapped by any
+other effect), the Dragon returns to its owner's control. If Hivis dies,
+the Dragon returns. If anyone forces Hivis to untap (Twiddle, Quicksilver
+Dagger, etc.), the Dragon returns.
+
+The activation cost is just a tap, so the steal effectively costs 5 mana
+to cast Hivis plus a tap to execute. That's cheap by Bribery / Treachery
+standards. But the trade-off is that Hivis sits tapped permanently --
+he's not attacking, he's not blocking, and he can't activate any other
+abilities (he doesn't have any, but if he were equipped with a tap-
+activated weapon, that would be blocked).
+
+The card is essentially Treachery aimed at Dragons specifically, with the
+twist that the controller pays in board presence (a tapped Hivis) rather
+than in mana over time.
+
+Key strengths:
+  * Steals Dragons -- often the biggest threats in Commander.
+  * Cheap activation (just a tap after casting Hivis).
+  * Legendary, so playable as Commander himself.
+  * Mono-red, so easy to splash into any red-containing color identity.
+
+Mechanical drawbacks:
+  * Conditional on a Dragon being available to steal -- dead text without
+    a target.
+  * Hivis sits permanently tapped, so he provides no offense or defense
+    after the steal.
+  * Steal ends if Hivis dies, is bounced, or is forced to untap by any
+    effect -- including opposing untap effects.
+  * 2/2 body for five mana is fragile.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hivis of the Scale is an interesting Commander option for "steal opponents'
+big threats" mono-red builds. In a meta with multiple Dragon commanders
+(which is common at casual tables given Tiamat, The Ur-Dragon, Niv-Mizzet
+Reborn, etc.), Hivis can pivot the game by stealing the strongest creature
+on the board for just a tap after casting.
+
+As a commander, Hivis enables a niche Dragon-tribal-hate or "control with
+stolen Dragons" archetype. Mono-red doesn't have great support for keeping
+Hivis safe (Lightning Greaves and Swiftfoot Boots help, but red lacks
+counterspells), so the deck needs to lean on protective artifacts and
+removal of opposing removal.
+
+The "Hivis must remain tapped" clause is the main strategic constraint --
+you give up Hivis's combat presence permanently to retain the stolen
+Dragon. This is generally an acceptable trade because the stolen Dragon
+is usually bigger and more impactful than the 2/2 Hivis, but it means you
+can't double up by attacking with both.
+
+The card pairs interestingly with effects that force Hivis to enter
+already tapped (skipping the untap election entirely) and with cards that
+let you re-tap Hivis cheaply if he's accidentally untapped. Recursion
+(reanimator, Phyrexian Reclamation) can bring him back if he dies.
+
+In a 99, Hivis is a niche inclusion in mono-red or red-containing "steal
+big threats" decks. Compared to Treachery (steal any creature) or Bribery
+(steal from library), Hivis is more conditional but reusable -- if you can
+find a way to bounce-and-recast Hivis or untap-then-retap him with a new
+target, the steal effect cycles to a new Dragon.
+
+CONCLUSION
+----------
+Hivis of the Scale under modern oracle is a mono-red legendary Dragon-
+stealer with an elegant "sit tapped to keep the steal" mechanic. Best as
+a commander or 99 in mono-red "steal big threats" decks against Dragon-
+heavy metas. Reserved List status preserves him as a specialty pick
+rather than a staple.
+
+Sources
+-------
+  * Scryfall, Hivis of the Scale:
+    https://scryfall.com/search?q=%21%22Hivis+of+the+Scale%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

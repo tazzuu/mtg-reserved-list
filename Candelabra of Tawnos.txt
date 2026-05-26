@@ -1,0 +1,95 @@
+CANDELABRA OF TAWNOS
+====================
+
+CARD DETAILS
+------------
+Name:        Candelabra of Tawnos
+Mana Cost:   {1}
+Type:        Artifact
+Oracle Text: {X}, {T}: Untap X target lands.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Candelabra of Tawnos is a one-mana artifact whose activated ability
+costs X mana and a tap to untap X target lands. The exchange rate is
+"X mana in, X land untaps out" -- which is neutral on the surface. The
+trick is that the lands being untapped can produce more than 1 mana
+each, turning the Candelabra into a mana multiplier when paired with
+high-yield lands.
+
+The canonical combo is Candelabra + Cabal Coffers (or Urborg, Tomb of
+Yawgmoth + Cabal Coffers + Candelabra in mono-black), where Coffers
+produces 1 black mana per Swamp you control. Activating Candelabra for
+X=1 to untap Cabal Coffers costs 1 mana and yields N black mana (where
+N is the number of Swamps). For N > 1, this is net positive mana per
+activation.
+
+Other combos: Candelabra + Bazaar of Baghdad (untapping Bazaar twice per
+turn for double draw); Candelabra + High Tide (each Island produces an
+extra blue mana, Candelabra untaps Islands for repeated taps); Candelabra
++ Tolarian Academy (artifacts-based mana production, including Candelabra
+itself in the count for free untaps); Candelabra + Mishra's Workshop
+(untap to tap for {C}{C}{C} multiple times).
+
+Key strengths:
+  * Cheap one-mana entry cost.
+  * Repeatable untap of multiple lands per activation.
+  * Combos with every high-yield land in Magic.
+  * Critical piece in High Tide combo decks in Legacy / Vintage.
+
+Mechanical drawbacks:
+  * Linear mana exchange unless paired with high-yield lands.
+  * Requires deck construction that supports the combo.
+  * Vulnerable to artifact removal.
+  * Activation requires a tap, so summoning sickness delays first use
+    after Candelabra enters.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Candelabra of Tawnos is genuinely strong in modern Commander when paired
+with high-yield lands. In Urza, Lord High Artificer; Yawgmoth, Thran
+Physician (in mono-black with Cabal Coffers); Niv-Mizzet Reborn; or any
+Storm / ramp deck, the Candelabra enables infinite mana loops:
+
+- Candelabra + Cabal Coffers + Urborg + 7+ Swamps = arbitrary black
+  mana.
+- Candelabra + Tolarian Academy + sufficient artifacts = arbitrary mana
+  including from the Academy itself.
+- Candelabra + High Tide + Islands = explosive blue mana for storm
+  finishers.
+
+Compared to alternatives: there are essentially no functional reprints
+of Candelabra. Voltaic Key untaps a single artifact (not lands), Power
+Artifact reduces activation costs but doesn't enable mana loops the
+same way. Candelabra is unique in its land-untap role.
+
+Price: Reserved List Antiquities rare, typically mid-three- to low-four-
+figure dollars for played copies. Among the more sought-after Reserved
+List combo pieces.
+
+CONCLUSION
+----------
+Candelabra of Tawnos is one of the strongest Reserved List Commander
+combo pieces from Antiquities. In high-yield-land decks (Cabal Coffers,
+Tolarian Academy, High Tide), it enables explosive or infinite mana
+loops. The card is unique in its role and has no functional reprint.
+Highly recommended for any combo-oriented Commander deck with the budget
+to support it.
+
+Sources
+-------
+  * Scryfall, Candelabra of Tawnos:
+    https://scryfall.com/search?q=%21%22Candelabra+of+Tawnos%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

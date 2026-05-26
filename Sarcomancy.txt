@@ -1,0 +1,94 @@
+SARCOMANCY
+==========
+
+CARD DETAILS
+------------
+Name:        Sarcomancy
+Mana Cost:   {B}
+Type:        Enchantment
+Oracle Text: When this enchantment enters, create a 2/2 black Zombie creature token.
+             At the beginning of your upkeep, if there are no Zombies on the battlefield, this enchantment deals 1 damage to you.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sarcomancy is a one-mana enchantment that creates a 2/2 black Zombie token
+on entry, with a built-in upkeep ping: if there are no Zombies anywhere on
+the battlefield at the start of your upkeep, Sarcomancy deals 1 damage to
+you. The enchantment itself does NOT self-destruct -- it stays in play
+forever, ticking you for 1 each upkeep until a Zombie reappears anywhere.
+
+The math is excellent. A 2/2 for one black mana is one of the most efficient
+creature-mana rates in the game. Even if the Zombie dies, you've gotten a
+2/2 body and the only ongoing cost is 1 damage per upkeep -- a slow trickle
+that is essentially negligible at 40 life. The damage is also conditioned
+on "no Zombies on the battlefield" (not "you control no Zombies"), so an
+opposing Zombie -- or any Zombie token an opponent creates -- completely
+shuts off the penalty.
+
+In Zombie tribal decks, Sarcomancy becomes a one-mana "tribe enabler" --
+the no-damage condition is trivially satisfied because you're running 20+
+Zombies. In non-tribal decks, even after losing the token, the 1-damage
+upkeep ping is genuinely tiny.
+
+Key strengths:
+  * 2/2 for {B} is an exceptional rate -- one of the best creature-token
+    enchantments printed.
+  * Token enters immediately, useful for sacrifice outlets, lord buffs,
+    aristocrats triggers.
+  * The penalty checks every Zombie on the battlefield, including
+    opponents' -- often free in a tribal pod.
+  * Trivially playable in any Zombie tribal deck.
+
+Mechanical drawbacks:
+  * The Zombie token has no abilities -- it's vanilla.
+  * If your only Zombie dies and no one else has a Zombie, you start
+    taking 1 damage per upkeep indefinitely.
+  * The enchantment never goes away on its own -- the damage is a
+    permanent slow leak unless you keep a Zombie in play.
+  * Doesn't scale -- one 2/2 is not enough to win a Commander game alone.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sarcomancy is a flavorful but power-marginal Zombie tribal piece in modern
+Commander. In a dedicated Zombie tribal deck led by Wilhelt, the Rotcleaver;
+The Scarab God; Sidisi, Brood Tyrant; or Gisa and Geralf, it's a fine
+one-drop that contributes a token, a tribal body, and enables one-mana
+Zombie payoffs.
+
+That said, the Commander metagame in 2026 has many more efficient one-drop
+Zombie producers and Zombie-token-generators. Gravecrawler is recursive,
+Cryptbreaker enables card draw, Carrion Feeder is a sac outlet, and various
+modern Zombie cards bring more upside per mana. Sarcomancy is essentially a
+"nostalgia plus one extra token" inclusion -- fine in a tribal deck, but
+not a powerhouse.
+
+The card is one of the cheapest Reserved List cards by dollar value -- very
+affordable, easy to pick up for casual builds. For a budget Zombie tribal
+deck, it's a perfectly serviceable one-drop. For competitive Commander,
+better options exist.
+
+CONCLUSION
+----------
+Sarcomancy is an efficient but narrow Zombie tribal enabler -- a 2/2 for
+one mana with a tiny "no-Zombies-anywhere" 1-damage upkeep ping as the
+only downside. It's a flavor pick for Zombie tribal Commander decks and
+one of the most affordable Reserved List cards. Functional but rarely
+optimal compared to modern Zombie one-drops.
+
+Sources
+-------
+  * Scryfall, Sarcomancy:
+    https://scryfall.com/search?q=%21%22Sarcomancy%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

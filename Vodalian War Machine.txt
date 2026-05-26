@@ -1,0 +1,117 @@
+VODALIAN WAR MACHINE
+====================
+
+CARD DETAILS
+------------
+Name:        Vodalian War Machine
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Wall
+Oracle Text: Defender (This creature can't attack.)
+             Tap an untapped Merfolk you control: This creature can attack this turn as though it didn't have defender.
+             Tap an untapped Merfolk you control: This creature gets +2/+1 until end of turn.
+             When this creature dies, destroy all Merfolk tapped this turn to pay for its abilities.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Vodalian War Machine is a three-mana ({1}{U}{U}) 0/4 blue Wall with
+defender, two Merfolk-fueled activated abilities, and a brutal death
+trigger. By tapping an untapped Merfolk you control, you can either
+let the War Machine attack this turn (overriding its defender), or
+give it +2/+1 until end of turn. Each tap pays for exactly one
+activation, so swinging in as an attacker that's also been pumped
+costs two separate Merfolk -- one for the "may attack" mode and one
+or more for the +2/+1 boost.
+
+The 0/4 base stat line means the War Machine is a competent blocker
+on its own -- 4 toughness blocks small attackers comfortably, and
+the +2/+1 pumps can stack to brick larger threats too. As an
+attacker, pumping it twice produces a 4/6 swing for the cost of
+tapping three Merfolk (one to remove defender, two for the +2/+1
+stacks). On a wider Merfolk board, the War Machine can become a
+genuinely large attacker.
+
+The catastrophic catch is the death trigger: when the War Machine
+dies, every Merfolk that was tapped to pay for its abilities THIS
+TURN is also destroyed. Removal on the War Machine -- combat death,
+a Doom Blade, a Wrath of God -- punishes the controller by wiping
+out the Merfolk that crewed it. In practice this means activating
+the War Machine and then losing it in the same turn can take three,
+four, or more of your Merfolk with it, gutting the tribal board.
+
+Key strengths:
+  * 0/4 defender body is a real wall against small attackers.
+  * Two distinct Merfolk-tap abilities allow attacking and pumping.
+  * Pumps stack, so multiple +2/+1 activations can make the War
+    Machine a sizable attacker.
+  * Three-mana investment with on-demand attack mode.
+
+Mechanical drawbacks:
+  * Native 0 power: useless as an attacker without at least one
+    pump activation, and at least two Merfolk taps to attack at
+    all profitably (one for "may attack," one for the +2/+1).
+  * Requires a Merfolk board to function -- in a non-Merfolk deck
+    the War Machine is a vanilla 0/4 wall.
+  * The death trigger destroys every Merfolk tapped this turn for
+    its abilities -- removal on the War Machine after attacking
+    can wipe a chunk of your Merfolk team.
+  * Sorcery-speed activations (since the "may attack" ability is
+    only usable during your declare-attackers step).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a Merfolk tribal Commander deck (Kumena, Tyrant of Orazca; Sygg,
+River Guide; Aboleth Spawn), Vodalian War Machine doubles as a
+defensive wall on the way down and a swing-in threat once the
+Merfolk team is on the board. Three mana for a 0/4 with a
+pump-and-attack mode is a fair rate as a tribal payoff piece.
+
+The death-trigger downside is the major caution. In any deck that
+expects targeted removal or board wipes, attacking with the War
+Machine becomes a calculated risk -- you may swing once, pump for
++4/+2, and then watch the controller's removal kill the War Machine
+in response and take three Merfolk along with it. Holding the War
+Machine back as a pure blocker (where the abilities are not
+activated and the death trigger destroys nothing) is often the
+safer mode.
+
+Kumena, Tyrant of Orazca's own tap-three-Merfolk abilities create
+genuine tension with the War Machine -- you cannot tap the same
+Merfolk for both effects in a turn, so the budget of taps is shared
+between Kumena's draw / explore / token modes and the War Machine's
+attack / pump modes.
+
+In Vehicles-flavored builds (Depala, Pilot Exemplar; the Kaladesh
+Vehicles suite), the War Machine predates Vehicles and has
+similarly "crewed" flavor, but its destroy-the-crew death trigger
+makes it more punishing than any Vehicle in print.
+
+For a flavor-rich Merfolk + artifact-creature Commander build,
+Vodalian War Machine is a legitimate inclusion with real upside,
+but a real downside attached. A more cautious tribal payoff than its
+older Oracle text once suggested.
+
+CONCLUSION
+----------
+Vodalian War Machine is a flavor-rich Reserved List Merfolk Wall that
+trades cheap defensive stats for an aggressive pump-and-attack mode
+fueled by tapping Merfolk -- with a death trigger that punishes its
+controller by destroying the Merfolk that crewed it. A niche tribal
+payoff with real upside but a substantial risk attached.
+
+Sources
+-------
+  * Scryfall, Vodalian War Machine:
+    https://scryfall.com/search?q=%21%22Vodalian+War+Machine%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

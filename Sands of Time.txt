@@ -1,0 +1,106 @@
+SANDS OF TIME
+=============
+
+CARD DETAILS
+------------
+Name:        Sands of Time
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: Each player skips their untap step.
+             At the beginning of each player's upkeep, that player simultaneously untaps each tapped artifact, creature, and land they control and taps each untapped artifact, creature, and land they control.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sands of Time replaces every player's untap step with an upkeep-step
+"flip": each player simultaneously untaps each tapped artifact, creature,
+and land they control AND taps each untapped one. This is NOT a normal
+untap replacement -- the previously-untapped permanents become tapped on
+the very upkeep that the tapped ones come back up. Each upkeep, in effect,
+inverts the tap state of every artifact, creature, and land on the table.
+
+Important rules consequences:
+
+1. Anything you tap during your turn (lands tapped for mana, creatures
+   that attacked, artifacts you activated) untaps next upkeep -- but
+   anything you left untapped is now tapped. Holding mana open at end of
+   turn becomes a trap.
+
+2. Because the swap is simultaneous, a player who ends turn with exactly
+   half their lands tapped will get them all back, in exchange for losing
+   the other half until the next cycle.
+
+3. Enchantments and planeswalkers are not affected -- only artifacts,
+   creatures, and lands flip.
+
+4. Cards that key on "untap step" triggers (cumulative upkeep on Sands
+   itself is not an issue here, but older "during your untap step"
+   templates) do not fire because players skip their untap step.
+
+Sands of Time is famously a key piece in Stasis-style lock decks: with
+Stasis already skipping untap steps, Sands of Time provides a controlled
+flip pattern that a savvy pilot can plan around (by tapping out fully each
+turn so everything untaps next upkeep). Pair it with effects that untap or
+tap permanents off-cycle (e.g., Seedborn Muse, Time Spiral, Frantic
+Search, Tangle Wire) and the symmetry quickly breaks in your favor.
+
+Key strengths:
+  * Combo piece with Stasis and other untap-manipulation cards.
+  * Cheap (four mana) colorless artifact for a deep rules-bending effect.
+  * Punishes opponents who keep mana untapped at end of turn for
+    instants / counterspells.
+
+Mechanical drawbacks:
+  * Symmetric -- you also have to plan around the flip every turn.
+  * Useless without a combo or symmetry-break plan; the random tapping
+    of your untapped permanents is a real cost.
+  * Subtle rules interactions; many casual tables will need rulings.
+  * Doesn't affect enchantments or planeswalkers, so opposing
+    enchantment-based engines run unimpeded.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sands of Time has a small home in Stasis-lock decks, tap/untap manipulation
+builds, and chaos/rules-bending combo shells. Decks led by commanders that
+exploit timing of taps and untaps (Teferi, Temporal Archmage; Derevi,
+Empyrial Tactician; Stasis combo decks) can find a real role.
+
+The most famous interaction remains Sands of Time + Stasis: Stasis skips
+untap steps entirely, but Sands of Time provides a controlled flip pattern
+during each upkeep that you can plan around. Combined with Seedborn Muse
+(untaps your permanents on every other player's upkeep), the flip becomes
+heavily one-sided in your favor -- your permanents untap on every upkeep
+and your opponents' flip back and forth.
+
+For most Commander pilots, Sands of Time is too narrow and too rules-heavy
+to justify a slot. The tap-half-of-your-board cost is steep without a
+deliberate plan to break the symmetry. It is a combo piece for a specific
+archetype rather than a stand-alone card.
+
+In cEDH it has no role (the lock lines are too slow).
+
+CONCLUSION
+----------
+Sands of Time is a Reserved List rules-bending artifact whose primary
+relevance today is in Stasis-lock and tap/untap manipulation combo decks.
+The simultaneous tap-and-untap flip during each upkeep is the unique twist:
+without untap-asymmetry support it punishes its controller as much as its
+opponents. A niche but historically interesting piece -- outside its
+dedicated combo home, it does very little.
+
+Sources
+-------
+  * Scryfall, Sands of Time:
+    https://scryfall.com/search?q=%21%22Sands%20of%20Time%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

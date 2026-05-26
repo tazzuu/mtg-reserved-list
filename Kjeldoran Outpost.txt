@@ -1,0 +1,82 @@
+KJELDORAN OUTPOST
+=================
+
+CARD DETAILS
+------------
+Name:        Kjeldoran Outpost
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice a Plains instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {W}.
+             {1}{W}, {T}: Create a 1/1 white Soldier creature token.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kjeldoran Outpost is the white member of the Alliances "ETB sacrifice a basic"
+land cycle. It costs a Plains on entry, taps for white, and has a recurring
+token-generating ability: {1}{W}, {T} to create a 1/1 white Soldier token. This
+is the cycle's premier card by a wide margin, because the token ability turns
+a land slot into a permanent token engine.
+
+The entry cost is meaningful but recoverable -- you trade one Plains for a
+land that taps for the same color AND makes tokens. Over even four activations
+the land has paid for itself in card value, and in a long Commander game it
+will make twenty or more tokens.
+
+Key strengths:
+  * Repeatable token generation from a land slot.
+  * Token engine for anthems, sacrifice fodder, equipment-wielders, and
+    Brimaz/Heliod-style "make a soldier" payoffs.
+  * Non-legendary: multiples can be assembled in formats that allow it.
+
+Mechanical drawbacks:
+  * ETB cost of a Plains is real card disadvantage at first.
+  * Token-making costs {1}{W} per token, so it eats mana.
+  * The Plains-sacrifice setup leaves you down a land if removal hits
+    the Outpost before it pays back.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kjeldoran Outpost is a solid Reserved List token engine for white Commander
+decks. The token-per-{1}{W} rate is comparable to manlands and token-lands
+from later sets (Mishra's Factory, Mutavault, Forbidding Watchtower, Krenko's
+Buzzcrusher), but the Outpost makes durable, anthem-able 1/1 Soldiers rather
+than a one-shot animated land. Across a long game it produces a small army.
+
+Natural homes: Soldier tribal builds (Adriana, Captain of the Guard; Sram,
+Senior Edificer-adjacent), token swarm strategies (Darien, King of Kjeldor --
+who himself is from Coldsnap and synergizes with the Outpost thematically),
+Selesnya tokens, and any anthem-heavy white deck. With Anointed Procession,
+each activation makes two tokens; with Doubling Season, two; with Parallel
+Lives or Mondrak, Glory Dominus, scaling continues.
+
+The Plains-sacrifice entry cost is mitigated by Crucible of Worlds, Ramunap
+Excavator, or Sun Titan recursion, and by simply playing the Outpost on a turn
+when you have spare lands. Strip Mine and Wasteland targeting is the bigger
+real-world risk -- losing the Outpost stings.
+
+CONCLUSION
+----------
+Kjeldoran Outpost is the strongest of the Alliances ETB-sacrifice lands and
+a genuine inclusion in white token Commander decks. A repeatable Soldier
+token from a land slot is real value, the legendary type enables tutoring,
+and the deck-building cost (one Plains) is recoverable. A quietly excellent
+Reserved List card.
+
+Sources
+-------
+  * Scryfall, Kjeldoran Outpost:
+    https://scryfall.com/search?q=%21%22Kjeldoran+Outpost%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

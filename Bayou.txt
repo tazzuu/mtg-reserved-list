@@ -1,0 +1,95 @@
+BAYOU
+=====
+
+CARD DETAILS
+------------
+Name:        Bayou
+Mana Cost:   --
+Type:        Land — Swamp Forest
+Oracle Text: ({T}: Add {B} or {G}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bayou is the Golgari (black-green) member of the original ten dual lands. Like
+all the original duals it carries two basic land subtypes -- in this case Swamp
+and Forest -- which give it the intrinsic mana abilities of both, letting it tap
+for {B} or {G}. It enters the battlefield untapped, has no life-payment cost, no
+conditional drawback, and no nonland behavior to manage.
+
+The hidden power of the original duals lies in their basic-land *subtypes*, not
+just their colors. Because Bayou is a Swamp, it is fetchable by every black
+fetch land -- Bloodstained Mire, Marsh Flats, Polluted Delta, Verdant Catacombs,
+plus the slow fetches in their pair colors. Because it is also a Forest, it is
+fetchable by every green fetch land -- Wooded Foothills, Windswept Heath,
+Misty Rainforest, Verdant Catacombs again. Verdant Catacombs in particular is a
+Golgari fetch land that, with Bayou in the deck, gives you on-color mana fixing
+at instant speed for one life.
+
+Key strengths:
+  * Untapped, no-payment dual land producing {B} or {G}.
+  * Fetchable by both Swamp-searching and Forest-searching effects, including
+    nearly every modern fetch land, plus ramp like Farseek (Plains/Island/Swamp/
+    Mountain only -- Farseek can't grab Bayou, since it lacks those types) and
+    Three Visits / Nature's Lore (any Forest, which CAN grab Bayou).
+  * Triggers landfall, counts as a Swamp for Cabal Coffers / Urborg / Bog Wraith
+    style effects, counts as a Forest for Wood Elves, Yavimaya, and Multani's
+    Acolyte style effects.
+
+Mechanical drawbacks:
+  * Nonbasic, so it is vulnerable to Blood Moon (becomes a Mountain), Back to
+    Basics, Ruination, Wasteland, Strip Mine, and Field of Ruin.
+  * Provides only colored mana with no utility.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bayou is the single best Golgari (B/G) dual land available, full stop. Compared
+to legal-and-printable alternatives:
+
+  * Overgrown Tomb (shock land): tapped unless you pay 2 life; otherwise
+    functionally similar (Swamp + Forest subtypes, fetchable).
+  * Woodland Cemetery (check land): enters tapped unless you control a Swamp or
+    Forest -- fine on turn 2+, slow on turn 1.
+  * Blooming Marsh (fast land): untapped only on turns 1-2.
+  * Llanowar Wastes (pain land): {B} or {G} costs 1 life, no basic types.
+
+Bayou is strictly better than every one of those. The shock-land Overgrown Tomb
+is the closest functional substitute and is what most Commander players actually
+run; it has the same subtypes (so it interacts with the same fetches and
+type-matters cards) but costs 2 life when entering untapped.
+
+In Commander specifically, Bayou's Forest subtype unlocks Cultivate, Kodama's
+Reach, Three Visits, Nature's Lore, Skyshroud Claim, etc., all of which search
+for Forests by type. That's a substantial deckbuilding upgrade over a card like
+Llanowar Wastes (which is colorless to those effects). The Swamp subtype enables
+Urborg/Cabal Coffers-style ramp engines and Bojuka Bog-fetching with Crucible.
+
+Verdict: Maximally viable in Commander. Bayou is one of the most "ROI per dollar"
+Reserved List cards in the format if you have access to one. The only reason it
+isn't standard equipment in every Golgari deck is price (~$500+ in any
+condition) and Reserved-List driven scarcity.
+
+CONCLUSION
+----------
+Bayou is the textbook example of why the original dual lands remain the most
+sought-after Reserved List cards: they are simultaneously legal in Commander,
+mechanically superior to every legal substitute, and locked out of any future
+functional reprint. If you have access to Bayou, it is essentially mandatory in
+Golgari decks; if you do not, Overgrown Tomb is the obvious substitute.
+
+Sources
+-------
+  * Scryfall, Bayou (Revised):
+    https://scryfall.com/search?q=%21%22Bayou%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

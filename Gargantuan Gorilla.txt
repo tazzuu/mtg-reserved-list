@@ -1,0 +1,97 @@
+GARGANTUAN GORILLA
+==================
+
+CARD DETAILS
+------------
+Name:        Gargantuan Gorilla
+Mana Cost:   {4}{G}{G}{G}
+Type:        Creature — Ape
+Oracle Text: At the beginning of your upkeep, you may sacrifice a Forest. If you sacrifice a snow Forest this way, this creature gains trample until end of turn. If you don't sacrifice a Forest, sacrifice this creature and it deals 7 damage to you.
+             {T}: This creature deals damage equal to its power to another target creature. That creature deals damage equal to its power to this creature.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gargantuan Gorilla is a seven-mana green creature whose upkeep demands a
+Forest sacrifice each turn -- and not just any Forest, since a snow
+Forest grants trample until end of turn. If you fail to sacrifice a
+Forest, the Gorilla dies and deals 7 damage to its controller, a brutal
+punishment for missing land drops or losing your snow base. Its tap
+ability is a mutual fight: it deals damage equal to its power to another
+target creature, and that creature deals damage equal to its power back
+to the Gorilla.
+
+The cost of upkeep is steep but unique: a Forest per turn (not cumulative,
+just one Forest each upkeep). Pairing this with Crucible of Worlds,
+Ramunap Excavator, or Splendid Reclamation turns the upkeep into a
+free recycling loop. The snow-Forest clause is a key wrinkle: in a snow
+manabase, every upkeep also grants trample, turning the Gorilla into a
+recurrent unblockable damage source on top of the fight engine.
+
+Key strengths:
+  * Tap ability is a true repeatable fight effect -- removal on a stick
+    in green, where targeted creature removal is otherwise hard to find.
+  * Snow Forest sacrifice grants trample, making it a serious threat
+    through chump blockers in a snow-based deck.
+  * Synergizes with lands-matter strategies (Crucible of Worlds,
+    Ramunap Excavator, Lord Windgrace, The Gitrog Monster) because
+    the Forest sacrifice fills the graveyard and triggers landfall on
+    replays.
+
+Mechanical drawbacks:
+  * Seven mana is a hefty top-end cost.
+  * The upkeep eats a Forest every turn -- if you miss a single one,
+    the Gorilla dies AND deals 7 damage to you, a meaningful life swing.
+  * The fight ability deals damage TO the Gorilla as well, so trading
+    with large creatures is real.
+  * Tap activation means it can't both block and fight in the same
+    rotation.
+  * Requires snow Forests for the trample upside, which is a deck-
+    building constraint.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gargantuan Gorilla is a flavorful inclusion in mono-green or green-based
+lands-matter Commander decks. A repeatable fight ability in green is rare
+and valuable -- green's normal options (Prey Upon, Setessan Tactics,
+Ulvenwald Tracker, Skullwinder) are either one-shots or attached to small
+creatures. The Gorilla bundles fight onto a sizable threat at the cost of
+an aggressive Forest-tax upkeep.
+
+The Forest-sacrifice upkeep is the hard part. In a dedicated lands deck
+-- Lord Windgrace, Azusa, Lost but Seeking, Multani, Yavimaya's Avatar
+-- the cost is a feature, not a bug, because sacrificing lands triggers
+landfall on replay, fills the graveyard for Splendid Reclamation, and
+feeds The Gitrog Monster. Snow-based green builds get a free trample
+rider on top.
+
+In a generic green stompy deck, the upkeep is a backbreaking tax and the
+7-damage backlash on a missed upkeep can end games. Path of Discovery
+shenanigans and Crop Rotation chains can help, but this card really
+demands a lands shell or a snow shell to shine.
+
+CONCLUSION
+----------
+Gargantuan Gorilla is a strong, flavorful inclusion in green lands-matter
+or snow Commander decks. A repeatable fight ability paired with the
+snow-Forest trample upside is real upside, and the Forest-sacrifice
+upkeep turns into an engine in lands shells. Outside dedicated lands or
+snow strategies it is too costly to maintain, and the 7-damage backlash
+makes a missed upkeep catastrophic.
+
+Sources
+-------
+  * Scryfall, Gargantuan Gorilla:
+    https://scryfall.com/search?q=%21%22Gargantuan+Gorilla%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

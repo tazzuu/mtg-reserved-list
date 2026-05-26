@@ -1,0 +1,114 @@
+ZHALFIRIN CRUSADER
+==================
+
+CARD DETAILS
+------------
+Name:        Zhalfirin Crusader
+Mana Cost:   {1}{W}{W}
+Type:        Creature — Human Knight
+Oracle Text: Flanking (Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.)
+             {1}{W}: The next 1 damage that would be dealt to this creature this turn is dealt to any target instead.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Zhalfirin Crusader is a three-mana ({1}{W}{W}) Human Knight from Visions
+with flanking and a per-turn damage-redirection ability. Flanking is the
+Mirage-block ability that punishes non-flanking blockers with -1/-1
+until end of turn, making the Knight a strong attacker into go-wide
+boards: small tokens and weenie blockers either die outright or shrink
+into trades. The activated ability, costing {1}{W} per use, redirects
+the next 1 damage that would be dealt to the Crusader this turn to any
+target instead.
+
+The damage-redirection ability is a multipurpose tool. Used
+defensively, it functions as a Healing Salve-like prevention: incoming
+combat damage or a Lightning Bolt can be punted off the Crusader onto
+an opponent or an enemy creature. Used offensively, the redirected
+damage can ping a 1-toughness creature, finish off a planeswalker, or
+add an extra point to an opponent's life total -- the keyword "any
+target" includes creatures, players, planeswalkers, and battles. The
+ability redirects only ONE damage per activation, so multiple
+activations are needed to handle larger incoming damage.
+
+Key strengths:
+  * Flanking on a three-mana 2/2 body is a strong attacker against
+    token boards and weenie strategies.
+  * Damage redirection lets the Crusader survive small pings (1-damage
+    Bolts? No -- Bolts deal 3 damage and only 1 is redirected per
+    activation) and convert incoming damage into outgoing pressure.
+  * Three-mana cost with double-white is castable in any white deck.
+  * Knight creature type for Knight tribal decks (History of Benalia,
+    Knight of the White Orchid, Inspiring Veteran).
+  * Repeatable activated ability: as long as you have {1}{W} and the
+    Crusader survives, the redirection can be used every turn.
+
+Mechanical drawbacks:
+  * Body is small for the mana: a 2/2 for three mana with no built-in
+    keyword evasion is below modern rates.
+  * Redirection is only 1 damage per activation -- a Lightning Bolt
+    still kills the Crusader unless you redirect twice (and pay
+    {2}{W}{W} to do so).
+  * Flanking is a defunct mechanic with no modern tribal support.
+  * Double-white in the casting cost restricts it to white-heavy mana
+    bases.
+  * Outclassed by modern three-mana white Knights with better
+    abilities and bigger statlines.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Zhalfirin Crusader is a niche but mechanically interesting Reserved
+List Knight. In a Knight tribal Commander deck (Sram, Senior
+Edificer-led Knights; Syr Gwyn, Hero of Ashvale; Aragorn, King of
+Gondor) the flanking provides genuine combat upside against token
+strategies, and the damage-redirection ability offers ongoing utility
+that most flanking-era Knights lack. The card sits well in a "small-
+ball" white deck that wants every creature to add some kind of
+sticky value.
+
+In a Boros or mono-white pinger/redirection deck (Aurelia, the
+Warleader; Karlov of the Ghost Council combo lines that don't quite
+fit white-only), the redirection ability can also be combined with
+damage-doubling effects (Furnace of Rath, Gisela, Blade of Goldnight)
+to turn a single incoming point into a magnified outgoing point.
+
+Compared to legal alternatives:
+
+  * Knight of the White Orchid ({W}{W}, 2/2 first strike, ETB ramp).
+  * Stoneforge Mystic ({1}{W}, tutors Equipment): not a Knight, but
+    the slot competition is brutal.
+  * Champion of the Parish ({W}, +1/+1 counters for Humans): a
+    Human-tribal staple.
+  * Mother of Runes ({W}, repeated targeted protection): far more
+    impactful for one mana.
+
+Zhalfirin Crusader's combination of flanking, the Human-Knight
+creature type, and the redirection ability is unique, but it doesn't
+beat modern white three-drops in pure rate.
+
+CONCLUSION
+----------
+Zhalfirin Crusader is a three-mana Reserved List Human Knight with
+flanking and a recurring 1-damage redirection activation. It is at its
+best in Knight tribal Commander decks or in flavor-driven white
+pinger / redirection shells, where its body, type, and ability all
+contribute. Outclassed by modern three-mana white creatures in most
+generic roles; a flavorful and quietly useful niche pick rather than a
+power-level inclusion.
+
+Sources
+-------
+  * Scryfall, Zhalfirin Crusader:
+    https://scryfall.com/search?q=%21%22Zhalfirin%20Crusader%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

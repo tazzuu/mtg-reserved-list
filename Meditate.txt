@@ -1,0 +1,91 @@
+MEDITATE
+========
+
+CARD DETAILS
+------------
+Name:        Meditate
+Mana Cost:   {2}{U}
+Type:        Instant
+Oracle Text: Draw four cards. You skip your next turn.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Meditate is a high-burst, high-cost card draw spell. For three mana at
+instant speed, you draw four cards -- an exceptional rate -- but you skip
+your entire next turn. That means you skip your untap, upkeep, draw, main
+phase, combat, and second main phase. You lose tempo equivalent to roughly
+one full turn, in exchange for four fresh cards in your hand.
+
+In raw mana-per-card terms, Meditate is excellent (3 mana / 4 cards = 0.75
+mana per card). But in tempo terms it's brutal -- you cast a spell, then sit
+out a turn while opponents continue to develop. In a constructed format
+with 20-life games, skipping a turn against an aggressive opponent is often
+lethal. In Commander with 40 life and three opponents, however, the cost is
+sometimes more manageable.
+
+There are also creative ways to exploit the "skip your next turn" clause.
+Effects like Stifle or counter-the-trigger don't apply (skipping a turn is
+a replacement effect, not a triggered ability). However, "extra turn" cards
+like Time Walk, Time Warp, or Temporal Manipulation can offset the lost
+turn: cast Meditate, then take an extra turn to replace the one you skipped,
+effectively turning Meditate into a free four-card draw at instant speed.
+
+Key strengths:
+  * Instant-speed four-card draw -- one of the highest single-spell draws
+    at this cost.
+  * Combos with extra-turn effects to neutralize the downside.
+  * Refills hand in a single cast.
+
+Mechanical drawbacks:
+  * Skipping a turn is enormous tempo loss, often game-losing in fast formats.
+  * Three mana is a real investment.
+  * Doesn't synergize with end-of-turn drawback strategies (Death's Shadow,
+    Wheel of Misfortune).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Meditate occupies a narrow niche. The base effect --
+three mana, instant speed, four cards -- is competitive with Concentrate
+({2}{U}{U}, three cards) and Treasure Cruise (delve, three cards), but the
+turn-skip is a real liability in multiplayer. Three opponents getting an
+extra turn each is six extra turns of game state for them while you stand
+still. In a tempo-sensitive Commander game, that's often game-ending.
+
+The best home for Meditate is in extra-turn decks. Commanders like Narset,
+Enlightened Master and Medomai the Ageless build around extra turns directly,
+and a Meditate in those builds is essentially a strict upgrade over Tidings
+or Concentrate -- you draw more, instantly, and the downside is neutralized
+by your gameplan. Outside of dedicated extra-turn builds, however, Meditate
+is usually a trap.
+
+There are also experimental builds that pair Meditate with skip-turn payoffs
+like Magosi, the Waterveil or punish-skipping-turns cards, but these are
+deeply niche. For most blue Commander decks, modern alternatives like Rhystic
+Study, Mystic Remora, Brainstorm, Ponder, Preordain, Pull from Tomorrow, and
+Blue Sun's Zenith are simply better at lower opportunity cost.
+
+CONCLUSION
+----------
+Meditate is a niche, high-burst Reserved List draw spell that pays its
+tempo cost in a full lost turn. Outside extra-turn-themed Commander decks
+where the downside is neutralized, it's a trap option compared to modern
+alternatives. Legal, affordable on the Reserved List, but rarely the
+correct deckbuilding choice in 2026.
+
+Sources
+-------
+  * Scryfall, Meditate:
+    https://scryfall.com/search?q=%21%22Meditate%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

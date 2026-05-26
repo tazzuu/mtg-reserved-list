@@ -1,0 +1,102 @@
+ROCK BASILISK
+=============
+
+CARD DETAILS
+------------
+Name:        Rock Basilisk
+Mana Cost:   {4}{R}{G}
+Type:        Creature — Basilisk
+Oracle Text: Whenever this creature blocks or becomes blocked by a non-Wall creature, destroy that creature at end of combat.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rock Basilisk is a six-mana ({4}{R}{G}) Gruul creature whose ability is
+a classic basilisk "petrifying gaze" trigger. Whenever Rock Basilisk
+blocks or becomes blocked by a non-Wall creature, that creature is
+destroyed at end of combat. The destruction is delayed -- combat damage
+resolves first, then at end of combat the blocking or blocked creature
+is destroyed.
+
+The "non-Wall" clause is significant. Walls can block Rock Basilisk
+indefinitely without dying, which is unusual in modern Magic where the
+"defender" keyword has largely replaced explicit Wall-typed creatures.
+Most older Walls still carry the Wall subtype and are immune to Rock
+Basilisk's gaze, so a defensive Wall board can hold Rock Basilisk at
+bay without losing creatures.
+
+Because the destroy trigger fires on either blocking OR becoming
+blocked, Rock Basilisk threatens both attackers and blockers. It does
+NOT, however, kill creatures it merely deals damage to outside of
+combat (no innate "first strike + destroy" combo like a Pit Fiend
+analog), and creatures with hexproof or shroud are unaffected only
+inasmuch as the trigger does not target -- "destroy that creature" is
+not a targeted effect, so shroud/hexproof do NOT save them. The
+"non-Wall" filter and indestructibility are the only relevant outs.
+
+Key strengths:
+  * Destroys any non-Wall creature involved in combat with it -- one
+    creature per combat phase.
+  * Works on attack OR defense -- attackers and blockers alike die.
+  * Trigger is not a targeted effect, so hexproof and shroud do not
+    protect the doomed creature.
+  * Gruul color identity opens it to many RG and three-plus color
+    commanders.
+
+Mechanical drawbacks:
+  * Six mana for a fragile body is expensive.
+  * No first strike, no deathtouch -- Rock Basilisk takes full combat
+    damage from whatever it engages, often dying in the same combat
+    that triggers its ability.
+  * Wall creatures are entirely immune.
+  * Indestructible creatures shrug off the destroy.
+  * Flying, unblockable, and reach-evader attackers bypass it
+    entirely.
+  * The destroy happens AT END OF COMBAT -- the doomed creature still
+    deals its combat damage, so an attacker that survives combat will
+    still hit you for full damage before dying.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Rock Basilisk is outclassed by countless deathtouch
+creatures that are cheaper, smaller, and equally effective at deterring
+attacks. Acidic Slime, Thornbite Staff plus any deathtoucher, and even
+modern Gorgon-style deathtouch creatures exceed it on rate. Deathtouch
+combined with any positive power deals lethal damage in combat,
+killing the blocker the same turn rather than at end of combat as a
+delayed trigger.
+
+For a Gruul deck wanting a "stop attacks" creature, options like
+Stuffy Doll, Spike Weaver, or any deathtouch creature equipped with
+Basilisk Collar are better. The Basilisk creature type is also a flavor
+hook for a Basilisk-typal deck, though such tribal builds are
+exceedingly rare.
+
+As a flavor piece in a retro Gruul deck or as nostalgia for Mirage-era
+players, Rock Basilisk has a sentimental niche only. The six-mana cost
+and Wall-immune clause put it firmly outside competitive consideration.
+
+CONCLUSION
+----------
+Rock Basilisk is a flavorful but mechanically dated Gruul creature with
+a "destroy any non-Wall blocker or attacker at end of combat" trigger.
+Six mana is steep, Walls are immune, and modern deathtouch creatures
+fill the role more cheaply and more efficiently. A nostalgia pick
+rather than a competitive inclusion.
+
+Sources
+-------
+  * Scryfall, Rock Basilisk:
+    https://scryfall.com/search?q=%21%22Rock+Basilisk%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

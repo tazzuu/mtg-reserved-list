@@ -1,0 +1,110 @@
+VOLCANIC ISLAND
+===============
+
+CARD DETAILS
+------------
+Name:        Volcanic Island
+Mana Cost:   --
+Type:        Land — Island Mountain
+Oracle Text: ({T}: Add {U} or {R}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Volcanic Island is one of the ten original "dual lands" from Alpha. Because
+it carries the basic land types Island and Mountain, it inherits the
+intrinsic mana abilities of those basic types -- it can be tapped for {U}
+or {R} -- without itself being a basic land. Critically, it has no other
+text: it enters the battlefield untapped, it does not deal damage to its
+controller, it does not require a condition to produce colored mana, and it
+has no activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic.
+Because Volcanic Island has the subtypes Island and Mountain, it is a legal
+target for every "search your library for an Island" effect and every
+"search your library for a Mountain" effect. That makes Volcanic Island
+fetchable by every Izzet-pair fetch land (Scalding Tarn primarily, plus
+Flooded Strand, Polluted Delta, Wooded Foothills, Arid Mesa), as well as by
+tutors and ramp pieces that look for basic types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Izzet fetch lands grab it at instant speed, enable landfall,
+    and dodge shuffle effects.
+  * Multiple basic land subtypes interact positively with Island-matters
+    cards (High Tide, Quicken) and Mountain-matters cards (Valakut, the
+    Molten Pinnacle; Koth of the Hammer).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon -- a Blood Moon turns it into a Mountain,
+    which keeps the red but loses the blue. Less catastrophic than for
+    most duals but still costly.
+  * Vulnerable to Back to Basics, Magus of the Moon, and nonbasic-land
+    hate generally.
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Volcanic Island is one of the single best Izzet (blue/red) mana fixers ever
+printed, and it is the gold standard for two-color manabases in Commander.
+Compared to the legal alternatives, the trade-offs look like this:
+
+  * Steam Vents (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $10-15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Sulfur Falls (check land): enters tapped unless you control an Island
+    or Mountain. Fine on turn 2+, awkward on turn 1.
+  * Spirebluff Canal (fast land): comes in untapped on turns 1-2 only.
+  * Shivan Reef (pain land): untapped, but {U} or {R} costs 1 life and it
+    only taps for colorless without paying.
+  * Riverglide Pathway (modal dual): enters untapped as Island or Mountain;
+    flexible but commits you to one color choice per game.
+
+Volcanic Island is strictly better than every one of those on rate --
+untapped, no life cost, no condition. The reason it isn't an auto-include
+in every Izzet deck is price, not power: played copies sit in the multi-
+hundred-dollar range and pristine Alpha copies run into five figures.
+
+In Commander specifically, Volcanic Island's two basic land types matter
+for synergies in both directions. Blue spells decks (Niv-Mizzet, Parun;
+Mizzix of the Izmagnus; Kess, Dissident Mage) want the Island for blue
+spells; red ramp/burn shells want the Mountain for Valakut-style triggers.
+Storm and spellslinger decks that lean on Mana Geyser, High Tide, and
+Pyromancer's Goggles all benefit from Volcanic Island being on both blue
+and red sides of the manabase.
+
+Verdict: Maximally viable. If price weren't a barrier, every Izzet
+Commander deck would play Volcanic Island. Players who cannot source one
+should default to the Revised reprint (also Reserved List, but typically
+cheaper than Alpha/Beta) or fall back to Steam Vents + Sulfur Falls +
+Spirebluff Canal + Shivan Reef.
+
+CONCLUSION
+----------
+Volcanic Island is among the most playable Reserved List cards in Commander
+-- legal, unbanned, and a strict upgrade over every Izzet dual that has
+been printed since. Its only "drawback" is its market price, which exists
+precisely because the Reserved List guarantees it will never receive a
+functional reprint.
+
+Sources
+-------
+  * Scryfall, Volcanic Island (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Volcanic+Island%22+s%3Alea
+  * Scryfall, Volcanic Island (Revised):
+    https://scryfall.com/search?q=%21%22Volcanic+Island%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

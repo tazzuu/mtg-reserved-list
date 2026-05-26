@@ -1,0 +1,89 @@
+TOMBSTONE STAIRWELL
+===================
+
+CARD DETAILS
+------------
+Name:        Tombstone Stairwell
+Mana Cost:   {2}{B}{B}
+Type:        World Enchantment
+Oracle Text: Cumulative upkeep {1}{B} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of each upkeep, if this enchantment is on the battlefield, each player creates a 2/2 black Zombie creature token with haste named Tombspawn for each creature card in their graveyard.
+             At the beginning of each end step and when this enchantment leaves the battlefield, destroy all tokens created with this enchantment. They can't be regenerated.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tombstone Stairwell is a four-mana black World Enchantment with cumulative
+upkeep {1}{B}. Each upkeep, every player creates a 2/2 black Zombie token
+(Tombspawn) with haste for each creature card in their graveyard. All
+Tombspawns are destroyed (and can't be regenerated) at each end step, so
+the effect resets every turn. The same destroy-all-Tombspawns clause fires
+when the enchantment itself leaves the battlefield.
+
+In a graveyard-heavy meta this is a massive board-state generator -- ten
+creatures in graveyard means ten 2/2 hasty zombies on the battlefield until
+end of turn. The catch: cumulative upkeep means costs increase each turn,
+and the effect is symmetrical, so opponents with creatures in their
+graveyards also benefit. Because the tokens are destroyed (not exiled),
+sacrifice outlets, death triggers, and "creatures dying" payoffs all key
+off the wipe every end step.
+
+Key strengths:
+  * Mass token generation on each upkeep based on graveyard creature counts.
+  * Hasty 2/2 zombies can attack the turn they enter.
+  * Synergistic with self-mill, discard, and graveyard-fill strategies.
+
+Mechanical drawbacks:
+  * Cumulative upkeep escalates the cost each turn ({1}{B}, then {2}{2B},
+    etc.).
+  * Symmetric -- opponents with creatures in graveyards also get tokens.
+  * All Tombspawns are destroyed at end step, so the effect resets and must
+    be re-triggered each upkeep.
+  * World Enchantment: a newer Tombstone Stairwell would replace any existing
+    copy on the battlefield.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tombstone Stairwell is a centerpiece for graveyard-heavy Commander builds
+(Sidisi, Brood Tyrant; Muldrotha, the Gravetide; The Scarab God; Wilhelt,
+the Rotcleaver). With Bojuka Bog or Tormod's Crypt avoided, your mass-mill
+plan generates enormous token waves each upkeep.
+
+Combos include:
+  * Solemnity (prevents cumulative upkeep counters from accumulating, so cost
+    stays at {1}{B} forever).
+  * Sacrifice outlets (Phyrexian Altar, Ashnod's Altar) to convert tokens
+    into mana before they're destroyed at end step.
+  * Anthem effects (Glorious Anthem, Door of Destinies for zombie counters).
+  * Champion of the Parish-style triggers that count zombie ETBs.
+  * Indestructibility effects (Avacyn, Angel of Hope; Heroic Intervention)
+    that let the Tombspawns survive past end of turn for permanent boards.
+
+In Wilhelt or zombie-tribal builds, Tombstone Stairwell is a flagship win
+condition. cEDH does not use it (too slow, too symmetrical), but mid-power
+zombie or graveyard Commander loves it.
+
+CONCLUSION
+----------
+Tombstone Stairwell is one of the most flavorful Reserved List enchantments
+for graveyard-themed Commander decks. With Solemnity to lock the cumulative
+upkeep and sacrifice outlets to abuse the hasty tokens, it becomes a true
+win condition in mid-power lists. A genuine archetype piece.
+
+Sources
+-------
+  * Scryfall, Tombstone Stairwell:
+    https://scryfall.com/search?q=%21%22Tombstone+Stairwell%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

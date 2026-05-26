@@ -1,0 +1,115 @@
+ESCAPED SHAPESHIFTER
+====================
+
+CARD DETAILS
+------------
+Name:        Escaped Shapeshifter
+Mana Cost:   {3}{U}{U}
+Type:        Creature — Shapeshifter
+Oracle Text: As long as an opponent controls a creature with flying not named Escaped Shapeshifter, this creature has flying. The same is true for first strike, trample, and protection from any color.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Escaped Shapeshifter is a five-mana 3/4 blue Shapeshifter with a
+conditional keyword-mirror ability. It dynamically gains four specific
+keyword abilities -- flying, first strike, trample, and protection from
+any color -- whenever any opponent controls a creature with that keyword
+not also named Escaped Shapeshifter. The card does NOT gain arbitrary
+abilities or copy creatures; it specifically mirrors only those four
+keywords from opposing creatures.
+
+In practice, this means the Shapeshifter scales reactively against the
+table's threats. Against a deck with Dragons or Angels (flying), it
+gains flying. Against a deck with white creatures sporting first strike
+or red creatures with trample, it picks up those keywords. Against a
+deck whose creatures have protection from any color (Mother of Runes,
+Order of Leitbur, etc.), it gains the same protection.
+
+The protection-from-any-color clause is the most powerful: if an opponent
+controls a creature with protection from white, the Shapeshifter also
+has protection from white. This dynamically dodges removal and combat
+threats that match opposing protections, which is rare but very
+relevant in matchups with mass protection effects.
+
+The body is reasonable: 3/4 for five mana is below-curve raw rate, but
+the conditional keywords often bump it into a much stronger position.
+Against a stocked board with multiple opponents, the Shapeshifter
+typically has flying AND trample AND first strike AND a protection.
+
+Key strengths:
+  * Scales reactively against the table -- the more keywords on opposing
+    boards, the stronger the Shapeshifter.
+  * Protection from any color is genuinely powerful and rare on an
+    accessible creature.
+  * Flying + trample + first strike is a devastating combat profile when
+    all three apply.
+  * Doesn't require opponents' creatures to attack or interact with
+    Shapeshifter; the static checks just need the keywords to exist on
+    opposing creatures.
+
+Mechanical drawbacks:
+  * Only mirrors four specific keywords -- not haste, vigilance, lifelink,
+    deathtouch, indestructible, ward, hexproof, or any other ability.
+  * Dependent on opponents' boards; against vanilla creatures the
+    Shapeshifter is a 3/4 for five mana with no relevant abilities.
+  * The "not named Escaped Shapeshifter" clause means same-named
+    Shapeshifters don't feed each other (though this is rarely relevant).
+  * Five mana with double-blue is a real commitment.
+  * Loses keywords immediately if the opponent's relevant creature
+    leaves play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Escaped Shapeshifter has a real, if niche, role in mono-blue or
+blue-based Commander decks that want a reactive, scaling threat. In a
+multiplayer pod of three opponents, the odds of having at least one
+flier and one tramplier on opposing boards are very high -- making the
+Shapeshifter a flying/trampling 3/4 in most games, which is a respectable
+combat profile.
+
+The protection-from-any-color clause has the most interesting
+applications: in a meta where Mother of Runes, Order of Leitbur,
+Worship-style protection creatures, or color-protected legendaries are
+common, the Shapeshifter dodges removal and bypasses blockers cleanly.
+First strike additionally lets it kill smaller creatures in combat
+without taking damage back.
+
+In Shapeshifter / Changeling tribal decks (Maskwood Nexus, The First
+Sliver, Volrath, the Shapestealer), the Shapeshifter contributes to the
+tribal type while providing a unique scaling-keyword ability.
+
+Compared with other five-mana blue creatures -- Aetherling, Consecrated
+Sphinx, Stunt Double, Phantasmal Image (cheaper), Phyrexian Metamorph
+(four-mana clone) -- the Shapeshifter is more specialized. Image and
+Metamorph are better generic clone options; Consecrated Sphinx is a
+better generic value engine. The Shapeshifter's niche is the
+keyword-mirror ability, which has no direct peer.
+
+CONCLUSION
+----------
+Escaped Shapeshifter is a Tempest-era Reserved List blue beater whose
+new oracle text gives it a precise keyword-mirror ability: flying, first
+strike, trample, and protection from any color, conditional on opposing
+creatures having those abilities. In a multiplayer Commander pod the
+Shapeshifter is typically a flying tramplier with first strike, making
+it a far better card than its raw 3/4 stat line suggests. A
+flavor-and-function pick for blue Shapeshifter tribal or reactive blue
+control builds.
+
+Sources
+-------
+  * Scryfall, Escaped Shapeshifter:
+    https://scryfall.com/search?q=%21%22Escaped+Shapeshifter%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

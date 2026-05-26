@@ -1,0 +1,89 @@
+GREAT WHALE
+===========
+
+CARD DETAILS
+------------
+Name:        Great Whale
+Mana Cost:   {5}{U}{U}
+Type:        Creature — Whale
+Oracle Text: When this creature enters, untap up to seven lands.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Great Whale is a seven-mana 5/5 with an "untap up to seven lands"
+enter-the-battlefield trigger. In effect, it's a creature that fully
+refunds its own cost on entry, so a turn-seven Whale leaves you with up
+to seven mana floating plus a 5/5 in play. The card is part of a cycle
+of "free spells" / mana-refund creatures from Urza's Saga that includes
+Palinchron (which untaps four lands and has flying, and is famously
+infinite with Phantasmal Image / High Tide / Deadeye Navigator).
+
+Where Palinchron has flying and is famous for infinite-mana combos,
+Great Whale is the cycle's "less elegant cousin" -- it untaps more
+lands (up to seven vs. Palinchron's four), nets more mana per cast,
+but lacks evasion and costs more upfront mana. It still enables
+blink/flicker combos (Deadeye Navigator + Great Whale = infinite mana
+if you have seven lands, since the Whale untaps them all on each
+re-entry), just less elegantly than Palinchron.
+
+Key strengths:
+  * Effective mana refund on a 5/5 body.
+  * Functions as a combo piece with Deadeye Navigator, Conjurer's Closet,
+    Ghostly Flicker, etc.
+  * A solid casual ramp finisher in big-mana blue decks.
+
+Mechanical drawbacks:
+  * Seven-mana investment is high.
+  * No evasion -- a 5/5 ground creature in Commander is easily chump-blocked
+    or removed.
+  * Palinchron is strictly more efficient as a combo piece in nearly every
+    decklist.
+  * Untaps "up to seven lands" -- you cannot use it to ramp beyond your
+    existing land count, and untapping seven lands requires having at
+    least seven lands in play already.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Great Whale is occasionally found in big-mana blue lists --
+Niv-Mizzet, Parun (incidentally); Jhoira, Weatherlight Captain; or Talrand,
+Sky Summoner builds that lean on a high land count. Its primary competitive
+use case is as a Palinchron substitute or as a second copy of the effect for
+combo redundancy with Deadeye Navigator or other blink engines.
+
+The card is also legitimately useful in non-combo casual decks as a "high-end
+ramp creature." Casting a seven-mana 5/5 that effectively costs one mana means
+you can chain into another big spell on the same turn -- Cyclonic Rift, an
+X-spell, a Time Stretch, etc. In a Commander setting where games regularly
+reach turn seven and beyond, Great Whale's net-mana profile is genuinely
+useful.
+
+The Reserved List status keeps it in modest demand and modest supply. Prices
+hover much lower than Palinchron (which is not on the Reserved List and has
+been reprinted in Mystery Booster and other products), so Great Whale is one
+of the few RL cards with real game-play utility at a relatively accessible
+price point.
+
+CONCLUSION
+----------
+Great Whale is the unsung "second Palinchron" of Urza's Saga's free-spells
+cycle. It is fully Commander-legal, functions as both a ramp creature and a
+combo piece, and lives a quiet life as a niche but real choice in big-mana
+blue decks. Not a staple, but not without utility either.
+
+Sources
+-------
+  * Scryfall, Great Whale:
+    https://scryfall.com/search?q=%21%22Great+Whale%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

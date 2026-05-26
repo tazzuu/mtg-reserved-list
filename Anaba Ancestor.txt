@@ -1,0 +1,80 @@
+ANABA ANCESTOR
+==============
+
+CARD DETAILS
+------------
+Name:        Anaba Ancestor
+Mana Cost:   {1}{R}
+Type:        Creature — Minotaur Spirit
+Oracle Text: {T}: Another target Minotaur creature gets +1/+1 until end of turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Anaba Ancestor is a 1/1 Minotaur Spirit for two mana whose only ability is to
+tap to give ANOTHER target Minotaur +1/+1 for the turn. The body is on
+curve for a vanilla 1/1, but the ability requires a second Minotaur to do
+anything at all -- you cannot tap the Ancestor to pump itself -- and the
+buff is small and temporary.
+
+In context, this is one of a small cycle of Anaba support cards in
+Homelands, alongside Anaba Spirit Crafter and Anaba Shaman. The intent was
+to seed a Minotaur tribal subtheme. At two mana the rate is acceptable
+for a tribal-lord-style support piece, but the effect is so small that
+even a single Glorious Anthem or Coat of Arms outclasses it across a
+whole game.
+
+Key strengths:
+  * Cheap to cast at two mana.
+  * Counts as a Minotaur itself for other tribal payoffs like Didgeridoo
+    and Kragma Warcaller.
+  * The pump is a separate target, so removing the Ancestor in response
+    to its tap activation still leaves the buff on the Minotaur it pumped.
+
+Mechanical drawbacks:
+  * Cannot pump itself ("another target Minotaur"), so a lone Ancestor
+    does literally nothing.
+  * Requires another Minotaur in play to do anything.
+  * Buff is +1/+1 for one turn -- this is the kind of effect that costs zero
+    mana and is included as a triggered ability on modern creatures.
+  * Summoning-sick the turn it enters, so no immediate impact.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+The only home for Anaba Ancestor in modern Commander is a deeply nostalgic,
+flavor-first Minotaur tribal build -- something with Neheb, the Worthy or
+Neheb, Dreadhorde Champion at the helm. Even there, it is competing for slots
+with Didgeridoo, Boldwyr Intimidator, Felhide Petrifier, Kragma Warcaller, and
+the actual playable Theros-era Minotaurs that hit harder and synergize with
+their commander's payoffs. Anaba Ancestor offers a +1/+1 pump that any
+generic anthem (Glorious Anthem, Door of Destinies, even just Coat of Arms)
+will outclass several times over.
+
+The Reserved List status also matters: as a Reserved List card it will not be
+reprinted, but Homelands cards have very little collector demand. Copies are
+cheap and easy to acquire. The barrier to including it is not price -- it is
+the fact that the card is simply not very good.
+
+CONCLUSION
+----------
+Anaba Ancestor is a relic of Homelands' undertuned tribal experiments. It is
+legal almost everywhere it could plausibly see play, but the card is too slow
+and too small to matter. Reserve a slot for it only as flavor in a true
+Minotaur tribal deck.
+
+Sources
+-------
+  * Scryfall, Anaba Ancestor:
+    https://scryfall.com/search?q=%21%22Anaba%20Ancestor%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

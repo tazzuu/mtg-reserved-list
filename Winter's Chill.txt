@@ -1,0 +1,102 @@
+WINTER'S CHILL
+==============
+
+CARD DETAILS
+------------
+Name:        Winter's Chill
+Mana Cost:   {X}{U}
+Type:        Instant
+Oracle Text: Cast this spell only during combat before blockers are declared.
+             X can't be greater than the number of snow lands you control.
+             Choose X target attacking creatures. For each of those creatures, its controller may pay {1} or {2}. If that player doesn't, destroy that creature at end of combat. If that player pays only {1}, prevent all combat damage that would be dealt to and dealt by that creature this combat.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Winter's Chill is an X-cost blue instant with a unique "punish the attacker"
+templating. Cast only during the declare-attackers step before blockers are
+declared, it lets you choose up to X attacking creatures, where X is capped
+by the number of snow lands you control. Each chosen creature's controller
+then faces a three-way dilemma per attacker: pay {2} to escape the spell
+cleanly, pay {1} and have that creature deal and take no combat damage
+this combat, or pay nothing and have that creature destroyed at end of
+combat.
+
+Mechanically the card is part removal, part Fog, and part mana tax,
+scaling with both your snow-land count and the size of an opponent's
+attack. It rewards a dedicated snow-mana base and punishes go-wide
+strategies that swing with many creatures, since each attacker must be
+"bought back" individually.
+
+Key strengths:
+  * Triple-mode per attacker: kill, neutralize, or tax.
+  * Instant speed, used in the declare-attackers step.
+  * Scales with X and with opposing attackers -- the bigger the swing,
+    the more mana the opponent must commit.
+  * Blue creature removal that bypasses indestructible-relevant text
+    only if the controller refuses to pay (destroy still applies normally).
+  * Synergizes with snow-mana decks (Coldsteel Heart, Scrying Sheets,
+    Boreal Druid, Arcum's Astrolabe in formats where legal).
+
+Mechanical drawbacks:
+  * X is capped by snow lands you control, so a non-snow mana base
+    severely limits the spell.
+  * Must be cast during combat before blockers are declared -- dead
+    card outside combat and useless on a defending turn where no one
+    attacks you.
+  * Opponents who can pay {2} per attacker escape with no downside.
+  * X-mana commitment is paid up front by you in addition to the {U}.
+  * Single-target Fog effects (Spore Frog) and tax cards (Propaganda)
+    do similar work for less effort.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Winter's Chill is a niche combat-interaction instant whose ceiling
+depends almost entirely on running a dedicated snow-land manabase. In a
+mono-blue or blue-based snow deck (Heidar, Rimewind Master; Bruvac the
+Grandiloquent built on snow; Empress Galina; Talrand) it can blow up
+a go-wide alpha strike, forcing each attacking creature's controller to
+pay {2} apiece just to keep them alive. Against a Krenko or Edric
+swarm, a well-timed Winter's Chill with X=5 or higher can either tax
+the opponent out of mana for the rest of the turn or wipe a board's
+worth of attackers at end of combat.
+
+Compared to modern alternatives, Winter's Chill is outclassed in pure
+attack-prevention by Fog effects (Spore Frog, Constant Mists, Tangle,
+Holy Day, Settle the Wreckage) and in standing tax deterrence by
+Ghostly Prison, Propaganda, and Sphere of Safety. Its appeal is the
+combination of all three modes in one card and the fact that the
+controller-pays mechanism gives Winter's Chill the unusual feature of
+making opponents spend their own mana, not just yours.
+
+The card has a real but very narrow application: a snow-themed blue
+deck that wants a flexible answer to combat steps. Outside of that, it
+is a flavor and nostalgia pick. Reserved List status preserves its
+scarcity rather than its play value.
+
+CONCLUSION
+----------
+Winter's Chill is a flavorful and mechanically distinct X-cost blue
+combat instant that destroys, neutralizes, or taxes attackers based on
+how much their controller is willing to pay. Capped by snow lands
+controlled and restricted to the pre-blockers step, it shines only in
+dedicated snow-mana Commander builds, where it functions as a hybrid
+removal/Fog/tax effect against go-wide attacks. Elsewhere, it is a
+Reserved List collector piece with modest practical play value.
+
+Sources
+-------
+  * Scryfall, Winter's Chill:
+    https://scryfall.com/search?q=%21%22Winter%27s+Chill%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

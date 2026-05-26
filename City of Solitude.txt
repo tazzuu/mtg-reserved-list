@@ -1,0 +1,85 @@
+CITY OF SOLITUDE
+================
+
+CARD DETAILS
+------------
+Name:        City of Solitude
+Mana Cost:   {2}{G}
+Type:        Enchantment
+Oracle Text: Players can cast spells and activate abilities only during their own turns.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+City of Solitude is one of the most powerful stax effects ever printed in green.
+For three mana ({2}{G}), it locks every player out of instant-speed interaction
+during anyone else's turn. Counterspells, instant-speed removal, combat tricks,
+and instant-speed tutors are all shut off unless cast on the controller's own
+turn.
+
+This is asymmetric in practice. Decks that rely on countermagic, instant-speed
+removal, or end-step play (which is most blue control and most cEDH) are
+crippled. Decks that play on their own turn -- ramp, combo, big-mana green --
+benefit enormously. The controller resolves their entire game plan with no
+counterspells in the way, because by the time their opponents untap, the spell
+has already resolved.
+
+Key strengths:
+  * Three-mana lockout of all opposing instant interaction on your turn.
+  * Asymmetric in favor of green ramp/combo strategies and against blue.
+  * Cheap enough to ramp into on turn two with Llanowar Elves / Birds of Paradise.
+  * Stops the most common piece of cEDH interaction (Force of Will).
+  * Stacks with similar effects like Dosan the Falling Leaf and Conqueror's
+    Flail (though those say different things).
+
+Mechanical drawbacks:
+  * Symmetric -- you also cannot respond on opponents' turns.
+  * Only a creature, enchantment, or static-effect way to hose it works, so it
+    is removable.
+  * Does not stop static abilities or triggered abilities, only activated ones
+    and cast spells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+City of Solitude is a legitimate cEDH-tier card and a high-power Commander
+staple in the right colors. In cEDH it is a key piece of "shut off the
+counterspell stack" effects alongside Dosan the Falling Leaf, Grand Abolisher,
+Defense Grid, and Silence. Once City of Solitude is on the battlefield,
+green-based combo decks (Selvala, Heart of the Wilds; Captain Sisay; Yisan)
+can fire off their win lines without fear of Force of Will or Mana Drain.
+
+It also sees play in big-green Tooth and Nail / Natural Order shells, and in
+any green stax build (Selvala, Explorer Returned; Phelddagrif group-hug stax;
+Karametra) that wants to deny opponents resources without being mono-white.
+
+The card's main drawbacks for casual Commander are (1) the Reserved List
+price premium, and (2) the somewhat anti-social nature of "no one can play on
+each other's turns" -- it can sour pods that prize interactive play.
+
+It is one of the most genuinely powerful Reserved List cards from Visions and
+remains relevant decades after printing.
+
+CONCLUSION
+----------
+City of Solitude is a top-tier stax card with real cEDH applications and a
+permanent home in high-power green combo and stax decks. The asymmetric
+shutdown of opposing instants makes it functionally a one-sided lock for
+green ramp/combo strategies. Reserved List status keeps it scarce, but its
+power level is undeniable.
+
+Sources
+-------
+  * Scryfall, City of Solitude:
+    https://scryfall.com/search?q=%21%22City%20of%20Solitude%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

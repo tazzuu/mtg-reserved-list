@@ -1,0 +1,77 @@
+LAVA TUBES
+==========
+
+CARD DETAILS
+------------
+Name:        Lava Tubes
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land doesn't untap during your untap step if it has a depletion counter on it.
+             At the beginning of your upkeep, remove a depletion counter from this land.
+             {T}: Add {B} or {R}. Put a depletion counter on this land.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lava Tubes is the Rakdos (BR) entry in the Ice Age depletion land cycle.
+Under the current oracle wording, the cycle works like this: tap to add
+{B} or {R} and put a depletion counter on the land; the land doesn't
+untap during your untap step while a counter is on it; at the beginning
+of your upkeep, remove one depletion counter. The net effect is "tap on
+turn N, skip turn N+1's untap, recover and tap again on turn N+2."
+
+In the 1995 metagame, Lava Tubes was a fine answer to the limited dual-
+land options of the time. In 2026 Commander, the BR slot has Badlands
+(original dual), Blood Crypt (shock), Sulfurous Springs (pain), Blackcleave
+Cliffs (fast), Dragonskull Summit (check), Smoldering Marsh (Battle),
+Foreboding Ruins, and a host of utility BR lands.
+
+Key strengths:
+  * Two-color BR fixing in a single land slot.
+  * Enters untapped on the turn it's played, so the first tap is immediate.
+  * Reserved List collectible.
+
+Mechanical drawbacks:
+  * Only produces mana every other turn -- effectively half a land's
+    worth of mana output across the game.
+  * No basic land types, no synergy with fetch lands.
+  * Untap-targeting effects (Voyaging Satyr, Argothian Elder) can mitigate
+    the off-turn, but at that point a normal dual is simpler.
+  * Comprehensively outclassed by every later BR dual cycle.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lava Tubes is essentially unplayable in modern Commander as a fixing land.
+A Rakdos deck has its pick of Badlands, Blood Crypt, Sulfurous Springs,
+Blackcleave Cliffs, Dragonskull Summit, Smoldering Marsh, Tainted Peak,
+Luxury Suite, Bloodstained Mire (fetch), Polluted Mire / Smoldering Crater
+(cycle lands), Rakdos Carnarium (bounce), and dozens more. All of these
+provide better, sustainable mana.
+
+The only environment where Lava Tubes earns play is Old School 93/94
+formats where it competes with original duals only, and even there it is
+a budget pick rather than first choice. Reserved List collector value is
+its main appeal.
+
+CONCLUSION
+----------
+Lava Tubes is a Reserved List relic of Magic's earliest design eras. The
+depletion mechanic is a strict downgrade from every subsequent dual land
+type. Collector's piece only; unplayable in serious Commander.
+
+Sources
+-------
+  * Scryfall, Lava Tubes:
+    https://scryfall.com/search?q=%21%22Lava+Tubes%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

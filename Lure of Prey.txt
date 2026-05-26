@@ -1,0 +1,95 @@
+LURE OF PREY
+============
+
+CARD DETAILS
+------------
+Name:        Lure of Prey
+Mana Cost:   {2}{G}{G}
+Type:        Instant
+Oracle Text: Cast this spell only if an opponent cast a creature spell this turn.
+             You may put a green creature card from your hand onto the battlefield.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lure of Prey is a four-mana green instant with a conditional cast trigger:
+you can only cast it if an opponent has cast a creature spell during this
+turn. The effect is simple and powerful: you may put a green creature card
+from your hand directly onto the battlefield. The creature comes in
+untapped, ready to block or to attack on a future turn, and the cheat
+sidesteps the creature's mana cost entirely.
+
+The card is, in effect, a reactive green Sneak Attack-style spell: spend
+four mana on the instant, drop a creature of any cost from your hand into
+play. The condition is loose -- almost every game has an opponent casting a
+creature on most turns -- but it is not free. In a control or combo pod
+where opponents rarely cast creatures, Lure of Prey can sit dead in hand
+for many turns.
+
+Because the cheated creature comes from hand and enters normally (not
+tapped, not exiled at end of turn), the deal is unambiguously favorable
+whenever the trigger condition is met. The best targets are large creatures
+whose mana cost you cannot reach naturally -- Eldrazi Titans, Worldspine
+Wurm, Craterhoof Behemoth, or any seven-plus-mana green threat.
+
+Key strengths:
+  * Cheats large green creatures into play from hand at instant speed.
+  * The creature comes in untapped, with no end-of-turn exile clause.
+  * Four mana is a reasonable rate compared to other cheat spells (Sneak
+    Attack, Through the Breach, Elvish Piper's per-turn ability).
+  * Instant speed allows reactive plays -- block a swing, ambush the table,
+    or cheat in a creature with ETB-on-cast-style payoffs.
+
+Mechanical drawbacks:
+  * Conditional cast (opponent must have cast a creature this turn).
+  * Restricted to green creatures only.
+  * Pulls from hand, not library -- you must already have the creature.
+  * Four-mana cost is non-trivial on top of holding the target in hand.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lure of Prey is a niche but real cheat spell in green Commander decks built
+around large green creatures. In a Yeva, Nature's Herald flash deck, an Azusa,
+Lost but Seeking ramp shell, or a heavy Stompy / Eldrazi-ramp build, Lure of
+Prey is a four-mana way to slam an eight-to-fifteen-mana threat onto the
+battlefield in response to an opposing creature cast.
+
+The trigger condition is the main limitation. In a four-player Commander pod
+opponents cast creatures regularly, so the trigger fires most turns. In a
+control or combo pod (planeswalker control vs. artifact combo vs.
+spellslinger) creatures may be sparse, and Lure of Prey may sit dead in hand.
+
+Compared to other green cheat spells: Quicksilver Amulet ({4}, {4}{T} to put
+a creature from hand into play) is repeatable but slower per use. Elvish
+Piper / Imoti, Celebrant of Bounty enable per-turn cheats. Through the Breach
+in red is a similar one-shot. Lure of Prey is uniquely instant-speed, green-
+only, and conditional but cheap.
+
+In a Yeva flash deck or any deck that already holds large green creatures in
+hand, Lure of Prey is a real flex slot. Reserved List status keeps it under-
+the-radar, but the gameplay value is real.
+
+CONCLUSION
+----------
+Lure of Prey is a niche but playable green cheat spell for Commander decks
+with large green creatures in hand. The instant-speed, four-mana free-drop
+effect is genuinely strong when the trigger condition is met. Reserved List
+status keeps it as a specialty pick rather than a staple, but it is more
+than a flavor card -- it is a real cheat-spell option for green ramp decks.
+
+Sources
+-------
+  * Scryfall, Lure of Prey:
+    https://scryfall.com/search?q=%21%22Lure+of+Prey%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

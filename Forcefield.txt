@@ -1,0 +1,106 @@
+FORCEFIELD
+==========
+
+CARD DETAILS
+------------
+Name:        Forcefield
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {1}: The next time an unblocked creature of your choice would deal combat damage to you this turn, prevent all but 1 of that damage.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Forcefield is a three-mana colorless artifact with a {1} activated ability
+that reduces incoming damage from a single unblocked attacking creature to
+one. It is the original "fog tower" -- a way to take essentially no damage
+in combat from any number of attackers, by spending {1} per attacker each
+turn.
+
+The crucial restrictions are: (1) the activation only fires in response to
+an unblocked creature dealing combat damage to you (so it does not stop
+blocked creatures, trample damage routed to you, noncombat damage, or
+spells); (2) it prevents "all but 1" -- so a giant Craterhoof Behemoth-pumped
+12/12 still gets through for 1 in the activation that targets it; (3) it
+must be re-activated for each separate damage source, so multiple attackers
+each cost one {1} activation. There is no per-turn cap on activations, but
+each one costs a mana, so blunting three big attackers in a single turn
+costs {3} plus the original {3} to deploy.
+
+In a multiplayer environment Forcefield is still a real deterrent, but the
+{1}-per-attacker tax means it is not the free wall it once was. Three
+opponents each swinging a 6/6 reduces to 3 total damage if you have
+Forcefield in play, but you have to spend {3} of mana to do it -- mana that
+you might otherwise need to hold up counterspells or removal. Compared to a
+single-use fog like Holy Day or a repeatable per-turn lock like Maze of Ith
+(one creature per turn, free), Forcefield's "one damage per attacker, pay
+{1} each" rate is unique but no longer strictly dominant.
+
+Key strengths:
+  * Repeatable damage prevention with no per-turn cap on activations.
+  * Effectively turns off combat damage from creature decks at the cost of 1
+    life per attacker per turn plus {1} mana per activation.
+  * Pairs extremely well with Worship, Solitary Confinement, Phyrexian Unlife,
+    and other "you don't die" effects -- since 1 damage per attacker is well
+    under most life totals.
+  * Plays around protection-from-color creature evasion (it prevents damage,
+    it doesn't target the creature).
+
+Mechanical drawbacks:
+  * Three mana to cast plus {1} per activation is a real tax, especially
+    against wide token boards where each token costs another {1} to soak.
+  * Only stops combat damage from unblocked attackers; does nothing against
+    spells, abilities, blocked-trample damage, or your own pinger sources.
+  * Does not prevent damage to your planeswalkers or to creatures you
+    control.
+  * In multi-attacker turns the cumulative {1} cost can leave you tapped out
+    and unable to cast other interaction.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Forcefield is legal and still playable in dedicated control or stax-style
+Commander decks that want to neuter combat damage. In a Sen Triplets,
+Brago, King Eternal, or Grand Arbiter Augustin IV pillowfort shell,
+Forcefield sits alongside Ghostly Prison, Propaganda, Sphere of Safety,
+Solitary Confinement, and Maze of Ith as a way to functionally turn off
+creature combat. Compared to Maze of Ith (one creature per turn, free),
+Forcefield is uncapped but costs {1} per activation; for stopping wide
+attacks from multiple creatures it is unique, and it also fits cleanly into
+artifact-heavy decks that care about artifact count.
+
+The downsides versus modern alternatives: Forcefield does nothing against
+combo, against spell-based damage, or against unblockable abilities like
+infect or commander damage from a single huge attacker (where the 1 damage
+that gets through can still kill you over 21 hits). And in cEDH games, where
+combat damage is rarely the actual kill condition, Forcefield is essentially a
+dead slot.
+
+Reserved List context: Forcefield is one of the rarer Alpha artifacts and
+commands a meaningful price (multiple hundreds of dollars in played condition),
+but it is not Power Nine. For a player who already runs a Commander pillowfort
+deck and wants a unique stax piece, it is a flavorful and effective inclusion.
+
+CONCLUSION
+----------
+Forcefield is a legal, mechanically interesting Reserved List artifact that
+fits squarely in pillowfort / stax / "creatures don't matter" Commander shells.
+It is not strong enough to demand inclusion in serious cEDH decks, but in
+casual-to-mid-power Commander it is one of the better "combat damage off"
+options ever printed. A respectable buy for the right deck.
+
+Sources
+-------
+  * Scryfall, Forcefield:
+    https://scryfall.com/search?q=%21%22Forcefield%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

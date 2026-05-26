@@ -1,0 +1,102 @@
+MARJHAN
+=======
+
+CARD DETAILS
+------------
+Name:        Marjhan
+Mana Cost:   {5}{U}{U}
+Type:        Creature — Serpent
+Oracle Text: This creature doesn't untap during your untap step.
+             {U}{U}, Sacrifice a creature: Untap this creature. Activate only during your upkeep.
+             This creature can't attack unless defending player controls an Island.
+             {U}{U}: This creature gets -1/-0 until end of turn and deals 1 damage to target attacking creature without flying.
+             When you control no Islands, sacrifice this creature.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Marjhan is a seven-mana Serpent with a thicket of intersecting downsides
+that, between them, make a nominally huge body almost unplayable. The
+core costs and conditions:
+
+  1. Marjhan doesn't untap during your untap step. To attack on a given
+     turn, you have to untap it manually.
+  2. To untap it you pay {U}{U} AND sacrifice a creature, and you can
+     only do so during your upkeep.
+  3. It can only attack if the defending player controls an Island.
+  4. Its activated damage ability ({U}{U}: -1/-0 and 1 damage to a non-
+     flying attacker) shrinks Marjhan permanently each time used.
+  5. If you control no Islands, sacrifice it.
+
+In a vacuum, the body is huge (typically 8/8 in original printing). The
+downsides cripple it:
+   - The "doesn't untap" clause turns Marjhan into a one-time attacker
+     unless you spend {U}{U} plus a creature sacrifice every upkeep
+     just to ready it for combat.
+   - "Can't attack unless defending player controls an Island" makes
+     Marjhan a non-attacker against red, green, and black mono-color decks.
+   - The {U}{U} damage activation deals only 1 damage and shrinks Marjhan
+     by 1 power each use; the power-shrink is until end of turn under
+     modern Oracle, but the {U}{U} per ping is a steep rate for a 1-point
+     ping.
+   - Seven mana including double-blue is a major commitment.
+
+Key strengths:
+  * 8/8 body in blue.
+  * Activated removal ability that doesn't tap.
+  * Repeatable damage assassin on non-flyers (at high mana cost per ping).
+
+Mechanical drawbacks:
+  * Doesn't untap normally -- {U}{U} + sacrifice a creature on each
+    upkeep to ready it.
+  * Can't attack non-Island players.
+  * Damage activation costs {U}{U}, deals only 1 damage, and shrinks
+    power.
+  * Seven-mana cost is a major commitment.
+  * No evasion (no flying, no trample, no protection).
+  * Auto-sacrifices if you lose all Islands.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Marjhan is a flavor-pick Serpent in modern Commander. In a Sea Serpent
+tribal build (no popular commander, but the niche exists), Marjhan would
+be one of the bigger bodies. In any optimized blue list, however, the
+"doesn't untap + {U}{U} and a creature sacrifice every upkeep" cost,
+the conditional attack restriction, and the expensive ping ability all
+make her a strict liability.
+
+The single conceivable upside: in a deck running Spreading Seas or other
+land-conversion effects to turn opposing lands into Islands, Marjhan's
+attack restriction becomes a non-issue. Even so, the untap cost remains
+brutal -- you must sacrifice a creature every turn she attacks -- and
+the {U}{U}-for-1-damage activation is a poor substitute for real removal
+in blue (Cyclonic Rift, counterspells, bouncing). The sacrifice cost on
+untap could potentially be leveraged with cheap tokens or aristocrat
+fodder, but seven mana of investment plus per-turn upkeep is hard to
+justify when other Simic / mono-blue finishers exist. Pure curio.
+
+CONCLUSION
+----------
+Marjhan is one of the more famously over-conditioned creatures in Magic.
+An 8/8 stat line buried under multiple separate downsides -- doesn't
+untap, costs blue mana plus a sacrifice to ready, can't attack non-Island
+players, and shrinks itself when activated. Legal everywhere it could see
+play but rarely worth a slot. Flavor and Reserved List status preservation
+only.
+
+Sources
+-------
+  * Scryfall, Marjhan:
+    https://scryfall.com/search?q=%21%22Marjhan%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

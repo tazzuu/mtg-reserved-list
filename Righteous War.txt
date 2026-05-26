@@ -1,0 +1,84 @@
+RIGHTEOUS WAR
+=============
+
+CARD DETAILS
+------------
+Name:        Righteous War
+Mana Cost:   {1}{W}{B}
+Type:        Enchantment
+Oracle Text: White creatures you control have protection from black.
+             Black creatures you control have protection from white.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Righteous War is a three-mana ({1}{W}{B}) Orzhov enchantment that grants
+protection from black to the controller's white creatures and protection
+from white to the controller's black creatures. The card is essentially
+a color-protection package aimed at a white-vs-black or Orzhov mirror.
+
+In an Orzhov deck (or any deck running both colors -- Esper, Mardu,
+Abzan, etc.) the card protects nearly the whole creature base from
+mono-color removal in those colors. Protection in Magic is the strongest
+keyword: protected creatures cannot be Damaged, Enchanted/Equipped,
+Targeted, or Blocked by sources of the protected color (the "DEBT"
+mnemonic).
+
+Key strengths:
+  * Universal anti-color protection across the deck's white and black
+    creatures.
+  * Protection blocks Path to Exile (white removal) and Doom Blade-style
+    black removal.
+  * Cheap enough (three mana) to deploy early.
+  * Lets creatures attack through opposing white/black blockers untouched.
+  * Sits natively in Orzhov color identity, opening it to many WB
+    commanders.
+
+Mechanical drawbacks:
+  * Only protects white and black creatures -- doesn't help any other color
+    of creature you control.
+  * Doesn't protect from indestructible-bypassing effects like sacrifice or
+    -X/-X.
+  * Useless against red, blue, green, or colorless removal.
+  * Enchantment, so removable by Disenchant-style effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Righteous War has a clear (if narrow) home in Orzhov, Esper, or other
+white-black tribal Commander decks where the creature base is mostly W and
+B. Decks like Teysa Karlov; Karlov of the Ghost Council; Edgar Markov
+(though Edgar is also red); Athreos, God of Passage -- all benefit when
+both halves of their creature lineup get color protection.
+
+In a creature-heavy WB deck the card can be a near-Sleep against an opposing
+mono-white (Heliod, Avacyn) or mono-black (K'rrik, Sheoldred) deck, because
+their key removal and combat interactions become irrelevant.
+
+The card is dead against red/blue/green opponents. It is a meta call.
+Compared to modern protection options (Teferi's Protection, Flawless
+Maneuver, Akroma's Will) it is narrower but cheaper and continuous.
+
+In cEDH it has no role -- too narrow and too dependent on opposing color.
+
+CONCLUSION
+----------
+Righteous War is a niche but elegant WB protection enchantment that shines
+in Orzhov-and-friends Commander decks against mono-white or mono-black
+opponents. A real card in the right meta, a dead card in the wrong one.
+
+Sources
+-------
+  * Scryfall, Righteous War:
+    https://scryfall.com/search?q=%21%22Righteous%20War%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

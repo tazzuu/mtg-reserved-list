@@ -1,0 +1,85 @@
+OPAL ARCHANGEL
+==============
+
+CARD DETAILS
+------------
+Name:        Opal Archangel
+Mana Cost:   {4}{W}
+Type:        Enchantment
+Oracle Text: When an opponent casts a creature spell, if this permanent is an enchantment, it becomes a 5/5 Angel creature with flying and vigilance.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Opal Archangel is part of Urza's Saga's cycle of "Opal" enchantments that begin
+as enchantments and animate into creatures when a specified trigger occurs --
+in this case, when an opponent casts a creature spell. Once flipped, it becomes
+a 5/5 flying creature with vigilance, which is a substantial body for five
+mana.
+
+The fundamental design problem is the trigger condition: the card sits inert
+until an opponent decides to cast a creature spell, at which point a smart
+opponent simply does not cast creatures (or casts them only after the
+Archangel has been removed). In any matchup against a non-creature deck
+(control, combo), Opal Archangel is a five-mana enchantment that does literally
+nothing.
+
+Key strengths:
+  * 5/5 flying with vigilance is a strong body once active -- it can both
+    attack and block reliably on the same turn.
+  * Enchantment type before flipping protects it from creature removal.
+  * Combos with effects that make it permanently a creature (Opalescence,
+    Starfield of Nyx).
+
+Mechanical drawbacks:
+  * Conditional activation -- opponent must cast a creature.
+  * Five mana for "maybe a creature later" is steep when the opponent can
+    deny the trigger by not casting creatures.
+  * Animates only when the trigger fires (per oracle wording, it stays a
+    creature thereafter until something turns it back; but the practical
+    behavior is situational).
+  * Trivially outclassed by modern white finishers.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Opal Archangel is a curiosity card in Commander. The trigger -- opponent casts
+a creature -- is reasonably common in multiplayer, since with three opponents
+the chance that someone casts a creature each turn cycle is high. In that
+sense, the card is far more reliable in Commander than in 1v1 formats.
+
+It has real synergy with enchantment-creature decks. Under Opalescence or
+Starfield of Nyx, Opal Archangel is already a 5/5 flying-vigilance body
+without needing its trigger. In a Daxos the Returned, Tuvasa the Sunlit, or
+Estrid, the Masked deck where enchantments-as-creatures is the theme,
+Archangel becomes a respectable threat. It also turns on enchantress payoffs
+(Sythis, Argothian Enchantress) when cast.
+
+That said, five mana for a conditional 5/5 flying-vigilance creature is
+mediocre in modern Commander where creatures like Reya Dawnbringer, Adriana,
+Captain of the Guard, or even a basic Serra Angel competing as a 4-drop
+outpace it. As a Reserved List card, it has nostalgic appeal but limited
+competitive use.
+
+CONCLUSION
+----------
+Opal Archangel is a flavorful Reserved List enchantment-Angel that finds a
+small home in enchantment-tribal Commander decks and casual white midrange
+builds. It is not a competitive staple, but in the right enchantress shell it
+can be a quietly effective threat that dodges creature removal.
+
+Sources
+-------
+  * Scryfall, Opal Archangel:
+    https://scryfall.com/search?q=%21%22Opal+Archangel%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,89 @@
+DROP OF HONEY
+=============
+
+CARD DETAILS
+------------
+Name:        Drop of Honey
+Mana Cost:   {G}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, destroy the creature with the least power. It can't be regenerated. If two or more creatures are tied for least power, you choose one of them.
+             When there are no creatures on the battlefield, sacrifice this enchantment.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Drop of Honey is a one-mana symmetric "every-turn kill-the-smallest" effect.
+At the start of each of your upkeeps, the lowest-power creature on the
+battlefield dies without regeneration. When no creatures remain, the
+enchantment sacrifices itself. The effect is symmetric -- it kills your
+creatures too -- but the "you choose" tiebreaker gives the controller
+significant flexibility.
+
+This is the green analog of Pendrell Mists / Tsabo's Web style symmetric
+disruption, but at one mana it is one of the cheapest sweeper effects
+ever printed. In creature-light control decks or in builds with high-power
+threats (Eldrazi, Hydras, large indestructible creatures like Akroma,
+Angel of Wrath), the asymmetry is enormous. A Drop of Honey controller
+plays a 6/6 commander; opponents play 2/2 and 3/3 utility creatures; the
+Drop kills the opponents' creatures one per turn while leaving the
+controller's threat untouched.
+
+Key strengths:
+  * One-mana repeatable kill effect.
+  * Power-based, not toughness-based, so high-power/low-toughness creatures
+    survive longer.
+  * "Can't be regenerated" closes off classic regeneration shells.
+  * Functions as a soft lock against go-wide creature decks.
+
+Mechanical drawbacks:
+  * Symmetric -- forces a strict deckbuilding constraint of running few,
+    large creatures.
+  * Self-sacrifices when no creatures remain, so it doesn't permanently lock
+    the board.
+  * Useless against decks that don't run creatures (control, combo).
+  * "Power" not "toughness" means a 1/6 Wall dies before a 4/4 Grizzly Bears.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Drop of Honey is a hidden gem of the Arabian Nights set for creature-light
+green decks. It pairs particularly well with high-power commanders like
+Yedora, Grave Gardener (sacrifice synergy), Multani, Yavimaya's Avatar,
+Ghalta, Stampede Tyrant, or any deck that intends to ramp into one or two
+massive threats while keeping the rest of the board clean. It is also a
+strong piece in green-stax / prison archetypes that want to slow down
+creature-based decks.
+
+The card has a flavor-text companion in Porphyry Nodes (a white version
+from Mirage). Nodes is legal and reprinted, hovering around a couple
+dollars, and provides 95% of the same function with a white pip instead
+of green. Most builders who want the effect simply run Porphyry Nodes;
+Drop of Honey is the more flavorful and Reserved List collector option.
+
+Price: typically several hundred dollars for played copies, with a Judge
+Promo reprint (rare and itself collector-priced) being the only alternative.
+
+CONCLUSION
+----------
+Drop of Honey is mechanically strong for its mana cost and earns a place
+in creature-light green Commander decks that can exploit its asymmetry.
+However, Porphyry Nodes provides nearly the same effect in white at a tiny
+fraction of the price, so Drop of Honey is largely a flavor / collector
+inclusion. Among Arabian Nights Reserved List cards it is one of the more
+interesting in-game effects but rarely the optimal choice in 2026.
+
+Sources
+-------
+  * Scryfall, Drop of Honey:
+    https://scryfall.com/search?q=%21%22Drop+of+Honey%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

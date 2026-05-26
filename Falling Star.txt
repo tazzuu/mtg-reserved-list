@@ -1,0 +1,87 @@
+FALLING STAR
+============
+
+CARD DETAILS
+------------
+Name:        Falling Star
+Mana Cost:   {2}{R}
+Type:        Sorcery
+Oracle Text: Flip Falling Star onto the playing area from a height of at least one foot. Falling Star deals 3 damage to each creature it lands on. Tap all creatures dealt damage by Falling Star. If Falling Star doesn't turn completely over at least once during the flip, it has no effect.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Falling Star is one of the legendary "dexterity cards" of early Magic, a
+three-mana red sorcery that you LITERALLY flip onto the table. Whatever
+creatures the physical card lands on take 3 damage and are tapped. The card
+must turn over at least once mid-flip for the effect to trigger; a flat,
+non-flipping toss has no effect.
+
+The dexterity mechanic was a tongue-in-cheek design experiment in early
+Magic -- Chaos Orb is its companion -- and was eliminated from the design
+space when the game evolved toward a more strictly card-game format.
+Tournament play with dexterity cards is awkward: rules around card placement,
+height, and acceptable flips have to be adjudicated, and physical damage to
+sleeves or cards is a real concern.
+
+Key strengths:
+  * If used correctly (and skilfully) it can take out multiple creatures and
+    tap them at once for three mana.
+  * Tapping the damaged creatures is a real bonus -- it neutralizes them as
+    blockers for the turn.
+  * Three-mana cost is a reasonable rate if it hits two or three creatures.
+
+Mechanical drawbacks:
+  * DEXTERITY-based. Requires physical aim and skill.
+  * Banned in nearly every constructed and casual format that takes itself
+    seriously.
+  * Symmetric -- can hit your own creatures.
+  * If the card doesn't flip properly (doesn't turn completely over once), it
+    has zero effect.
+  * Physical wear on cards is a real concern; cards in sleeves often slide
+    differently.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Falling Star is BANNED in Commander, full stop. The Commander Rules
+Committee has long held that dexterity cards (Chaos Orb, Falling Star) are
+incompatible with the spirit of Commander, which is a card game played at a
+table with sleeved cards and varied table layouts. The ban is essentially
+permanent.
+
+In Vintage and Legacy, Falling Star is technically legal but virtually never
+played due to the dexterity requirement, the difficulty of consistent
+adjudication, and the obvious better options (Lightning Bolt, Pyroclasm,
+Anger of the Gods). Premodern and Old School 93/94 formats sometimes allow
+it with house rules clarifying flip technique.
+
+For modern Commander, no version of Falling Star is playable. The closest
+non-dexterity analogue is Pyroclasm (2 damage to each creature for two mana)
+or Anger of the Gods (3 damage to each creature, exiles, for three mana).
+Falling Star's tapping bonus is unique but not worth the dexterity baggage.
+
+CONCLUSION
+----------
+Falling Star is a piece of Magic history -- a literal dexterity-based sorcery
+that captures the wild creative experimentation of 1994 design. It is
+permanently banned in Commander, essentially unplayable in modern competitive
+formats, and exists today as a collector's piece and an Old School curiosity.
+Use it for 93/94 home games where the table agrees to allow dexterity;
+otherwise it stays in the binder.
+
+Sources
+-------
+  * Scryfall, Falling Star:
+    https://scryfall.com/search?q=%21%22Falling+Star%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

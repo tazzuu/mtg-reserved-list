@@ -1,0 +1,92 @@
+HERALD OF SERRA
+===============
+
+CARD DETAILS
+------------
+Name:        Herald of Serra
+Mana Cost:   {2}{W}{W}
+Type:        Creature — Angel
+Oracle Text: Flying, vigilance
+             Echo {2}{W}{W} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Herald of Serra is a four-mana 3/3 flying, vigilance Angel with Echo
+{2}{W}{W}. Cast it for {2}{W}{W}, get a flying vigilance body that attacks
+without giving up defensive coverage, then on your next upkeep choose
+either to pay {2}{W}{W} again to keep it or to sacrifice it to the Echo
+trigger. The total investment across both turns is eight mana for a 3/3
+flying vigilance with no protection or ability beyond the keywords -- a
+poor rate by modern standards, but cheaper to deploy than the original
+Urza's Saga version that cost {3}{W}{W}.
+
+Vigilance is the meaningful upside over a vanilla flier: Herald can swing
+in and still block opposing fliers in the same turn, which is real value
+on a four-mana body. The Echo cost makes it a "rent-to-own" creature -- if
+you can sustain {2}{W}{W} per turn, you keep your flier; if not, you get
+one swing and then it goes to the graveyard.
+
+In Standard, Herald saw moderate play as a flying Angel finisher in W/U
+control. The Echo plus flying vigilance combination played well in a
+control shell that wanted a hard-to-block, hard-to-attack-into threat.
+
+Key strengths:
+  * Flying and vigilance on the same body -- attacks and blocks the air
+    simultaneously.
+  * Four-mana initial cost is more reasonable than the original five-mana
+    pricing.
+  * Tribal Angel for Angel-themed Commander decks.
+
+Mechanical drawbacks:
+  * Echo of {2}{W}{W} means a second turn's mana investment to keep the
+    creature, doubling the effective cost over two turns.
+  * 3/3 is undersized for a four-mana Angel by modern standards (compare to
+    Lyra Dawnbringer at five mana for a 5/5 flying lifelink with anthem).
+  * No protection, no triggered abilities, no ETB value -- the body is the
+    entire card.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Herald of Serra is firmly a flavor-and-tribal pick in Commander. Angel tribal
+commanders -- Aurelia, Exemplar of Justice; Avacyn, Angel of Hope (the
+Reserved List one specifically); Lyra Dawnbringer (as a 99 card); or Giada,
+Font of Hope as a tribal payoff -- might run Herald for tribal redundancy and
+flavor, but the card is comfortably outclassed by modern Angels.
+
+Compare Herald to recent printings:
+  * Lyra Dawnbringer: {3}{W}{W}, 5/5 flying lifelink, anthem for Angels.
+  * Resplendent Angel: {2}{W}{W}, 3/3 flying vigilance with token generation
+    AND a lifelink-buff trigger -- a strict upgrade at the same casting cost.
+  * Giada, Font of Hope: {1}{W}, 2/2 with anthem-on-cast.
+All are strictly more powerful within a tribal context.
+
+The Echo cost is a real downside in slower Commander pods where you want
+permanent threats rather than rent-a-flier creatures. Reanimator and
+flicker shells get no special benefit from Herald of Serra under modern
+oracle, since the old "return to hand on death" trigger is gone -- it now
+plays as a vanilla Angel with Echo.
+
+CONCLUSION
+----------
+Herald of Serra is a Reserved List Angel that lives essentially in the realm of
+casual flavor builds and tribal completionists. It is fully Commander-legal but
+not competitive, and is roundly outclassed by Angels printed in the last
+fifteen years. Its primary use case is nostalgia and Angel-tribal redundancy.
+
+Sources
+-------
+  * Scryfall, Herald of Serra:
+    https://scryfall.com/search?q=%21%22Herald+of+Serra%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

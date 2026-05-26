@@ -1,0 +1,98 @@
+NARWHAL
+=======
+
+CARD DETAILS
+------------
+Name:        Narwhal
+Mana Cost:   {2}{U}{U}
+Type:        Creature — Whale
+Oracle Text: First strike, protection from red
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Narwhal is a four-mana ({2}{U}{U}) blue Whale with first strike and
+protection from red. The body in original printing is a 3/3 (a 4/4 in
+some references). What is mechanically notable is the combination of
+two keyword abilities in a color that rarely gets either: blue gets
+first strike on essentially no other creature, and blue gets protection
+from red on a small handful of cards.
+
+Protection from red means Narwhal cannot be targeted, dealt damage by,
+enchanted, blocked, or attached by anything red. Against any red deck
+-- burn-heavy aggro, Krenko goblins, Purphoros, Lathliss, Akiri -- the
+Whale is essentially immune to combat damage and red removal. First
+strike further means it can attack into and trade up against larger
+ground threats without taking return damage.
+
+Importantly, the modern Oracle text DROPPED the original Homelands attack
+restriction ("can't attack unless defending player controls an Island").
+The current Narwhal has no such restriction and is a clean attacker into
+any opponent.
+
+Key strengths:
+  * First strike + protection from red in mono-blue is mechanically
+    unique.
+  * Hard-counter to mono-red and red-heavy strategies -- can swing into
+    or block any red creature without taking damage.
+  * Whale creature type for tribal payoffs (Quintorius Kand and other
+    Whale-matters cards).
+  * Reasonable rate at four mana for a first-striking blue body.
+
+Mechanical drawbacks:
+  * Protection from red is narrow -- against any non-red opponent it is
+    just a vanilla first striker.
+  * No evasion (no flying), so it gets ground-blocked.
+  * Blue does not generally want a four-mana ground creature when it
+    could be spending those mana on countermagic, card draw, or bounce.
+  * Vulnerable to non-red removal: Swords to Plowshares, Counterspell on
+    the way in, Toxic Deluge, etc.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Narwhal has a niche home in blue Commander decks as a hate-bear against
+red-heavy metas, or as a tribal piece in Whale-themed decks (a small
+archetype with very few legal commanders). In a pod where one or more
+opponents are on mono-red or red-aggressive shells -- Krenko, Mob Boss;
+Purphoros, God of the Forge; Torbran, Thane of Red Fell -- Narwhal
+arrives as essentially immune combat-and-removal-wise to that opponent.
+
+For broader inclusion, the card competes with more flexible four-mana
+blue creatures (Solemn Simulacrum if you count colorless; Snapcaster
+Mage; Frost Titan; Brazen Borrower) that produce more value across all
+matchups. Narwhal's protection from red is too narrow to justify a slot
+unless the meta specifically demands it.
+
+For Whale tribal (Approach of the Second Sun-style theme decks, or
+Quintorius Kand's "creature type collection" plans), Narwhal contributes
+a flavorful aquatic body but adds little mechanically beyond the type.
+
+Reserved List status preserves it as a Homelands curiosity. With the
+attack restriction removed and protection from red added in the modern
+Oracle, the card is more playable than its 1995 print would suggest, but
+it remains a niche meta-call.
+
+CONCLUSION
+----------
+Narwhal is a four-mana blue Whale with first strike and protection from
+red. The current Oracle text dropped the original Homelands attack
+restriction, making the card a clean attacker with a narrow but real
+anti-red package. Niche meta-call against red Commander decks; otherwise
+a flavor and tribal curio. Reserved List status preserves its scarcity.
+
+Sources
+-------
+  * Scryfall, Narwhal:
+    https://scryfall.com/search?q=%21%22Narwhal%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

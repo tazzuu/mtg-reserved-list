@@ -1,0 +1,102 @@
+ACIDIC DAGGER
+=============
+
+CARD DETAILS
+------------
+Name:        Acidic Dagger
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {4}, {T}: Whenever target creature deals combat damage to a non-Wall creature this turn, destroy that non-Wall creature. When the targeted creature leaves the battlefield this turn, sacrifice this artifact. Activate only before blockers are declared.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Acidic Dagger is, in modern parlance, a one-turn deathtouch grant aimed at
+a single creature, with a clause that hard-locks Walls out of the
+interaction. For four mana to cast and four more plus a tap to activate
+(eight total the turn you want to use it), you make a target creature kill
+every non-Wall creature it deals combat damage to that turn. The activation
+window is restricted to before blockers are declared, so it functions both
+as an offensive booster (giving your attacker a one-turn deathtouch effect
+that triggers off normal combat) and as a defensive shim (giving a blocker
+the same ability, since you can activate after attackers are declared but
+before blockers are).
+
+The targeting clause is generous -- you may target any creature, including
+an opponent's. Pointing it at an opposing attacker that is about to swing
+through can punish them: their creature trades into whatever it hits. The
+"sacrifice when the targeted creature leaves the battlefield this turn"
+clause means the Dagger is a one-shot consumable.
+
+Two pieces are unusual: the Wall exclusion (a Mirage-era artifact of the
+days when Walls were a real defensive archetype, now mostly vestigial), and
+the fact that the effect destroys outright rather than dealing damage, so
+it kills regenerators. The Dagger fizzles against indestructible creatures
+but ignores protection-from-color and regeneration shields.
+
+Key strengths:
+  * Destroys regenerators that ordinary combat damage cannot finish.
+  * Triggers off every non-Wall creature damaged by the targeted creature
+    that turn, so a trampler or unblocked striker with multiple combat-
+    damage events (Double Strike, extra combat phases) chains kills.
+  * Colorless, so any deck can run it.
+  * Can be pointed at an opposing creature to turn their attack into a
+    suicide run.
+
+Mechanical drawbacks:
+  * Eight total mana to deploy and activate is dreadful rate.
+  * Self-sacrificing -- once the targeted creature dies or leaves play,
+    the Dagger goes too.
+  * The Wall exclusion is dead text against most modern boards but
+    occasionally relevant against High Alert / Doran shells.
+  * Activate-only-before-blockers makes the timing inflexible; you cannot
+    save it for surprise use later in combat.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Acidic Dagger is a curiosity. Deathtouch on a stick is so
+much cheaper now -- Basilisk Collar, Gorgon's Head, Hatchet of Maafu,
+even Bow of Nylea -- that paying eight mana for a single-turn version
+makes no competitive sense. The Dagger's one technical advantage is that
+the effect destroys outright rather than functioning as deathtouch
+damage, so the kill goes through even if combat damage is prevented or
+replaced. That is an exceptionally narrow corner case.
+
+Where the Dagger might earn a slot is in a flavor-driven Reserved List or
+old-frame Commander build that wants a Mirage-era removal artifact for
+theme. In a deck commanded by something like Adun Oakenshield, Sidar
+Kondo, or another Mirage-era legend, sleeving up Acidic Dagger is a
+deliberate aesthetic choice. The card does almost nothing in cEDH.
+
+There is a small political dimension worth noting: because you can target
+any creature, you can hand the effect to an opponent's attacker that is
+swinging at a third player. That makes the Dagger occasionally interesting
+as a goad-adjacent toy in chaos pods, though again much cheaper tools do
+the same job.
+
+CONCLUSION
+----------
+Acidic Dagger is a Reserved List footnote -- a quirky Mirage-era removal
+artifact that requires eight mana to grant one creature a one-turn,
+Wall-immune deathtouch effect. Every removal printing of the last two
+decades outclasses it. It survives only as a flavorful inclusion in
+nostalgia and old-frame Commander brews, where its identity as a tap-and-
+destroy artifact has a sliver of charm that pure modern removal cannot
+replicate.
+
+Sources
+-------
+  * Scryfall, Acidic Dagger:
+    https://scryfall.com/search?q=%21%22Acidic+Dagger%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

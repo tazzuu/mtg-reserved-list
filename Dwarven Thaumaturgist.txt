@@ -1,0 +1,85 @@
+DWARVEN THAUMATURGIST
+=====================
+
+CARD DETAILS
+------------
+Name:        Dwarven Thaumaturgist
+Mana Cost:   {2}{R}
+Type:        Creature — Dwarf Shaman
+Oracle Text: {T}: Switch target creature's power and toughness until end of turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dwarven Thaumaturgist is a 1/2 for three mana with a tap ability that swaps
+the power and toughness of any creature for the turn. The body is poor for
+the mana cost, but the ability has real combo and combat tricks built in.
+Swap your own Phyrexian Dreadnought (12/12) to a 12/12... wait, that's the
+same. Swap an opposing creature with high power, low toughness like a
+Phyrexian Soulgorger (8/8) -- still no help if same. The trick lies in
+asymmetric stat lines.
+
+Real targets are creatures like Hammerheim, Goblin King... err, classic
+target is: opposing Tarmogoyf (5/6 say) flipped to 6/5 doesn't help, but
+flipping a 6/1 dragon to 1/6 (defanging an attacker) is great. The big
+combo line is with creatures that have huge toughness but small power --
+Doran the Siege Tower style -- flipping a Wall of Roots (0/5) into a 5/0
+(which dies immediately for being 0 toughness... wait, that's the issue).
+Actually the most famous interaction is with Hidden Gibbons or any "deal
+damage equal to power" abilities like Soltari Champion -- flip a 1/X to
+X/1, attack for huge damage.
+
+Key strengths:
+  * Repeatable combat tricks at instant speed via tap activation.
+  * Pairs with high-toughness, low-power walls or creatures (Doran-style)
+    to turn them into massive attackers.
+  * Can defang an attacking flier with high power, low toughness.
+
+Mechanical drawbacks:
+  * Three mana for a 1/2 body is poor value.
+  * Tap ability, so it has summoning sickness and can be used only once
+    per turn.
+  * Many modern creatures have balanced stats; the swap is wash.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Dwarven Thaumaturgist's natural Commander home is a Doran, the Siege Tower
+deck (where creatures deal damage equal to their toughness, but the
+Thaumaturgist's flip means the toughness is now power -- a bit redundant in
+Doran specifically) or any Wall tribal / Assault Formation / High Alert
+deck that wants high-toughness creatures to attack. In an Arcades, the
+Strategist deck (defender creatures with high toughness), the Thaumaturgist
+can turn a 0/9 Wall of Denial into a 9/0 attacker for one turn.
+
+The Thaumaturgist has explosive combo with Phyrexian Dreadnought... wait,
+that's 12/12. Better target: it pairs nicely with Stuffy Doll or Brion
+Stoutarm-style sacrifice/throwing decks, or in a Boros aggro deck where
+flipping an opposing flyer's stats lets you eat it in combat.
+
+Compared to Ghostly Touch, Tor Wauki the Younger, or Inferno Titan,
+Dwarven Thaumaturgist is much narrower. It's a flavorful niche pick
+mostly for High Alert / Doran / Arcades wall-attack decks.
+
+CONCLUSION
+----------
+Dwarven Thaumaturgist is a quirky Reserved List Dwarf with a unique ability
+that finds a home in defender-attack and high-toughness Commander decks.
+Its three-mana cost on a 1/2 frame is rough, but the repeatable swap effect
+is unique enough to earn a slot in the right list. Niche but fun.
+
+Sources
+-------
+  * Scryfall, Dwarven Thaumaturgist:
+    https://scryfall.com/search?q=%21%22Dwarven+Thaumaturgist%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

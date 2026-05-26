@@ -1,0 +1,88 @@
+DEBT OF LOYALTY
+===============
+
+CARD DETAILS
+------------
+Name:        Debt of Loyalty
+Mana Cost:   {1}{W}{W}
+Type:        Instant
+Oracle Text: Regenerate target creature. You gain control of that creature if it regenerates this way.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Debt of Loyalty is one of Magic's most uniquely-templated theft spells. It
+costs three mana at instant speed and regenerates a creature, then steals
+it permanently if the regeneration actually triggers. To get the regen to
+fire, the creature must be dealt lethal damage or be the target of a
+destroy effect that doesn't say "can't be regenerated." The classic line
+is: cast Wrath of God in response to a stack-the-board scenario, regen
+your opponent's commander or biggest threat, and walk away with it.
+
+In modern Magic, regeneration is a deprecated mechanic, and most current
+sweepers ("destroy" / "exile" / -X/-X / sacrifice) explicitly bypass regen.
+But Debt still works against any plain "destroy target creature" or "deals
+damage" effect, including your own Lightning Bolt, Murder, Path to Exile
+(wait, Path exiles -- doesn't work), and notably against combat damage. If
+you're in a creature combat and your opponent's commander is about to die
+from a chump block, you can Debt your opponent's creature, save it, and
+permanently steal it.
+
+Key strengths:
+  * Permanent control change at instant speed for only three mana.
+  * Works in response to combat damage, "destroys," or any damage source
+    that would kill the targeted creature.
+  * Excellent political tool in multiplayer -- swoop in to "save" a
+    creature and steal it.
+
+Mechanical drawbacks:
+  * Requires the creature to be in danger of dying via a regen-vulnerable
+    effect (regen doesn't work against exile, -X/-X to zero, sacrifice,
+    or "can't be regenerated" effects).
+  * Three mana double-white is a real cost.
+  * Modern set design rarely uses pure "destroy" against creatures anymore,
+    which narrows the windows.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Debt of Loyalty thrives in two contexts. The first is a
+political/theft deck (Zedruu, Brago, Queen Marchesa) that loves stealing
+opposing commanders. The second is a wrath-based control deck that runs
+mass damage or destroy effects (Wrath of God, Day of Judgment) and can
+preemptively cast Debt of Loyalty mid-resolution to steal whatever they
+liked best.
+
+A neat trick: combo Debt of Loyalty with your OWN board wipe. Cast Wrath of
+God, in response Debt of Loyalty their commander, your sweeper kills
+everything else and you keep their commander. Outsmart, Smarter -- you
+walked out of a board wipe up a card.
+
+Compared to Mind Control, Treachery, or Aminatou's Augury, Debt is more
+mana-efficient but completely conditional. It's a fragile but powerful tool
+in the right hands and the right meta. cEDH has no role for it -- too slow
+and too conditional.
+
+CONCLUSION
+----------
+Debt of Loyalty is a beautifully unique Reserved List theft instant that
+shines in white-based political and stax/wrath Commander decks. It demands
+careful sequencing and a metagame where regen-vulnerable removal happens,
+but when it lands it is one of the most cost-efficient permanent steals
+in the format. A flavorful, build-around-able pick.
+
+Sources
+-------
+  * Scryfall, Debt of Loyalty:
+    https://scryfall.com/search?q=%21%22Debt+of+Loyalty%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

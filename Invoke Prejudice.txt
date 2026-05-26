@@ -1,0 +1,93 @@
+INVOKE PREJUDICE
+================
+
+CARD DETAILS
+------------
+Name:        Invoke Prejudice
+Mana Cost:   {U}{U}{U}{U}
+Type:        Enchantment
+Oracle Text: Whenever an opponent casts a creature spell that doesn't share a color with a creature you control, counter that spell unless that player pays {X}, where X is its mana value.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Invoke Prejudice is a four-mana, quadruple-blue ({U}{U}{U}{U}) enchantment
+that taxes opposing creature spells. If an opponent casts a creature spell
+that doesn't share a color with a creature the Invoke Prejudice controller
+controls, the opponent must pay {X} (where X is the spell's mana value)
+or it is countered. So a five-mana red creature, with no red creatures on
+the controller's side, costs the opponent an additional {5} or is
+countered. The quadruple-blue casting cost limits the card to mono-blue
+or near-mono-blue shells.
+
+The card's name and art have been the subject of significant controversy --
+the art depicts hooded figures sitting in judgment of an outsider, with
+clear visual parallels to historic racially-loaded imagery. Wizards of the
+Coast publicly disavowed the card in 2020 and apologized for its imagery.
+The card has not been reprinted and is on the Reserved List, so it cannot
+be reprinted.
+
+Key strengths:
+  * Heavy taxation of opposing creature spells -- often doubling their cost.
+  * Asymmetric in mono-color decks where the controller's creatures define
+    the "shared color" requirement.
+  * Four total mana for an ongoing tax is on-rate.
+  * In a control deck, this can stop most opposing creature plays cold.
+
+Mechanical drawbacks:
+  * Quadruple-blue casting cost makes this a mono-blue card only.
+  * Requires the controller to have a creature on the battlefield matching
+    the opponent's creature's color.
+  * Mono-color decks need to play creatures of varied colors to break the
+    tax, which defeats the purpose.
+  * Vulnerable to enchantment removal.
+  * Doesn't tax non-creature spells.
+  * The card's imagery is widely condemned, and many players refuse to play
+    against or with it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Invoke Prejudice is functionally a strong tax effect in mono-blue control
+Commander decks. The "share a color" mechanic means a mono-blue deck with no
+non-blue creatures effectively taxes ALL opposing creature spells of any
+non-blue color, which is most of them. This is a real, ongoing control
+effect.
+
+However, the card's imagery and history make it a social-political minefield.
+Wizards' public statement, the card's name, and the art together have made
+Invoke Prejudice a card most playgroups and tournament organizers will not
+allow at a table. The card is now banned in Commander, Legacy, and Vintage
+formally as well, removing it from sanctioned play entirely.
+
+For a functionally similar effect, Mana Tithe variants, Spell Tithe-style
+taxes, and Propaganda-style permanent taxes provide comparable game effects
+without the loaded imagery. Most Commander players considering "creature
+spell tax" reach for Vryn Wingmare, Thalia, Guardian of Thraben, or Grand
+Abolisher.
+
+CONCLUSION
+----------
+Invoke Prejudice is a mechanically powerful tax enchantment whose imagery
+and name make it socially unplayable in nearly all modern Commander
+environments. The card sits in a unique category: technically legal,
+mechanically strong, but widely refused at tables. Most playgroups will
+substitute Thalia, Guardian of Thraben or similar non-controversial taxes.
+Reserved-List status preserves the card's scarcity but ensures it cannot
+be reprinted with new art.
+
+Sources
+-------
+  * Scryfall, Invoke Prejudice:
+    https://scryfall.com/search?q=%21%22Invoke+Prejudice%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

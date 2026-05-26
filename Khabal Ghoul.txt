@@ -1,0 +1,91 @@
+KHABAL GHOUL
+============
+
+CARD DETAILS
+------------
+Name:        Khabal Ghoul
+Mana Cost:   {2}{B}
+Type:        Creature — Zombie
+Oracle Text: At the beginning of each end step, put a +1/+1 counter on this creature for each creature that died this turn.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Khabal Ghoul is a 1/1 Zombie for {2}{B} (three mana) that grows by a +1/+1
+counter for each creature -- friend or foe -- that dies during a turn. The
+trigger fires at every end step, so on turns with a board wipe, mass
+sacrifice effect, or large combat exchange, Khabal Ghoul can balloon to
+double-digit power overnight.
+
+The triggered ability triggers on the end step of *each* turn, not just
+the controller's, which means it benefits from creatures dying during
+opponents' turns too. This is a significant upside for a card in a
+multiplayer format: an opponent's Wrath of God that kills 10 creatures
+turns Khabal Ghoul into an 11/11 by end-of-turn. Sacrifice-heavy decks
+across the table also fuel the Ghoul automatically.
+
+The card has no evasion and no protection beyond raw stats, so it relies
+on its eventual size to threaten kills. Pairs naturally with Crypt
+Ghast / Pontiff of Estwald-style death-trigger generators, with cards
+that turn Khabal Ghoul into a sacrifice engine, and with token-swarm-
+plus-board-wipe shells.
+
+Key strengths:
+  * Scales with all creature deaths, not just your own.
+  * Cheap entry cost (3 mana).
+  * Triggers on each end step, so it accumulates across multiple players'
+    turns.
+  * Synergizes naturally with board wipes and sacrifice decks.
+
+Mechanical drawbacks:
+  * 1/1 base body is fragile until counters arrive.
+  * No evasion -- gets chump-blocked by 1/1 tokens.
+  * No protection from removal.
+  * Counters are permanent, but the Ghoul itself isn't, so a Swords to
+    Plowshares mid-growth wastes all the accumulated value.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Khabal Ghoul has a real niche in modern Commander, particularly in
+aristocrats or board-wipe-control shells. In a deck running Damnation,
+Toxic Deluge, Black Sun's Zenith, and other sweepers, the Ghoul effectively
+"counts the bodies" of every wipe and turns the controller's clearing
+spells into +1/+1 sequences. In a sacrifice-heavy deck (Korvold, Meren,
+Yawgmoth), every creature death is fuel.
+
+Compared to alternatives: Mikaeus, the Unhallowed gives undying to all
+black creatures (different angle), Bloodthrone Vampire grows from
+sacrificing your own creatures only, Gravelord (the lord template) has
+been printed in various forms. Khabal Ghoul's "all deaths everywhere"
+clause is unique and politically interesting -- opponents may avoid
+sacrifice plays to deny the Ghoul growth.
+
+Price: Reserved List Arabian Nights, typically high-double-digit to low-
+three-figure dollars for played copies. Lower than the marquee cards in
+the set but still well above its mechanical value.
+
+CONCLUSION
+----------
+Khabal Ghoul is a mechanically interesting and surprisingly playable
+Reserved List Commander card. In board-wipe-heavy or sacrifice-heavy
+mono-black decks, it functions as a steady growth engine that punishes
+the format's natural creature attrition. The body is fragile, but the
+upside is real. A solid mid-tier pick among Arabian Nights Reserved List
+cards for modern Commander play.
+
+Sources
+-------
+  * Scryfall, Khabal Ghoul:
+    https://scryfall.com/search?q=%21%22Khabal+Ghoul%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

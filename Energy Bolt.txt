@@ -1,0 +1,107 @@
+ENERGY BOLT
+===========
+
+CARD DETAILS
+------------
+Name:        Energy Bolt
+Mana Cost:   {X}{R}{W}
+Type:        Sorcery
+Oracle Text: Choose one —
+             • Energy Bolt deals X damage to target player or planeswalker.
+             • Target player gains X life.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Energy Bolt is a Boros modal X-sorcery: choose either to deal X damage to
+a target player or planeswalker, OR to grant a target player X life. The
+mana cost is {X}{R}{W}, so for X total damage or X life gained the
+controller pays X+2 mana. There is no self-damage component -- this is a
+clean modal spell, not a "you also lose X life" effect.
+
+The damage mode targets ONLY a player or planeswalker. It cannot hit a
+creature. This is the most important mechanical constraint: as a finisher
+or planeswalker-removal spell, Energy Bolt is fine, but as creature
+removal it does nothing. Compared to Fireball ({X}{R}, any target,
+divide as you choose) or Banefire ({X}{R}, any target, uncounterable at
+X>=5), Energy Bolt's targeting is more restrictive on creatures but
+covers planeswalkers cleanly. Its rate -- X+2 mana for X damage -- is
+identical to Fireball's effective rate when targeting a player only.
+
+The lifegain mode is the most distinctive feature: for {X}{R}{W} you can
+hand a target player (yourself or an opponent) X life. This is unusual
+in a Boros spell and gives the card flexibility as a Heroic / political
+"keep an ally alive" tool, or as personal lifegain in a heavy life-matters
+build.
+
+Key strengths:
+  * Modal -- one card covers both an offensive finisher and a defensive
+    lifegain mode.
+  * Hits planeswalkers directly without divisibility restrictions.
+  * X-scalable to any size for a hard finish.
+  * Lifegain mode is splashable in any Boros deck.
+
+Mechanical drawbacks:
+  * Damage mode cannot target creatures -- so the spell is a poor
+    creature-removal tool.
+  * Sorcery speed -- no combat-window tricks.
+  * Two-color requirement (red AND white) restricts it to Boros, Naya,
+    Mardu, Jeskai, and five-color decks.
+  * Rate of X+2 mana for X damage is no better than Fireball-style mono-
+    red burn against the player-only target.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Energy Bolt is a flexible but unremarkable Boros X-spell. In commander
+its most likely role is as a planeswalker remover with a lifegain rider
+attached -- a niche but legitimate utility. Compared to standard Boros
+X-finishers, the alternatives are:
+
+  * Comet Storm ({X}{2}{R}, instant, divides among any number of targets
+    including creatures, has multikicker) -- clearly more flexible.
+  * Fireball ({X}{R}, sorcery, any target, divides) -- one less colored
+    pip and hits creatures.
+  * Banefire ({X}{R}, sorcery, any target, X>=5 is uncounterable and
+    undampened) -- the standard finisher.
+  * Hurl Through Hell, Star of Extinction, and other large red-based
+    spells.
+
+Energy Bolt's exclusive advantage over those alternatives is the
+lifegain mode. In a Boros lifegain build (Heliod, Sun-Crowned + Walking
+Ballista shell that also wants a planeswalker answer; Oloro-style
+lifegain decks that splash Boros for Boros Charm) it has a defensible
+slot. In a "punish planeswalkers" build with cards like Pithing Needle
+and Vindicate, the X-burn-to-planeswalker mode adds a flexible scaling
+removal option. Outside those niches, it is mostly outclassed.
+
+The modal nature also makes it a fine political card in multiplayer
+Commander -- "I'll Energy Bolt for X to gain you 5 life if you don't
+attack me this turn." Niche but real.
+
+CONCLUSION
+----------
+Energy Bolt is a modal Boros X-spell that can either finish off a player
+or planeswalker with scaling damage or hand a target player extra life.
+The damage-mode rate is fair but not exceptional, and the inability to
+target creatures limits its versatility. Its lifegain mode is the most
+interesting feature, but most Boros lists have better dedicated options
+for both modes. A flavorful Reserved List spell with niche play in
+Boros lifegain or political Commander builds, outclassed in dedicated
+burn or planeswalker-removal shells.
+
+Sources
+-------
+  * Scryfall, Energy Bolt:
+    https://scryfall.com/search?q=%21%22Energy+Bolt%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

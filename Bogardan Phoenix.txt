@@ -1,0 +1,83 @@
+BOGARDAN PHOENIX
+================
+
+CARD DETAILS
+------------
+Name:        Bogardan Phoenix
+Mana Cost:   {2}{R}{R}{R}
+Type:        Creature — Phoenix
+Oracle Text: Flying
+             When this creature dies, exile it if it had a death counter on it. Otherwise, return it to the battlefield under your control and put a death counter on it.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bogardan Phoenix is a 4/4 flier for five mana that returns to play once after
+dying. On its first death it comes back to the battlefield with a death counter
+on it (no stat change -- still a 4/4 flier). On its second death the death
+counter is present, so it is exiled instead of returning.
+
+Effectively this is two 4/4 fliers stapled together for five mana, totaling
+8 power and 8 toughness in the air across the two lives. By 1996-1997 design
+standards, that was an impressive package. By modern standards, five mana
+(with a triple-red color requirement) for "two 4/4 fliers if you can finish
+each one off" is fairly mediocre on rate but still respectable for casual play.
+
+Key strengths:
+  * Evasive (flying) on both lives, which matters in Commander where blocking
+    is congested.
+  * Resilient to single-target removal; a Doom Blade only kills it halfway.
+  * Plays well with sacrifice outlets -- you get an extra trigger for free.
+  * Recursion without needing graveyard support, so it works through Rest in
+    Peace or Leyline of the Void as long as it dies once.
+  * Returns at full 4/4, not as a diminished body.
+
+Mechanical drawbacks:
+  * Exile-based removal (Swords to Plowshares, Path to Exile, Anguished Unmaking)
+    completely neutralizes the recursion.
+  * Five mana for a 4/4 flier is a fair-to-poor rate today.
+  * Triple-red color requirement ({2}{R}{R}{R}) restricts it to heavily red or
+    mono-red decks; awkward in three- or four-color shells.
+  * The death counter is permanent once placed, so even if it leaves and re-enters
+    the battlefield via blink effects, the counter persists unless removed.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bogardan Phoenix is mostly a casual-Commander curiosity. Red has gained vastly
+better Phoenix options since 1997 -- Arclight Phoenix, Rekindling Phoenix,
+Skyclave Geopede-style burst threats, and reanimator-aggro packages -- and the
+five-mana rate just is not where competitive red wants to be operating.
+
+There is a fair Phoenix-tribal home for it (especially in any Phoenix tribal
+build led by something like Bruse Tarl or Aurelia for combat triggers, or a
+Birgi/Feldon-style five-color tribal commander). It also has a small niche in
+sacrifice/recursion shells that want bodies to feed into Greater Gargadon or
+similar -- two bodies for one card is welcome.
+
+In cEDH or competitive multiplayer it has no role. In casual Commander it is
+fine if the deck is built around it. The Reserved List status keeps the price
+modest but not trivial.
+
+CONCLUSION
+----------
+Bogardan Phoenix is a flavorful Reserved List Phoenix that has been thoroughly
+outclassed by newer Phoenix designs. Its two-life evasive body is a fair
+casual-tier threat, but no competitive shell will pick it over modern options.
+Best home is dedicated Phoenix tribal or sacrifice/recursion casual builds.
+
+Sources
+-------
+  * Scryfall, Bogardan Phoenix:
+    https://scryfall.com/search?q=%21%22Bogardan%20Phoenix%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

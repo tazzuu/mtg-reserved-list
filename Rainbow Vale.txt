@@ -1,0 +1,97 @@
+RAINBOW VALE
+============
+
+CARD DETAILS
+------------
+Name:        Rainbow Vale
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add one mana of any color. An opponent gains control of this land at the beginning of the next end step.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rainbow Vale is one of the most unique lands ever printed: a five-color
+mana source that automatically changes hands at the end of each turn it
+is controlled. It is a "political" land -- the mana is any color, but
+the land itself does not stay with its current controller: at the
+beginning of the next end step, an opponent gains control of it. The
+"An opponent" wording means the active controller chooses which
+opponent receives Rainbow Vale (not the opponents themselves).
+
+The control change is not tied to the mana being spent -- the swap
+happens at end step regardless of whether you tapped Rainbow Vale that
+turn. So you can either tap it for value before passing, or just play
+it as a one-turn temporary five-color source. Over the course of a
+game, Rainbow Vale circulates around the table, with each current
+controller choosing the next recipient.
+
+Key strengths:
+  * Any color of mana on a basic land's slot.
+  * Political play -- the land circulates, creating goodwill (you can
+    "gift" it to an ally) or targeted disadvantage (you can dump it on
+    the most threatening opponent).
+  * Counts as a land for landfall, Crucible loops, etc.
+  * Each time it changes hands, the new controller gets at least one
+    untap step to tap it for color-fixing.
+
+Mechanical drawbacks:
+  * You only keep it one full turn cycle at most -- it leaves
+    automatically at end step.
+  * Cannot be relied on as a long-term color source.
+  * Slow color fixing compared to City of Brass, Mana Confluence, or
+    fetch lands, since you cannot keep it in your manabase.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rainbow Vale's political angle has a real home in flavor-driven group
+politics Commander (Queen Marchesa; Marchesa, the Black Rose; Zedruu the
+Greathearted, who literally specializes in giving away permanents). In
+a Zedruu deck, Rainbow Vale becomes a recurring "gift" that triggers
+Zedruu's card-and-life-gain ability every upkeep that Zedruu controls
+something they don't own.
+
+Compared to legal alternatives:
+  * City of Brass (1-life-on-tap, any color).
+  * Mana Confluence (1-life-on-tap, any color).
+  * Forbidden Orchard (creates a Spirit for opponent on tap -- similar
+    political feel).
+  * Glittering Wish lands / 5-color lands.
+
+Forbidden Orchard is the closest political-flavor analog, and it
+produces any color of mana while giving the opponent a 1/1 Spirit. In
+a Zedruu deck, both Rainbow Vale and Forbidden Orchard fit -- they
+support the give-away theme.
+
+Outside of a Zedruu-style deck, Rainbow Vale is too unreliable as
+color-fixing. Losing the land after one use makes it a worse Mana
+Confluence in most contexts. The Reserved List price keeps it from
+being a budget option.
+
+For a flavor-driven multiplayer politics deck, Rainbow Vale is a
+genuine and unique inclusion. It is one of the more legitimately fun
+Reserved List cards from Fallen Empires.
+
+CONCLUSION
+----------
+Rainbow Vale is a unique politically-themed 5-color land with a real
+home in Zedruu and other "give-away" Commander decks. Outside that
+narrow niche it underperforms standard 5-color lands. A flavorful and
+memorable Reserved List card with genuine utility in the right shell.
+
+Sources
+-------
+  * Scryfall, Rainbow Vale:
+    https://scryfall.com/search?q=%21%22Rainbow+Vale%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

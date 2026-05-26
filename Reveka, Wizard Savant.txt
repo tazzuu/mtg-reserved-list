@@ -1,0 +1,88 @@
+REVEKA, WIZARD SAVANT
+=====================
+
+CARD DETAILS
+------------
+Name:        Reveka, Wizard Savant
+Mana Cost:   {2}{U}{U}
+Type:        Legendary Creature — Dwarf Wizard
+Oracle Text: {T}: Reveka deals 2 damage to any target and doesn't untap during your next untap step.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Reveka, Wizard Savant is a four-mana ({2}{U}{U}) legendary Dwarf Wizard
+whose tap ability deals 2 damage to any target -- but she does not untap
+during your next untap step. The damage (2 per activation) is better
+than a typical 1-damage pinger like Prodigal Sorcerer, and "any target"
+includes planeswalkers, players, and creatures.
+
+The "doesn't untap during your next untap step" rider is the defining
+cost: activating Reveka means she shoots once, then sits tapped through
+your next untap step before she can shoot again. Effectively this is
+one ping every other turn at baseline. Effects that untap creatures
+outside the normal untap step (Aphetto Alchemist, Kiora's Follower,
+Pemmin's Aura, Freed from the Real) bypass this restriction entirely
+and convert her into a repeatable -- or even infinite -- damage engine.
+Seedborn Muse, which untaps your permanents on every other player's
+untap step, also frees her on opponents' turns, dramatically increasing
+her activations per round.
+
+Key strengths:
+  * 2 damage per activation -- can finish off planeswalkers or
+    small/medium creatures.
+  * Any target.
+  * Legendary, so eligible as a Commander.
+  * Wizard type for tribal payoffs.
+  * Cost is paid in untap timing rather than card disadvantage, which
+    makes her exceptional with untap auxiliaries.
+
+Mechanical drawbacks:
+  * Four mana for a 0/2 with a tap effect that only fires every other
+    turn at baseline.
+  * 0/2 body -- can be killed by any combat damage or -X/-X removal.
+  * Without untap support, she effectively pings once every two turns.
+  * Only 2 damage; doesn't scale.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Reveka has a real niche as a mono-blue commander in pinger / control
+shells. As a 0/2 body she is fragile, but the 2-damage-per-tap ability
+gives her game-ending reach in a deck built around continuous untapping
+(Seedborn Muse, Awakening) or creature-untap effects (Aphetto
+Alchemist, Kiora's Follower, Pemmin's Aura, Freed from the Real). With
+Freed from the Real and access to blue mana, Reveka becomes infinite
+damage to any target.
+
+The untap restriction is the limiting factor. Without untap support
+she is a once-every-two-turns pinger -- thin value for a four-mana
+commander. Reveka is also a beloved "first commander" pick for new
+players wanting an underdog mono-blue legend. Reserved List status
+preserves her as the only Reveka. Not competitive, but legitimately
+playable, and the untap-combo line gives her a genuine power ceiling.
+
+CONCLUSION
+----------
+Reveka, Wizard Savant is one of the more genuinely playable Homelands
+legends. A blue pinger commander with mana-free 2-damage activations,
+balanced by a "doesn't untap next turn" cost that creature-untap
+auxiliaries can entirely circumvent -- up to and including infinite
+damage with Freed from the Real. A defensible budget mono-blue
+commander pick with a real combo ceiling.
+
+Sources
+-------
+  * Scryfall, Reveka, Wizard Savant:
+    https://scryfall.com/search?q=%21%22Reveka%2C%20Wizard%20Savant%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

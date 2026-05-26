@@ -1,0 +1,99 @@
+RECURRING NIGHTMARE
+===================
+
+CARD DETAILS
+------------
+Name:        Recurring Nightmare
+Mana Cost:   {2}{B}
+Type:        Enchantment
+Oracle Text: Sacrifice a creature, Return this enchantment to its owner's hand: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Recurring Nightmare is one of the most powerful reanimation cards ever
+printed. For three mana to cast, it provides a repeatable reanimation engine
+that costs nothing but a creature on the battlefield to activate. The "return
+Recurring Nightmare to hand" clause means you can reuse it turn after turn,
+recasting it each time for three mana to fuel another reanimation activation.
+
+The card's combo potential is enormous. Sacrificing a low-value creature to
+return a high-value one is already a two-for-one trade; doing it every turn
+is a recurring engine that quickly buries opponents in value. Even more
+dangerous, Recurring Nightmare combines with creatures that have powerful
+enters-the-battlefield triggers or sacrifice synergies. Reanimating a Massacre
+Wurm, a Sun Titan, a Razaketh, the Foulblooded, or a Protean Hulk turns each
+activation into a game-ending event.
+
+The "Activate only as a sorcery" restriction prevents end-step shenanigans
+and limits stack tricks, but it does not meaningfully constrain the
+engine's power. The Commander Rules Committee has banned the card from
+Commander precisely because the combination of cheap cost, repeatable
+use, and graveyard synergy is too consistent at the table.
+
+Key strengths:
+  * Repeatable reanimation for three mana plus a creature.
+  * Bounces itself to hand on activation, dodging graveyard hate and
+    enchantment removal aimed at the engine.
+  * Sacrifice cost feeds death triggers, Dictate of Erebos, Grave Pact,
+    Blood Artist, and similar effects.
+  * Reanimates from any graveyard you control -- works with self-mill and
+    discard.
+
+Mechanical drawbacks:
+  * Requires a creature already in play to activate.
+  * Sorcery-speed restriction limits flexibility.
+  * Each activation costs three mana to recast the next turn.
+  * Banned in Commander, removing its highest-value format home.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Recurring Nightmare is banned in Commander, which removes it from any
+serious 100-card singleton discussion. Were it legal, it would be a
+premier reanimation engine for commanders like Meren of Clan Nel Toth,
+Karador, Ghost Chieftain, Muldrotha, the Gravetide, Sedris, the Traitor
+King, and Chainer, Dementia Master. Pairing it with sacrifice fodder
+(tokens, Bitterblossom, Ophiomancer) and large reanimation targets (Sun
+Titan, Razaketh, Archon of Cruelty) creates an obvious value loop --
+exactly the kind of engine the ban exists to prevent.
+
+The card remains legal in Vintage and Legacy, where it sees occasional
+play in dedicated reanimator and graveyard-combo shells. In those formats
+it pairs naturally with Phyrexian Altar / Reveillark-style sacrifice
+loops and Protean Hulk lines, though faster reanimation suites (Reanimate,
+Animate Dead, Exhume) often outpace its engine speed in eternal formats.
+
+The Commander ban is a strong indicator of its raw power. In a multi-
+player format with 40-life starting totals and minimal answers to
+recurring permanent engines, the Rules Committee judged Recurring
+Nightmare too consistent a value loop to keep legal.
+
+Reserved List status keeps prices firm, typically in the $50-$120 range
+depending on condition. Demand persists from Vintage/Legacy reanimator
+shells and collectors despite the Commander ban.
+
+CONCLUSION
+----------
+Recurring Nightmare is one of the strongest reanimation cards in Magic.
+Its repeatable, self-returning nature makes it an engine rather than a
+one-shot, and the Commander ban testifies to its raw power. Reserved
+List status guarantees no reprint and keeps demand high, but with the
+card unavailable in Commander, demand now comes principally from Vintage
+and Legacy reanimator pilots and from collectors.
+
+Sources
+-------
+  * Scryfall, Recurring Nightmare:
+    https://scryfall.com/search?q=%21%22Recurring+Nightmare%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

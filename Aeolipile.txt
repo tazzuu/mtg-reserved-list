@@ -1,0 +1,83 @@
+AEOLIPILE
+=========
+
+CARD DETAILS
+------------
+Name:        Aeolipile
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: It deals 2 damage to any target.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aeolipile is a two-mana artifact that pays one more mana, taps, and
+sacrifices itself to deal 2 damage to any target. The card is a colorless
+burn-on-an-artifact, in the lineage of Pyrite Spellbomb (a much more
+efficient successor: {1} artifact, {1}{R} sacrifice for 2 damage AND a
+cantrip draw on sacrifice). For its era, Aeolipile was a flexible removal
+tool -- any deck could play it, no colored mana required.
+
+The "any target" clause is the key: Aeolipile can deal 2 damage to a
+player, a creature, or a planeswalker. This makes it a flexible one-time
+removal piece for small creatures or finishing damage to a low-life
+opponent. In 1994 the card filled a real role in early Magic before more
+efficient artifact burn was available.
+
+Key strengths:
+  * Colorless removal that fits any deck.
+  * "Any target" flexibility -- creatures, players, planeswalkers.
+  * Two mana up front, then one more on activation, for a flexible 2 damage.
+
+Mechanical drawbacks:
+  * One-shot -- sacrifices itself for 2 damage.
+  * No card draw or value rider; pure utility.
+  * Pyrite Spellbomb and Sunbeam Spellbomb provide cantrip riders for
+    similar function.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Aeolipile is comprehensively outclassed by Pyrite
+Spellbomb, which costs one fewer mana to cast, has the same 2-damage
+mode at an equivalent activation cost, and adds a cantrip on sacrifice.
+Engineered Explosives, Walking Ballista, and Hangarback Walker all
+provide better and more flexible artifact-based removal.
+
+Compared to legal alternatives:
+  * Pyrite Spellbomb -- strict upgrade (1-mana cast, cantrip rider).
+  * Walking Ballista -- scales with mana, more flexible.
+  * Mishra's Bauble / Urza's Bauble -- different cantrip artifacts.
+  * Engineered Explosives -- scalable mass removal.
+
+The only argument for Aeolipile is flavor (Antiquities/Fallen Empires
+old-school decks) or as a Daretti, Scrap Savant reanimation/sacrifice
+fodder piece -- and even in Daretti, Pyrite Spellbomb is strictly
+better.
+
+For artifact tribal Commander (Urza, Lord High Artificer; Bosh, Iron
+Golem) the card type matters, but you'd want efficient artifacts (Sol
+Ring, mana rocks, Workshop) rather than a 2-mana 2-damage one-shot.
+
+CONCLUSION
+----------
+Aeolipile is a competent but obsolete artifact burn piece, replaced
+strictly by Pyrite Spellbomb and other modern artifact-burn options. A
+collector's piece from Fallen Empires only, not competitively viable in
+modern Commander.
+
+Sources
+-------
+  * Scryfall, Aeolipile:
+    https://scryfall.com/search?q=%21%22Aeolipile%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

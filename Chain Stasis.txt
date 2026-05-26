@@ -1,0 +1,80 @@
+CHAIN STASIS
+============
+
+CARD DETAILS
+------------
+Name:        Chain Stasis
+Mana Cost:   {U}
+Type:        Instant
+Oracle Text: You may tap or untap target creature. Then that creature's controller may pay {2}{U}. If the player does, they may copy this spell and may choose a new target for that copy.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chain Stasis is a one-mana blue instant that taps or untaps a target creature.
+That alone is a respectable utility effect -- it can be used as a pseudo-Time
+Walk on a mana creature, a combat trick (tap a blocker, untap a vigilance-less
+attacker for surprise blocking), or to enable other tap/untap synergies. The
+"chain" rider lets the targeted creature's controller pay {2}{U} to copy the
+spell and retarget; this is the proto-version of Storm-style copying and is
+optional on each link.
+
+In multiplayer Commander, the chain mechanic introduces a political layer:
+opponents can voluntarily extend the chain to redirect the next link at
+someone else. Mechanically it is a one-sided tool for the caster most of the
+time, because nobody wants to pay {2}{U} to keep a chain going unless they
+have a reason.
+
+Key strengths:
+  * One mana to tap or untap any creature.
+  * Doubles as ramp on your own creature (untap a tapped mana producer).
+  * Combat-trick flexibility.
+  * Surprise interaction with Seedborn Muse / Awakening / Wilderness Reclamation
+    setups (untapping during opponents' turns chains differently in modern
+    rules templating).
+
+Mechanical drawbacks:
+  * Effect is small in isolation; the body of the card is mostly the chain
+    upside.
+  * Chain requires opponent buy-in; opponents will refuse unless it benefits
+    them.
+  * Does not handle big problems by itself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chain Stasis has a legitimate niche in untap-matters Commander builds. Decks
+led by Derevi, Empyrial Tactician; Arixmethes, Slumbering Isle; Pemmin's Aura
+combos; or any "tap/untap target creature" toolkit can use Chain Stasis as
+an instant-speed enabler for a single blue mana. With Kiki-Jiki or Pestermite
+combo lines around, an instant-speed untap that costs just one blue mana is
+genuinely useful.
+
+It also has flavor as one of the early "chain spell" designs (alongside
+Chain Lightning and Chain of Vapor). Among those, Chain of Vapor is much
+more powerful; Chain Stasis is essentially the curiosity of the cycle. In
+casual Commander it can earn a slot in a deck whose plan specifically wants
+cheap tap/untap effects.
+
+CONCLUSION
+----------
+Chain Stasis is one of the more genuinely playable Homelands cards thanks to
+its cheap mana cost and flexible mode. It is not a powerhouse, but it is a
+real role-player in untap-themed and tap-down Commander decks. Reserved List
+status preserves it as the only printed version of this exact effect.
+
+Sources
+-------
+  * Scryfall, Chain Stasis:
+    https://scryfall.com/search?q=%21%22Chain%20Stasis%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,94 @@
+FLOODED SHORELINE
+=================
+
+CARD DETAILS
+------------
+Name:        Flooded Shoreline
+Mana Cost:   {U}{U}
+Type:        Enchantment
+Oracle Text: {U}{U}, Return two Islands you control to their owner's hand: Return target creature to its owner's hand.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Flooded Shoreline is a two-mana mono-blue enchantment that gives its
+controller a repeatable creature-bounce ability. The activation costs {U}{U}
+plus returning two of your own Islands to your hand, and it returns one
+target creature to its owner's hand. Each activation effectively converts
+two Islands into a single Unsummon-style bounce, with the Islands replayable
+on future turns (subject to the one-land-per-turn rule).
+
+The card sits between a one-shot Unsummon and a true repeatable bounce
+engine. Each activation costs you two land drops and {U}{U} -- a serious
+tempo investment -- but the enchantment itself is permanent and the
+activation can be done at instant speed (it has no speed restriction in its
+activation cost). Over a long game it provides arbitrarily many bounces if
+you can rebuild your Island count, but each bounce is essentially a "skip
+two turns of mana" trade.
+
+Key strengths:
+  * Repeatable creature bounce in mono-blue, an effect that single-card
+    bounces rarely provide outside specific creatures (Man-o'-War, Aethersnipe).
+  * Cheap to deploy ({U}{U}, total CMC 2).
+  * Activation is instant-speed and can be done on opponents' turns, allowing
+    end-step bounces of important creatures.
+  * Synergizes with landfall payoffs (Tatyova, Aesi, Lotus Cobra, Felidar
+    Retreat) -- you bounce your own Islands and replay them, triggering
+    landfall and turning a "tempo loss" into "free triggers."
+
+Mechanical drawbacks:
+  * Returning two Islands per activation is a brutal mana setback in a vacuum
+    -- equivalent to skipping two land drops.
+  * Bounce, not removal -- the targeted creature returns to its owner's hand,
+    not the graveyard, and can be recast.
+  * Mono-blue color requirement (and Island-specific cost) means the card
+    will not work in decks that run few or no Islands; nonbasic-only mana
+    bases cannot activate it.
+  * Effect is slow card advantage at best; opponents can outpace it with
+    cheaper threats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Flooded Shoreline is a member of the Visions "color-shore" enchantment cycle.
+In modern Commander it sees almost no play because the bounce-for-two-Islands
+rate is dramatically worse than nearly every modern blue bounce option:
+Cyclonic Rift, Aether Spellbomb, Vapor Snag, and even a vanilla Unsummon
+are all better one-shot answers; AEther Adept and Man-o'-War provide bounce
+on a body.
+
+Where it has a small niche is in mono-blue landfall or Island-recursion
+shells. Decks running Crucible of Worlds, Ramunap Excavator, Aesi Tyrant of
+Gyre Strait, Tatyova Benthic Druid, or Patron of the Moon (Moonfolk land
+return) can recoup the Island cost by replaying lands from the graveyard,
+or by using bounce-replay as a trigger source. Patron of the Moon decks in
+particular are designed to return Islands to hand on demand, which makes
+Flooded Shoreline's "drawback" effectively a free trigger.
+
+In cEDH it has no place; the mana setback is fatal in a format where every
+mana matters.
+
+CONCLUSION
+----------
+Flooded Shoreline is a niche blue enchantment that converts two Islands and
+{U}{U} into a creature bounce, repeatedly. The rate is poor in isolation but
+becomes acceptable in landfall, land-recursion, or Moonfolk-style shells
+where returning Islands to hand is already valuable. A flavorful Reserved
+List curiosity for dedicated Island-bounce builds; outclassed by modern
+bounce spells in almost every other context.
+
+Sources
+-------
+  * Scryfall, Flooded Shoreline:
+    https://scryfall.com/search?q=%21%22Flooded%20Shoreline%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

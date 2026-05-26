@@ -1,0 +1,82 @@
+KROVIKAN HORROR
+===============
+
+CARD DETAILS
+------------
+Name:        Krovikan Horror
+Mana Cost:   {3}{B}
+Type:        Creature — Horror Spirit
+Oracle Text: At the beginning of the end step, if this card is in your graveyard with a creature card directly above it, you may return this card to your hand.
+             {1}, Sacrifice a creature: This creature deals 1 damage to any target.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Krovikan Horror is a four-mana 1/1 black creature with two abilities. First,
+it returns to your hand at end step if it sits in your graveyard with another
+creature card above it. Second, it can sacrifice any creature (including
+itself) for {1} to ping any target for 1 damage.
+
+The recursion is unusual: it works off the physical position of cards in your
+graveyard, not on a count. That technical "creature card above it" wording
+hails from Magic's early-rule era and is preserved in modern Oracle text.
+Practically, if a creature dies after the Horror enters the graveyard, the
+Horror returns to hand. Combined with self-sacrifice + recursion, the Horror
+becomes a recurring 1-damage source.
+
+Key strengths:
+  * Recursive Cuombajj Witches-style pinger when paired with a sacrifice
+    outlet and another creature dying after it.
+  * Combos with Sakura-Tribe Elder, Doomed Dissenter, or any token producer
+    that dies later to refill the Horror.
+  * Black: any mono-B or B-inclusive deck.
+
+Mechanical drawbacks:
+  * Four mana for a 1/1 is unimpressive on rate.
+  * The "creature card above it" recursion can be disrupted by anything that
+    reorders or empties the graveyard.
+  * Pings for only 1 damage.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Krovikan Horror has a real, if narrow, home in black aristocrats and sacrifice
+Commander decks. Commanders like Yawgmoth, Thran Physician; Mikaeus, the
+Unhallowed; Korvold, Fae-Cursed King; and Meren of Clan Nel Toth all generate
+recursive creature death, which feeds the Horror's recursion. Each sacrifice
+of the Horror plus another creature later in the turn returns the Horror to
+hand, ready to be cast again.
+
+The classic combo line: Krovikan Horror plus a self-sacrificing creature
+(Reassembling Skeleton, Bloodghast, Nether Traitor) plus a sacrifice outlet
+(Phyrexian Altar, Carrion Feeder). Each cycle deals 1 damage. With Phyrexian
+Altar, the cycle is also mana-neutral or mana-positive, producing infinite
+ping damage in the right shell. Note: this is a slow combo line in modern
+Commander, but it exists.
+
+Outside combo, the Horror is a fine value piece in any "creatures die" shell.
+The recursion is real, and a hand-returning 1/1 is much better than a one-
+shot 1/1.
+
+CONCLUSION
+----------
+Krovikan Horror is a niche but genuinely useful recursive engine in black
+aristocrats and sacrifice Commander decks. It supports combo lines with
+Phyrexian Altar and offers steady value in any "creatures die" shell. Not a
+staple, but a real role-player in the right deck.
+
+Sources
+-------
+  * Scryfall, Krovikan Horror:
+    https://scryfall.com/search?q=%21%22Krovikan+Horror%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,96 @@
+TETSUO UMEZAWA
+==============
+
+CARD DETAILS
+------------
+Name:        Tetsuo Umezawa
+Mana Cost:   {U}{B}{R}
+Type:        Legendary Creature — Human Archer
+Oracle Text: Tetsuo Umezawa can't be the target of Aura spells.
+             {U}{B}{B}{R}, {T}: Destroy target tapped or blocking creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tetsuo Umezawa is a three-mana 3/3 Grixis (blue/black/red) legendary
+Human Archer with two abilities: (1) he cannot be targeted by Aura
+spells, and (2) for {U}{B}{B}{R} + {T} he destroys any tapped or
+blocking creature.
+
+The activated ability is a hard, repeatable creature removal that
+costs four colored mana plus a tap. Note that "destroy" can be beaten
+by indestructible, and unlike many older "destroy" effects this one
+has NO "can't be regenerated" clause -- creatures with regeneration
+shields can regenerate against it. The activation hits any tapped
+creature (including creatures that have just attacked, since attacking
+creatures are tapped under normal rules) or any blocker.
+
+In Commander, the four-pip activation cost (UBBR) is steep but
+reasonable in a Grixis shell. Tetsuo can chain activations on a single
+turn given enough mana, taking out multiple tapped attackers or
+blockers in sequence. The activation is sorcery-vs-instant timing
+follows tap activation rules: it can be activated any time priority
+allows (instant speed by default), which is genuinely strong.
+
+Key strengths:
+  * Repeatable removal of tapped or blocking creatures.
+  * Grixis identity -- one of the few "legendary archer" commanders in
+    those colors.
+  * Aura-spell immunity helps against Confiscate / Treachery / Mind
+    Control.
+  * Cheap to cast at three mana ({U}{B}{R}).
+  * Instant-speed activation timing (he can kill an attacker mid-combat
+    just by virtue of the attacker being tapped).
+
+Mechanical drawbacks:
+  * Heavy mana commitment per activation -- {U}{B}{B}{R} is four pips
+    of colored mana.
+  * Doesn't have a "can't be regenerated" clause, so regenerating
+    creatures sidestep it.
+  * 3/3 body is below modern rate.
+  * Vulnerable to non-Aura removal (Murder, Path to Exile, etc.).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tetsuo Umezawa is a viable Grixis Commander or 99-card inclusion in
+tap-themed and removal-heavy shells. As a Commander, he leads a deck
+built around tap-creature enablers (Opposition, Glare of Subdual-style
+effects, Marshal's Anthem, Twiddle effects, opponent's-tap synergies)
+that turn opposing creatures into removable targets. He also rewards
+keeping mana up on opponents' turns to snipe attackers and blockers as
+they appear.
+
+Modern Grixis alternatives are numerous: Marchesa, the Black Rose
+(counters + recursion); Yidris, Maelstrom Wielder (cascade); Tasigur or
+Kess spellslinger; Nicol Bolas, the Ravager. None are direct functional
+analogs to Tetsuo, but each is more powerful in raw terms.
+
+Tetsuo's niche is "Grixis archer/assassin tap-control" -- a flavorful,
+mechanically interesting build that wants a Visara/Royal Assassin-style
+game plan in three colors. He is one of the few Reserved List Legends
+commanders with a real, playable archetype around him.
+
+CONCLUSION
+----------
+Tetsuo Umezawa is a real, flavorful Grixis commander with an
+interesting tap-removal archetype. Legal in Commander. The four-pip
+activation cost ({U}{B}{B}{R}) is steep, requiring a mana-heavy Grixis
+shell, but the instant-speed sniping of tapped or blocking creatures is
+genuinely powerful. A build-around but a real one.
+
+Sources
+-------
+  * Scryfall, Tetsuo Umezawa:
+    https://scryfall.com/search?q=%21%22Tetsuo%20Umezawa%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

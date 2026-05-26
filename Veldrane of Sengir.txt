@@ -1,0 +1,78 @@
+VELDRANE OF SENGIR
+==================
+
+CARD DETAILS
+------------
+Name:        Veldrane of Sengir
+Mana Cost:   {5}{B}{B}
+Type:        Legendary Creature — Human Rogue
+Oracle Text: {1}{B}{B}: Veldrane gets -3/-0 and gains forestwalk until end of turn. (It can't be blocked as long as defending player controls a Forest.)
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Veldrane of Sengir is a 5/5 legendary Human Rogue for seven mana with
+an activated ability: pay {1}{B}{B} to give him -3/-0 and forestwalk
+for the turn. The "shrink himself for evasion" mechanic is unusual;
+the practical effect is that Veldrane can become a 2/5 unblockable
+attacker against any opponent running Forests.
+
+The seven-mana cost is the immediate problem. By turn 7, most Commander
+games have established threats much stronger than a 5/5 with a conditional
+landwalk activation. The activation cost ({1}{B}{B}) is also steep for a
+single-turn forestwalk and demands a double-black commitment. Compared
+to other mono-black legends of similar mana cost -- Drana, Liberator
+of Malakir; Liliana, Heretical Healer's flip side; Yawgmoth, Thran
+Physician -- Veldrane is dramatically less impactful.
+
+Key strengths:
+  * 5/5 body in mono-black.
+  * Forestwalk is a real evasion ability against green opponents.
+  * Legendary, so eligible as a Commander.
+  * Rogue creature type slots into Rogue tribal builds.
+
+Mechanical drawbacks:
+  * Seven mana is very slow.
+  * Activated ability is expensive ({1}{B}{B}) and shrinks his power.
+  * Forestwalk is conditional on opponent Forests.
+  * No flying, no trample, no haste.
+  * The Sengir name without the Vampire type means he doesn't trigger
+    Vampire tribal payoffs.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Veldrane of Sengir has essentially no competitive use in Commander. As a
+commander, his seven-mana cost and conditional ability make him a
+suboptimal pick compared to nearly every other mono-black option. As a 99
+in a Sengir-themed deck (Baron Sengir as commander, Grandmother Sengir, all
+the Homelands Sengir-named cards as flavor 99s), Veldrane is one of the
+Sengir-tribe completionist picks.
+
+The Rogue type fits into Rogue tribal builds led by commanders such as
+Anowon, the Ruin Thief or Yuriko, the Tiger's Shadow, where mill and
+ninjutsu / unblockable-Rogue payoffs reward any creature of the type.
+Even there, Veldrane is competing with much cheaper and more impactful
+Rogue options. Pure flavor pick.
+
+CONCLUSION
+----------
+Veldrane of Sengir is one of the lesser Homelands legends. A 5/5 for seven
+mana with a self-shrinking landwalk activation. A flavor inclusion in
+Sengir-themed Commander decks; nothing more.
+
+Sources
+-------
+  * Scryfall, Veldrane of Sengir:
+    https://scryfall.com/search?q=%21%22Veldrane%20of%20Sengir%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

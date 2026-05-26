@@ -1,0 +1,89 @@
+ISLAND OF WAK-WAK
+=================
+
+CARD DETAILS
+------------
+Name:        Island of Wak-Wak
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Target creature with flying has base power 0 until end of turn.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Island of Wak-Wak is a colorless utility land (it does not actually produce
+mana -- importantly, this land does not have the Island subtype, so it
+does not tap for blue) whose {T} ability sets a target flying creature's
+base power to 0 until end of turn. There is no "once per turn" restriction
+in the current oracle text, so untap effects (Voltaic Key, untap-on-end-step
+effects, etc.) can let the land fire multiple times in a single turn. The
+"base power" wording means any +X/+Y modifiers still apply afterwards: a
+4/4 Serra Angel with a +1/+1 counter is reduced to 1/4 (base power 0,
++1 from the counter), not all the way to 0.
+
+The effect is a soft anti-flying tool: by default it neuters one attacker
+per turn (since {T} taps it and lands don't typically untap mid-turn) at
+the cost of a land drop. It can be used defensively in the opponent's
+combat to blank an incoming flier, or offensively to clear a blocker out
+of the way. It does not destroy the creature, however -- the creature
+survives the turn and returns to normal power next turn.
+
+Key strengths:
+  * Free activation (no mana cost).
+  * Reusable every turn cycle, and can be untapped for repeated use in a
+    single turn with Voltaic Key / Patriar's Seal / Unwinding Clock type
+    effects.
+  * Effective against single large fliers.
+  * On a land, so doesn't compete with creature or spell slots.
+
+Mechanical drawbacks:
+  * Practically once per turn without untap support -- doesn't stop swarms
+    of fliers.
+  * Only affects power, so it doesn't kill the creature (toughness remains).
+  * Useless against ground-based threats.
+  * Does not tap for mana.
+  * Vulnerable to land destruction.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Island of Wak-Wak occupies an awkward niche in modern Commander. The
+effect is real -- neutralizing a Drakuseth, Maw of Flames or a Razaketh,
+the Foulblooded for a turn can swing a game -- but the "once per turn"
+and "single target" limits make it weak against the multi-permanent boards
+typical of Commander. Modern alternatives that do the job better include
+Maze of Ith (untap target attacking creature; prevent all combat damage
+it would deal this turn, any-target version), Glacial Chasm (no creature
+combat damage to you), and Kor Haven (similar to Maze of Ith).
+
+In a deck that specifically wants to lock down individual fliers turn after
+turn -- e.g., a Sephara, Sky's Blade hate deck or a deck preparing for an
+expected flying-heavy meta -- Wak-Wak earns consideration as a flavorful
+fifth or sixth utility land. For most builds, Maze of Ith covers any
+attacker regardless of flying, making it a strict upgrade in flexibility.
+
+Price: Reserved List Arabian Nights, typically mid- to high-three-figure
+dollars for played copies. Not justified by raw power; collector premium.
+
+CONCLUSION
+----------
+Island of Wak-Wak is a flavorful Arabian Nights utility land whose effect
+is real but easily eclipsed by Maze of Ith and other modern any-attacker
+shutdown lands. Mostly a collector's piece today. Suitable for flavor or
+themed decks; not a competitive inclusion in any tier of Commander play.
+
+Sources
+-------
+  * Scryfall, Island of Wak-Wak:
+    https://scryfall.com/search?q=%21%22Island+of+Wak-Wak%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

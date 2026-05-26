@@ -1,0 +1,108 @@
+TELIM'TOR'S EDICT
+=================
+
+CARD DETAILS
+------------
+Name:        Telim'Tor's Edict
+Mana Cost:   {R}
+Type:        Instant
+Oracle Text: Exile target permanent you own or control.
+             Draw a card at the beginning of the next turn's upkeep.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Telim'Tor's Edict is a one-mana red instant that exiles a permanent you
+own or control, with a delayed cantrip on the next turn's upkeep. The
+restriction is critical: you can only exile your own permanents (or
+permanents you own that someone else controls), making this a
+self-bouncing utility spell, not a removal piece.
+
+The card has a handful of clearly intended uses. First, it's a way to
+rescue your own permanents from imminent removal -- a Doom Blade
+incoming, exile your creature into safety, draw a card next turn. The
+exiled card is gone forever, however -- unlike a flicker effect, this
+permanently sends the permanent into exile. The cantrip is the
+consolation prize.
+
+Second, it interacts with "stolen" permanents. If an opponent takes
+control of your creature with Control Magic, Bribery, or similar
+effects, Telim'Tor's Edict targets a permanent you OWN (not control),
+so you can exile your stolen card to deny the thief. Combined with the
+cantrip, the answer is mana-efficient.
+
+Third, it can exile permanents that would otherwise leave your
+graveyard problem-permanents (saga sacrifices, lingering tokens you
+want gone). In sacrifice-payoff and self-recursion decks, the exile
+clause is an effect, not a cost -- some payoffs trigger on exile.
+
+Key strengths:
+  * One mana for a cantrip with a sacrifice-style exile effect.
+  * Saves your permanents from removal in response.
+  * Counters opponents stealing your creatures (you exile your own
+    card to deny them).
+  * Triggers ETB-from-exile effects (Stonecoil Serpent and similar
+    aren't relevant here, but exile-cares cards like Eldrazi Spawn
+    sacrifice payoffs are).
+  * Cantrip preserves card advantage.
+
+Mechanical drawbacks:
+  * Cannot target opponents' permanents -- not a removal spell.
+  * Exile is permanent: the saved permanent is gone forever.
+  * Sorcery- or instant-speed answers to removal in red are rare
+    enough that this is genuinely useful, but its narrow application
+    limits its value.
+  * Delayed cantrip (next upkeep), not immediate draw.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Telim'Tor's Edict is a niche utility spell that earns
+slots in decks worried about creature theft, decks with exile-from-
+play synergies, or decks that simply want a cheap red cantrip with
+an effect. The Edict can:
+
+  * Save your commander or a key creature from an incoming removal
+    spell (one mana, instant speed, cantrip) -- a real defensive
+    utility.
+  * Reclaim a creature an opponent has stolen via Bribery or Control
+    Magic -- you own the card, so you can exile it out from under
+    them.
+  * Sacrifice a token or unwanted permanent for a delayed cantrip.
+
+Modern alternatives include Otherworldly Journey ({1}{W}, exile and
+return at end of turn), Conjurer's Closet (5-mana repeatable blink),
+and similar flicker effects. Telim'Tor's Edict differs in that the
+exiled permanent does NOT return -- it's a true exile, not a flicker.
+That makes it weaker for ETB-loop strategies but better for
+permanently denying opponents stolen permanents.
+
+In a Goad-and-Theft meta where opponents frequently steal creatures
+(Marchesa, the Black Rose; Xanathar, Guild Kingpin) Telim'Tor's Edict
+is a real answer at a low cost. Outside that meta, the card is a
+flavor inclusion.
+
+CONCLUSION
+----------
+Telim'Tor's Edict is a one-mana red instant that exiles your own
+permanents for a delayed cantrip -- a niche defensive utility against
+removal and against creature theft. Not a removal spell despite its
+name; rather, a self-targeted save-and-draw effect with real
+applications in specific metas. A flavorful Reserved List utility
+spell with genuine, if narrow, Commander applications.
+
+Sources
+-------
+  * Scryfall, Telim'Tor's Edict:
+    https://scryfall.com/search?q=%21%22Telim%27Tor%27s+Edict%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

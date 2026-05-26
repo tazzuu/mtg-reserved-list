@@ -1,0 +1,107 @@
+PREACHER
+========
+
+CARD DETAILS
+------------
+Name:        Preacher
+Mana Cost:   {1}{W}{W}
+Type:        Creature — Human Cleric
+Oracle Text: You may choose not to untap this creature during your untap step.
+             {T}: For as long as this creature remains tapped, gain control of target creature of an opponent's choice they control.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Preacher is one of The Dark's most-discussed cards because of an unusual
+"stay tapped" control-magic ability. The static line lets you choose not to
+untap Preacher during your untap step; the activation is {T}, and for as
+long as Preacher remains tapped, you gain control of a target creature an
+opponent controls -- but THEY pick which of their creatures it is. The
+steal is open-ended in duration: it persists until Preacher untaps or
+leaves the battlefield, so the practical play is to keep Preacher tapped
+indefinitely to lock down the stolen creature.
+
+The mechanic is unique among white control magic. It is not destruction or
+exile; it is an indefinite control change with no mana cost beyond the
+initial tap, but it ties Preacher up. Once committed, you lose access to
+Preacher as a future steal engine and you risk both Preacher and the
+stolen creature returning to its owner if Preacher dies or is bounced.
+Because the opponent chooses, they will hand over their least valuable
+creature in almost every case -- a mana dork, a token, or a chump blocker.
+
+Key strengths:
+  * No-mana, repeatable-style theft so long as Preacher survives tapped.
+  * Three mana for an open-ended control-magic effect with no time limit.
+  * Acts as a soft Pacifism on the stolen creature -- even taking a 0/1
+    token away from an opponent removes a chump or sacrifice fodder.
+  * White's color pie rarely offers creature-stealing at all, so the niche
+    is real.
+
+Mechanical drawbacks:
+  * 1/1 body dies trivially to any combat or spot removal, which also
+    instantly returns the stolen creature to its owner.
+  * Opponent chooses which creature you get -- almost always their worst
+    legal option, often a 1/1 mana dork or token.
+  * Preacher is locked tapped to maintain the effect; you cannot reuse the
+    ability to grab a different creature without first releasing the
+    current one (which gives the creature back) and re-tapping next turn.
+  * Cannot attack or block while sustaining the steal.
+  * Sorcery-speed-feel: tapping during your main phase means opponents
+    have a window to respond on their next turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Preacher is a legitimately interesting Commander card with a real niche. In
+Cleric tribal decks led by Edgar Markov, Heliod, Sun-Crowned, or Oloro,
+Ageless Ascetic, Preacher offers white-aligned creature theft, which is
+otherwise nearly absent from the color's identity. Compared to one-shot
+control magic, Preacher's trade-off is unique:
+
+  * Mind Control / Confiscate: one-shot, expensive, but you keep the
+    creature even if the Aura is removed (no -- destroying the Aura
+    returns the creature; same fragility either way).
+  * Treachery: free (untap five lands) but one-shot.
+  * Agent of Treachery: one-shot ETB.
+  * Memnarch: repeatable, but in blue and very mana-intensive.
+
+Where Preacher differs is in the indefinite duration (you can hold a
+stolen creature for the entire game so long as Preacher stays alive and
+tapped) but at the cost of the opponent choosing which creature you steal.
+The realistic play pattern is: an opponent presents a meaningful creature
+alongside a Birds of Paradise or a Soldier token; you steal the Bird or
+the token. That denies them a blocker, hoses a sacrifice outlet, or simply
+removes a mana source -- modest value rather than game-warping theft.
+
+Preacher rewards specific board states. Against an opponent who has
+exactly one creature on the battlefield -- usually their commander or
+key threat -- Preacher mandatorily steals that creature, which can be
+crushing. In a wide creature pod the value collapses to "lock down their
+worst creature."
+
+CONCLUSION
+----------
+Preacher is a clever and unusual long-lockdown creature-theft engine that
+shines when opponents commit only one or two creatures to the board. Its
+rate (three mana, then a free, indefinite tap to steal) is excellent in
+the abstract; the catches are that the opponent picks the target, that
+Preacher must stay tapped to keep its prize, and that a 1/1 body is
+fragile. A legitimately interesting Reserved List card in the right
+metagame and one of The Dark's most distinctive designs.
+
+Sources
+-------
+  * Scryfall, Preacher (The Dark):
+    https://scryfall.com/search?q=%21%22Preacher%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

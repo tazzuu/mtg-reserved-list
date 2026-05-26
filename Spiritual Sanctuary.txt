@@ -1,0 +1,108 @@
+SPIRITUAL SANCTUARY
+===================
+
+CARD DETAILS
+------------
+Name:        Spiritual Sanctuary
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: At the beginning of each player's upkeep, if that player controls a Plains, they gain 1 life.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spiritual Sanctuary is a four-mana white enchantment whose modern
+Oracle text triggers at the beginning of each player's upkeep: if
+that player controls at least one Plains, they gain 1 life. The
+trigger is a flat 1 life per upkeep, not scaling with Plains count
+-- one Plains or twenty, the trigger gains the same 1 life.
+
+Under the modern reading, the card is symmetric, low-impact lifegain
+tied to Plains control. In a multiplayer Commander pod, the
+enchantment triggers once for each player who controls a Plains,
+which means it provides 1 life to anyone running white. Over a
+typical pod cycle that is a handful of triggers per round at most,
+each worth a single life point.
+
+The card is cheap to keep online once cast, but it provides a
+trickle of lifegain rather than a meaningful engine. Its primary
+value is generating recurring "you gained life" triggers for
+lifegain-payoff cards.
+
+Key strengths:
+  * Recurring "you gained life" trigger for lifegain payoffs
+    (Karlov of the Ghost Council, Trelasarra, Moon Dancer; Vito,
+    Thorn of the Dusk Rose; Heliod, Sun-Crowned; Bolas's
+    Citadel-style life-as-resource shells).
+  * In multiplayer pods, multiple opponents with Plains each
+    contribute a separate trigger per round -- useful for
+    Soul Sisters / Aetherflux Reservoir-style "number of times
+    you gained life" counts.
+  * Plays around damage-prevention restrictions; the trigger
+    fires on upkeep regardless of board state.
+
+Mechanical drawbacks:
+  * Only 1 life per trigger, not scaling with Plains count -- a
+    trickle, not a flood.
+  * Four-mana cost ({2}{W}{W}) is steep for the rate of
+    lifegain provided.
+  * Symmetric -- opponents with Plains also gain life.
+  * Useless against decks without Plains (mono-red, mono-black,
+    most three-color decks running shocklands as non-Plains).
+  * Lifegain alone doesn't win games; the card needs a payoff
+    to justify the slot.
+  * Enchantment removal trivially answers it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spiritual Sanctuary has a marginal niche in mono-white or
+Selesnya/Orzhov lifegain-trigger-counting shells. In a Heliod,
+Sun-Crowned or Trelasarra lifegain deck where every "you gained
+life" event matters more than the amount, the recurring upkeep
+trigger has some value -- especially because it triggers on each
+player's upkeep, potentially three or four times around the table.
+
+Legal alternatives generate far more triggers per turn: Soul
+Warden and Soul's Attendant (1 life per creature ETB), Suture
+Priest, Auriok Champion, Authority of the Consuls, Essence
+Warden, Trostani's Judgment-payoff cards, and many others. These
+typically scale with the board state and produce many more
+triggers than Spiritual Sanctuary's once-per-upkeep cadence.
+
+The flat 1-life payout makes Spiritual Sanctuary much weaker
+than the original (pre-erratta) versions of the card that some
+players remember, in which it scaled with Plains count or mana
+production. Under the modern Oracle, it is a trigger-counter
+more than a lifegain engine.
+
+The card's Reserved List status keeps its price high, which
+limits casual play. For lifegain-trigger-counting payoff decks,
+Soul Warden and the Soul Sisters are budget substitutes that
+produce more triggers.
+
+CONCLUSION
+----------
+Spiritual Sanctuary is a four-mana white enchantment that grants
+each player with a Plains 1 life on their upkeep. Under the
+modern Oracle it is a trickle-lifegain trigger engine rather
+than a scaling life machine. It has marginal use in lifegain-
+trigger-counting decks, but Soul Warden and modern Soul Sisters
+provide more triggers more cheaply. Worth playing primarily for
+Reserved List flavor in dedicated white lifegain shells.
+
+Sources
+-------
+  * Scryfall, Spiritual Sanctuary:
+    https://scryfall.com/search?q=%21%22Spiritual%20Sanctuary%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

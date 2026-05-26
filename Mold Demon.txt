@@ -1,0 +1,97 @@
+MOLD DEMON
+==========
+
+CARD DETAILS
+------------
+Name:        Mold Demon
+Mana Cost:   {5}{B}{B}
+Type:        Creature — Fungus Demon
+Oracle Text: When this creature enters, sacrifice it unless you sacrifice two Swamps.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mold Demon is a seven-mana ({5}{B}{B}) ground Demon (no flying) whose ETB
+ability demands a steep tax: sacrifice two SWAMPS specifically, or you
+sacrifice the Demon. The Swamp requirement is a much harder restriction
+than "any two lands" -- only basic Swamps and Swamp-typed lands (Urborg,
+Tomb of Yawgmoth turns nothing on; you need actual Swamp-typed lands
+already in play) qualify, which locks the card into mono-black or near-
+mono-black manabases. The body is a vanilla beater (no evasion, no
+keyword abilities); in original printing it is a 6/6, but on rate for
+modern formats a seven-mana ground 6/6 with a two-Swamp ETB tax is
+effectively a punishing five-card resource investment for a vanilla
+threat.
+
+The card's only real angle in modern play is land-sacrifice synergy. If
+you WANT to sacrifice Swamps (because you are running a Lord Windgrace
+landfall-from-graveyard shell, Crucible of Worlds plus fetchlands,
+World Shaper, or Titania, Protector of Argoth in a black-included
+build), Mold Demon converts what would be a downside into "sacrifice
+two Swamps AND get a 6/6 ground body." Even so the Swamp-only
+requirement is restrictive -- a Bayou or Verdant Catacombs doesn't
+count, only an actual Swamp-typed land.
+
+Key strengths:
+  * 6/6 ground body is a real clock against weak boards.
+  * Can be enabled by Crucible of Worlds / Ramunap Excavator land-
+    recursion loops in mono-black.
+  * Triggers land-sacrifice payoffs (Lord Windgrace, World Shaper,
+    Titania) on entry.
+  * Reserved List "interesting" card -- demon tribal flavor.
+
+Mechanical drawbacks:
+  * Seven mana plus two Swamps is a backbreaking tempo cost.
+  * No flying, no evasion -- a 6/6 ground body is easily chump-blocked.
+  * The Swamp-specific requirement locks it into mono-black manabases.
+  * Without land-sacrifice synergy, the card is essentially "pay seven,
+    sacrifice two Swamps" -- usually a losing exchange.
+  * Vulnerable to all standard removal once on the battlefield.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mold Demon is essentially unplayable in tuned Commander shells. As a
+beater he is far outclassed by Reaper from the Abyss, Rune-Scarred
+Demon, Ob Nixilis, the Fallen, or any of dozens of better seven-mana
+black creatures -- all of which fly. As a demon tribal piece (Liesa,
+Forgotten Archangel; Rakdos, Lord of Riots), he is too expensive and
+too land-hungry, and the lack of flying is a major liability for a
+demon.
+
+The only legitimate home is a Lord Windgrace or mono-black land-
+recursion shell that already wants to fling Swamps into the graveyard
+for value. There Mold Demon converts what would be a downside into
+"sacrifice two Swamps AND get a 6/6 body on board." Even so, Worm
+Harvest, Crop Rotation, and Splendid Reclamation do similar work with
+much more upside. The mono-black-only Swamp requirement also blocks
+this synergy in three-color Lord Windgrace himself unless your manabase
+is heavy on Swamps and Swamp-typed lands.
+
+For pure flavor demon tribal or "underplayed Legends rares" theme
+decks, Mold Demon is a curiosity. He is unlikely to make a real cut
+otherwise.
+
+CONCLUSION
+----------
+Mold Demon is a niche Reserved List demon with an enormous Swamp-
+sacrifice ETB tax that makes him unplayable outside of mono-black
+land-sacrifice synergy shells. The lack of flying and the Swamp-only
+requirement compound the cost. Legal in Commander but one of the
+weakest finishers in the format on raw rate. A flavor pick only.
+
+Sources
+-------
+  * Scryfall, Mold Demon:
+    https://scryfall.com/search?q=%21%22Mold%20Demon%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

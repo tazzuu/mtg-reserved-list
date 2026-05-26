@@ -1,0 +1,84 @@
+TIMMERIAN FIENDS
+================
+
+CARD DETAILS
+------------
+Name:        Timmerian Fiends
+Mana Cost:   {1}{B}{B}
+Type:        Creature — Horror
+Oracle Text: Remove this card from your deck before playing if you're not playing for ante.
+             {B}{B}{B}, Sacrifice this creature: The owner of target artifact may ante the top card of their library. If that player doesn't, exchange ownership of that artifact and Timmerian Fiends. Put the artifact card into your graveyard and Timmerian Fiends from anywhere into that player's graveyard. This change in ownership is permanent.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Timmerian Fiends is a 2/2 Horror for three mana ({1}{B}{B}) with one of
+the most unusual abilities in Magic's history: for {B}{B}{B} and a sacrifice
+of itself, it offers to trade ownership of itself for a target artifact,
+with the artifact's owner having the option to ante a card to prevent the
+trade. The card is one of the very few that interacts with ante, and its
+opening line ("Remove this card from your deck before playing if you're not
+playing for ante.") makes the play status explicit.
+
+Ante is functionally dead in modern Magic. The DCI banned ante-related
+cards from sanctioned play decades ago, and ante itself is a vestigial
+mechanic from Alpha-era design. The ability of Timmerian Fiends is thus
+effectively non-functional in any competitive or sanctioned environment,
+because the ante step does not happen.
+
+The Commander rules specifically ban cards that reference ante. Timmerian
+Fiends is on the Commander banned list (along with Amulet of Quoz, Bronze
+Tablet, Contract from Below, Darkpact, Demonic Attorney, Jeweled Bird,
+Rebirth, and Tempest Efreet) precisely because of its ante reference.
+
+Key strengths:
+  * Unique exchange mechanic in design history.
+  * Collector / curiosity value.
+
+Mechanical drawbacks:
+  * References ante.
+  * Banned in Commander due to ante reference.
+  * Triple-black activation ({B}{B}{B}) on top of a three-mana body.
+  * Sacrifices itself on activation.
+  * The 2/2 for three body is mediocre even if the ability worked.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+               part of sanctioned play.
+  * Legacy:    Banned.
+               in sanctioned play; in practice not seen.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Timmerian Fiends is banned in Commander -- not for power level, but as part
+of the format's blanket ban on ante-referencing cards. The Commander Rules
+Committee has consistently maintained that cards involving ante are not
+allowed in the format because of the legal and gameplay weirdness of
+trading ownership of real cards as part of a casual game.
+
+Practically speaking, even if the card were legal, the ability triggers an
+ante interaction that does not occur in unsanctioned play, the trade-target
+is restricted to artifacts, and the activation cost of {B}{B}{B} plus
+self-sacrifice is steep. It is purely a collector and historical curiosity.
+The Reserved List status is somewhat ironic given that the card cannot be
+legally played in the format where its rarity matters most.
+
+CONCLUSION
+----------
+Timmerian Fiends is one of Magic's strangest cards: a 2/2 Horror for
+{1}{B}{B} that trades itself for an artifact via an ante-based mechanic
+activated for {B}{B}{B}. Banned in Commander as one of the ante-referencing
+cards. A collector and historian's piece; not a deck-build option.
+
+Sources
+-------
+  * Scryfall, Timmerian Fiends:
+    https://scryfall.com/search?q=%21%22Timmerian%20Fiends%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,111 @@
+EQUIPOISE
+=========
+
+CARD DETAILS
+------------
+Name:        Equipoise
+Mana Cost:   {2}{W}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, for each land target player controls in excess of the number you control, choose a land that player controls, then the chosen permanents phase out. Repeat this process for artifacts and creatures. (While they're phased out, they're treated as though they don't exist. They phase in before that player untaps during their next untap step.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Equipoise is one of the most unique catch-up cards ever printed. Each
+upkeep, the controller chooses a single target player (the trigger
+references "target player" -- one opponent, not all). The trigger then
+walks through three permanent types in sequence: lands, artifacts, and
+creatures. For each type, if that opponent controls more than the
+controller, enough of the opponent's permanents of that type are chosen
+to phase out until the count matches the controller's count.
+
+So if you have 3 lands, 1 artifact, and 1 creature, and the target
+opponent has 7 lands, 4 artifacts, and 10 creatures, then 4 lands, 3
+artifacts, and 9 creatures of the target opponent's permanents phase
+out. Phased-out permanents are essentially gone: they cannot be targeted,
+do not contribute abilities, do not block, and do not tap for mana. They
+phase back in just before that opponent's next untap step.
+
+The trigger affects only ONE chosen opponent per upkeep, but it covers
+ALL THREE permanent types simultaneously -- so a single Equipoise trigger
+can simultaneously gut an opponent's lands, artifacts, and creatures down
+to your level. In a multiplayer pod, the controller chooses which
+opponent to target each turn, allowing flexible focus.
+
+Key strengths:
+  * Hits all three permanent types in one trigger -- a single Equipoise
+    upkeep can dismantle an opponent's entire board.
+  * Phasing dodges hexproof, indestructible, regenerate, ward,
+    protection, and other targeting/removal protection effects.
+  * Repeats every upkeep -- a long-term catch-up engine.
+  * Asymmetric against decks that out-board you on any axis.
+  * Three-mana cost is very cheap for the effect.
+  * Choice of target opponent each turn lets the controller focus on the
+    most threatening player.
+
+Mechanical drawbacks:
+  * Phasing returns at the target opponent's next untap step, so the
+    effect is temporary unless repeated.
+  * Useless or harmful in mirror situations where you are ahead on all
+    three counts.
+  * Only targets one opponent per upkeep -- the other opponents in a
+    multiplayer pod are untouched each cycle.
+  * Awkward in mono-white decks that already want to be ahead on board.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Equipoise has a real home in mono-white or white-based control decks that
+expect to be behind on board. Decks like Kambal, Consul of Allocation;
+Elesh Norn stax variants; or Avacyn, Angel of Hope big-mana white can use
+it to claw back parity. Phasing out four of an opponent's lands while
+they have only three of yours is essentially a Stone Rain every turn,
+and the simultaneous handling of artifacts and creatures means a single
+Equipoise upkeep can erase the bulk of one opponent's board state.
+
+In multiplayer Commander it is especially strong because being behind on
+board is the default for control decks. The single-target restriction is
+both a feature and a limitation: you can focus all the pressure on the
+biggest threat, but the other opponents continue developing freely. Used
+correctly, this lets a control player politically manage the table by
+choosing whose turn it is to be "the target" each cycle.
+
+It also pairs well with phasing payoffs and with effects that delay
+opposing untap steps (Time Stop variants, Stasis) to keep phased
+permanents off the board longer.
+
+The card has gotten more attention in the post-Phasing-revival era (since
+the Time Spiral mechanic returns periodically) and the modern templating
+clarifies how it interacts with the current Phasing rules.
+
+It is not a competitive cEDH card -- too slow, too narrow in scope --
+but in casual to mid-high power white control, it is a legitimate and
+unique tool.
+
+CONCLUSION
+----------
+Equipoise is a fascinating, mostly unique design: a repeating catch-up
+engine that, in a single upkeep trigger, phases out a single target
+opponent's lands, artifacts, AND creatures down to the controller's
+counts. Best in mono-white control decks that lean on being behind on
+board, it provides genuine asymmetric value the longer the game runs
+and gives the controller political flexibility in choosing whom to
+target each turn. A standout Visions Reserved List card for white
+control players.
+
+Sources
+-------
+  * Scryfall, Equipoise:
+    https://scryfall.com/search?q=%21%22Equipoise%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

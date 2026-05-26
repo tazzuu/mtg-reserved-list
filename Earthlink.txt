@@ -1,0 +1,90 @@
+EARTHLINK
+=========
+
+CARD DETAILS
+------------
+Name:        Earthlink
+Mana Cost:   {3}{B}{R}{G}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, sacrifice this enchantment unless you pay {2}.
+             Whenever a creature dies, that creature's controller sacrifices a land of their choice.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Earthlink is a six-mana Jund-colored enchantment that triggers whenever any
+creature dies: that creature's controller sacrifices a land of their choice.
+The trigger is symmetric and applies to every creature death at the table,
+including tokens. In a Commander game with three opponents and routine
+creature trading, it can carve through everyone's manabase very quickly.
+
+On top of the trigger, Earthlink also carries an upkeep tax: at the
+beginning of your upkeep, sacrifice it unless you pay {2}. That means the
+controller is paying two mana every turn just to keep the enchantment
+around, on top of the six-mana entry cost. The colored mana requirement is
+a single {B}{R}{G} alongside three generic, so the spell is castable in
+any deck with access to all three colors -- a real change from being
+restricted to dedicated mana-doubling builds. Once it resolves, it
+interacts with combat, sweepers, and creature-based removal to strip lands
+from opponents.
+
+Key strengths:
+  * Land destruction stapled to every creature death in the game.
+  * Symmetric, but easily made one-sided in token swarm or aristocrats decks
+    that produce far more creature deaths on opponents than on you.
+  * Tokens dying still trigger it, so a Bitterblossom or Endrek Sahr table
+    can ruin opposing manabases.
+
+Mechanical drawbacks:
+  * Three-color requirement ({B}{R}{G}) restricts the card to Jund-color
+    decks.
+  * Upkeep tax of {2} each turn -- two extra mana per turn to sustain.
+  * Symmetric: you will lose lands too, often more than opponents if you're
+    the aggressor.
+  * Six mana plus ongoing upkeep is slow.
+  * Land destruction is socially controversial in Commander pods.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Earthlink is a niche "group-slug" enchantment with two natural homes: chaos /
+stax decks that want to grind everyone down, and token-aristocrats decks
+that can churn out sacrificial fodder to break symmetry. Korvold, Prossh,
+Marchesa, Meren, and Jund-colored aristocrats commanders are the
+natural fits.
+
+The mass land destruction angle is its real power: in a stax shell with
+Smokestack, Pernicious Deed, Bane of Progress, or Wrath of God, Earthlink
+turns every board wipe into a Mana Drought as well. This is potent but also
+unpopular at most casual tables -- many Commander pods consider repeated
+mass land destruction grounds for asking the deck to be benched.
+
+Compared with dedicated land hate (Sinkhole, Strip Mine, Wasteland,
+Armageddon, Catastrophe, Ruination), Earthlink is more durable and scaling,
+but its six-mana entry, ongoing {2} upkeep tax, and three-color requirement
+make it a slow ramp into ongoing pressure rather than an immediate
+disruption.
+
+CONCLUSION
+----------
+Earthlink is a powerful but socially risky card in Commander. In the right
+Jund aristocrats or stax shell it functions as a permanent land-grinder
+attached to every creature death. Played at a casual table it can sour the
+game quickly. Reserved List ensures the card stays expensive and rare. Use
+with intent and table buy-in.
+
+Sources
+-------
+  * Scryfall, Earthlink:
+    https://scryfall.com/search?q=%21%22Earthlink%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

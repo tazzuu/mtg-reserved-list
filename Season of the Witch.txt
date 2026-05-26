@@ -1,0 +1,114 @@
+SEASON OF THE WITCH
+===================
+
+CARD DETAILS
+------------
+Name:        Season of the Witch
+Mana Cost:   {B}{B}{B}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, sacrifice this enchantment unless you pay 2 life.
+             At the beginning of the end step, destroy all untapped creatures that didn't attack this turn, except for creatures that couldn't attack.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Season of the Witch is a "must-attack" group-slug enchantment. At the
+beginning of the end step (once each turn, not per-player), it DESTROYS
+all untapped creatures across the table that didn't attack that turn,
+except for creatures that couldn't attack. Combined with the upkeep tax
+-- sacrifice this enchantment unless you pay 2 life -- the card asks 2
+life per turn to keep the threat of mass destruction live across the
+whole pod.
+
+The end-step trigger fires once per turn, not on every player's end step,
+so each turn cycle one player (the active player) commits attacks or
+loses untapped creatures during their own end step. Critically, the
+penalty is destruction, not sacrifice -- so indestructible creatures
+(Avacyn, Angel of Hope) ignore it entirely, and on-death triggers (Grave
+Pact, Dictate of Erebos) fire on every Season of the Witch wipe.
+
+The card is symmetrical with respect to active players, so the caster
+also has to attack on their own turn or lose untapped creatures. In
+practice this is built around with hexproof commanders, untargetable
+attackers, indestructible blockers, or simple tapping-down of one's own
+creatures before end step (an untapped creature that "can't attack"
+because of summoning sickness or another can't-attack effect is
+explicitly exempted).
+
+Key strengths:
+  * Forces opponents to declare attackers, exposing them to your blockers.
+  * Punishes "sit-back" combo and control decks that rely on holding
+    creatures as blockers rather than attackers.
+  * Triple-black cost is intense but reasonable in mono-black.
+  * Group-slug effect: threatens to wipe the board every turn cycle.
+  * Destruction (not sacrifice) means indestructible creatures and
+    death-trigger payoffs combine very well with it.
+  * Excellent with one-sided protections like Avacyn, Angel of Hope on
+    your side; or Goad effects that force attacks into specific opponents.
+
+Mechanical drawbacks:
+  * 2 life per upkeep or you lose the enchantment -- a slow but real
+    drain (10 life over 5 turns).
+  * Symmetrical: you also have to attack or lose creatures on your turn.
+  * Triple-black mana cost.
+  * Doesn't destroy creatures that "couldn't attack" -- summoning sick
+    creatures, defender-keyword creatures, and creatures with other
+    can't-attack restrictions are safe.
+  * Tapped creatures (those that already attacked, those tapped for
+    other reasons) are safe -- the wipe only hits untapped non-attackers.
+  * Politically toxic in casual pods.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Season of the Witch is a genuinely playable Commander group-slug piece in
+the right shell. Compare to legal alternatives:
+
+  * Curse of the Nightly Hunt / Curse of Predation: one-opponent "must
+    attack" curses. Narrower but more political.
+  * Goad effects (Disrupt Decorum, Karazikar, the Eye Tyrant, Marisi,
+    Breaker of the Coil): force creatures to attack other opponents.
+  * Grave Pact / Dictate of Erebos: punishes any creature death, not just
+    non-attackers.
+  * Avatar of Slaughter: triple-red, gives everything haste and must-attack.
+
+Season of the Witch's three-mana cost is competitive, but the symmetry
+and the 2-life upkeep are its main weaknesses. Decks like Najeela, the
+Blade-Blossom (always attacking), Edric, Spymaster of Trest (rewards
+attacking), or any "tax the table" build can break the symmetry by
+always being the aggressor. Pairing Season with indestructible
+commanders (Avacyn, Angel of Hope) or sacrifice payoffs that trigger on
+destruction (Dictate of Erebos, Grave Pact) further tips the symmetry.
+
+Solemnity, Solphim, Mayhem Dominus, and other "ignore upkeep" effects
+do not interact with Season's particular upkeep tax (sacrifice unless
+pay 2 life), but a lifelinker on the board or steady incidental lifegain
+trivially covers the 2-life-per-upkeep cost.
+
+The card is a flavorful, real group-slug option in mono-black or Mardu
+"forced combat" decks. It is genuinely powerful at the right table.
+
+CONCLUSION
+----------
+Season of the Witch is one of the more legitimately strong Reserved List
+cards from The Dark for Commander, offering a unique three-mana "attack
+or die" wipe with a 2-life-per-upkeep maintenance tax. It is best suited
+to forced-combat or group-slug shells where the symmetry can be broken
+in the caster's favor and the lifegain to cover upkeep is available.
+
+Sources
+-------
+  * Scryfall, Season of the Witch (The Dark):
+    https://scryfall.com/search?q=%21%22Season+of+the+Witch%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

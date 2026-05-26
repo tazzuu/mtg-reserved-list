@@ -1,0 +1,108 @@
+EMBERWILDE CALIPH
+=================
+
+CARD DETAILS
+------------
+Name:        Emberwilde Caliph
+Mana Cost:   {2}{U}{R}
+Type:        Creature — Djinn
+Oracle Text: Flying, trample
+             This creature attacks each combat if able.
+             Whenever this creature deals damage, you lose that much life.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Emberwilde Caliph is a four-mana 4/4 Izzet Djinn with flying and trample,
+saddled with two significant drawbacks: it is forced to attack each combat
+if able, and whenever it deals damage of any kind, its controller loses
+that much life. The body and evasion are excellent rate for four mana --
+a 4/4 flier with trample is well above curve -- but the symmetric
+self-damage clause means every connecting hit, every block-damage
+exchange, and every triggered damage from the Caliph costs the controller
+life in equal measure.
+
+The "attacks each combat if able" rider takes the choice out of the
+pilot's hands: the Caliph will attack every turn it can, even into
+unfavorable boards. This makes it impossible to keep the Caliph back as a
+defender or political deterrent. Combined with the life-loss clause,
+playing the Caliph is essentially agreeing to a race: each turn you swing
+for 4 in the air (with trample), and each turn you take 4 damage yourself
+from your own creature's damage. Combat damage to a blocker also counts,
+as does any damage from triggered/activated abilities the Caliph might
+deal -- though as a vanilla beater it has none of those built in.
+
+Key strengths:
+  * 4/4 with flying AND trample for four mana is genuinely excellent
+    rate.
+  * Forced attack means it's always pushing damage, which suits aggressive
+    Izzet builds.
+  * Evasion (flying + trample) means damage gets through almost any
+    board state.
+
+Mechanical drawbacks:
+  * "You lose that much life" symmetrically punishes the controller for
+    every point of damage the Caliph deals -- a 4-power swing translates
+    to 4 life lost, repeatedly.
+  * "Attacks each combat if able" removes pilot agency; the Caliph
+    cannot be held back to block, and it will walk into unfavorable
+    trades.
+  * Lifegain or damage-prevention effects targeting the controller (Soul
+    Warden, Beacon of Immortality) are the only way to offset the cost.
+  * Pingers and burn directed at the controller stack with the Caliph's
+    own life-drain, making this card very fragile to grinding strategies.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Emberwilde Caliph is an aggressive midrange beater with a hard tax
+attached. The "attacks each combat if able" clause makes it most playable
+in dedicated combat-focused Izzet aggro shells (Krark, the Thumbless +
+Sakashima of a Thousand Faces aggro builds; Saheeli, the Gifted) where
+the high pressure of the four-mana flier compensates for the life cost.
+
+The self-damage clause is the most punishing element: in a 40-life
+Commander game it is bearable for a turn or two, but a board where the
+Caliph swings unblocked four turns in a row costs the controller 16 life
+on top of any combat damage taken. To make the card work, the deck wants:
+
+  * Lifegain payoffs (Sanguine Bond, Ayli, Eternal Pilgrim) -- but these
+    are outside Izzet's color identity.
+  * Damage prevention or redirection (Forcefield, Pariah's Shield).
+  * Sacrifice outlets to dump the Caliph if life gets too low.
+
+In commander identity, Izzet does not have natural answers to symmetric
+self-damage, which makes the Caliph hard to fit. The card sees occasional
+play in chaos / "punish everyone" Izzet shells but is rarely a core piece.
+
+Compared to other four-mana flying/trampling threats in Izzet --
+Hullbreaker Horror (instant-speed bounce), Niv-Mizzet, the Firemind
+(repeatable ping for draws), Lightning Phoenix recursion threats -- the
+Caliph's raw rate is competitive, but its drawback is much higher than
+the alternatives'.
+
+CONCLUSION
+----------
+Emberwilde Caliph is a high-rate Izzet beater (4/4 flying trample for
+four mana) burdened by a symmetric "you lose life when it deals damage"
+clause and a forced-attack restriction. The combination makes it a
+genuinely powerful but self-destructive threat that fits only in
+specialized Izzet aggro shells willing to accept the life cost. A
+flavorful and mechanically distinctive Mirage Reserved List Djinn, but
+not a generalist Commander inclusion.
+
+Sources
+-------
+  * Scryfall, Emberwilde Caliph:
+    https://scryfall.com/search?q=%21%22Emberwilde+Caliph%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

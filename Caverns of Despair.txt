@@ -1,0 +1,98 @@
+CAVERNS OF DESPAIR
+==================
+
+CARD DETAILS
+------------
+Name:        Caverns of Despair
+Mana Cost:   {2}{R}{R}
+Type:        World Enchantment
+Oracle Text: No more than two creatures can attack each combat.
+             No more than two creatures can block each combat.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Caverns of Despair is a four-mana red World Enchantment that severely limits
+combat. No more than two creatures can attack each combat, and no more than
+two creatures can block each combat. The limits are global -- it's not "two
+per defending player" or "two per attacker" but "two creatures total" on
+each side of a given combat phase.
+
+This makes wide-aggression strategies almost impossible. A swarm-style deck
+with a board of twenty goblins or zombies can still only push two attackers
+through any combat phase, and the defense can only line up two blockers
+total -- so a single very large attacker still gets through unless one or
+two big blockers can stop it.
+
+It is a World Enchantment, meaning only one can be on the battlefield at a
+time across all players; a new World card replaces older ones. Caverns is
+the red analogue of Crawlspace's defensive niche but goes much further by
+also gating blocking.
+
+Key strengths:
+  * Devastates wide token strategies -- a 30-goblin army can only send two
+    attackers per combat across the entire table.
+  * Strong pillowfort effect for the controller's life total in a multiplayer
+    Commander game: combat damage to all players is throttled overall.
+  * Asymmetric in practice for builds that play few large creatures (Voltron,
+    big-mana ramp, control with a single closer).
+  * Four-mana cost is cheaper than many other combat-restriction effects.
+
+Mechanical drawbacks:
+  * "No more than two blockers per combat" hurts the controller too when
+    defending against a single big attacker -- a third blocker can't pile on.
+  * World Enchantment is removable by another World card.
+  * Four mana with double red is still a meaningful investment.
+  * Doesn't stop direct damage, combat damage from those two attackers, or
+    non-combat damage.
+  * Tight global cap can occasionally help an attacking opponent: against
+    other multi-attacker opponents, your defense is capped at two blockers
+    as well.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Caverns of Despair is a real defensive tool in mono-red or Rakdos pillowfort
+Commander, a niche but functioning archetype. Red, historically, has had very
+few "stop them from attacking me" options; Caverns is one of the only red
+cards in the format that does so. Crawlspace is the artifact analogue (more
+expensive to acquire but legal everywhere; it caps attackers at two but
+doesn't limit blocks). Together, Caverns and Crawlspace stack: the result is
+"no more than two attackers AND no more than two blockers."
+
+In a typical Commander game, Caverns of Despair makes wide aggressive decks
+(Edgar Markov, Krenko, Talrand, Marrow-Gnawer) almost unable to lethal
+anyone. It also prevents large-board alpha strikes that would otherwise
+lethal the table; aggro decks targeting any player are forced to find
+another plan or remove the enchantment.
+
+The main competition in the Commander pillowfort space is Ghostly Prison /
+Propaganda / Norn's Annex (tax effects), Maze of Ith and Glacial Chasm
+(damage prevention), and Crawlspace (artifact attacker cap). Caverns of
+Despair is uniquely-red and uniquely-restrictive on both sides of combat,
+which makes it a solid include in red pillowfort or chaos-themed decks.
+
+CONCLUSION
+----------
+Caverns of Despair is a legitimately powerful pillowfort card in Commander,
+particularly for mono-red and Rakdos decks that lack the more popular tax
+effects of white and blue. The World Enchantment supertype makes it removable
+by a determined opponent playing a different World card, but the deck slot
+is well spent. A genuine include for any red-based Commander brew that wants
+to slow down combat, especially against token swarm strategies.
+
+Sources
+-------
+  * Scryfall, Caverns of Despair:
+    https://scryfall.com/search?q=%21%22Caverns+of+Despair%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

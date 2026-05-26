@@ -1,0 +1,105 @@
+MARAXUS OF KELD
+===============
+
+CARD DETAILS
+------------
+Name:        Maraxus of Keld
+Mana Cost:   {4}{R}{R}
+Type:        Legendary Creature — Human Warrior
+Oracle Text: Maraxus's power and toughness are each equal to the number of untapped artifacts, creatures, and lands you control.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Maraxus of Keld is a six-mana legendary Warrior whose power and toughness
+are each equal to the number of untapped artifacts, creatures, and lands
+you control. Unlike a flat +X/+X anthem effect, Maraxus's stats are a
+characteristic-defining ability -- they recalculate continuously as your
+board state changes. The set of permanents counted is broader than the
+older Oracle templating: artifacts (including mana rocks like Sol Ring and
+Mind Stone), creatures (other than Maraxus himself, though he isn't
+explicitly excluded in the new wording -- he counts as a creature you
+control but is tapped or untapped like anything else), and lands all
+contribute.
+
+If you control 6 untapped lands, 3 untapped mana rocks, and 3 untapped
+creatures (including Maraxus himself), Maraxus is a 12/12. If you have a
+turn where you ramped a lot of mana, played multiple artifacts, and
+didn't tap creatures, he can swing for huge numbers.
+
+The catch is that the bonus only counts UNTAPPED permanents. So you need
+to NOT tap mana to cast spells, and NOT attack with your other creatures,
+to get full benefit. The classic line: cast Maraxus on a turn where
+you've just played out spells, hold up mana (untapped lands and untapped
+mana rocks), and attack with just him for a massive swing. Attacking with
+Maraxus itself taps him, which by some readings reduces his own
+contribution to his count -- a small wrinkle, but irrelevant when the
+total is 10+.
+
+Key strengths:
+  * Scales with land + artifact + creature count -- a true late-game
+    finisher.
+  * Six mana for potentially 12+ damage in a single swing is excellent
+    rate.
+  * Synergizes with vigilance, untap effects, and creatures that don't
+    need to tap.
+  * The inclusion of artifacts in the count is a real upgrade -- mana
+    rocks and Sol Ring-style staples all contribute to his size.
+
+Mechanical drawbacks:
+  * Untapped requirement means tapping creatures for mana / attacks
+    reduces his size.
+  * No evasion -- gets chump-blocked or removed.
+  * Six mana double-red is a real commitment.
+  * Characteristic-defining P/T can be punished by removal that cares
+    about toughness (Toxic Deluge) or by mass tap effects (Cyclonic Rift
+    on opponent's board doesn't help, but Opposition-style tap effects
+    against you would).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Maraxus of Keld can serve as a Commander himself or as a 99th in red
+Voltron / mid-range Commander decks. As a Commander, his six-mana cost
+in mono-red and his "swing for many" gameplan is fun but fragile -- a
+single Path-style removal undoes everything. With Sword of Feast and
+Famine, Lightning Greaves, and untap effects (Aggravated Assault, Sword
+of Feast and Famine's untap), Maraxus can deal 21+ commander damage in
+one swing. The artifact-counting clause means equipment and mana rocks
+all add to his size, which dovetails with Voltron's natural equipment-
+heavy build.
+
+In a Voltron deck with cards like Hammer of Nazahn, Embercleave, and
+trample-providers, Maraxus is a real threat. The natural pairings include
+vigilance (Brave the Sands, Always Watching) so attacking doesn't tap
+him, and untap effects that keep his combat-step size intact. Loading up
+on cheap untapped mana rocks (Sol Ring, Mana Crypt, Mox Diamond) directly
+buffs his combat-step P/T.
+
+In cEDH he has no role -- mono-red Voltron is below the power curve, and
+six-mana legendary creatures with no protection don't survive.
+
+CONCLUSION
+----------
+Maraxus of Keld is a flashy, fun Reserved List legendary that anchors
+mono-red Voltron and big-creature Commander decks. The scaling power is
+real, and the modern Oracle's inclusion of artifacts widens his ceiling
+meaningfully, but the untapped-only restriction and lack of evasion
+keep him from being a top-tier commander. A flavorful, board-state-
+dependent finisher.
+
+Sources
+-------
+  * Scryfall, Maraxus of Keld:
+    https://scryfall.com/search?q=%21%22Maraxus+of+Keld%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

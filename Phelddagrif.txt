@@ -1,0 +1,87 @@
+PHELDDAGRIF
+===========
+
+CARD DETAILS
+------------
+Name:        Phelddagrif
+Mana Cost:   {1}{G}{W}{U}
+Type:        Legendary Creature — Phelddagrif
+Oracle Text: {G}: Phelddagrif gains trample until end of turn. Target opponent creates a 1/1 green Hippo creature token.
+             {W}: Phelddagrif gains flying until end of turn. Target opponent gains 2 life.
+             {U}: Return Phelddagrif to its owner's hand. Target opponent may draw a card.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phelddagrif is a four-mana 4/4 Bant legendary creature whose three activated
+abilities all grant Phelddagrif an upside while giving an opponent a smaller
+gift. Trample-and-Hippo-token, flying-and-life, bounce-and-card-draw. The
+card is the original "give your opponents stuff" politics commander -- the
+spiritual predecessor of Phelddagrif's later iterations like Questing
+Phelddagrif.
+
+The design is deeply political. A 4/4 for four with trample-on-demand and
+flying-on-demand is genuinely a strong body, and Phelddagrif can bounce
+itself to safety when needed. The opponents' rewards are individually small
+(a 1/1 Hippo, 2 life, or an optional card -- the blue mode lets the
+chosen opponent decline the draw, which can actually matter against
+combo opponents who do not want to mill themselves), which means at a
+four-player table you choose which opponent to "feed" with each activation
+-- making deals and forming alliances.
+
+Key strengths:
+  * 4/4 body for four mana with three activated abilities is excellent
+    rate.
+  * Politics: feeds one opponent at a time, enabling deal-making.
+  * Self-bounce ability protects against removal.
+
+Mechanical drawbacks:
+  * Each activation costs a mana AND gives an opponent something.
+  * The "gifts" are real -- a card to a combo opponent can be a critical
+    miscalculation.
+  * 4 toughness dies to many sweepers.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Phelddagrif is a beloved casual Commander, particularly as a Bant politics
+commander. As your commander, Phelddagrif gives you trample / flying / bounce
+modes plus the ability to negotiate with opponents -- "I'll activate the
+green ability and give YOU a Hippo token if you don't attack me." That
+politics texture is unique among Commander generals.
+
+The card has aged surprisingly well in Commander. Bant offers world-class
+ramp, removal, and protection (Cyclonic Rift, Swords to Plowshares, Heroic
+Intervention, Path to Exile), and Phelddagrif scales as a Voltron-style
+commander with equipment. With Embercleave-style trample swords and
+Skullclamp-style draw, Phelddagrif can build into a real threat while
+simultaneously giving opponents enough gifts to stay alive politically.
+
+The card also has been reprinted iterations -- Questing Phelddagrif (Planar
+Chaos) is a newer take with different abilities, but the original Alliances
+Phelddagrif remains Reserved List and singularly iconic. In casual pods,
+Phelddagrif is well-loved; in cEDH, the politics angle is too slow.
+
+CONCLUSION
+----------
+Phelddagrif is a flavor-defining Bant politics commander and one of the most
+beloved Reserved List legendary creatures. A 4/4 for four with three modal
+activated abilities and a self-bounce is excellent rate, and the politics
+text makes the card uniquely interactive in Commander. Highly recommended
+for casual and mid-power Bant pods.
+
+Sources
+-------
+  * Scryfall, Phelddagrif:
+    https://scryfall.com/search?q=%21%22Phelddagrif%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

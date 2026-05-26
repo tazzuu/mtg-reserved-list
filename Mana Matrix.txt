@@ -1,0 +1,87 @@
+MANA MATRIX
+===========
+
+CARD DETAILS
+------------
+Name:        Mana Matrix
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: Instant and enchantment spells you cast cost {2} less to cast.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mana Matrix is a Legends-era cost reducer specifically for instants and
+enchantments. Under modern Oracle templating it reduces the generic
+("colorless") portion of the mana cost on each instant or enchantment you
+cast by exactly {2}. So a Counterspell ({U}{U}) still costs {U}{U} -- it has
+no generic mana to discount -- but a Force of Will ({3}{U}{U}) drops to
+{1}{U}{U}, and Propaganda ({2}{U}) becomes just {U}. The reduction does not
+go below the colored requirements: you cannot use Matrix to "save" colored
+pips, only generic.
+
+Note carefully: Mana Matrix does NOT reduce colored mana, and it does NOT
+apply to creatures, sorceries, artifacts, or planeswalkers. It is narrow in
+that it covers two card types. The six-mana up-front cost is steep, but
+the per-spell discount can quickly pay for itself in a deck loaded with
+high-CMC instants and enchantments -- three triggered discounts and the
+Matrix has effectively paid back its cost.
+
+Key strengths:
+  * Repeatable, no-strings-attached {2} cost reduction for two relevant card
+    types.
+  * Colorless, so it slots into any deck.
+  * Stacks with Helm of Awakening, Heartstone, and other cost reducers (each
+    applies its own reduction; you can't reduce below the colored cost).
+
+Mechanical drawbacks:
+  * Six mana before it does anything -- you need a real game plan to reach
+    that mana count and still have spells to discount.
+  * Reduction is capped at {2} per spell, not the full generic cost, so very
+    expensive enchantments get only a partial break.
+  * Doesn't help with creatures, sorceries, or artifacts -- a real limitation
+    in most modern Commander shells.
+  * Removing it is easy (Disenchant, Naturalize, any artifact wipe).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mana Matrix has a real but small niche in enchantment-heavy and instant-heavy
+Commander decks. Enchantress shells (Tuvasa the Sunlit, Sythis, Harvest's
+Hand, Estrid, Sigarda's Aid combos) cast many enchantments per game, and
+shaving generic mana off each one adds up quickly. Similarly, control decks
+loaded with countermagic and removal instants can squeeze real value.
+
+Legal alternatives that overlap include Urza's Incubator (creatures by type),
+Herald's Horn (creatures by type), Semblance Anvil (specific imprint), and
+Helm of Awakening (all spells, but symmetric). For enchantments specifically,
+The Chain Veil isn't really a comp. The closest direct comparison is the
+original Pearl Medallion / Sapphire Medallion cycle for color-based reduction
+on all spells of that color -- generally better for single-color decks.
+
+In an Enchantress deck, Mana Matrix can pay for itself in two or three
+spells. In any other shell, it underperforms cost-reduction alternatives that
+hit more card types.
+
+CONCLUSION
+----------
+Mana Matrix is a real, if narrow, cost-reduction artifact that shines in
+enchantress and control shells. It is legal in Commander, but its Reserved
+List price tag makes it impractical for casual builds, and Helm of Awakening
+or color-medallions usually do equivalent work for far less money.
+
+Sources
+-------
+  * Scryfall, Mana Matrix:
+    https://scryfall.com/search?q=%21%22Mana%20Matrix%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

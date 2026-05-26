@@ -1,0 +1,96 @@
+FUNGUS ELEMENTAL
+================
+
+CARD DETAILS
+------------
+Name:        Fungus Elemental
+Mana Cost:   {3}{G}
+Type:        Creature — Fungus Elemental
+Oracle Text: {G}, Sacrifice a Forest: Put a +2/+2 counter on this creature. Activate only if this creature entered this turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+Fungus Elemental is a four-mana ({3}{G}) green creature whose printed body
+is a respectable mid-curve green beater. Its activated ability -- {G},
+sacrifice a Forest: put a +2/+2 counter on it -- is gated to the turn it
+enters, so the only window to grow Fungus Elemental is during its ETB turn.
+
+This is a "one-time pump" design rather than the older "sacrifice four
+lands to keep it" template. Each activation costs {G} and one Forest, and
+each grants +2/+2. In a deck with abundant Forests and enough mana on the
+entering turn, the Elemental can be activated several times, snowballing
+its stats once before settling in as a permanent threat. After the turn it
+enters, the ability is dormant and the Elemental sits at whatever size it
+reached.
+
+Because the cost requires sacrificing Forests specifically (not just any
+land), the card lives in mono-green or green-dominant decks. In a deck
+with Crucible of Worlds, Ramunap Excavator, or similar land-recursion, the
+sacrificed Forests can be replayed on subsequent turns -- but only one per
+turn, so the recovery is slow. In a Lord Windgrace, Omnath Locus of
+Creation, Aesi, Tatyova, or World Shaper shell that sacrifices lands for
+value, the trigger food is desirable.
+
+Key strengths:
+  * Repeatable on-entry pump that scales the Elemental to whatever size
+    your green mana and Forest count allows on its first turn.
+  * Sacrificing Forests fuels landfall, graveyard-recursion, and "sacrifice
+    a land" payoffs (Crucible of Worlds, Ramunap Excavator, World Shaper,
+    Splendid Reclamation, Lord Windgrace).
+  * Single-green activation cost is easy to splash in green decks.
+  * Reserved List green creature with collector value.
+
+Mechanical drawbacks:
+  * Activation gated to the turn it enters -- if removed before activations
+    or saved for "later" growth, the window is gone forever.
+  * No built-in protection, evasion, or trample.
+  * Each activation costs both {G} and a Forest, so meaningful pumps
+    require many lands on the curve.
+  * Functionally Forest-specific; nonbasic-heavy mana bases cannot fuel it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fungus Elemental's Commander niche is "lands-as-fuel" decks that already
+sacrifice lands for value. In a Lord Windgrace, Omnath Locus of Rage,
+World Shaper, or Tatyova Benthic Druid shell where you can replay Forests
+from the graveyard, the activation cost is partially refundable -- each
+sacrificed Forest fuels +2/+2 now and a future landfall trigger later. In
+those decks the Elemental is a flavorful "pay green mana + Forests for a
+big body" piece.
+
+The card also pairs with World Shaper / Splendid Reclamation: sacrifice
+Forests to pump on the entering turn, then later cast World Shaper or
+Splendid Reclamation to put all the sacrificed Forests back, triggering
+landfall en masse. It's a sweet, if slow, build-around.
+
+Outside of land-sacrifice themed decks, Fungus Elemental is unplayable.
+Modern green has many efficient four-drops without conditional growth
+clauses (Old-Growth Troll, Cultivator Colossus, Generous Ent), and any of
+those will out-perform Fungus Elemental in a vacuum. The Elemental is a
+flavor and synergy pick, not a power pick.
+
+CONCLUSION
+----------
+Fungus Elemental is a narrow Reserved List green creature whose activated
+ability lets it grow with +2/+2 counters on the turn it enters by
+sacrificing Forests. In a lands-matter shell that already sacrifices and
+recurs Forests, it can scale into a real threat; outside that niche the
+ETB-only window and Forest-specific cost limit its appeal. A flavorful,
+synergy-driven Reserved List inclusion rather than a generally strong
+creature.
+
+Sources
+-------
+  * Scryfall, Fungus Elemental:
+    https://scryfall.com/search?q=%21%22Fungus+Elemental%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

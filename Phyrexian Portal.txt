@@ -1,0 +1,132 @@
+PHYREXIAN PORTAL
+================
+
+CARD DETAILS
+------------
+Name:        Phyrexian Portal
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {3}: If your library has ten or more cards in it, target opponent looks at the top ten cards of your library and separates them into two face-down piles. Exile one of those piles. Search the other pile for a card, put it into your hand, then shuffle the rest of that pile into your library.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Portal is a three-mana artifact with an activated ability costing
+another {3} (no tap) that produces a "pile-split" tutor. When activated,
+target opponent looks at the top ten cards of your library and separates
+them into two FACE-DOWN piles of their choosing. You then exile one of
+those piles (your choice, but you only see the piles' positions, not the
+contents) and search the OTHER pile for any card to put into your hand.
+The remainder of that pile is shuffled back into your library.
+
+The mechanic is essentially a "Sylvan Library run by your opponent." The
+opponent has information you do not -- they have seen all ten cards and
+know which ones you want and which ones you don't. They will divide the
+piles to maximize regret on your part: typically putting one or two of
+your best cards in each pile, so that no matter which pile you choose to
+exile, you lose something good.
+
+That said, you still gain a real tutor. You get to pick a card from
+five-ish cards in the kept pile, which is between Mystical Tutor and
+random draw in terms of selection quality. Compared to traditional tutors
+this is markedly worse than Demonic Tutor (any card, no information loss)
+or Vampiric Tutor (any card, top of library, life cost), and roughly
+comparable to Diabolic Intent or Eldritch Evolution in terms of "pay
+something to get a flexible tutor."
+
+The 10-card library minimum is a real restriction in graveyard /
+self-mill decks (Mesmeric Orb, Hermit Druid lines). If your library is
+below 10, the ability simply does not function.
+
+The exile cost is heavy. Five cards exiled permanently each activation
+is a real attrition cost; multiple activations can wipe out a significant
+fraction of your library, which both depletes your deck and gives
+opponents Lurrus-style read into your strategy.
+
+Key strengths:
+  * True tutor for ANY card on a colorless three-mana artifact (with
+    three-mana activation).
+  * Colorless and artifact-typed -- fits any color identity, supports
+    Urza / Daretti / Sai artifact-count plans.
+  * The "opponent splits, you choose" mechanic creates real
+    psychological play and bluff opportunity.
+  * Repeatable -- the artifact stays on the battlefield, and provided
+    your library has 10+ cards, you can activate every turn.
+  * Bypasses anti-tutor effects keyed to "search your library" by
+    routing through an opponent (though many such effects, like Aven
+    Mindcensor, still apply to the searching player).
+
+Mechanical drawbacks:
+  * Exiles roughly five of your cards per activation -- a steep ongoing
+    cost that depletes your library.
+  * The opponent has perfect information on both piles; they will split
+    to maximize your pain.
+  * Requires 10+ cards in library to function, locking it off in
+    self-mill or late-game low-library states.
+  * Six total mana between cast and first activation -- slow compared
+    to Demonic Tutor (2 mana) or Vampiric Tutor (1 mana + 2 life).
+  * Repeated activations rapidly thin and expose your deck to
+    opponents.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Phyrexian Portal has a niche role in Commander as a colorless,
+repeatable artifact tutor. The card is strictly weaker than black
+tutors in any black-containing deck, but for colorless / mono-red /
+mono-white / mono-green decks lacking access to Demonic Tutor and its
+cousins, the Portal is one of the few options for tutoring any card.
+
+Colorless tutor alternatives are limited: Planar Bridge (six mana plus
+{4} to activate, puts permanent onto battlefield), Ring of Three Wishes
+(five mana plus {3}, three uses), Tamiyo's Journal (five mana plus
+{3} and three Clues, slow). The Portal's "opponent splits, you choose"
+mechanic is faster to activate than Planar Bridge and gets ANY card
+(not just permanents), but the exile cost and the opponent's
+information advantage make it strictly worse in raw card selection
+than Ring of Three Wishes.
+
+In artifact-themed decks (Urza, Lord High Artificer; Daretti, Scrap
+Savant; Sai, Master Thopterist; Akiri, Fearless Voyager) the Portal
+adds an artifact-count enabler to a tutor slot, which is real synergy.
+In decks running Sensei's Divining Top, Brainstorm, Scroll Rack, or
+similar deck-manipulation, you can stack the top of your library before
+activation so the opponent is forced to split predetermined good cards
+-- a meaningful upgrade in selection power.
+
+The Portal has some anti-graveyard utility: exiled cards permanently
+leave the game, which can dodge mill / reanimation pressure on your
+library. Against a Bruvac the Grandiloquent or a Phenax mill deck, the
+Portal turns part of your library into exile, denying the mill kill
+that route.
+
+In casual and mid-power pods, the Portal is a flavorful Reserved List
+tutor that creates real table interaction (an opponent gets to see your
+library, which generates information). In cEDH it is too slow and too
+costly compared to Demonic Tutor and Mystical Tutor.
+
+CONCLUSION
+----------
+Phyrexian Portal is a unique three-mana artifact tutor with a
+"opponent-splits-the-piles" mechanic that produces a real but degraded
+tutor effect, at the cost of exiling roughly five library cards per
+activation. Best in colorless or artifact-themed Commander decks that
+lack access to black tutors, particularly when paired with top-of-library
+manipulation to control the pile contents. A flavorful but conditional
+Reserved List artifact, not a tier-one tutor.
+
+Sources
+-------
+  * Scryfall, Phyrexian Portal:
+    https://scryfall.com/search?q=%21%22Phyrexian+Portal%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

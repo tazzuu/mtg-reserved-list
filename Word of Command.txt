@@ -1,0 +1,113 @@
+WORD OF COMMAND
+===============
+
+CARD DETAILS
+------------
+Name:        Word of Command
+Mana Cost:   {B}{B}
+Type:        Instant
+Oracle Text: Look at target opponent's hand and choose a card from it. You control that player until Word of Command finishes resolving. The player plays that card if able. While doing so, the player can activate mana abilities only if they're from lands that player controls and only if mana they produce is spent to activate other mana abilities of lands the player controls and/or to play that card. If the chosen card is cast as a spell, you control the player while that spell is resolving.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Word of Command is one of the most rules-tangled cards in Magic history --
+a two-mana black instant that lets you take control of an opponent for the
+purpose of forcing them to cast a card from their hand. The card you choose
+must be a legal cast for them (they must be able to pay the mana, target
+something legal, etc.), but you choose the card and you control all
+decisions during the cast.
+
+In practical terms, this is an opponent-hand-disruption tool that doubles
+as a soft Mindslaver. You can force an opponent to cast their best
+counterspell against nothing (effectively discarding it), force them to
+cast their best removal at one of their own creatures, force them to use
+their Demonic Tutor to find a useless card, or force them to cast a Wrath
+of God to clear their own board. The card is extremely powerful in cEDH-
+style games where the opponent's hand contains tutors, counterspells, and
+combo enablers that you can turn against them.
+
+The mana-payment clause is critical: while controlling the opponent during
+the cast, you can only spend their lands' mana, and only for mana abilities
+that contribute to casting the chosen card. So you cannot use the opponent's
+mana to do other useful things during the seizure -- you can only force the
+cast and its associated payments.
+
+Key strengths:
+  * Two-mana black instant that effectively discards an opponent's best
+    card or weaponizes it against them.
+  * Targets the hand directly, so it sees what the opponent has and
+    chooses the most disruptive option.
+  * Pairs with Counterspell on the stack -- force them to cast a spell,
+    then counter the spell after it lands on the stack, double-feeling.
+  * Instant speed, so it can be held up for the opponent's combo turn.
+
+Mechanical drawbacks:
+  * Rules complexity -- the "control the player" clause has historically
+    caused judging confusion, and modern players need to consult the
+    Comprehensive Rules.
+  * Only works if the opponent has a castable spell in hand (with mana
+    available); against an empty-hand opponent, the card is dead.
+  * Cannot force casting if the spell has no legal targets (must be a
+    legal cast).
+  * Two black-pip cost is a real color requirement.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Word of Command is legal in Commander and sees genuine play in cEDH-style
+black control decks and in flavor-driven hand-disruption shells. The card
+is in the same conceptual family as Mindslaver ({6} for an entire turn of
+control), Sorin Markov's -3 (take an opponent's turn), Hijack-style
+spell-stealing effects, and broader "control your opponent" effects.
+
+Compared to legal alternatives:
+  * Mindslaver: {6} to cast, {4} to activate, sacrifice. Controls an
+    entire turn. Way more powerful but much more expensive.
+  * Sorin Markov: planeswalker; -3 takes an opponent's life total to 10.
+    Not control of casting, just a different effect.
+  * Praetor's Grasp: {1}{B}{B}, exile a card from opponent's library face
+    down; can be cast from exile. Different effect.
+  * Sadistic Hypnotist, Mind Twist, Hymn to Tourach: hand disruption that
+    permanently discards rather than forces casting.
+  * Coercion / Duress / Thoughtseize: classic hand disruption.
+
+Word of Command's unique advantage is that it weaponizes the opponent's
+card against themselves rather than just discarding it. In cEDH where
+opponents' hands are full of tutors and counterspells, forcing an opponent
+to cast their own Demonic Tutor to find a useless card or to counter their
+own combo spell is a massive tempo and resource swing.
+
+The closest spiritual successor is Memnarch's activated ability or Sen
+Triplets' static (look at hand, cast spells from it) -- both of which let
+you cast opponents' spells using their resources. Sen Triplets in particular
+is a Commander analogue at five mana for the Sphinx.
+
+Reserved List pricing puts Word of Command in the moderate range --
+typically $150-300 for played copies. Reasonable for a competitive Commander
+black deck to pick up.
+
+CONCLUSION
+----------
+Word of Command is a legal, mechanically distinctive Reserved List black
+instant that genuinely sees Commander play in cEDH and hand-disruption
+shells. Its rules complexity is a barrier, but its raw effect -- weaponize
+the opponent's best card against them at two mana -- is unique and
+unmatched at its cost. A respectable Reserved List pickup for black
+Commander decks.
+
+Sources
+-------
+  * Scryfall, Word of Command:
+    https://scryfall.com/search?q=%21%22Word+of+Command%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

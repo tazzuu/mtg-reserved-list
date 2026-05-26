@@ -1,0 +1,99 @@
+SPIRIT SHIELD
+=============
+
+CARD DETAILS
+------------
+Name:        Spirit Shield
+Mana Cost:   {3}
+Type:        Artifact
+             aura in older printings; modern Oracle may vary)
+Oracle Text: You may choose not to untap this artifact during your untap step.
+             {2}, {T}: Target creature gets +0/+2 for as long as this artifact remains tapped.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spirit Shield is a three-mana colorless artifact with a sustained-
+toughness ability. Activating it costs {2} and a tap, and grants a
+target creature +0/+2 for as long as Spirit Shield remains tapped.
+The artifact has an opt-in "don't untap" clause: at your untap step,
+you may choose to leave Spirit Shield tapped, keeping the +0/+2
+buff alive on the creature it last targeted.
+
+The result is a repeatable, locked-in toughness boost -- you spend
+three mana up front, {2} + tap to activate, and then deny Spirit
+Shield's untap each turn to keep the buff active indefinitely. The
+trade-off is that Spirit Shield itself is dedicated to one creature
+at a time, and re-targeting requires waiting for an untap, then
+re-tapping it (paying {2} again).
+
+Key strengths:
+  * Permanent +0/+2 toughness on the chosen creature for as long
+    as you keep the artifact tapped -- meaningful for a 1/1 that
+    becomes a 1/3 long-term blocker, or for surviving combat math.
+  * Colorless artifact, so any deck can run it.
+  * Sustained buff (not "until end of turn"), making it useful in
+    multi-turn combat planning.
+
+Mechanical drawbacks:
+  * Three mana to cast plus {2}, {T} per use ({5} total before
+    the buff is on) is steep for +0/+2 toughness.
+  * Only one creature at a time receives the buff.
+  * Locking the artifact tapped means it cannot be retasked to
+    another creature without first untapping and re-paying.
+  * +0/+2 is a small buff in modern Commander, where creatures
+    routinely have 5+ toughness already.
+  * Vulnerable to artifact removal (Vandalblast, Shatter, Disenchant)
+    and the buff falls off if the artifact leaves play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spirit Shield is too small and too expensive to matter in modern
+Commander. A +0/+2 buff on a single creature, costing three to
+deploy and {2} per re-target, cannot keep up with the format's
+power level. In a multiplayer pod, creatures with 4-6 toughness
+are common, sweepers deal 5+ damage, and equipment / aura options
+provide keyword utility (lifelink, vigilance, double strike,
+protection) far beyond a passive toughness boost.
+
+Compared to legal alternatives:
+  * Bonesplitter ({1} equipment for +2/+0; {1} equip).
+  * Cathar's Shield ({0} equipment for +0/+3; {2} equip).
+  * The Swords of X and Y cycle (multiple keywords plus +2/+2).
+  * Indestructibility (3-mana Aura, full protection).
+  * Mother of Runes / Giver of Runes ({W} creature, repeatable
+    protection).
+
+For a budget Voltron Commander deck (Akiri, Fearless Voyager;
+Bruna, Light of Alabaster) the slot is better spent on equipment
+or auras that provide keywords or larger stat boosts rather than
+a single creature getting +0/+2 toughness with a tap tax.
+
+In flavor-driven Reserved List builds, Spirit Shield has a tiny
+nostalgic home. In serious Commander it has none.
+
+CONCLUSION
+----------
+Spirit Shield is a three-mana colorless artifact that grants a
+target creature +0/+2 toughness for as long as it remains tapped,
+with an opt-in "don't untap" clause to keep the buff live. The
+effect is functional but the rate is poor by modern standards.
+A collector's piece and flavor inclusion, not a playable card in
+competitive Commander.
+
+Sources
+-------
+  * Scryfall, Spirit Shield:
+    https://scryfall.com/search?q=%21%22Spirit+Shield%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

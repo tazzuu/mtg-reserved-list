@@ -1,0 +1,85 @@
+SHAHRAZAD
+=========
+
+CARD DETAILS
+------------
+Name:        Shahrazad
+Mana Cost:   {W}{W}
+Type:        Sorcery
+Oracle Text: Players play a Magic subgame, using their libraries as their decks. Each player who doesn't win the subgame loses half their life, rounded up.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Shahrazad is the most infamous "subgame" card in Magic's history. For
+{W}{W} (two white mana), all players begin a complete subgame of Magic,
+using their current libraries as the decks for that subgame. The loser
+of the subgame loses half their life total (rounded up) in the parent
+game. The subgame is fully recursive -- a Shahrazad cast in a subgame
+spawns yet another nested subgame.
+
+The combination of "nested subgames" and "round up the life loss" makes
+the card mechanically and socially catastrophic. A single Shahrazad
+extends a game by 30-60 minutes at minimum, and recursive Shahrazad
+loops (multiple copies, or graveyard recursion) effectively make games
+unplayable. The "round up" provision also means subgames are guaranteed
+to deal meaningful damage no matter how high the parent-game life total.
+
+For these reasons, Shahrazad is one of the very few cards banned in
+every sanctioned format in Magic, including Commander, Vintage, and
+Legacy. It is functionally a "do not play" card by Wizards' official
+rulings.
+
+Key strengths:
+  * Mechanically unique -- the only card that creates a full nested
+    subgame.
+  * Iconic historical / collector item.
+
+Mechanical drawbacks:
+  * Banned in every sanctioned format.
+  * Extends games to multi-hour lengths.
+  * Recursive subgames create infinite loops in some scenarios.
+  * "Loser of subgame loses half their life" is a brutal punishment.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Shahrazad is banned in Commander and in every other sanctioned format,
+so the question of "is it viable" is purely theoretical. Were it legal,
+it would be a uniquely disruptive card -- not because of raw power but
+because of the time and procedural cost of subgames. A Commander pod
+that played a Shahrazad would extend its game session by hours, with
+each Shahrazad cast triggering a complete nested game.
+
+The card is intentionally on the "no subgames" line that Wizards has
+drawn -- alongside Mox Lotus from Unhinged-style mechanics, Shahrazad
+represents a category of "this mechanic cannot work in modern Magic" and
+will never be reprinted. The Commander Rules Committee specifically
+bans the card for game-length reasons.
+
+Price: Reserved List Arabian Nights rare, low- to mid-three-figure
+dollars for played copies. Collector value only -- no play value.
+
+CONCLUSION
+----------
+Shahrazad is one of Magic's most iconic and most banned cards. Its
+subgame mechanic is fundamentally incompatible with the way modern
+Magic is played, and it is banned in every sanctioned format including
+Commander. The card is purely a collector's piece today -- it cannot
+be played in any tier of competitive or casual Commander, full stop.
+
+Sources
+-------
+  * Scryfall, Shahrazad:
+    https://scryfall.com/search?q=%21%22Shahrazad%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,101 @@
+RAGING RIVER
+============
+
+CARD DETAILS
+------------
+Name:        Raging River
+Mana Cost:   {R}{R}
+Type:        Enchantment
+Oracle Text: Whenever one or more creatures you control attack, each defending player divides all creatures without flying they control into a "left" pile and a "right" pile. Then, for each attacking creature you control, choose "left" or "right." That creature can't be blocked this combat except by creatures with flying and creatures in a pile with the chosen label.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Raging River is a two-mana red enchantment ({R}{R}) with one of the most
+flavorful and mechanically peculiar abilities in Alpha. Whenever one or more
+of your creatures attack, each defending player divides their non-flying
+creatures into a "left" pile and a "right" pile. Then, for each of your
+attacking creatures, you choose "left" or "right." That attacker can be
+blocked this combat only by creatures with flying and by creatures in the
+pile you chose.
+
+In practice, the effect functions as a split-and-conquer evasion tool against
+ground-based defenses. If the defender has six non-flying creatures, Raging
+River forces them to assign three to each pile (roughly), and you pick the
+side with the weakest blockers for each individual attacker. A 4-power
+attacker can route around two big blockers if they end up on the opposite
+side; the defender has to choose how to balance the piles before knowing
+which attackers will pick which side. Crucially, flying blockers ignore the
+pile split entirely -- a defender with reach- or flying-heavy creatures can
+block any of your attackers regardless of pile.
+
+The card has interesting interactions in multiplayer Commander. The "each
+defending player" wording means in a multi-defender scenario each opponent
+being attacked independently splits their own non-flying creatures. The
+"left" and "right" labels are flavor-only; functionally they are just
+"pile A" and "pile B."
+
+Key strengths:
+  * Soft evasion for an entire attacking army -- you effectively choose which
+    half of each defender's ground board to bypass each combat.
+  * Permanent enchantment, so the effect persists across many combats.
+  * Two mana ({R}{R}) is an aggressive rate for a recurring evasion engine.
+  * Works particularly well with wide creature strategies (Goblins, tokens,
+    Slivers) where many small attackers can each pick the favorable side.
+
+Mechanical drawbacks:
+  * Does not bypass blockers entirely -- still blockable by half the
+    defender's ground board, plus any flying blockers regardless of pile.
+  * Flying defenders ignore the split, so the effect is much weaker against
+    pods with flyers up.
+  * Defender chooses how to split the piles, so they can balance their
+    blockers to minimize damage.
+  * Triggers only off your own attackers, so it does nothing on opponents'
+    combats -- which is asymmetric in your favor.
+  * Double-red ({R}{R}) commits to a mono-red or red-heavy color identity.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Raging River is legal in Commander but rarely played. Two-mana evasion
+enchantments compete with a long list of red and red-adjacent
+options: Goblin War Drums (banding-style menace -- now obsolete), Tectonic
+Instability (lands matter), Crashing Drawbridge (haste), and more directly
+Iroas, God of Victory ({2}{R}{W}, indestructible god with menace for your
+creatures and damage prevention for blockers) and Goblin Tournament-style
+enchantments. For straightforward "make my creatures unblockable" effects,
+Witty Roastmaster, Cover of Darkness (tribal), Crashing Drawbridge,
+Concerted Effort (banding-replacement), Avatar of Slaughter, and Karplusan
+Strider all offer alternatives.
+
+The most natural home for Raging River is a wide-creature red Commander deck
+(Krenko, Mob Boss; Purphoros, God of the Forge; Hazoret the Fervent's red
+aggro shells) where the asymmetric "your attackers pick the side" rule
+turns into a recurring half-bypass effect. Even there, it competes with
+Goblin Chieftain-style haste granters and stronger evasion auras.
+
+Reserved List pricing keeps Raging River in the low-hundreds-of-dollars
+range. As one of the more obscure Alpha enchantments, demand is modest.
+
+CONCLUSION
+----------
+Raging River is a legal, flavorful, but mechanically awkward red enchantment
+whose split-the-blockers mechanic has been largely outclassed by simpler
+modern evasion effects. A flavor pick and a Reserved List curiosity rather
+than a serious Commander competitive choice.
+
+Sources
+-------
+  * Scryfall, Raging River:
+    https://scryfall.com/search?q=%21%22Raging+River%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

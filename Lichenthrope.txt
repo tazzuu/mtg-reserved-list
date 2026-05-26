@@ -1,0 +1,96 @@
+LICHENTHROPE
+============
+
+CARD DETAILS
+------------
+Name:        Lichenthrope
+Mana Cost:   {3}{G}{G}
+Type:        Creature — Plant Fungus
+Oracle Text: If damage would be dealt to this creature, put that many -1/-1 counters on it instead.
+             At the beginning of your upkeep, remove a -1/-1 counter from this creature.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lichenthrope is a five-mana ({3}{G}{G}) 5/5 Plant Fungus with a unique
+damage-replacement clause: instead of being dealt damage, it receives
+that many -1/-1 counters. Each upkeep it removes one -1/-1 counter,
+slowly healing itself back to its printed 5/5 size.
+
+The net effect is a 5/5 body that "absorbs" damage via shrinking
+rather than dying outright. A Lightning Bolt does not kill it -- it
+becomes a 2/2 with three -1/-1 counters, which will be removed at
+roughly one per upkeep until the creature returns to 5/5. Even larger
+damage events (5+ damage) don't necessarily kill it, because the
+damage becomes -1/-1 counters rather than checking toughness directly:
+6 damage makes it -1/-1, which immediately dies to state-based actions
+(toughness 0 or less). So damage that reduces effective toughness to
+0 or below still kills, but anything short of that is fully recoverable.
+
+The interaction with -1/-1 counters is the key shape of the card. It
+is fragile against +1/+1 counter removal effects (Hex Parasite,
+Vampire Hexmage), and the upkeep-based recovery is slow.
+
+Key strengths:
+  * 5/5 body for five mana is on-rate, and the damage-replacement
+    effect makes it durable against burn and small damage sources.
+  * Recovers from large damage events as long as effective toughness
+    stays at 1 or above.
+  * Plant Fungus typing for Saproling/Fungus tribal.
+  * Synergizes with -1/-1 counter payoffs (Hapatra, Vizier of Poisons;
+    Blowfly Infestation; Necroskitter).
+
+Mechanical drawbacks:
+  * 6+ damage in one hit still kills it (effective toughness reaches 0).
+  * No evasion or protection -- removal spells that don't deal damage
+    (Path to Exile, Swords to Plowshares, Doom Blade) kill it outright.
+  * Recovery is slow (one counter per upkeep).
+  * Five mana for a 5/5 ground creature is on-rate but not exciting in
+    green's modern landscape.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lichenthrope has a niche home in Fungus/Saproling tribal (Slimefoot,
+the Stowaway; Ghave, Guru of Spores) and in -1/-1 counter shells where
+its damage-to-counter conversion is upside rather than downside.
+Hapatra, Vizier of Poisons in particular loves Lichenthrope: every
+damage event puts -1/-1 counters on it, triggering Hapatra to spawn
+snake tokens.
+
+Blowfly Infestation creates a self-fueling chain: Lichenthrope takes 1
+damage, gets a -1/-1 counter, Blowfly moves a counter to another
+creature, and so on. Combined with Necroskitter, opponents' creatures
+that take -1/-1 counters end up under your control.
+
+Against the wrong meta (instant-speed non-damage removal like Path to
+Exile, Swords to Plowshares, Doom Blade), Lichenthrope is fragile
+despite its damage replacement. It needs a board state that funnels
+removal through damage to shine.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Lichenthrope is a niche -1/-1 counter Plant Fungus with a unique
+damage-replacement effect that turns burn and combat damage into
+shrinking rather than dying. It fits cleanly into Fungus/Saproling
+tribal and -1/-1 counter shells (Hapatra, Blowfly Infestation,
+Necroskitter), but is fragile to non-damage removal. A flavorful
+Reserved List inclusion in counter decks.
+
+Sources
+-------
+  * Scryfall, Lichenthrope:
+    https://scryfall.com/search?q=%21%22Lichenthrope%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,99 @@
+FRANKENSTEIN'S MONSTER
+======================
+
+CARD DETAILS
+------------
+Name:        Frankenstein's Monster
+Mana Cost:   {X}{B}{B}
+Type:        Creature — Zombie
+Oracle Text: As this creature enters, exile X creature cards from your graveyard. If you can't, put this creature into its owner's graveyard instead of onto the battlefield. For each creature card exiled this way, this creature enters with a +2/+0, +1/+1, or +0/+2 counter on it.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Frankenstein's Monster is an X-spell ({X}{B}{B}) build-your-own beater. As
+it enters, you must exile exactly X creature cards from your graveyard (any
+creature cards now, not just artifact creatures); if you cannot, the Monster
+is put into the graveyard instead of entering. For each card exiled this way,
+the Monster enters with a +2/+0, +1/+1, or +0/+2 counter on it (chosen per
+card). The printed base stats are 0/1, so with three exiled cards you can
+build, for example, a 6/1, a 3/4, a 5/3, or any other distribution totaling
+six combined power-and-toughness on a 0/1 base.
+
+This is a card that scales heavily with graveyard density. In a deck running
+self-mill or reanimator-style fill (Stitcher's Supplier, Satyr Wayfinder,
+Buried Alive) the Monster can drop into play as a finisher. Out of a vacuum,
+with an empty graveyard, casting it for X=0 gives you a 0/1 for {B}{B}, and
+casting it for X=N when your graveyard has fewer than N creature cards
+fizzles the spell into the graveyard.
+
+Key strengths:
+  * Scales smoothly with available mana and graveyard fuel.
+  * Distributable counters let you choose between aggressive power (+2/+0),
+    balanced (+1/+1), or defensive (+0/+2) stats per exiled card, tailoring
+    the body to the board.
+  * Any creature card in your graveyard works -- no longer the old artifact-
+    creature restriction -- so it slots into ordinary self-mill or reanimator
+    builds.
+  * Counter-based stats survive most "destroy" effects in conjunction with
+    indestructibility (the Monster keeps its counters across most effects).
+
+Mechanical drawbacks:
+  * Hard requirement on graveyard fuel; without enough creature cards you
+    cannot pay the entry cost and the Monster is exiled into the graveyard.
+  * Exiles the creature cards as a cost, removing them from future
+    reanimation/recursion plays.
+  * Sorcery speed; vulnerable to instant-speed removal in response.
+  * No keyword counters -- the Monster has no built-in trample, first-strike,
+    or evasion of any kind, so it gets chump-blocked easily.
+  * Black has dramatically better X-cost or fixed-cost creatures in modern
+    card pools (Sheoldred, the Apocalypse; Gray Merchant of Asphodel;
+    Massacre Girl).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Frankenstein's Monster is a flavor pick for Zombie tribal or graveyard-heavy
+mono-black decks. Compared to the legal alternatives, the rate is poor:
+
+  * Lord of the Undead / Death Baron / Diregraf Captain are tribal payoffs
+    that scale with multiple zombies rather than one big body.
+  * Gray Merchant of Asphodel turns mono-black devotion into life-swing and
+    is one of the cleanest five-drops in the color.
+  * Sheoldred, the Apocalypse is a 4/5 with a swing-life trigger that
+    threatens to single-handedly win games.
+
+The Monster's appeal is purely flavor -- a literal Frankenstein's monster
+stitched together from creature cards in your graveyard. In a Zombie
+tribal, reanimator, or self-mill deck (Wilhelt, the Rotcleaver; Sidisi,
+Undead Vizier; Gisa and Geralf) it has a thematic place and can occasionally
+land as a big-stat threat in the late game. Mechanically it is a draft-tier
+card that has not aged well, even with the more permissive "any creature
+card" updated wording.
+
+CONCLUSION
+----------
+Frankenstein's Monster is one of The Dark's iconic flavor cards but a poor
+competitive inclusion. The updated X-cost templating ({X}{B}{B}) and the
+flexible "+2/+0, +1/+1, or +0/+2 per exiled card" counters make it more
+graceful than the original printing, but it remains a curiosity in any
+graveyard-fueled deck rather than a real threat. As a Reserved List card it
+has scarcity value and nostalgia appeal; in modern Commander it is a
+flavor inclusion at best.
+
+Sources
+-------
+  * Scryfall, Frankenstein's Monster (The Dark):
+    https://scryfall.com/search?q=%21%22Frankenstein%27s+Monster%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

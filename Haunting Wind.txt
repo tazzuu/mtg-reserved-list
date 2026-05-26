@@ -1,0 +1,95 @@
+HAUNTING WIND
+=============
+
+CARD DETAILS
+------------
+Name:        Haunting Wind
+Mana Cost:   {3}{B}
+Type:        Enchantment
+Oracle Text: Whenever an artifact becomes tapped or a player activates an artifact's ability without {T} in its activation cost, this enchantment deals 1 damage to that artifact's controller.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Haunting Wind is a four-mana black enchantment that pings any player who
+becomes the controller of a tapping artifact or who activates a non-tap
+artifact ability. The modern oracle is precise: damage triggers (a)
+whenever an artifact becomes tapped -- which includes tapping for mana,
+tapping as part of an activation, or any "become tapped" effect -- and
+(b) whenever a player activates an artifact's ability that doesn't have
+{T} in its activation cost. The damage is dealt to that artifact's
+controller. The effect is symmetric -- it pings the controller's own
+artifacts as well -- but in artifact-heavy metas the asymmetric upside
+is significant.
+
+In modern Commander, where Sol Ring, Arcane Signet, mana rocks, and
+equipment activations are ubiquitous, Haunting Wind translates each
+opposing artifact tap or non-tap activation into 1 damage. A typical
+opponent tapping Sol Ring, Arcane Signet, and another Signet during their
+turn takes 3 damage. Equip costs (Stoneforge Mystic's Equip ability,
+Sword cycle equip activations) trigger the second clause since they
+don't include {T} in their cost, and Mox-style mana rocks that tap to
+add mana trigger the first clause.
+
+Key strengths:
+  * Repeatable, mana-free damage to artifact-heavy opponents.
+  * Punishes the dominant Commander artifact suite (Sol Ring, Signets,
+    equipment, equip-cost weaponry).
+  * Mono-black, so it fits naturally alongside drain effects like Bloodchief
+    Ascension or Liliana's Caress in a punisher shell.
+  * Stacks with other artifact-tax effects (Damping Sphere, Stony Silence)
+    for a "stax + drain" shell.
+
+Mechanical drawbacks:
+  * Symmetric -- pings the controller's own artifact taps and activations.
+  * 1 damage per event is small; takes many events to matter.
+  * Useless against non-artifact decks.
+  * Four mana for a slow-drain enchantment is a real tempo investment --
+    significantly worse rate than the two-mana Manabarbs.
+  * No way to disable temporarily; symmetric tax is constant.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Haunting Wind is a fringe inclusion in modern Commander, primarily in
+artifact-light decks that want to punish artifact-heavy opponents. In
+a Manabarbs-themed punish deck (Spellshock, Manabarbs, Burning Earth),
+the Wind contributes a slow-burn drain effect that scales with the
+artifact volume across the table.
+
+Compared to alternatives: Stony Silence and Null Rod simply turn off
+artifact activated abilities entirely, which is generally a stronger
+effect than 1-damage pings. Manabarbs deals 1 damage per land tap,
+which usually scales higher in volume and costs less mana. The Wind's
+specific niche is the artifact-tap / activation trigger -- it doesn't
+shut down activations, it taxes them -- which is a softer effect that's
+less likely to be removed by opponents but also less impactful per
+trigger.
+
+Price: Reserved List Antiquities rare, typically mid-double-digit to
+low-three-figure dollars for played copies.
+
+CONCLUSION
+----------
+Haunting Wind is a flavor / niche Reserved List hate piece for artifact-
+heavy metas. The damage is slow but consistent, but at four mana for a
+slow-drain enchantment, the rate is below modern standards. Stony Silence,
+Null Rod, and Manabarbs all provide harder or faster effects for
+comparable or lower mana. Recommended for soft-punish decks and
+Antiquities tribute lists; not competitive in serious Commander.
+
+Sources
+-------
+  * Scryfall, Haunting Wind:
+    https://scryfall.com/search?q=%21%22Haunting+Wind%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

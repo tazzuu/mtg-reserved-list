@@ -1,0 +1,96 @@
+TEFERI'S IMP
+============
+
+CARD DETAILS
+------------
+Name:        Teferi's Imp
+Mana Cost:   {2}{U}
+Type:        Creature — Imp
+Oracle Text: Flying
+             Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             Whenever this creature phases out, discard a card.
+             Whenever this creature phases in, draw a card.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Teferi's Imp is a three-mana flying Imp with phasing and two
+phase-triggered abilities: it discards a card when it phases out, and
+draws a card when it phases in. Because phasing happens automatically
+each of your untap steps, the Imp cycles a card every turn as it
+oscillates between phased-in and phased-out states. The net effect over
+two turns is a wash on hand size (one discard, one draw) but a real
+shift in card selection -- it functions as a free, repeating "loot"
+engine without paying any activation cost.
+
+In practice, the Imp lands on turn 3, attacks (since it enters
+phased-in), then phases out at the start of your next untap step
+(discarding a card), and phases back in the turn after (drawing a
+card). Each full cycle filters one card from your hand to your library
+and draws a fresh one off the top. Combined with sorcery- or
+instant-speed self-mill effects, this becomes a powerful card-selection
+engine.
+
+Key strengths:
+  * Repeating discard + draw triggers create a free looting engine
+    every two turns.
+  * Phasing protects the Imp from removal on alternate turns -- while
+    phased out it cannot be targeted, killed, or interacted with.
+  * Flying body provides evasive damage when phased in.
+  * Discard trigger enables madness, dredge, reanimator, or graveyard-
+    matters strategies.
+  * Imp creature type for tribal flavor builds.
+
+Mechanical drawbacks:
+  * Only attacks/blocks every other turn.
+  * 1/1 body is small for three mana.
+  * The discard trigger is mandatory, not optional -- in a topdeck
+    situation where you have nothing to spare, you must still discard.
+  * Modern blue fliers with built-in card advantage (Spectral Sailor,
+    Cloudkin Seer, Murmuring Mystic) compete for the slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Teferi's Imp shines in two distinct shells. First, in a phasing-tribal
+build paired with Taniwha, Teferi's Realm, Vodalian Illusionist, and
+similar phasing-mechanic cards, the Imp is a thematic and functional
+piece. Second, in any deck that wants to fuel its graveyard or filter
+its hand without paying card-advantage costs, the Imp's automatic
+discard-then-draw cycle is a free engine.
+
+The discard trigger has real combo applications. In a madness deck the
+discard turns into free spells (Basking Rootwalla, Anje Falkenrath
+shells). In reanimator (Chainer, Dread Returns) the discard pitches
+fatties to the yard. In dredge (Stinkweed Imp, Life from the Loam) the
+discard fuels dredge replacement draws.
+
+The card is also a sneaky source of incidental card filtering in
+mono-blue control. Combined with Vodalian Illusionist or other phase-
+manipulation, the Imp can be cycled at will -- discard a problem card,
+draw fresh.
+
+CONCLUSION
+----------
+Teferi's Imp is a small flying creature whose phasing mechanic combined
+with discard-and-draw triggers creates a free, automatic looting engine
+across consecutive turns. With graveyard- or discard-payoff support it
+becomes a genuine value piece, not just a flavor inclusion. A niche but
+legitimately functional Commander card -- significantly stronger than
+its small body suggests.
+
+Sources
+-------
+  * Scryfall, Teferi's Imp:
+    https://scryfall.com/search?q=%21%22Teferi%27s+Imp%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

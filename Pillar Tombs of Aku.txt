@@ -1,0 +1,125 @@
+PILLAR TOMBS OF AKU
+===================
+
+CARD DETAILS
+------------
+Name:        Pillar Tombs of Aku
+Mana Cost:   {2}{B}{B}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, that player may sacrifice a creature of their choice. If that player doesn't, they lose 5 life and you sacrifice this enchantment.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Pillar Tombs of Aku is a four-mana ({2}{B}{B}) World enchantment with a
+"player's choice" trigger on every player's upkeep. Each upkeep, the
+active player MAY sacrifice a creature of their choice. If they don't,
+they lose 5 life AND the controller (the player whose Tombs it is)
+sacrifices this enchantment.
+
+This is a substantially different design from the older "edict-or-pay"
+reading. The current oracle is one-shot in the worst case: the moment
+any player declines to sacrifice, the Tombs goes to its owner's
+graveyard. The cost to that opponent is 5 life (a meaningful but
+survivable hit at 40-life Commander totals), and the enchantment is
+gone.
+
+In practical multiplayer terms, the Tombs creates a question: which
+opponent will be the first to refuse? Each opponent in turn chooses
+between trading a creature or paying 5 life to evict the Tombs. A
+creature-light deck or a deck with a single high-value creature will
+typically take the 5-life hit and end the enchantment. Only a player
+with abundant fodder (tokens, mana dorks, sacrifice-friendly bodies)
+has any incentive to keep paying creatures.
+
+The controller's incentives are doubly twisted: YOU also face the
+"sacrifice a creature OR lose 5 life and sacrifice the Tombs" choice
+on YOUR upkeep, and refusing means killing your own enchantment. So
+the Tombs effectively forces the controller to feed it on their own
+upkeep too, or destroy it themselves.
+
+Best-case scenario: in a four-player pod, three opponents and you each
+sacrifice a creature on your respective upkeeps, draining four creatures
+per cycle from the table. Worst-case (and far more common): one opponent
+on the very first upkeep after the Tombs hits declines the sacrifice,
+takes 5 life, and the Tombs is gone for a four-mana 5-life payoff.
+
+World enchantment, so only one such enchantment can be in play at a
+time -- which actually doesn't matter much given how short-lived the
+Tombs tends to be.
+
+Key strengths:
+  * Forces every player into a "sacrifice or take damage" choice.
+  * Hits creatureless and token-poor opponents for 5 life when they
+    decline.
+  * In a creature-heavy multiplayer pod, can drain multiple boards in
+    a single turn cycle.
+  * Synergizes with sacrifice payoffs (Blood Artist, Grave Pact, Dictate
+    of Erebos) for the controller -- you get to choose what to feed it
+    on your upkeep, so you can chain sacrifice triggers.
+
+Mechanical drawbacks:
+  * The enchantment dies the FIRST time any player refuses the
+    sacrifice. Effectively one-shot in most games.
+  * The controller faces the same choice on their own upkeep and either
+    sacrifices a creature or destroys their own enchantment.
+  * 5 life on 40-life Commander totals is survivable; opponents will
+    often happily eat the 5 to kill the Tombs.
+  * Four-mana double-black cost is a steep investment for an effect
+    that may only fire once.
+  * World enchantment, replaceable by another World enchantment.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Pillar Tombs of Aku in its current oracle is markedly weaker than its
+reputation suggests. The "if any player declines, the enchantment goes"
+clause means it functions as a one-time edict in most games -- typically
+hitting one opponent for 5 life or one creature, then dying. Four mana
+double-black for that effect is poor rate.
+
+Niche homes remain in token-heavy and sacrifice-payoff shells. Decks
+running Bitterblossom-style token generators, Endrek Sahr-style mass
+token producers, or Korvold/Yawgmoth sacrifice engines have plentiful
+fodder for their own upkeep trigger and can drain opponents who lack
+similar fodder. Even then, the enchantment will usually die within a
+turn cycle as opponents trade 5 life to remove it.
+
+The card is also a flavorful inclusion in mono-black voltron / commander
+damage shells where 5 life is a meaningful slice of the table's life
+total -- a 5-life burn-on-trigger effect, even one-shot, is real
+pressure if it lands at the right moment.
+
+Compared to modern edict-tax options, Pillar Tombs of Aku is
+substantially worse than Grave Pact, Dictate of Erebos, Smokestack, or
+Sheoldred, the Apocalypse. Even Plaguecrafter or Fleshbag Marauder
+(one-shot edicts on bodies) are strictly more reliable than the Tombs
+under its current oracle.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Pillar Tombs of Aku under its current oracle is a four-mana World
+enchantment that functions as a one-shot 5-life-or-creature edict in
+most games, since any player's refusal both costs them 5 life and
+destroys the enchantment. Niche only in token-heavy or sacrifice-payoff
+shells, and largely outclassed by modern edict effects. A flavorful
+Reserved List Visions card whose updated oracle is significantly weaker
+than its older "edict-or-pay-life" reading.
+
+Sources
+-------
+  * Scryfall, Pillar Tombs of Aku:
+    https://scryfall.com/search?q=%21%22Pillar%20Tombs%20of%20Aku%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

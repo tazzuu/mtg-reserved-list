@@ -1,0 +1,82 @@
+LADY CALERIA
+============
+
+CARD DETAILS
+------------
+Name:        Lady Caleria
+Mana Cost:   {3}{G}{G}{W}{W}
+Type:        Legendary Creature — Elf Archer
+Oracle Text: {T}: Lady Caleria deals 3 damage to target attacking or blocking creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lady Caleria is a seven-mana ({3}{G}{G}{W}{W}) Selesnya (green-white)
+legendary Elf Archer with a tap ability that deals 3 damage to an
+attacking or blocking creature. The effect is restricted to combat-
+engaged creatures, which makes Lady Caleria a combat-trick / archery
+utility creature, not a general-purpose pinger.
+
+Comparable archers and pingers include Prodigal Sorcerer (1 damage to
+any target for {2}{U}, the original "Tim"), Prodigal Pyromancer (1
+damage to any target for {2}{R}), and modern Goblin Sharpshooter (1
+damage to any target, untaps when a creature dies). Lady Caleria's 3
+damage per activation is solid -- enough to kill a wide range of
+attackers and blockers in one tap -- but the "only attacking or blocking
+creatures" restriction is a major limitation.
+
+Key strengths:
+  * Three damage per activation is enough to kill a meaningful slice of
+    creatures in a single tap.
+  * Repeatable removal of attackers or blockers, especially against
+    tokens, X/3 creatures, and small ground threats.
+  * Selesnya color identity for Commander.
+  * Legendary, eligible as Commander.
+
+Mechanical drawbacks:
+  * Damage is restricted to attacking or blocking creatures.
+  * Seven mana with double green and double white is steep and restricts
+    splashing.
+  * Selesnya has many better legendary creatures at lower costs.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lady Caleria is a flavor-tier Selesnya commander. The Selesnya color
+combination is deep with options -- Trostani, Sasaya, Rhys the
+Redeemed, Emmara Tandris, and dozens of newer designs. Lady Caleria's
+combat-only damage is too narrow to compete with broader value engines.
+
+In a 99-include, Lady Caleria can serve as a combat deterrent against
+token-swarm decks. Repeatedly pinging 3 damage to attackers can blunt a
+Goblin or Elf board. But the cost-to-effect ratio is poor compared to
+Goblin Sharpshooter, Acidic Slime, or other utility creatures with
+similar mana costs.
+
+For old-school 93/94 Selesnya decks, Lady Caleria provides flavor as a
+green-white legendary creature with a unique-for-the-era combat-only
+damage ability. Modern alternatives are stronger in nearly every way.
+
+CONCLUSION
+----------
+Lady Caleria is a flavorful but underpowered Selesnya legend with a
+combat-only 3-damage tap ability. Outclassed by nearly every modern
+Selesnya legend for serious play. A reasonable flavor inclusion in
+old-school decks; otherwise replaceable by stronger combat-deterrent
+creatures.
+
+Sources
+-------
+  * Scryfall, Lady Caleria:
+    https://scryfall.com/search?q=%21%22Lady+Caleria%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

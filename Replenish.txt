@@ -1,0 +1,100 @@
+REPLENISH
+=========
+
+CARD DETAILS
+------------
+Name:        Replenish
+Mana Cost:   {3}{W}
+Type:        Sorcery
+Oracle Text: Return all enchantment cards from your graveyard to the battlefield. (Auras with nothing to enchant remain in your graveyard.)
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Replenish is a four-mana ({3}{W}) sorcery that returns every enchantment
+in your graveyard directly to play. It is, in raw card-advantage terms,
+one of the most efficient mass-reanimation effects ever printed -- it
+skips the hand entirely, putting permanents into play with all enter-
+the-battlefield triggers firing. The constraints are (1) the cards must
+be enchantments, (2) you have to get them into the graveyard first, and
+(3) per modern templating, Auras with nothing to enchant remain in your
+graveyard rather than entering the battlefield uselessly.
+
+The latter constraint is, of course, the deckbuilding pillar of any Replenish
+deck. Classic Urza-block Replenish lists used Attunement, Frantic Search,
+Compulsion, Show and Tell loops, and various self-mill or discard effects to
+load the yard, then untapped to drop Opalescence (making each returning
+enchantment a creature), Parallax Wave, Parallax Tide, and other enchantments
+that immediately won the game. The card defined the "Trix"/"Replenish" combo
+era of late-1999 and 2000 Standard before Replenish was banned in Standard
+and Extended.
+
+Key strengths:
+  * Skips the hand -- ETB triggers and continuous effects come online
+    immediately.
+  * Unlimited targets; one cast can drop multiple game-winning enchantments.
+  * Four mana is still a strong rate for a mass reanimation effect.
+  * Synergizes perfectly with Opalescence, Starfield of Nyx, Replenish-style
+    enchantress payoffs, and Sanctum Weaver / Serra's Sanctum mana bases.
+
+Mechanical drawbacks:
+  * Requires graveyard setup -- an early Replenish off an empty yard
+    does nothing.
+  * Hits only enchantments (no creatures, artifacts, planeswalkers).
+  * Auras with no legal target stay in the yard, so an Aura-heavy
+    graveyard may leave cards behind.
+  * Sorcery speed, so it can be Counterspelled or pre-emptively answered by
+    graveyard hate (Rest in Peace, Leyline of the Void).
+  * Single white in the cost is light, but the four-mana sticker is
+    less flexible than a three-mana spell would be.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Replenish is excellent in Commander, and it shows up consistently in
+enchantress-style decks led by Tuvasa the Sunlit, Estrid, the Masked, Sythis,
+Harvest's Hand, and Anikthea, Hand of Erebos. The format's high enchantment
+density, combined with abundant ways to mill or discard (Bond of Insight,
+Forbidden Alchemy, Stinkweed Imp, Hermit Druid, Mesmeric Orb), makes a
+Replenish from a moderately stocked yard into a game-winning play. Returning
+Doubling Season, Smothering Tithe, Sylvan Library, Rhystic Study, and a couple
+of Solemnity-style lock pieces all at once is a five-spell turn for four
+mana.
+
+It is particularly powerful in decks that already animate enchantments. With
+Opalescence or Starfield of Nyx in the returning pile, Replenish becomes a
+Reanimate-and-Resolved-Wrath-of-God in one card -- you get a board full of
+creatures from the yard. In Anikthea decks specifically (which create tokens
+copying enchantment creatures), Replenish doubles as both ramp and a
+token-engine refill.
+
+The main constraints are graveyard hate (Rest in Peace, Leyline of the Void,
+Bojuka Bog) and the cost of the card -- as a Reserved List enchantment combo
+piece, it has appreciated meaningfully. There is no functional reprint coming.
+But unlike many Reserved List cards, Replenish is genuinely good in legal
+Commander gameplay; it earns its slot in any enchantment-focused build.
+
+CONCLUSION
+----------
+Replenish remains one of the best payoffs ever printed for enchantment-heavy
+graveyard strategies. In Commander, it's an A-tier inclusion in any
+enchantress shell and a centerpiece of Opalescence/Starfield combo lines. The
+only barriers are price (Reserved List premium) and the deckbuilding cost of
+running enough self-mill/discard to make it consistent. Worth the price of
+admission if you're committed to the archetype.
+
+Sources
+-------
+  * Scryfall, Replenish:
+    https://scryfall.com/search?q=%21%22Replenish%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

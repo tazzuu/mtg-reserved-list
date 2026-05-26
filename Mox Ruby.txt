@@ -1,0 +1,97 @@
+MOX RUBY
+========
+
+CARD DETAILS
+------------
+Name:        Mox Ruby
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Add {R}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Ruby is the red member of the original Mox cycle -- a zero-mana artifact
+that taps for one red mana, no drawback, no condition, no upkeep. As one of
+the Power Nine, alongside Black Lotus, the other four Moxen, Time Walk,
+Timetwister, and Ancestral Recall, it represents the red-color form of free-
+mana acceleration that the cycle introduced to Magic.
+
+In Vintage play Mox Ruby is the engine of turn-one red explosive plays:
+Lightning Bolt on turn one becomes a real threat-killer, Dragon's Rage
+Channeler comes down at full power, Goblin Lackey trades up immediately, and
+the red side of Grixis Mentor / Pyromancer Ascension shells gets to attack
+opponents' manabases or counterspell plans on turn one. In Storm-style
+combo decks, the extra {R} can enable a turn-three or turn-four Empty the
+Warrens / Grapeshot win that simply did not have the mana otherwise.
+
+Like the rest of the Mox cycle, the rate is staggering: free to cast, free to
+maintain, produces one colored mana every turn.
+
+Key strengths:
+  * Free to cast, free to maintain, produces {R} forever.
+  * Enables turn-one Lightning Bolt, Goblin Guide-style aggressive starts.
+  * Powers explosive red spell-based combo (Storm, Pyromancer, Dragon's Rage
+    Channeler).
+
+Mechanical drawbacks:
+  * Restricted in Vintage, banned in Commander.
+  * Reserved List, so functionally unreprintable; prices are high five figures
+    for mint Alpha copies.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mox Ruby is banned in Commander as part of the Power Nine ban. The Commander
+rules committee maintains the ban for the same reasons as every other Mox --
+unfair turn-one tempo, prohibitive cost, scarcity, and a singleton-multiplayer
+balance argument.
+
+Legal substitutes for "free red mana on turn one":
+  * Mox Diamond: discard a land, taps for any color.
+  * Mox Opal: free with metalcraft.
+  * Chrome Mox: imprint a card.
+  * Lotus Petal: one-shot {R}.
+  * Mana Crypt: free, taps for {2}, random 3 damage.
+  * Sol Ring: {1}, taps for {2}.
+  * Pyretic Ritual: {R}, add {R}{R}{R} -- the red Dark Ritual analogue, slightly
+    less efficient but functionally the same shape of acceleration.
+  * Desperate Ritual: {2}{R}, add {R}{R}{R}, splice cost {1}{R}.
+  * Seething Song: {2}{R}, add {R}{R}{R}{R}{R}. Big-mana acceleration spell.
+  * Mana Geyser: {3}{R}, add {R} for each tapped land an opponent controls.
+    The red "explode at sorcery speed" payoff card in Commander.
+  * Treasure-generation: Dockside Extortionist {1}{R}, Goldspan Dragon, Hellkite
+    Tyrant, Smothering Tithe (off-color but a comparable concept). Dockside in
+    particular is the Mox-Ruby-equivalent for "free explosive red mana on a
+    creature."
+
+In a red Commander deck, the combination of Dockside Extortionist + Sol Ring +
+Mana Crypt + Mox Diamond + Jeska's Will + Mana Geyser covers nearly all of
+the mana-acceleration ground a Mox Ruby would have. Dockside in particular is
+the closest modern analogue -- a one-card "produce 4-6 mana of any color
+including red" effect for {1}{R}.
+
+CONCLUSION
+----------
+Mox Ruby is a Power Nine card, banned in Commander and restricted in Vintage,
+unreprintable due to the Reserved List, and priced beyond practical use.
+Legal substitutes are abundant -- Dockside Extortionist, Pyretic Ritual,
+Seething Song, and the broader artifact-ramp package -- so a competitive red
+Commander deck loses very little in practice. The Mox is a collectible and a
+historical artifact rather than a present-day Commander card.
+
+Sources
+-------
+  * Scryfall, Mox Ruby:
+    https://scryfall.com/search?q=%21%22Mox+Ruby%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

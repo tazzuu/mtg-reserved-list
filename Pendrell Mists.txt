@@ -1,0 +1,83 @@
+PENDRELL MISTS
+==============
+
+CARD DETAILS
+------------
+Name:        Pendrell Mists
+Mana Cost:   {3}{U}
+Type:        Enchantment
+Oracle Text: All creatures have "At the beginning of your upkeep, sacrifice this creature unless you pay {1}."
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Pendrell Mists is a global creature tax. Every creature on the battlefield
+must pay {1} during its controller's upkeep, or be sacrificed. The tax is
+on EVERY creature individually, so a player with five creatures pays {5}
+per upkeep to keep them all. A player with no creatures pays nothing.
+
+The effect is asymmetric in favor of decks that play few or no creatures.
+Control decks, combo decks with planeswalker / artifact / enchantment
+win conditions, and prison decks can run Pendrell Mists effectively
+unilaterally -- their opponents either pay through the nose or watch
+their boards melt away.
+
+Key strengths:
+  * Mass creature lockout via cumulative mana tax.
+  * Hits ALL creatures, including indestructible / hexproof / protection
+    -- sacrifice bypasses these.
+  * Four-mana enchantment that scales with how many creatures opponents
+    play.
+
+Mechanical drawbacks:
+  * Symmetric in templating, asymmetric in practice -- if you play
+    creatures, you pay too.
+  * Four-mana cost is a real tempo investment; a turn-four enchantment
+    that does nothing the turn it lands is slow against fast pods.
+  * Doesn't stop ETB triggers; opponents can still get value from
+    creatures that die.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Pendrell Mists is a real pillow-fort piece in blue-based control / stax
+Commander decks. In a non-creature-heavy build (planeswalker tribal,
+voltron-on-commander, artifact / enchantment combo), Pendrell Mists is
+near-Armageddon for creature decks. Pair with Ghostly Prison and
+Propaganda for a complete pillow-fort lock.
+
+Similar effects in modern Magic include Cataclysmic Gearhulk (one-time
+sweep), Sandwurm Convergence (creatures can't attack), and Aura of
+Silence. Pendrell Mists is uniquely repeatable and uniquely punishing of
+go-wide token decks: a Krenko player with 20 goblins pays 20 mana per
+turn or loses 20 goblins. That's a hard, unwinnable proposition.
+
+The card's main constraint is that decks that DO want creatures (which
+is most decks) will be hurt almost as much as opponents. Pillow-fort
+control with planeswalker / commander wincon is the natural home.
+
+In cEDH it has narrow homes -- some Talrand or pure-control shells use
+similar tax effects; Pendrell Mists is sometimes considered.
+
+CONCLUSION
+----------
+Pendrell Mists is a powerful global creature tax that anchors creature-
+less or low-creature Commander control decks. Symmetric in name only --
+the deck that runs it is the deck that crushes go-wide opponents. A
+respected, niche Reserved List pillow-fort piece.
+
+Sources
+-------
+  * Scryfall, Pendrell Mists:
+    https://scryfall.com/search?q=%21%22Pendrell+Mists%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

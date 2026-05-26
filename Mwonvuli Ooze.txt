@@ -1,0 +1,95 @@
+MWONVULI OOZE
+=============
+
+CARD DETAILS
+------------
+Name:        Mwonvuli Ooze
+Mana Cost:   {G}
+Type:        Creature — Ooze
+Oracle Text: Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay {2} for each age counter on it.)
+             Mwonvuli Ooze's power and toughness are each equal to 1 plus twice the number of age counters on it.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mwonvuli Ooze is a one-mana ({G}) Ooze whose power and toughness equal 1
+plus twice the number of age counters on it. It enters with no age
+counters as a 1/1, then grows by +2/+2 each upkeep that you pay the
+cumulative upkeep cost of {2} per age counter. Cumulative upkeep adds one
+age counter at the start of each of your upkeeps, then asks you to pay
+{2} for each counter or sacrifice the creature.
+
+The growth curve: on the turn after casting, the first upkeep adds 1 age
+counter and asks for {2} -- pay and it becomes a 3/3. Second upkeep: 2 age
+counters, pay {4}, it is a 5/5. Third: pay {6} for a 7/7. Fourth: pay {8}
+for a 9/9. Total mana invested by then is {G} (cast) + {2} + {4} + {6} +
+{8} = 20 mana for a 9/9 vanilla body -- enormously expensive after the
+first few upkeeps, but the front-loaded "{G} for an immediate 1/1 that
+becomes a 3/3 on its first upkeep" is reasonable rate by itself.
+
+Key strengths:
+  * One-mana investment up front -- the cheapest cumulative-upkeep creature
+    in green by cost.
+  * Grows quickly in the early upkeeps when the cumulative cost is still
+    manageable; a 3/3 for {G}+{2} is fine rate.
+  * Pairs well with proliferate (Inexorable Tide, Atraxa) -- extra age
+    counters mean extra +2/+2 of size without paying upkeep, but they
+    also raise next upkeep's cost.
+  * Synergizes with Solemnity (which prevents age counters from being
+    placed) -- the Ooze stays a 1/1 forever, but the upkeep is also gone;
+    in that shell it is just a vanilla 1/1 for {G}.
+
+Mechanical drawbacks:
+  * Cumulative upkeep cost spirals fast -- by the fourth upkeep you are
+    paying {8} just to keep the creature alive.
+  * No evasion, no trample, no protection -- gets chump-blocked and dies
+    to any removal.
+  * Sinking mana into upkeep is mana not spent on threats or interaction.
+  * Becomes a do-nothing investment in stalled boards where you can't
+    profitably attack with it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mwonvuli Ooze's home is a mono-green ramp deck or proliferate / Solemnity
+shell. In an Azusa, Lost but Seeking; Selvala, Heart of the Wilds; or
+Xenagos, God of Revels deck, paying {2}, {4}, {6} in successive upkeeps
+on a {G}-cost creature that becomes a 3/3 then 5/5 then 7/7 is acceptable
+mana use, especially if the body gets evasion or pump elsewhere in the
+deck.
+
+The card is also a curiosity for proliferate decks -- proliferate adds age
+counters, which directly grow the Ooze (+2/+2 each). In Atraxa, Praetors'
+Voice or any proliferate-heavy build, every proliferate trigger both
+inflates the Ooze and inflates next upkeep's price, so the synergy is
+self-limiting unless you also run Solemnity, which prevents age counters
+entirely and locks the Ooze at base 1/1.
+
+Vs. other green Oozes (Acidic Slime, Mitotic Slime, Predator Ooze,
+Necrotic Ooze, Biogenic Ooze), Mwonvuli Ooze is much narrower -- no
+utility, no death trigger, no protection. It's purely a beater whose
+size depends on continuing to feed it mana. Niche inclusion at best.
+
+CONCLUSION
+----------
+Mwonvuli Ooze is a fun, self-scaling Reserved List Ooze that earns slots
+in mono-green ramp, proliferate, or Solemnity Commander decks. Its
+{G}-mana entry cost and +2/+2-per-counter growth rate are unusual, but
+the cumulative upkeep tax escalates fast and the lack of any utility,
+evasion, or protection limits broader appeal. A flavorful, niche pick.
+
+Sources
+-------
+  * Scryfall, Mwonvuli Ooze:
+    https://scryfall.com/search?q=%21%22Mwonvuli+Ooze%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

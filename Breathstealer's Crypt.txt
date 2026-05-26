@@ -1,0 +1,88 @@
+BREATHSTEALER'S CRYPT
+=====================
+
+CARD DETAILS
+------------
+Name:        Breathstealer's Crypt
+Mana Cost:   {2}{U}{B}
+Type:        Enchantment
+Oracle Text: If a player would draw a card, instead they draw a card and reveal it. If it's a creature card, that player discards it unless they pay 3 life.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Breathstealer's Crypt is a hard-hitting symmetric hate enchantment. Every drawn
+creature card forces a binary choice: pay 3 life to keep the creature, or
+discard it. In a creature-heavy meta this is brutal -- opponents either
+hemorrhage life (3 per creature drawn, which adds up fast in Commander), or
+they lose their creatures to discard immediately.
+
+Crucially, the trigger fires on draw (it is a replacement effect on each
+"would draw"), so it hits every draw step, every cantrip, every Brainstorm,
+every wheel. A wheel into Crypt can devastate a creature deck. The reveal
+clause also gives information to the entire table about every creature drawn,
+even when the 3 life is paid.
+
+Key strengths:
+  * Cripples creature decks across the entire table.
+  * Forces a life-vs-card-disadvantage decision every creature draw -- in a
+    long game, opponents can easily lose 9-15 life or more, or shed key
+    threats to the discard option.
+  * Asymmetric in practice when the controller is on a control or spells-matter
+    plan and opponents are on creatures.
+  * Cheap (four mana) for an effect this impactful.
+
+Mechanical drawbacks:
+  * Fully symmetric -- the controller takes the same tax on their own creature
+    draws.
+  * Useless against non-creature decks (spellslinger, artifact, enchantress).
+  * Reveal clause means it gives information away even when the 3 life is paid.
+  * No way to selectively turn it on/off.
+  * Lifegain-heavy or high-starting-life formats (like Commander's 40 life)
+    make the 3-life cost less punishing than it would be in 60-card formats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Breathstealer's Crypt has a clear competitive home in Dimir-colored control or
+stax shells facing creature-heavy metas. Decks like Yuriko, the Tiger's Shadow
+(low creature count, evasive ninjas you can pay through cheaply), Sygg, River
+Cutthroat, or stax-leaning Dimir builds enjoy it because their own creature
+density is low.
+
+It is also a strong sideboard-tech-style include in cEDH against creature-combo
+decks (Kiki, Karmic Guide, Thrasios reanimator lines). Even one trigger off a
+Demonic Tutor for a creature forces a 3-life tax or discards a key piece,
+buying a turn or knocking a player out of a critical line.
+
+It pairs especially well with wheel effects (Wheel of Fortune, Windfall) and
+group-draw effects (Howling Mine, Anvil of Bogardan itself) where you weaponize
+opponents' card flow against them.
+
+The main reason it does not see more play is the Reserved List -- the card is
+expensive and uncommon to encounter -- and that some Commander metas are
+artifact- or spell-centric enough to dodge it entirely.
+
+CONCLUSION
+----------
+Breathstealer's Crypt is one of the more competitively viable Visions Reserved
+List cards. In the right Dimir shell -- particularly low-creature-count
+control/stax builds -- it is a powerful, cheap punisher of creature decks that
+pairs naturally with wheels. It is a real card, not just a nostalgia piece, in
+metas with heavy creature play.
+
+Sources
+-------
+  * Scryfall, Breathstealer's Crypt:
+    https://scryfall.com/search?q=%21%22Breathstealer%27s%20Crypt%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

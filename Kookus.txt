@@ -1,0 +1,84 @@
+KOOKUS
+======
+
+CARD DETAILS
+------------
+Name:        Kookus
+Mana Cost:   {3}{R}{R}
+Type:        Creature — Djinn
+Oracle Text: Trample
+             At the beginning of your upkeep, if you don't control a creature named Keeper of Kookus, this creature deals 3 damage to you and attacks this turn if able.
+             {R}: This creature gets +1/+0 until end of turn.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kookus is a five-mana ({3}{R}{R}) trampling Djinn whose upkeep trigger
+forces 3 self-damage AND a mandatory attack unless the controller has
+Keeper of Kookus (an uncommon from the same set) on the battlefield.
+Kookus also has a {R}: +1/+0 mana sink, letting unused red mana be
+funneled into a bigger attack.
+
+Without Keeper of Kookus, Kookus is essentially a self-burn engine that
+races your own life total to zero while charging headlong into whatever
+the opponents have, with trample ensuring excess damage gets through.
+With Keeper of Kookus, it is a five-mana trampler with a pump ability
+and no drawback, which is a fair-to-modest rate.
+
+Key strengths:
+  * Trample plus a {R} pump activation makes the body a credible attacker
+    once the drawback is suppressed.
+  * Combos with Keeper of Kookus to remove the drawback entirely.
+  * Forced attack can be a feature, not a bug, in goad/forced-combat shells.
+
+Mechanical drawbacks:
+  * Three damage per upkeep to the controller -- a fast burnout.
+  * Forced attack -- opponents can plan blocks easily and prevent the
+    controller from holding back.
+  * Two-card combo with Keeper to function cleanly.
+  * Double red in mana cost limits multicolor decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kookus has a small niche home in Djinn tribal (often a five-color shell
+led by Inalla or a Djinn-tribal commander like Kaervek the Spiteful as
+mono-red), and in any deck that can convert the self-damage into upside
+(Chandra's Incinerator-style "damage to you matters" payoffs; Stuffy
+Doll redirection; Boros Reckoner damage redirection).
+
+The Keeper of Kookus pairing is cute but rarely worth the second slot in
+modern Commander; the deck would be better served by a more efficient
+trampler.
+
+Forced-attack shells (Goad tribal, Disrupt Decorum builds) actually enjoy
+Kookus's mandatory attack -- it cannot be held back to defend, which can
+be a feature in goad-mirror games. Trample plus the {R} pump sink make
+the combat math more dangerous than the printed power suggests.
+
+In casual flavor pods, Kookus is a memorable card. In any competitive context,
+it is unplayable.
+
+CONCLUSION
+----------
+Kookus is a flavorful but mechanically clunky Djinn. Its two-card combo
+with Keeper of Kookus and its punishing upkeep trigger make it a casual
+or tribal pick. Trample and a {R} pump mode give the body more bite than
+its raw stats suggest, but the modern red landscape offers far better
+options for nearly any role.
+
+Sources
+-------
+  * Scryfall, Kookus:
+    https://scryfall.com/search?q=%21%22Kookus%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

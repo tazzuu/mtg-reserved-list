@@ -1,0 +1,95 @@
+ANGUS MACKENZIE
+===============
+
+CARD DETAILS
+------------
+Name:        Angus Mackenzie
+Mana Cost:   {G}{W}{U}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: {G}{W}{U}, {T}: Prevent all combat damage that would be dealt this turn. Activate only before the combat damage step.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Angus Mackenzie is a 2/2 Bant (green-white-blue) legendary creature whose tap
+ability fogs the entire turn for the cost of three mana, one of each of his
+colors. The activation has a timing restriction: it can only be used before
+the combat damage step. That window is broader than people remember -- you
+can activate Angus during any player's combat phase, on any turn, as long as
+priority passes to you before combat damage. In a multiplayer game that
+means he can fog an opponent's lethal attack against you, an opponent's
+attack against a third opponent, or your own combat phase if you want to
+swing through with impunity.
+
+The "before the combat damage step" clause does mean you cannot wait until
+after first-strike or normal damage has been dealt to fog the rest. You
+must commit to fogging the entire combat in one pre-damage activation.
+
+Key strengths:
+  * Repeatable fog at three mana on a creature's ability.
+  * Can be activated on any player's combat as long as it is before the
+    combat damage step, including in defense of yourself.
+  * Affects all combat damage that turn, so prevents damage from blockers
+    and counterattack triggers (Goblin Bombardment-style damage on death is
+    not combat damage and is unaffected).
+  * Legendary -- a Commander option.
+  * Bant colors are loaded with mana ramp, fog support, and protection.
+
+Mechanical drawbacks:
+  * Three colors of mana for the {G}{W}{U} activation make him slow to fire
+    -- six total mana counting the cast itself.
+  * 2/2 body is fragile and a clear removal magnet at the Commander table.
+  * Must activate before combat damage, so cannot save a creature after
+    first-strike damage has already cleared blockers.
+  * Summoning sick the turn he comes down, so no fog on turn three.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Angus Mackenzie is a beloved old-school Bant fog commander. As a Commander
+he gives you access to Bant -- a color combination deep in ramp (Cultivate,
+Farseek, Three Visits), tempo (Force of Will, Counterspell), and
+protection (Teferi's Protection, Mother of Runes, Eight-and-a-Half-Tails).
+A Bant fog deck using Angus loops Constant Mists, Moment's Peace, Tangle,
+Spore Frog, and similar to lock combat. Angus is the closer: he turns
+"two fogs in hand" into "fogs every turn" because his ability is repeatable
+on each combat as long as you can hold up {G}{W}{U}.
+
+Because the activation window now includes opponents' combat phases, Angus
+is genuinely a defensive piece in addition to a stall enabler. Hold up
+three mana, the right colors, and an untapped Angus, and you have an
+on-board answer to any lethal swing -- a powerful threat-of-activation
+that politicians at the table will respect.
+
+In a true Bant-fog or stall-control Commander build, Angus is solid mid-tier.
+Better commanders for the same plan exist now (Derevi, Empyrial Tactician for
+tempo; Atraxa for goodstuff; Phelddagrif for political), but Angus has a
+niche, a flavor, and a fan base. Reserved-List pricing and the difficulty of
+finding a clean Legends copy are practical considerations.
+
+CONCLUSION
+----------
+Angus Mackenzie is a legitimate Commander option for old-school Bant fog
+and turbo-stall decks. The "before the combat damage step" clause is the
+only real timing constraint, and it still allows defensive activations on
+opponents' turns, which is much better than the older oracle's "your turn
+only" reading suggested. He is fun, flavorful, and functional but
+outclassed at the highest level of play. A reasonable pick for anyone
+wanting a 93/94-style Bant defense deck helmed by an original Legends
+Legendary.
+
+Sources
+-------
+  * Scryfall, Angus Mackenzie:
+    https://scryfall.com/search?q=%21%22Angus+Mackenzie%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,88 @@
+ACID RAIN
+=========
+
+CARD DETAILS
+------------
+Name:        Acid Rain
+Mana Cost:   {3}{U}
+Type:        Sorcery
+Oracle Text: Destroy all Forests.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Acid Rain is a four-mana, single-blue sorcery that destroys every Forest in
+play, regardless of controller. In an era when basic-land color identification
+mattered far more than today, this was a hoser aimed squarely at green decks
+and at any deck that splashed green through a Tropical Island, Bayou, Savannah,
+or similar dual.
+
+The card is symmetric in name only -- blue decks of the period rarely if ever
+ran Forests, so for the caster Acid Rain is functionally one-sided. It also
+hits non-basic Forests with the "Forest" subtype: Tropical Island, Bayou,
+Savannah, Taiga, Stomping Ground, Breeding Pool, Temple Garden, Wooded
+Foothills if it has been activated as a Forest, etc. Anything that says
+"Forest" in its type line is fair game.
+
+Key strengths:
+  * One-card answer to a green deck's entire mana base if cast on curve.
+  * Hits all Forest-subtype duals and shocks, not just basic Forests.
+  * Sorcery, but a hard wipe -- no regeneration since lands cannot regenerate
+    by default.
+
+Mechanical drawbacks:
+  * Four mana sorcery-speed for a narrow hoser is a steep tempo cost.
+  * Does absolutely nothing against decks that don't run Forests -- it is the
+    definition of a narrow hoser.
+  * In multiplayer Commander, hitting one player's Forests does not win the
+    game; it just makes one enemy. The other two opponents still have full
+    boards and full mana.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Acid Rain is a textbook example of a hoser card that has not aged well. The
+problem is twofold. First, modern Commander mana bases are dominated by
+non-Forest fixers -- fetchlands, shocklands (which the spell still hits if
+they're Forest-typed), original duals, talismans, signets, Sol Ring, Arcane
+Signet, and creature ramp like Cultivate or Three Visits that fetches basic
+Forests. A single Cultivate undoes Acid Rain on the following turn.
+
+Second, four mana sorcery-speed is a real investment that, in a
+multiplayer format, takes out at most one player's mana base while leaving
+you tapped out and politically exposed. Compare to Armageddon, Ravages of
+War, or Cataclysmic Gearhulk, which are global resets that affect every
+opponent equally. Even Boil and Choke -- the classic blue land hosers --
+only see niche sideboard play in Legacy these days.
+
+For Commander specifically, the closest legal substitutes when you actually
+want to attack green mana are Bend or Break, Boil (for islands), Ruination, or
+Blood Moon / Magus of the Moon (for nonbasics broadly). Acid Rain remains a
+fine flavor pick for an old-school 93/94 mono-blue brew, but it is essentially
+unplayable in a competitive modern Commander context.
+
+CONCLUSION
+----------
+Acid Rain is a relic of 1994 metagaming, when "destroy all Forests" actually
+crippled half the field. In 2026 Commander it is too narrow, too mana-intensive,
+and too easy to recover from to justify a slot, even in mono-blue control. Its
+chief use today is as a thematic inclusion in old-frame, 93/94, or Premodern
+casual decks. Reserved-List status makes it unprintable at common, but it is
+not particularly expensive compared to other Legends rares because demand is
+low.
+
+Sources
+-------
+  * Scryfall, Acid Rain:
+    https://scryfall.com/search?q=%21%22Acid+Rain%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

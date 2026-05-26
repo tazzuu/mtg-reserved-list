@@ -1,0 +1,93 @@
+WELL OF KNOWLEDGE
+=================
+
+CARD DETAILS
+------------
+Name:        Well of Knowledge
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {2}: Draw a card. Any player may activate this ability but only during their draw step.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Well of Knowledge is a "group hug" card-draw faucet. For {2}, any
+player can activate it to draw a card -- but only during their own
+draw step. The activation cost is paid by the activating player, and
+the activating player is the one who draws. The draw-step-only
+restriction means activation is bounded to once per turn cycle per
+player (each player gets exactly one draw step per round, and can
+activate the Well only during that window).
+
+In a group-hug Commander deck (Phelddagrif, Kynaios and Tiro of
+Meletis, Arcades, the Strategist with group-hug subtheme), Well of
+Knowledge keeps everyone drawing extra cards on their own turns, which
+tilts the political balance. The draw-step restriction caps the
+overall card-draw output (roughly one extra card per player per turn
+cycle), so the Well is fast enough to matter but not so explosive
+that it ends games on its own.
+
+Critically, opponents can ONLY activate it on their draw step, not
+on their main phase or in response to spells. That makes the Well a
+slower, more predictable group-hug piece than the older "target
+player draws a card at any time" templating suggested.
+
+Key strengths:
+  * Cheap activation ({2}) makes the per-turn cost trivial.
+  * Group-hug staple -- everyone benefits, including the controller.
+  * Repeatable card draw for any player with mana, once per draw
+    step.
+  * Three-mana initial cost is a fair price to drop the artifact.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents draw cards too.
+  * Each player can only activate during their own draw step, not at
+    instant speed during another player's turn.
+  * Three-mana initial cost on the artifact is medium.
+  * Can accelerate opponents into their wincons.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Well of Knowledge is a centerpiece of group-hug Commander decks.
+Phelddagrif, Kynaios and Tiro of Meletis, Kwain, Itinerant Meddler,
+Zedruu the Greathearted, and Selvala, Explorer Returned all appreciate
+Well of Knowledge as a shared draw engine.
+
+It pairs powerfully with "whenever a player draws a card" payoffs --
+Psychosis Crawler, Niv-Mizzet, Parun, and similar effects trigger off
+opposing draws. Notion Thief is a clean fit: when an opponent activates
+the Well on their own draw step, that draw is an extra draw (not the
+first one of their draw step), so Notion Thief's replacement steals
+it for you. In Kwain or Notion-Thief shells, the Well becomes a
+one-sided draw engine for huge advantage as opponents either skip
+activating (and lose tempo) or activate and feed you cards.
+
+In casual group-hug, the Well is a "everyone wins" piece that creates
+political goodwill at the table. In stax / pillow-fort or
+control-with-Notion-Thief shells, it's a draw engine in disguise.
+
+In cEDH it has occasional homes in Kwain combo decks.
+
+CONCLUSION
+----------
+Well of Knowledge is a versatile Reserved List shared-draw artifact
+that anchors group-hug Commander decks and pairs powerfully with
+"opponent-draws-cards" punishment effects like Notion Thief. A
+flavorful and politically rich card with real niche power.
+
+Sources
+-------
+  * Scryfall, Well of Knowledge:
+    https://scryfall.com/search?q=%21%22Well+of+Knowledge%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

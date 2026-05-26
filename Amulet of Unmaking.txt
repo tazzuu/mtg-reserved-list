@@ -1,0 +1,99 @@
+AMULET OF UNMAKING
+==================
+
+CARD DETAILS
+------------
+Name:        Amulet of Unmaking
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {5}, {T}, Exile this artifact: Exile target artifact, creature, or land. Activate only as a sorcery.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Amulet of Unmaking is a colorless single-target exile artifact. The total
+cost is brutal -- {5} to cast plus {5}{T} and exile-itself to activate,
+for ten mana spread across at least two turns -- and the payoff is just
+the exile of one target artifact, creature, or land at sorcery speed.
+Notably, the target list is restricted: enchantments and planeswalkers
+are not legal targets, which leaves a real gap against the modern
+Commander threat field.
+
+For a colorless answer this is still meaningful. Exile beats
+indestructible, beats regeneration, and ignores graveyard-recursion
+strategies. The activation cost exiles the Amulet itself rather than
+putting it in the graveyard, so artifact-recursion engines (Goblin
+Welder, Daretti, Academy Ruins) cannot loop it without first returning
+the Amulet to play with something like Pull from Eternity or Riftsweeper.
+Compared to similar colorless removal of the era (Spine of Ish Sah,
+Nevinyrral's Disk), the Amulet trades efficiency and breadth for clean
+exile rather than destroy.
+
+Key strengths:
+  * Exile, not destroy -- ignores indestructible, regeneration, and
+    death triggers, and prevents graveyard recursion.
+  * Hits lands as well as creatures and artifacts, so a single shot can
+    take out a problematic utility land (Maze of Ith, Gaea's Cradle) that
+    most colorless removal can't touch.
+  * Colorless -- splashable into any deck, especially Eldrazi or
+    artifact-based shells.
+
+Mechanical drawbacks:
+  * Ten total mana is prohibitively slow.
+  * One-shot use -- the artifact exiles itself on activation, so it does
+    not return to its graveyard for normal recursion.
+  * Cannot target enchantments or planeswalkers, two major threat types
+    in modern Commander.
+  * Sorcery-speed activation locks out reactive play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Amulet of Unmaking has a real, if narrow, home in colorless Commander
+decks. In Kozilek, the Great Distortion or Karn, Silver Golem, where
+the deck cannot run Swords to Plowshares or Path to Exile, exile-quality
+removal is at a premium. The Amulet's ability to hit a problem land --
+Cabal Coffers, Gaea's Cradle, Maze of Ith, an opposing commander's
+fetchland engine -- is genuinely rare in colorless and gives it an
+identity Spine of Ish Sah and Meteor Golem do not have.
+
+The cost is the deal-breaker for competitive tables. cEDH games end
+before turn ten in many cases, and the Amulet asks you to commit a turn-5
+play and then a turn-7-or-later activation, exiling the artifact in the
+process. By the time it fires, Ulamog, the Ceaseless Hunger has already
+exiled multiple permanents on cast and Spine of Ish Sah has already
+destroyed a thing while leaving itself recurrable.
+
+In casual and midrange Commander, however, it is a defensible flavor
+inclusion in Mirage-era nostalgia decks and in colorless toolbox shells
+that want exile-quality answers to lands. Because the activation exiles
+the Amulet itself rather than sacrificing it, looping it through Goblin
+Welder or Daretti, Scrap Savant requires an exile-to-graveyard step
+(Pull from Eternity, Riftsweeper) first, which most lists won't bother
+to set up.
+
+CONCLUSION
+----------
+Amulet of Unmaking is a slow, expensive piece of colorless exile removal
+with a narrow niche: it cleanly answers indestructible artifacts,
+creatures, and problem lands, all in a single shot, in colors that
+otherwise lack such tools. Its rate is far behind modern alternatives,
+and the absence of enchantment/planeswalker targeting hurts. Worth
+considering as a flex slot in Eldrazi or colorless toolbox builds that
+specifically want a land-removal option; otherwise outclassed.
+
+Sources
+-------
+  * Scryfall, Amulet of Unmaking:
+    https://scryfall.com/search?q=%21%22Amulet+of+Unmaking%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

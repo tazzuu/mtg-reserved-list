@@ -1,0 +1,94 @@
+GOSTA DIRK
+==========
+
+CARD DETAILS
+------------
+Name:        Gosta Dirk
+Mana Cost:   {3}{W}{W}{U}{U}
+Type:        Legendary Creature — Human Warrior
+Oracle Text: First strike
+             Creatures with islandwalk can be blocked as though they didn't have islandwalk.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gosta Dirk is a seven-mana legendary creature in Azorius (white-blue)
+colors with first strike and a narrow anti-islandwalk ability. While
+Gosta Dirk is on the battlefield, any creature with islandwalk can be
+blocked normally, as though it lacked islandwalk. This is a hate piece
+aimed at one specific evasion mechanic.
+
+Islandwalk was a flavor mechanic concentrated in Legends and early sets
+-- Lord of Atlantis, Tidal Kraken, Sea Sprite, Sea Serpent's
+contemporaries, and a handful of others. In modern Magic, islandwalk is
+essentially extinct as a relevant evasion mechanic. Outside of niche
+Merfolk-tribal lists, almost no Commander deck runs creatures with
+islandwalk, making Gosta Dirk's primary ability dead text in nearly all
+games.
+
+The first-strike rider gives Gosta Dirk a decent combat profile, but
+seven mana for a first-striking legendary with an irrelevant secondary
+ability is poor rate by any modern standard.
+
+Key strengths:
+  * First strike on a legendary body is functional combat.
+  * Legendary status enables Commander.
+  * The anti-islandwalk ability is a complete hate piece against decks
+    that rely on islandwalk evasion -- absolute, not conditional.
+  * Two-color identity (Azorius) gives access to white removal,
+    counterspells, and pillow-fort options.
+
+Mechanical drawbacks:
+  * Seven mana is an extreme cost for the effect on offer.
+  * Islandwalk is functionally a dead mechanic in modern Commander --
+    the hate ability rarely matters.
+  * Five colored pips ({W}{W}{U}{U}) in a seven-mana cost is a real
+    mana-base constraint.
+  * No protection from removal, modest body.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gosta Dirk as a Commander commits you to Azorius colors and to a seven-
+mana legendary body whose primary ability is islandwalk hate. Azorius
+Commander has many stronger options (Brago, King Eternal; Geist of Saint
+Traft; Raff Capashen, Ship's Mage; Pramikon, Sky Rampart; Hokori, Dust
+Drinker), most of which provide game-shaping abilities and reasonable
+mana costs.
+
+The Dirk's specific ability -- letting your creatures block islandwalkers
+-- has almost no application in modern Commander. Merfolk tribal lists
+running Lord of Atlantis or similar islandwalk-granting lords are the
+only meta where the ability matters at all, and even those are uncommon
+opponents.
+
+The first-strike clause gives Gosta Dirk a defensive role as a midgame
+blocker, but a seven-mana 4/4 or 5/5 first striker is well below the
+power curve of modern Azorius threats (Approach of the Second Sun,
+Aetherflux Reservoir, Sphinx of the Final Word, Dragonlord Ojutai). For
+93/94 Old School or Legends-tribute brews, Gosta Dirk is a flavorful
+inclusion; in serious modern Commander, the card is unplayable.
+
+CONCLUSION
+----------
+Gosta Dirk is a flavorful seven-mana Azorius legend with a once-relevant
+anti-islandwalk ability that has aged into near-irrelevance. The first-
+strike clause provides some combat utility, but the mana cost and the
+dead hate ability put the card squarely in flavor / pet-card territory.
+Reserved List Legends status keeps the price elevated for collectors.
+
+Sources
+-------
+  * Scryfall, Gosta Dirk:
+    https://scryfall.com/search?q=%21%22Gosta+Dirk%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,90 @@
+FATAL LORE
+==========
+
+CARD DETAILS
+------------
+Name:        Fatal Lore
+Mana Cost:   {2}{B}{B}
+Type:        Sorcery
+Oracle Text: An opponent chooses one —
+             • You draw three cards.
+             • You destroy up to two target creatures that player controls. They can't be regenerated. That player draws up to three cards.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Fatal Lore is a four-mana black sorcery with one of the cleanest "opponent
+chooses" templates in the game. Either you draw three cards (a Concentrate at
+{2}{B}{B} at sorcery speed), or you destroy up to two of an opponent's
+creatures and that opponent draws up to three cards. Both modes are real, and
+the opposing choice rule means the opponent must pick the better one for
+them, which is the worse one for you.
+
+The math of the trade is interesting. Drawing three is a hard +2 card
+advantage for you. Killing two creatures and giving them up to three cards is
+roughly a -1 in hand parity at worst (you spent a card, they drew up to
+three, but two of their permanents died, net you +1 in board-vs-hand
+exchange); and because the opponent's draw is capped at "up to three", a
+shrewd opponent who would be hurt by drawing three -- e.g., one near library
+out, or one whose graveyard matters more than their hand -- can choose to
+draw fewer or none. Both lines are good for you in isolation, which is what
+makes Fatal Lore well-designed.
+
+Key strengths:
+  * Both modes generate real card or board advantage.
+  * The casting player picks WHICH opponent makes the choice (since "an
+    opponent chooses" is decided by the spell's controller in multiplayer),
+    so it can still be aimed at the threat player.
+  * Strong against creature-heavy opponents -- if they pick "destroy two and
+    draw up to three" you remove their best two creatures.
+
+Mechanical drawbacks:
+  * Opponent picks the worse mode for you, by definition.
+  * Sorcery speed.
+  * The "destroy" mode lets the opponent draw up to three cards -- potentially
+    catastrophic if they are a combo or storm deck (though they may also
+    choose to draw fewer if more cards would hurt them).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fatal Lore is a hidden gem in mono-black Commander. Four mana for "draw three
+or kill two and give them three" is, in nearly every realistic scenario, a
+strict upgrade in value over Read the Bones or Night's Whisper, because even
+the bad mode is two-for-one removal. Against an opponent with no creatures or
+worthless creatures, you draw three; against an opponent with two important
+creatures, you Plow Under their board.
+
+Commanders that especially want Fatal Lore include Yawgmoth, Thran Physician;
+K'rrik, Son of Yawgmoth; Sheoldred, the Apocalypse; and any mono-black control
+shell. K'rrik in particular casts Fatal Lore for {2}{B}{B} -> {2}{B}{B} paid as
+4 life instead of two black mana, which is trivial.
+
+The trap to watch is giving combo opponents up to three cards. Against a
+Kess or Niv-Mizzet storm deck, you should always pick the "draw three" line
+yourself mentally before casting -- but you do not get to. The opponent
+does, and they can choose to draw the full three. Be careful about which
+opponent you point it at.
+
+CONCLUSION
+----------
+Fatal Lore is one of the best Reserved List cards in mono-black Commander. It
+either draws you three or removes two creatures while letting them draw up
+to three -- and in most realistic boards, even the "let them draw" mode is
+acceptable. It is a sneaky-good inclusion in any heavy-black deck.
+
+Sources
+-------
+  * Scryfall, Fatal Lore:
+    https://scryfall.com/search?q=%21%22Fatal+Lore%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,84 @@
+GUSTHA'S SCEPTER
+================
+
+CARD DETAILS
+------------
+Name:        Gustha's Scepter
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Exile a card from your hand face down. You may look at it for as long as it remains exiled.
+             {T}: Return a card you own exiled with this artifact to your hand.
+             When you lose control of this artifact, put all cards exiled with this artifact into their owner's graveyard.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gustha's Scepter is a zero-mana artifact that acts as a hand-protection
+device: tap to hide a card in exile (face down, only you can see it),
+and tap to return it. The exile lasts as long as you control the
+Scepter; if you lose control of it, all hidden cards are pitched to
+graveyard. The free casting cost is significant -- it slots into any
+deck's opening turns without competing for mana with other plays.
+
+This card was designed in an era when discard effects -- Hymn to Tourach,
+Mind Twist, Sinkhole-into-Hypnotic-Specter sequences -- were defining metagame
+forces. By hiding key cards in exile, you make them untouchable by discard,
+Mind Twist, and hand attack effects. The Scepter is, in a sense, an early
+proto-Spellbook-meets-Library-of-Leng for protection rather than expansion.
+
+Key strengths:
+  * Free to cast ({0}) -- drop it turn one in any deck without
+    competing for mana with other plays.
+  * Hides cards from discard, Hymn-style hand attack, and Mind Twist
+    effects.
+  * Functions as a "load up" engine for graveyard-care decks (return
+    at will).
+  * Colorless: any deck can run it.
+
+Mechanical drawbacks:
+  * Tap to hide AND tap to return -- two turns of artifact use per card.
+  * If your opponent steals or destroys the Scepter, all hidden cards are
+    pitched to graveyard.
+  * Only one card per turn can be hidden or retrieved.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gustha's Scepter is a deep niche card in modern Commander. Most pods do not
+run heavy hand-attack effects, so the protection upside rarely matters. The
+combo angle, however, is real: pairing the Scepter with a "graveyard matters"
+commander like Muldrotha, the Gravetide; Sidisi, Brood Tyrant; or Meren of
+Clan Nel Toth turns the Scepter's destruction-clause into a feature -- pitch a
+hand of value cards to the graveyard on demand by letting the Scepter die.
+
+It also has a tiny but real cute interaction with Hatred-style cards that you
+want to "hold" without revealing -- in a politics-heavy pod where opponents
+will play around your visible hand, hiding cards in exile makes you unreadable.
+
+Modern Commander upgrades exist: Spellbook just gives unlimited hand size,
+Reliquary Tower the same, Library of Leng converts discard to top-of-library.
+None of those replicate the "exile is untouchable" effect of the Scepter, but
+discard is rare enough that the upgrades usually win.
+
+CONCLUSION
+----------
+Gustha's Scepter is a clever, narrow protection artifact. In modern Commander
+its niche -- defending against hand attack -- is rarely worth the slot, but it
+has a genuine home in graveyard-matters Sultai shells that want to load up the
+yard on demand. A flavor pick, not a staple.
+
+Sources
+-------
+  * Scryfall, Gustha's Scepter:
+    https://scryfall.com/search?q=%21%22Gustha%27s+Scepter%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

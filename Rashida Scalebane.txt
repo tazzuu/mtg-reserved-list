@@ -1,0 +1,90 @@
+RASHIDA SCALEBANE
+=================
+
+CARD DETAILS
+------------
+Name:        Rashida Scalebane
+Mana Cost:   {3}{W}{W}
+Type:        Legendary Creature — Human Soldier
+Oracle Text: {T}: Destroy target attacking or blocking Dragon. It can't be regenerated. You gain life equal to its power.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rashida Scalebane is a five-mana ({3}{W}{W}) legendary Human Soldier with a
+tap ability that destroys a target attacking or blocking Dragon without
+regeneration, and grants you life equal to the destroyed Dragon's power.
+As a hate card for a single creature type, she is one of the earliest
+examples of "tribe-specific assassin" designs.
+
+The targeting restriction is important: she can only kill a Dragon while
+it is attacking or blocking, so she does nothing to a Dragon sitting on
+the opposing battlefield doing nothing. This forces the Dragon player to
+keep their threats home or commit them to combat under threat of removal.
+The lifegain clause is a meaningful late-game stabilization tool, since
+Commander-format Dragons routinely have 6-8 power.
+
+Key strengths:
+  * Repeatable, no-mana-cost Dragon kill paired with significant lifegain.
+  * No-regen clause matters against older Dragons; modern indestructible
+    Dragons still survive since destroy bypasses regeneration but not
+    indestructibility.
+  * The "attacking or blocking" clause turns her into a combat deterrent --
+    Dragons that attack into a Rashida player face removal-plus-lifegain.
+
+Mechanical drawbacks:
+  * Five mana for a narrow Dragon-only answer is steep.
+  * Can only kill Dragons that are attacking or blocking -- a Dragon held
+    back as a defender or used purely for triggers is safe.
+  * Sees a Dragon, kills only that Dragon -- entirely useless against
+    non-Dragon decks.
+  * Tap-based, so summoning sickness limits the first turn she enters.
+  * Vulnerable to spot removal before her ability matters.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Dragons are very popular in Commander, with iconic dragon-tribal commanders
+(The Ur-Dragon, Tiamat, Miirym, Lathliss, Karrthus). Rashida Scalebane is
+essentially a sideboard card in 100-card singleton -- if you can guarantee a
+Dragon at the table she is excellent value, but the attacking-or-blocking
+restriction means she does not preemptively answer Dragons sitting on the
+battlefield, only those that engage in combat.
+
+She can also serve as a flavor commander in dragonslayer-themed decks, though
+her color identity (mono-white) limits the surrounding shell. Modern
+flexible removal like Skyclave Apparition, Path to Exile, and Generous Gift
+all hit Dragons too -- and without the attacking-or-blocking caveat -- but
+Rashida's repeatability and lifegain are meaningful against recursive Dragon
+strategies (Scion of the Ur-Dragon, Karrthus reanimator), particularly when
+opponents are forced to commit Dragons to combat to close out a game.
+
+She is also worth noting as an inclusion in tribal Slayer or Dragonslayer
+white decks, and as a 99 alongside any white-containing commander expecting
+dragon meta.
+
+CONCLUSION
+----------
+Rashida Scalebane is the textbook Dragon-hate card: a fair body with a
+repeatable, mana-free Dragon-killing ability that also gains life equal to
+the slain Dragon's power. The attacking-or-blocking restriction limits her
+to a combat-deterrent role rather than proactive removal, but she still
+earns a slot in mono-white or white-containing Commander decks that expect
+Dragons in the meta, and remains a charming Mirage legend three decades
+after printing.
+
+Sources
+-------
+  * Scryfall, Rashida Scalebane:
+    https://scryfall.com/search?q=%21%22Rashida+Scalebane%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

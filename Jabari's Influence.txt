@@ -1,0 +1,114 @@
+JABARI'S INFLUENCE
+==================
+
+CARD DETAILS
+------------
+Name:        Jabari's Influence
+Mana Cost:   {3}{W}{W}
+Type:        Instant
+Oracle Text: Cast this spell only after combat.
+             Gain control of target nonartifact, nonblack creature that attacked you this turn and put a -1/-0 counter on it.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Jabari's Influence is a five-mana ({3}{W}{W}) white instant with a narrow,
+strict targeting window. It can only be cast after combat (so during the
+post-combat main phase or in either end step, but not during or before
+combat). It targets a single creature that attacked you this turn,
+provided that creature is neither an artifact nor black. On resolution,
+you take permanent control of that creature and put a -1/-0 counter on
+it.
+
+This is essentially a delayed punisher for an attack on you. The opponent
+commits to an attack; you survive (or block); then on your next priority
+window you steal whichever non-black, non-artifact creature attacked you
+and shrink it slightly. The control change is permanent (no end-of-turn
+clause), but it is gated heavily by the after-combat timing and the color
+and type restrictions on the target.
+
+Key strengths:
+  * Permanent control of an opposing creature -- not a temporary
+    take-and-give-back like many red steal effects.
+  * Instant speed, so it can be cast on the opponent's end step or your
+    own main phase after combat.
+  * The -1/-0 counter slightly diminishes the stolen creature's combat
+    presence, useful if the creature has a power-based trigger or fits
+    just above a key blocker's toughness.
+  * White finally has access to a "true" creature theft effect, which
+    is unusual color-pie space.
+
+Mechanical drawbacks:
+  * The "cast only after combat" restriction means you can never cast
+    this proactively or in response to a key activation in the early
+    turn.
+  * Restricted to targets that "attacked you this turn" -- only the
+    attack-target player gets to cast it, and only when an opponent
+    actually attacks them.
+  * Cannot target artifact creatures (rules out most modern equipment-
+    creature, vehicle-as-creature, and Eldrazi-construct boards) or
+    black creatures (rules out most Sengir, Drana, K'rrik commanders
+    and a huge chunk of the modern card pool).
+  * Five mana double-white is restrictive on rate -- Control Magic is
+    {2}{U}{U} for permanent control with no color or type restrictions
+    and no after-combat clause.
+  * The -1/-0 counter is functionally cosmetic in most board states.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Jabari's Influence is a fringe card in modern Commander. The "cast only
+after combat" and "attacked you this turn" requirements mean it sits
+dead in hand until an opponent actually swings at you with a legal
+target -- and against a board of black creatures, artifact creatures,
+or both, it never goes live at all. In multiplayer Commander, where
+politics and threat-assessment often steer attacks away from a player
+holding open mana, the trigger conditions can fail to materialize for
+many turns.
+
+When it works, the upside is real: a permanent steal of a commander or
+key utility creature is a swingy game state, and white normally cannot
+access "gain control of target creature" at all. So as a flavor-of-color
+inclusion in a white-heavy deck that expects to be attacked, the card
+is a unique answer.
+
+Compared to legal alternatives:
+  * Control Magic ({2}{U}{U}, Aura, permanent control, blue) -- the
+    standard, cheaper and more flexible.
+  * Mind Control ({3}{U}{U}, Aura, permanent control, blue) -- the
+    blue mid-range steal.
+  * Confiscate ({4}{U}{U}, Aura, steals any permanent) -- broader scope.
+  * Treachery ({U}{U}{U}, Aura, refunds five lands) -- the blue Reserved
+    List steal.
+
+Every blue-based alternative is unconditional. Jabari's Influence's only
+edge is being white instead of blue, which matters in mono-white or
+Boros / Selesnya decks that want a steal effect without splashing blue.
+In a Heliod, Sun-Crowned; Akiri, Fearless Voyager; or Sram, Senior
+Edificer voltron / hatebears shell, it can serve as a niche surprise.
+
+CONCLUSION
+----------
+Jabari's Influence is a narrow, conditional white instant that
+permanently steals one non-artifact, non-black creature that attacked
+you this turn. The restrictive timing, target requirements, and
+five-mana double-white cost make it a fringe pick rather than a real
+finisher. The novelty is being a true permanent steal in white, color-
+pie space normally reserved for blue. A flavor inclusion in white-heavy
+Commander decks that lack blue splashes; not a serious build-around.
+
+Sources
+-------
+  * Scryfall, Jabari's Influence:
+    https://scryfall.com/search?q=%21%22Jabari%27s+Influence%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

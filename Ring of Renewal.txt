@@ -1,0 +1,92 @@
+RING OF RENEWAL
+===============
+
+CARD DETAILS
+------------
+Name:        Ring of Renewal
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {5}, {T}: Discard a card at random, then draw two cards.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ring of Renewal is a five-mana artifact whose activated ability costs
+an additional five mana and a tap to discard a card at random, then
+draw two cards. The net card flow is +1 card. The total mana
+investment is ten mana plus the card itself for a +1 cards transaction.
+By any reasonable rate analysis, this is one of the worst draw effects
+ever printed.
+
+Critically, the discard happens BEFORE the draw, and it is at random
+from your existing hand. This means you cannot dump a chosen useless
+card -- the random discard might rip your best card out of hand before
+the new two cards arrive. The randomness is occasionally a feature in
+graveyard-fuel shells (mill an off-curve fatty into your yard for
+reanimation) but is almost always a drawback compared to controlled
+rummaging.
+
+The card represents an early attempt at colorless card draw on a
+permanent, predating Mind's Eye, Sandstone Oracle, and modern artifact
+draw engines. It is a relic of an era when WotC was still calibrating
+card-draw costs and grossly over-priced colorless card advantage.
+
+Key strengths:
+  * Repeatable card draw on an artifact.
+  * Counts as artifact for tribal counts.
+  * Colorless, fits any deck.
+  * Random discard into yard can fuel reanimation or madness shells in
+    edge cases.
+
+Mechanical drawbacks:
+  * Ten total mana per +1 card is catastrophic.
+  * Sorcery-speed activation.
+  * The discard is RANDOM, so you cannot guarantee dumping a useless
+    card; you might lose your best card before drawing.
+  * Modern artifact draw out-rates it by enormous margins.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ring of Renewal has zero competitive home in modern Commander. The mana
+investment is too high. Compared to even modest legal alternatives:
+
+  * Mind's Eye ({5}, draw card on opponents' draws -- repeatable but
+    always-on).
+  * Phyrexian Arena ({1}{B}{B}, one card per turn permanently).
+  * Skullclamp ({1} equipment, repeatable 2-for-1 on creature death).
+  * Sensei's Divining Top ({1} for repeatable scry-with-draw mode).
+  * Wheel of Fortune ({2}{R}, hand reset for all).
+
+Skullclamp draws cards for almost no mana. Sensei's Divining Top scrys
+for one mana repeatedly. Mind's Eye draws cards on every opponent's
+draw step for an always-on price. Ring of Renewal's ten-mana setup is
+several times more expensive than any of these for a comparable or
+worse card flow, and the random discard further degrades its value.
+
+In a flavor-driven Reserved List artifact build, Ring of Renewal can
+fit as a slow draw engine for a long-game deck (Karn, Silver Golem;
+Glissa, the Traitor; Daretti, Scrap Savant), but Mind's Eye or even
+Skullclamp would replace it instantly in any serious build.
+
+CONCLUSION
+----------
+Ring of Renewal is one of the worst draw artifacts ever printed by
+rate. Strictly outclassed by every modern colorless card-draw source.
+A pure collector's piece with no competitive Commander value.
+
+Sources
+-------
+  * Scryfall, Ring of Renewal:
+    https://scryfall.com/search?q=%21%22Ring+of+Renewal%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

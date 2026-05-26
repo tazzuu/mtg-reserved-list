@@ -1,0 +1,100 @@
+SORAYA THE FALCONER
+===================
+
+CARD DETAILS
+------------
+Name:        Soraya the Falconer
+Mana Cost:   {1}{W}{W}
+Type:        Legendary Creature — Human
+Oracle Text: Bird creatures get +1/+1.
+             {1}{W}: Target Bird creature gains banding until end of turn. (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding a player controls are blocking or being blocked by a creature, that player divides that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Soraya the Falconer is a three-mana legendary white Human (a 2/2 in
+her original Homelands printing) who acts as a Bird tribal lord with
+a combat-trick activated ability. Her static effect grants every Bird
+creature on the battlefield (yours and opponents') +1/+1. Her
+activated ability lets you pay {1}{W} to give a target Bird creature
+banding until end of turn.
+
+Banding is an archaic and unusually complex combat mechanic: when a
+banded creature is involved in combat, the defending or attacking
+player (depending on the side) chooses how combat damage is divided
+among blockers or attackers. Soraya leverages this by letting you, on
+demand, put one Bird into a band -- the Bird can then "attack in a
+band" with up to one other Bird in your air force, or block as part
+of a defensive band, with you controlling damage assignment.
+
+Key strengths:
+  * Static +1/+1 anthem for every Bird in play is genuinely powerful
+    in a dedicated Bird tribal build -- many Birds are small fliers
+    (Squadron Hawk, Healer's Hawk, Wingsteed Rider tokens), and the
+    anthem stacks with their evasion.
+  * Three-mana cost ({1}{W}{W}) is reasonable for a tribal lord.
+  * Legendary, so eligible as a Commander (mono-white).
+  * Banding combat trick gives you control over damage assignment in
+    combat, useful for picking off larger blockers or surviving
+    multi-block scenarios.
+
+Mechanical drawbacks:
+  * The anthem is symmetric -- every Bird in play gets +1/+1,
+    including opposing Birds. In Bird mirrors or generic flier-heavy
+    metas this can backfire.
+  * Banding only matters in combat, so the activated ability is dead
+    outside attack/block steps.
+  * 2/2 for three mana is a fragile body, especially as a Commander
+    sitting in the command zone.
+  * Banding's rules complexity tends to confuse pods, and the
+    benefits are modest compared to other combat tricks.
+  * Mono-white restricts deckbuilding options; better Bird tribal
+    commanders sit in blue/white (Kangee, Aerie Keeper; Sephara,
+    Sky's Blade in white).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Soraya the Falconer is now a viable -- if quirky -- mono-white Bird
+tribal commander. Her three-mana cost gets her into play early, and
+her static anthem applies to a deep, supportable tribe: Squadron Hawk,
+Healer's Hawk, Pride of the Clouds, Empyrean Eagle (as a 99), Sephara,
+Sky's Blade, Aven Mindcensor, and dozens of others. Mono-white Bird
+tribal isn't a top-tier strategy, but Soraya is a real option for it.
+
+Kangee, Aerie Keeper provides a kicker-scaling anthem and the same
+tribal focus in blue/white, and Sephara, Sky's Blade offers a much
+bigger body with lifelink/indestructible to Birds. Both are likely
+preferred for serious tribal builds. Soraya's edge is mono-white
+simplicity and her unique banding activation -- a flavor lever rather
+than a power one.
+
+As a 99 in a Bird tribal deck, Soraya is a respectable anthem at low
+cost. Her banding activation rarely matters in modern combat math,
+but the +1/+1 anthem makes her a defensible inclusion in mono-white
+or Bahamut, Primal Dragon -- adjacent Bird builds.
+
+CONCLUSION
+----------
+Soraya the Falconer is a mono-white Bird tribal lord with a static
++1/+1 anthem and an archaic banding combat-trick activation. She is
+a legitimate (if not top-tier) Bird tribal commander or 99, valued
+more for her anthem than for her banding ability. Reserved List
+status preserves her scarcity; her play value is real if modest in
+dedicated builds.
+
+Sources
+-------
+  * Scryfall, Soraya the Falconer:
+    https://scryfall.com/search?q=%21%22Soraya%20the%20Falconer%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

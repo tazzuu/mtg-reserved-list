@@ -1,0 +1,86 @@
+ROC OF KHER RIDGES
+==================
+
+CARD DETAILS
+------------
+Name:        Roc of Kher Ridges
+Mana Cost:   {3}{R}
+Type:        Creature — Bird
+Oracle Text: Flying
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Roc of Kher Ridges is a flying creature for {3}{R}. It is a vanilla red
+flyer, with no triggered abilities, activated abilities, or static effects
+-- its entire game-text is "flying." In Alpha-era terms it was a
+respectable creature: a red flyer with a body that could trade with most
+fliers of its era and crash through unanswered ground boards.
+
+By 2026 standards, a vanilla flying body for four mana is dramatically
+below the modern red flyer rate. Glorybringer is a 4/4 flying haste
+with exile-zap for {3}{R}{R}. Goldspan Dragon is a 4/4 flying haste that
+produces treasure for {3}{R}{R}. Inferno Titan is a 6/6 with damage-on-
+attack for {4}{R}{R}. Even budget red flyers like Manticore of the
+Gauntlet and Bogardan Hellkite all outclass Roc of Kher Ridges at the
+same mana cost or close to it.
+
+The card's flavor is impeccable -- a giant predatory bird of prey, the kind
+of card that made 1993 Magic feel mythic. Mechanically, however, it is the
+quintessential "vanilla flyer that hasn't aged well."
+
+Key strengths:
+  * Flying is still relevant for evasion in combat.
+  * Bird creature type matters in tribal contexts (very rare in red).
+  * Affordable Reserved List pickup compared to dual lands or Power Nine.
+
+Mechanical drawbacks:
+  * A vanilla flying body for four mana is severely below the modern
+    curve for red flyers.
+  * No additional abilities -- no haste, no trample, no triggers, no
+    pump.
+  * Outclassed at every comparable mana cost.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Roc of Kher Ridges is legal but essentially unplayable in modern
+Commander. The format expects four-mana creatures to either provide a
+relevant tribal payoff, generate card advantage, or threaten a
+significant clock; a vanilla flying body does none of these. Modern
+red four-drops easily outclass it.
+
+The only homes for the Roc in 2026 are: Bird tribal builds (Soraka, Sky
+Tribal commanders -- though red Birds are extraordinarily rare and the
+commander pool for Bird tribal skews white/blue rather than red); flavor-
+driven "Alpha creature" decks where collectors prize the original card pool
+for nostalgic reasons; and Old School / Premodern formats where the card-
+pool is constrained enough that even a vanilla flyer competes.
+
+Price-wise, Roc of Kher Ridges is one of the most affordable Reserved List
+Alpha creatures -- played copies can be found for tens of dollars, and even
+mint Alpha copies are well below most dual lands and Power Nine. A casual
+flavor pickup rather than a competitive choice.
+
+CONCLUSION
+----------
+Roc of Kher Ridges is a flavorful but mechanically obsolete vanilla red
+flyer that modern Commander has comfortably outpaced. Legal, unbanned, but
+not viable in any serious build outside of niche Bird-tribal or Old School /
+Premodern shells. A nostalgia pick rather than a competitive include.
+
+Sources
+-------
+  * Scryfall, Roc of Kher Ridges:
+    https://scryfall.com/search?q=%21%22Roc+of+Kher+Ridges%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

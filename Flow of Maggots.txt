@@ -1,0 +1,91 @@
+FLOW OF MAGGOTS
+===============
+
+CARD DETAILS
+------------
+Name:        Flow of Maggots
+Mana Cost:   {2}{B}
+Type:        Creature — Insect
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             This creature can't be blocked by non-Wall creatures.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Flow of Maggots is a three-mana 2/2 black Insect that can't be blocked by
+non-Wall creatures. As of modern Commander, almost no opponent runs Walls
+outside very specific Defender decks, so the creature is effectively
+unblockable. The drawback is cumulative upkeep {1}: each turn an age counter
+is added, and the controller must pay {1} for every age counter on the
+creature or sacrifice it. So the first upkeep costs {1}, the second {2}, the
+third {3}, and so on -- the cumulative mana spent over N upkeeps after
+entering is N(N+1)/2.
+
+Realistically, in a mid-game Commander curve, the controller can pay the
+upkeep for three or four turns before the cost outpaces available mana.
+That gives Flow of Maggots a roughly four-turn evasive attacking window for
+a total mana investment of {3} (cast) + {1} + {2} + {3} + {4} = 13 mana over
+five turns -- a poor rate even for an effectively-unblockable 2/2.
+
+Key strengths:
+  * Effectively unblockable -- Walls are vanishingly rare in modern Commander.
+  * Aggressive 2/2 body for three mana with built-in evasion on turn three.
+  * Upkeep is colorless, so it can be paid in any mana, not just black.
+  * Cumulative upkeep can be sidestepped by blink/flicker effects (Conjurer's
+    Closet, Cloudshift) or by Sundial of the Infinite, which reset or skip
+    age counters.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {1} scales quadratically; by the fourth or fifth
+    upkeep the cost is unsustainable.
+  * Without upkeep-skip or blink support, Flow is at best a four-turn clock
+    for 8 total damage at a high mana cost.
+  * The "non-Wall" blocking restriction is functionally evasion in modern
+    Commander, but the upkeep cost more than offsets that upside.
+  * 2/2 body is fragile to any removal spell.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Flow of Maggots is a flavorful but mostly outclassed evasive beater. The
+realistic home is a deck that can either skip upkeeps (Sundial of the
+Infinite, Stifle effects on the cumulative upkeep trigger) or blink the
+creature to reset its age counters. In a black-based blink shell (relatively
+rare in mono-black, but possible in Esper or Sultai builds), Flow can become
+a repeatable two-power unblockable attacker.
+
+There are stronger "unblockable-except-by-X" creatures available without
+the upkeep tax. Tetsuko Umezawa, Fugitive (a flash 1/3 commander that grants
+"can't be blocked by creatures with power 2 or greater"), Slinn Voda, Triton
+Shorestalker, and Dauthi Voidwalker all provide better or comparable evasion
+on cheaper, more durable bodies. In mono-black specifically, Sedge Scorpion
+... is green; Tormented Soul is one mana and unblockable; Dauthi Slayer is
+unblockable for {1}{B} with a different drawback.
+
+For pure flavor or a budget Reserved List slot in an evasion-themed black
+deck, Flow of Maggots is acceptable but rarely first-pick.
+
+CONCLUSION
+----------
+Flow of Maggots is a 1995 evasive beater whose cumulative upkeep {1} burns
+it out within a few turns of being cast. The "non-Wall" blocking restriction
+is functionally unblockable in modern Commander, but the upkeep clock makes
+it a temporary threat at best. Best supported by upkeep-skip effects
+(Sundial of the Infinite) or blink shells that reset age counters. Outside
+that niche, it's a flavor pet card and a Reserved List curiosity.
+
+Sources
+-------
+  * Scryfall, Flow of Maggots:
+    https://scryfall.com/search?q=%21%22Flow+of+Maggots%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

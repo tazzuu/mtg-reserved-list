@@ -1,0 +1,82 @@
+LIVING PLANE
+============
+
+CARD DETAILS
+------------
+Name:        Living Plane
+Mana Cost:   {2}{G}{G}
+Type:        World Enchantment
+Oracle Text: All lands are 1/1 creatures that are still lands.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Living Plane is the older, four-mana cousin of Nature's Revolt. It turns every
+land on the battlefield into a 1/1 creature in addition to its other types,
+preserving the land's normal abilities. The effect is global and symmetric:
+your lands and every opponent's lands all become creatures.
+
+The card's primary value lies in the synergies you can unlock. Living Plane
+turns every Wrath of God into a one-sided Armageddon, since opposing lands die
+to mass damage or destruction. It enables creature-tutoring effects to fetch
+lands. It also turns single-target creature removal into land destruction --
+Swords to Plowshares can hit a Volcanic Island, and Edicts force opponents to
+sacrifice lands when they have no other creatures. Paired with a sweeper like
+Wrath of God, Damnation, or Toxic Deluge, it functions as a creature-based
+mass land destruction effect.
+
+Key strengths:
+  * Converts every creature wipe into a land wipe.
+  * Enables creature tutors (Worldly Tutor, Eladamri's Call) to find lands.
+  * Lets your own creature buffs (Overrun, Craterhoof Behemoth) attack with
+    every land you control.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents' lands also become creatures, vulnerable to YOUR
+    sweepers but also to their own creature removal hitting your lands.
+  * Four mana with no immediate effect.
+  * Many "lands are creatures" lock-style plays are heavily resented at the
+    table.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Living Plane has a legitimate niche in Commander, generally in decks that want
+to lock the table with creature-based mass land destruction or that want to
+turn every land into a beater. Decks like Yeva, Nature's Herald or Selvala,
+Heart of the Wilds with a Wrath splash can use it to clear opponents' boards
+of lands while leaving themselves with cards in hand and ramp on the table.
+
+Nature's Revolt is functionally identical at {3}{G}{G} (one mana more, not on
+the Reserved List, cheap to acquire). Most players who want this effect run
+Nature's Revolt instead. Living Plane's only real edge is the {2}{G}{G} cost
+-- one mana cheaper, which matters in cEDH-adjacent shells.
+
+Best homes: green/white Armageddon-style decks (Karametra, Sythis), Hazezon
+Tamar token-Sand decks, or any deck with cheap board wipes that wants to
+double as land destruction. Outside of those, it is a fragile, symmetric
+enchantment with limited upside.
+
+CONCLUSION
+----------
+Living Plane is a genuinely powerful combo enabler that turns creature wipes
+into Armageddons. It is legal in Commander, but Nature's Revolt does the same
+job for one more mana and a tiny fraction of the price. Worth playing if you
+already own one and want the slight mana-cost edge; otherwise skip it for the
+non-Reserved alternative.
+
+Sources
+-------
+  * Scryfall, Living Plane:
+    https://scryfall.com/search?q=%21%22Living%20Plane%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

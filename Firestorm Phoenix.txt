@@ -1,0 +1,98 @@
+FIRESTORM PHOENIX
+=================
+
+CARD DETAILS
+------------
+Name:        Firestorm Phoenix
+Mana Cost:   {4}{R}{R}
+Type:        Creature — Phoenix
+Oracle Text: Flying
+             If this creature would die, return it to its owner's hand instead. Until that player's next turn, that player plays with that card revealed in their hand and can't play it.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Firestorm Phoenix is a six-mana flying Phoenix with an unusual replacement-
+effect "death" clause. When it would die, it returns to its owner's hand
+instead, and until that owner's next turn the card is played with revealed
+and cannot be cast. In effect, the Phoenix dodges destruction but the
+controller temporarily loses access to the card and gives free information.
+
+This is a substantially weaker form of recursion than the classic "Phoenix
+returns from the graveyard" pattern. The Phoenix never enters the graveyard
+on death, so it cannot be reanimated by Reanimate, Animate Dead, or any other
+graveyard-recursion engine. Cards that exile from anywhere or that exile in
+place of destruction (Swords to Plowshares, Path to Exile, Anguished
+Unmaking, Final Reward) bypass the replacement and remove the Phoenix
+permanently. Bounce effects, on the other hand, are essentially the same
+as letting it die -- it ends up in hand either way.
+
+Key strengths:
+  * Survives most "destroy" effects (Murder, Doom Blade, Wrath of God, Damnation)
+    by being returned to hand instead of dying.
+  * Flying is real evasion in Commander.
+  * No graveyard step on death means it dodges graveyard hate that punishes
+    other recursive threats (Rest in Peace, Leyline of the Void).
+
+Mechanical drawbacks:
+  * Six mana for a flying body is steep, and the card is uncast for a full
+    turn after each "death," so re-casting it costs another six mana.
+  * Exile removal (Swords to Plowshares, Path to Exile, Anguished Unmaking,
+    Final Reward, Farewell's exile modes) removes it permanently because
+    the replacement only triggers when it would die.
+  * Bounce, while not strictly worse than death, achieves the same temporary
+    removal for less mana on the opponent's side.
+  * Revealed-in-hand-and-can't-be-played means an opponent with discard
+    (Thoughtseize, Hymn to Tourach) can pluck the Phoenix from hand during
+    the lockout window with full information.
+  * Never reaches the graveyard, which is a real downside in graveyard-
+    matters or reanimator shells that WANT their Phoenixes to die.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Firestorm Phoenix sits in the Phoenix tribal niche, a small but real
+archetype in Commander. Compared with modern phoenixes like Arclight Phoenix,
+Phoenix of Ash, Skarrgan Firebird, and Rekindling Phoenix, Firestorm Phoenix
+is the most awkward of the bunch -- its "return to hand, locked for a turn"
+clause is strictly worse than the graveyard-return template most other
+Phoenixes use.
+
+Where it has minor value is in slow control or stax shells that just want a
+mono-red flyer that survives wraths. Russet-era control decks could play it
+as a clock that re-buys against board sweepers. In a Phoenix-tribal deck
+(Pyrohelix flavor, or any "all the Phoenixes" build in mono-red or rainbow
+under The Ur-Dragon), it adds to the count but is unlikely to be one of the
+better Phoenixes in the list.
+
+For pure recursion power, the Phoenix is outpaced by Arclight Phoenix (red,
+returns from graveyard when you cast three instants/sorceries in a turn),
+Phoenix of Ash (escape from graveyard for {3}{R} and three other cards),
+and Rekindling Phoenix (leaves a token that becomes the Phoenix again). All
+of those interact with graveyards in ways Firestorm Phoenix specifically
+does not.
+
+CONCLUSION
+----------
+Firestorm Phoenix is a flavorful Reserved-List Phoenix whose updated Oracle
+text -- return to hand, locked from being played until the next turn --
+makes it a worse fit for modern recursion shells than nearly every other
+Phoenix in the format. It survives "destroy" effects but is permanently
+removed by exile, and it never visits the graveyard. A casual or collector
+piece for Phoenix completists, not a competitive Commander staple.
+
+Sources
+-------
+  * Scryfall, Firestorm Phoenix:
+    https://scryfall.com/search?q=%21%22Firestorm+Phoenix%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,103 @@
+GWENDLYN DI CORCI
+=================
+
+CARD DETAILS
+------------
+Name:        Gwendlyn Di Corci
+Mana Cost:   {U}{B}{B}{R}
+Type:        Legendary Creature — Human Rogue
+Oracle Text: {T}: Target player discards a card at random. Activate only during your turn.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gwendlyn Di Corci is a four-mana Grixis (blue-black-red) legendary
+creature with a tap ability that forces a TARGET PLAYER -- not just
+an opponent -- to discard a card at random. Activation is restricted
+to her controller's own turn. The discard is random, not chosen,
+which is generally favorable to the Gwendlyn controller because the
+opponent can't shed worthless cards to dodge the discard.
+
+The "target player" wording means Gwendlyn can also target you, the
+controller, which is a real (if rare) corner case: if you want to put
+a specific card type into your graveyard for reanimation, recursion,
+or madness purposes, you can self-target. Madness, flashback,
+unearth, and "play from graveyard" triggers all care about getting
+cards into the graveyard, and a random discard from your own hand
+sometimes hits the right enabler.
+
+Random discard is a real category of effect, distinct from targeted
+discard (Thoughtseize-style, which lets the opponent choose to
+discard the lowest-value card) and Mind Twist-style "X random
+discards." Gwendlyn delivers one random discard per turn, which over
+many turns produces meaningful card disadvantage on a single targeted
+opponent. The "only during your turn" restriction means you cannot
+respond to opponents' draw-step refills at instant speed.
+
+Key strengths:
+  * Repeatable random discard every turn, mana-free after the
+    initial cast.
+  * Targets any player, including yourself, opening up self-discard
+    enabler lines for madness, reanimator, or graveyard payoffs.
+  * Grixis colors are loaded with discard support (Liliana of the
+    Veil, Mind Twist, Hymn to Tourach, Megrim, Liliana's Caress).
+  * Four mana for a legendary with a real ability is reasonable rate.
+  * Random discard is generally stronger than targeted (opponent
+    can't cherry-pick what to discard).
+
+Mechanical drawbacks:
+  * Modest body; vulnerable to any kill spell.
+  * Summoning sick the turn she comes down.
+  * Activation restricted to your own turn -- no instant-speed
+    response to opponents' draws.
+  * Forces ONE discard per turn -- not catastrophic by itself; needs
+    many turns to accumulate value.
+  * Three-color cost {U}{B}{B}{R} with double-black requires a solid
+    mana base.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gwendlyn Di Corci is a serviceable Grixis discard / control commander or 99-
+include. The Grixis discard archetype has multiple modern commanders:
+Tergrid, God of Fright (the modern overlord of discard, who steals discarded
+permanents); Nekusar, the Mindrazer (forced draw + damage); Marchesa, the
+Black Rose (recursion); Cromat (Esper-ish goodstuff). Gwendlyn fits the
+older, slower stax / hand-attack style.
+
+As a Commander, Gwendlyn's slow accumulation of card disadvantage is
+politically expensive in multiplayer Commander -- forcing a discard each turn
+on one opponent makes that opponent the lifelong enemy. As a 99-include in
+a Tergrid or Nekusar deck, she's fine: a recurring random discard that
+synergizes with discard-payoffs (Megrim, Liliana's Caress, Waste Not,
+Sangromancer).
+
+For pure discard strength, modern alternatives like Liliana of the Veil
+(everyone discards, including controller), Necrogen Mists (everyone discards
+each upkeep), and Bottomless Pit (everyone discards each upkeep) are
+symmetric but more impactful. Gwendlyn's one-target focus is unique.
+
+CONCLUSION
+----------
+Gwendlyn Di Corci is a flavorful Grixis discard legend who functions as a
+mid-tier Commander or 99-include in discard / stax decks. Her repeatable
+random discard is meaningful over a long game, particularly in a Tergrid
+shell where discarded permanents come to you. Reserved-List status keeps
+prices firm; modern alternatives are more efficient but Gwendlyn brings
+classic Grixis flavor and a real ability.
+
+Sources
+-------
+  * Scryfall, Gwendlyn Di Corci:
+    https://scryfall.com/search?q=%21%22Gwendlyn+Di+Corci%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

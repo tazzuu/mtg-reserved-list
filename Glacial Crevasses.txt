@@ -1,0 +1,86 @@
+GLACIAL CREVASSES
+=================
+
+CARD DETAILS
+------------
+Name:        Glacial Crevasses
+Mana Cost:   {2}{R}
+Type:        Enchantment
+Oracle Text: Sacrifice a snow Mountain: Prevent all combat damage that would be dealt this turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Glacial Crevasses is a three-mana red enchantment that lets you sacrifice
+a snow Mountain to prevent all combat damage this turn. It's a red Fog --
+one of the very few sources of combat-damage prevention in the color --
+and is repeatable, conditional only on having a snow Mountain to
+sacrifice.
+
+The snow requirement is a meaningful deck-building constraint: you must
+run a snow-Mountain (or snow dual) base to activate the ability at all.
+Each Fog effectively costs you a land. In a deck running Crucible of
+Worlds, Ramunap Excavator, or Sun Titan recursion, the snow-Mountain
+sacrifice becomes a feature rather than a cost.
+
+Key strengths:
+  * Red combat-damage prevention -- a rare effect in the color.
+  * Repeatable at the cost of one snow Mountain per activation.
+  * No mana cost on the activation, only the land sacrifice.
+  * Excellent in mono-red pillow fort or Manabarbs / Ankh of Mishra
+    builds that want to survive combat while burning opponents.
+
+Mechanical drawbacks:
+  * Sacrificing a snow Mountain per Fog rapidly bleeds your mana base.
+  * Requires a snow-Mountain mana base, which restricts deckbuilding
+    (no non-snow Mountains or non-Mountain red sources will pay the
+    cost).
+  * Symmetric -- your attacks also deal no combat damage.
+  * Easily removed by enchantment hate.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Glacial Crevasses has a legitimate home in red pillow-fort and burn-control
+Commander shells. Mono-red lists running Manabarbs, Sulfuric Vortex, Citadel
+of Pain, Mana Web, and Ankh of Mishra want to live forever while opponents
+take incidental damage from their own lands; Glacial Crevasses is one of
+the cleanest combat-damage stoppers red has.
+
+Pair with Crucible of Worlds, Ramunap Excavator, or The Mending of Dominaria
+to recur snow Mountains from the graveyard, and the sacrifice cost
+becomes trivial. The mana base needs to be built around snow basics,
+which also unlocks other snow-matters cards (Skred, Marit Lage, On Thin
+Ice) in a mono-red shell.
+
+It is still outclassed in raw efficiency by white pillow-fort tools
+(Ghostly Prison, Propaganda, Sphere of Safety, Authority of the Consuls,
+Crawlspace) and by colorless Fog effects (Maze of Ith, Ensnaring Bridge).
+But for a mono-red player who wants to play pillow fort in their color,
+Glacial Crevasses is one of the only options that does the job. It's a
+genuine staple of the niche "Glacial Chasm but red" archetype.
+
+CONCLUSION
+----------
+Glacial Crevasses is one of the few mono-red ways to repeatedly prevent
+combat damage. In a red pillow-fort / chaos / burn-control build with a
+snow-Mountain mana base it's a real card. Combos beautifully with snow
+Mountain recursion via Crucible of Worlds. Reserved List status, plus
+the fact that it's the best at what it does in its color, keeps it
+relevant despite the snow requirement and per-activation land cost.
+
+Sources
+-------
+  * Scryfall, Glacial Crevasses:
+    https://scryfall.com/search?q=%21%22Glacial+Crevasses%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,119 @@
+SPECTRAL GUARDIAN
+=================
+
+CARD DETAILS
+------------
+Name:        Spectral Guardian
+Mana Cost:   {2}{W}{W}
+Type:        Creature — Spirit
+Oracle Text: As long as this creature is untapped, noncreature artifacts have shroud. (They can't be the targets of spells or abilities.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spectral Guardian is a four-mana white Spirit (a 2/3 in its original
+Mirage printing) whose only ability is a static effect: while it is
+untapped, every noncreature artifact on the battlefield has shroud.
+Shroud means those artifacts cannot be the target of any spell or
+ability -- yours or opponents'.
+
+This is a global, symmetric effect protecting all noncreature
+artifacts from targeted removal (Vandalblast in single-target mode,
+Disenchant, Naturalize, Krosan Grip, Force of Vigor in its
+single-target use). Crucially, the protection is contingent on the
+Guardian being untapped, so attacking with the Guardian or tapping it
+for any reason drops the shield until your next untap step.
+
+The shroud is also a real cost to your own play, because shroud
+prevents you from targeting your own artifacts with auras,
+equipment-attach effects, activated abilities that target an artifact,
+or buff spells. Notably, "noncreature artifacts" excludes artifact
+creatures and Vehicles (which are noncreature artifacts when not
+crewed; once crewed they are creatures and protected by the static
+only while not creatures -- a subtle interaction).
+
+Key strengths:
+  * Group-hug-style shroud for every noncreature artifact in play,
+    including yours. In an artifact-heavy build this can lock out
+    targeted removal entirely while the Guardian remains untapped.
+  * Cheap to deploy ({2}{W}{W}) and harder to remove than the
+    artifacts it protects, since creature removal is plentiful but
+    the Guardian is a single 2/3 body that demands a creature
+    answer to break the shield.
+  * Symmetric, but in mono-white or heavy-white artifact builds you
+    get more from it than opponents do.
+
+Mechanical drawbacks:
+  * Protection vanishes whenever the Guardian becomes tapped --
+    attacking, tapping for an ability, or being tapped by an
+    opponent's effect all drop the shield. Smart opponents will
+    Twiddle / Frozen Aerie / blocker-tap the Guardian to break it.
+  * Symmetric: opposing noncreature artifacts (Sol Ring, Mana
+    Vault, mana rocks, equipment, mana doublers) are likewise
+    shielded from your targeted removal while the Guardian is
+    untapped.
+  * Doesn't protect artifact creatures (the static specifies
+    noncreature artifacts).
+  * Sweepers (Vandalblast in mass mode, Bane of Progress, Austere
+    Command, Creeping Corrosion) do not target individual
+    artifacts and so are not blocked by shroud.
+  * Bounce, exile, and counterspells targeting the artifact-cast
+    are stopped (since those target the artifact or the spell on
+    the stack), but the Guardian itself is fragile -- destroy or
+    bounce the Spirit and the shield falls.
+  * 2/3 for four mana is a poor body in isolation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spectral Guardian has a real niche in white-based artifact Commander
+decks that want to protect their mana rocks, equipment, and key
+noncreature artifacts. Hanna, Ship's Navigator; Sram, Senior
+Edificer; Akiri, Line-Slinger; Wyleth, Soul of Steel; Sydri, Galvanic
+Genius; and any Boros / Bant / Esper equipment-heavy build can
+benefit from the shroud umbrella -- as long as you can keep the
+Guardian untapped.
+
+The card is best understood as a defensive value piece rather than
+a beatstick: leave it back on defense, never attack with it, and
+your noncreature artifacts are immune to targeted removal. Pair it
+with a defender-style strategy or vigilance enablers (Brave the
+Sands, True Conviction) to attack without dropping the shield.
+
+The symmetry is a real cost in pods with multiple artifact decks,
+since opposing rocks and equipment are likewise protected. In
+single-artifact-deck pods, the asymmetry is in your favor.
+
+Compared to similar protection effects -- Welding Jar (one-shot
+counter for one artifact), Indomitable Archangel (mass shroud for
+artifacts you control, much better), Padeem, Consul of Innovation
+(hexproof to the artifact you control with greatest mana value),
+Sigarda's Aid -- Spectral Guardian's coverage is broader (all
+noncreature artifacts, including opposing) but contingent on the
+Guardian's tap state.
+
+CONCLUSION
+----------
+Spectral Guardian is a four-mana white Spirit whose untapped state
+grants shroud to every noncreature artifact in play. In artifact-
+focused white decks it's a genuine value piece, protecting mana
+rocks and equipment from targeted removal while it stands. The
+shield is fragile -- tapping the Guardian by any means breaks it --
+and the effect is symmetric, but in the right shell it earns its
+slot. A solid Reserved List pick for dedicated artifact builds.
+
+Sources
+-------
+  * Scryfall, Spectral Guardian:
+    https://scryfall.com/search?q=%21%22Spectral+Guardian%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

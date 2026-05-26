@@ -1,0 +1,88 @@
+MORPHLING
+=========
+
+CARD DETAILS
+------------
+Name:        Morphling
+Mana Cost:   {3}{U}{U}
+Type:        Creature — Shapeshifter
+Oracle Text: {U}: Untap this creature.
+             {U}: This creature gains flying until end of turn.
+             {U}: This creature gains shroud until end of turn. (It can't be the target of spells or abilities.)
+             {1}: This creature gets +1/-1 until end of turn.
+             {1}: This creature gets -1/+1 until end of turn.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Morphling is one of the most famous "finisher" creatures in Magic history. A
+3/3 for five mana is mediocre on rate, but Morphling's stack of activated
+abilities make it nearly impossible to kill or block once you have mana up to
+defend it. The canonical defensive line is: tap to attack, opponent declares
+blockers, pump with {1} for +1/-1, then on the opponent's turn pay {U} to
+untap, {U} for shroud, and {U} for flying to dodge removal and block air.
+
+In its Standard heyday, Morphling defined U/W and U/B control mirrors -- the
+single creature that the deck needed to assemble alongside Counterspell and
+Wrath of God to close out games. The card was so dominant that it earned the
+nickname "Superman" in tournament reports of the late 1990s.
+
+Key strengths:
+  * Effectively unkillable through targeted removal once mana is available
+    (shroud + untap).
+  * Evasive at will (flying for {U}).
+  * Self-pumping clock that closes games quickly.
+  * Iconic, evocative design.
+
+Mechanical drawbacks:
+  * Five-mana 3/3 base is unimpressive without activations.
+  * Heavily mana-hungry to defend properly.
+  * Vulnerable to non-targeted sweepers (Wrath of God, Damnation,
+    Toxic Deluge), since shroud only prevents targeting.
+  * Power-creep has produced strictly better blue finishers (Vendilion Clique,
+    Aetherling, Mistform Ultimus is not it but Torrential Gearhulk is).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Morphling is a charming and playable but no-longer-dominant
+finisher. The five-mana cost is reasonable for a blue control deck, and the
+ability suite genuinely makes Morphling a near-permanent threat on the
+battlefield once it lands. Decks like Talrand, Sky Summoner; Baral, Chief of
+Compliance; and Teferi, Temporal Archmage occasionally run Morphling as a
+flavorful nod to the card's history.
+
+However, the format has produced more efficient finishers in the years since.
+Aetherling (a Return to Ravnica-era functional successor) does much of what
+Morphling does plus the ability to exile itself end of turn -- for one more
+mana but with the upside of dodging sweepers. Torrential Gearhulk and
+Consecrated Sphinx generate enormous value the turn they land. Morphling is
+more of a tribute card than a Commander staple.
+
+It is also notably immune to many of Commander's most popular removal spells
+(Swords to Plowshares, Path to Exile, Pongify) once you can leave {U} up,
+which gives it a real defensive niche. Against board wipes, though, it folds.
+
+CONCLUSION
+----------
+Morphling is a piece of Magic history -- a Reserved List card that defined late-
+1990s control. In modern Commander it is playable but not a staple: there are
+more efficient finishers available, and the format's emphasis on board wipes
+and graveyard combo lines blunts Morphling's targeted-removal-proof design.
+Recommended for nostalgia and flavor-driven blue control builds.
+
+Sources
+-------
+  * Scryfall, Morphling:
+    https://scryfall.com/search?q=%21%22Morphling%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

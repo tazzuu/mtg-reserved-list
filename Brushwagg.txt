@@ -1,0 +1,93 @@
+BRUSHWAGG
+=========
+
+CARD DETAILS
+------------
+Name:        Brushwagg
+Mana Cost:   {1}{G}{G}
+Type:        Creature — Brushwagg
+Oracle Text: Whenever this creature blocks or becomes blocked, it gets -2/+2 until end of turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Brushwagg is a three-mana ({1}{G}{G}) creature with a passive combat
+trigger: whenever it blocks or becomes blocked, it gets -2/+2 until end of
+turn. With no listed base power and toughness in the modern oracle text
+the printed stats define its body (the original Mirage card was a 3/2),
+and the trigger reshapes it into a 1/4 during any combat in which it
+participates -- losing 2 power but gaining 2 toughness as a defensive
+posture in the swing it takes part in.
+
+The mechanic is essentially "automatic defensive shift in combat." Brushwagg
+attacks as its printed stats, but the moment it is blocked, it shrinks in
+power and grows in toughness, surviving combats it would otherwise lose.
+When blocking, the same shift fires, turning Brushwagg into a sturdy wall
+that absorbs damage but contributes little offense. The trigger fires once
+per combat (on the becoming-blocked or blocking event), not per blocker.
+
+Mechanically this is a finicky body: a 3/2 in a vacuum that auto-becomes
+a 1/4 the moment combat starts. It is great defensively (a 1/4 stops most
+small to midsize attackers) but undermines its own offense (a 1-power
+attacker barely chips through).
+
+Key strengths:
+  * Auto-scaling defensive toughness when blocked or blocking.
+  * Cheap green creature with built-in resilience.
+  * Brushwagg subtype, fueling Brushwagg or "obscure tribe" tribal builds.
+  * No mana investment required for the shift -- it is a static triggered
+    ability, not an activated one.
+
+Mechanical drawbacks:
+  * The trigger drops power, so Brushwagg becomes a poor attacker the moment
+    it is blocked -- aggressive lines fizzle.
+  * The shift lasts only the turn it triggers, so outside combat Brushwagg
+    is just its base body.
+  * Double-green color requirement ({1}{G}{G}) is restrictive for splashes.
+  * Cannot be "turned off" -- if you want to push damage through, the trigger
+    fires anyway when blocked, costing you power.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Brushwagg is one of those classic 1996 designs that is genuinely
+charming but mechanically below modern Commander rates. As a three-mana
+3/2 (1/4 in combat), it is outclassed by Lotus Cobra, Llanowar Visionary,
+Wood Elves, and many other three-mana green creatures with ramp, draw, or
+real toughness baked in. The auto-shrinking power makes it awkward as an
+attacker, and as a blocker it is merely a 1/4 -- nothing modern green
+cannot beat with a 5+ power threat.
+
+Brushwagg tribal is the only real niche. With the printing of newer
+Brushwaggs in Modern Horizons, Questing Beast's Brushwagg subtype, and
+similar, a "Brushwagg tribal" Commander deck is at least possible. In
+that deck, the original Brushwagg is required for theme but contributes
+the least mechanically.
+
+Outside of tribal flavor, Brushwagg is a Reserved List nostalgia
+inclusion. Its price as a Reserved List card has historically been low
+because of the weak gameplay value, making it one of the more accessible
+Reserved List cards to acquire.
+
+CONCLUSION
+----------
+Brushwagg is a flavorful but mechanically weak Reserved List creature
+whose main appeal is its place in Brushwagg tribal builds and as a
+nostalgic Mirage-era curiosity. Cheap to acquire, fun to play, but
+outclassed in any serious Commander build.
+
+Sources
+-------
+  * Scryfall, Brushwagg:
+    https://scryfall.com/search?q=%21%22Brushwagg%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

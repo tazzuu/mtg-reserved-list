@@ -1,0 +1,81 @@
+THAWING GLACIERS
+================
+
+CARD DETAILS
+------------
+Name:        Thawing Glaciers
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land enters tapped.
+             {1}, {T}: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle. Return this land to its owner's hand at the beginning of the next cleanup step.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thawing Glaciers is a one-of-a-kind ramp land. It enters tapped, taps to
+search for a basic land that enters tapped, and then bounces back to your
+hand at end of turn. The effective rate is: 1 mana + 1 land drop -> 1 basic
+land in play + the Glaciers back in your hand for next turn.
+
+The card is a perpetual land-ramp engine. Each turn you replay it and
+activate it, fetching another basic and bouncing it back. Over a long
+Commander game, Thawing Glaciers can fetch 10+ basics into play, color-
+fixing and ramping simultaneously.
+
+The card is colorless mana production, but its ramp output is colored
+basics -- meaning it fixes mana for any color combination. It is the ramp /
+fixing land of choice for multicolor decks that want basics specifically
+(matters for Land Tax, Tithe, and basic-land payoffs).
+
+Key strengths:
+  * Perpetual ramp + color fixing in one card.
+  * Searches for any basic, so it works in all colors.
+  * Returns to hand each turn -- effectively immortal until killed in hand.
+
+Mechanical drawbacks:
+  * Both Glaciers and the fetched basic enter tapped.
+  * Costs {1} per activation.
+  * Slow: net land development is 1 tapped basic per turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thawing Glaciers is a defining card in slow / value-driven Commander decks
+that want perpetual ramp. In Lord Windgrace, Azusa, Lost but Seeking,
+Tatyova, Benthic Druid; Aesi, Tyrant of Gyre Strait; Omnath, Locus of
+Creation -- any landfall or "more lands" commander -- the Glaciers is a
+guaranteed land-per-turn engine.
+
+It also pairs with land-recursion strategies. Crucible of Worlds + Thawing
+Glaciers means even if the Glaciers dies, you can replay it. With Ramunap
+Excavator, the cycle becomes even smoother. In a four-color landfall deck,
+the Glaciers can fetch a different basic each turn for color-fixing.
+
+The "enters tapped" downside matters in fast formats; in Commander it is
+modest. Compared to alternatives, Thawing Glaciers fills a unique role:
+permanent, repeatable basic-land ramp from a land slot, which no modern
+land replicates perfectly. The closest analogs (Krosan Verge, Myriad
+Landscape, Terramorphic Expanse) are one-shot.
+
+CONCLUSION
+----------
+Thawing Glaciers is one of the best Reserved List utility lands. A
+permanent, repeatable basic-land ramp engine from a land slot is unique in
+Magic, and it slots cleanly into nearly any multicolor or landfall
+Commander deck. A genuine staple in slow-grind shells.
+
+Sources
+-------
+  * Scryfall, Thawing Glaciers:
+    https://scryfall.com/search?q=%21%22Thawing+Glaciers%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

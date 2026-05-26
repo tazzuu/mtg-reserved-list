@@ -1,0 +1,83 @@
+ETERNAL FLAME
+=============
+
+CARD DETAILS
+------------
+Name:        Eternal Flame
+Mana Cost:   {2}{R}{R}
+Type:        Sorcery
+Oracle Text: Eternal Flame deals X damage to target opponent or planeswalker and half X damage, rounded up, to you, where X is the number of Mountains you control.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Eternal Flame is a Mountain-count burn spell that costs you life proportional
+to the damage you deal. At a typical mid-game Mountain count of 6-8 it deals
+6-8 to a target opponent or planeswalker and 3-4 back at you. It can scale
+higher with land ramp or lands-matter shells but at meaningful self-damage.
+
+The card is a clear early-Magic "self-cost burn" piece, in the same family as
+Sulfuric Vortex or Browbeat where the upside is offset by symmetrical or
+self-directed damage. At four mana, it is still slow -- by turn four red decks
+typically prefer cheaper, faster damage like Fireblast (free with two Mountain
+sacrifices for 4 damage) or Lightning Bolt-tier burn aggregated to lethal.
+
+Key strengths:
+  * Scales with Mountain count, so it benefits from Mountain-matters effects
+    (Valakut, the Molten Pinnacle; Koth of the Hammer; Boundless Realms).
+  * Single-target, so all damage is concentrated rather than split.
+  * Can be a finisher in a mono-red lands deck that ramps to double-digit
+    Mountains.
+  * Can target planeswalkers, allowing it to remove a high-loyalty walker in
+    addition to serving as a finisher.
+
+Mechanical drawbacks:
+  * Self-damage of half X is real -- a 12-Mountain Eternal Flame deals 6 to
+    you, which can flip the race in burn matchups.
+  * Sorcery speed.
+  * Four mana is still a steep rate for a burn spell, especially in mono-red
+    where Fireblast, Price of Progress, and Comet Storm exist.
+  * Does not hit creatures, and cannot target your own permanents or yourself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Eternal Flame is a flavor pick for mono-red Commander finishers. Direct
+comparisons:
+
+  * Fireblast: 4 damage for {4}{R}{R} or free with two Mountain sacrifices.
+    A staple in red burn and far more efficient as a finisher.
+  * Demonfire / Banefire: X spells that scale with mana, not Mountain count,
+    and Banefire becomes uncounterable at X=5.
+  * Comet Storm: scales with mana and hits multiple targets.
+  * Price of Progress: punishes opponents' nonbasics for double damage each.
+  * Crater's Claws / Fall of the Titans: more efficient X spells in red.
+
+The Valakut, the Molten Pinnacle Commander shell does want repeatable
+Mountain-count payoffs, but Valakut itself, Avenger of Zendikar, and Scapeshift
+already dominate that role. Eternal Flame can be a flavor inclusion in a
+Mountain-tribal or Borborygmos-style deck, but is not competitively justified.
+
+CONCLUSION
+----------
+Eternal Flame is a four-mana sorcery-speed Mountain-count burn spell with
+self-damage attached. It is outclassed by Fireblast, Banefire, and Price of
+Progress in nearly every red Commander shell, and is best treated as a
+flavorful Reserved List nostalgia pick rather than a competitive finisher.
+
+Sources
+-------
+  * Scryfall, Eternal Flame (The Dark):
+    https://scryfall.com/search?q=%21%22Eternal+Flame%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,97 @@
+MOX SAPPHIRE
+============
+
+CARD DETAILS
+------------
+Name:        Mox Sapphire
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Add {U}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Sapphire is the blue member of the original Mox cycle -- a zero-mana
+artifact that taps for one blue mana, no drawback, no condition, no upkeep.
+It is one of the Power Nine and, by most measures, the second-best of the
+Mox cycle behind only Mox Jet (and arguably ahead of it depending on era and
+metagame). Blue is the color of Ancestral Recall, Time Walk, Mana Drain,
+Counterspell, and Brainstorm; turning {0} into one of those one-mana payoffs
+is what defines Vintage play.
+
+In Vintage, the canonical turn-one Mox Sapphire line is: land, Mox Sapphire,
+Ancestral Recall (draw three) -- a turn-one three-card net advantage that
+remains the gold standard of explosive openers. Mox Sapphire also enables
+turn-one Force of Will (paid via the alternate cost using a blue card as a
+secondary cost, which can be the Mox itself), turn-one Counterspell hold-up
+on the draw, and the turn-zero artifact-density-for-Mox-Opal/Tinker chains.
+
+Like the rest of the cycle, the rate is staggering: free to cast, free to
+maintain, produces one colored mana every turn forever.
+
+Key strengths:
+  * Free to cast, free to maintain, produces {U} forever.
+  * Enables the most explosive turn-one blue plays in the game (Ancestral
+    Recall, Brainstorm, Counterspell hold-up).
+  * Strongest synergy with the format's best card-draw and countermagic.
+
+Mechanical drawbacks:
+  * Restricted in Vintage, banned in Commander, banned in Legacy.
+  * Reserved List, so functionally unreprintable; prices are among the highest
+    in Magic.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mox Sapphire is banned in Commander as part of the Power Nine ban. The
+Commander rules committee has held the ban firmly since the format's
+inception, and there is no realistic path to legalization. The Reserved List
+ensures no functional reprint, and the explosive turn-one nature of the card
+makes a future un-ban unlikely.
+
+Legal substitutes for "free blue mana on turn one":
+  * Mox Diamond: discard a land, taps for any color including blue.
+  * Mox Opal: free with metalcraft.
+  * Chrome Mox: imprint a card; if you imprint a blue card it taps for blue.
+  * Mox Amber: free, taps for the color of legendary permanents you control --
+    excellent in blue-legendary-commander decks.
+  * Lotus Petal: one-shot {U}.
+  * Mana Crypt: free, taps for {2} (any colorless), 3 random damage. Not blue
+    mana but the closest "free explosive ramp" option.
+  * Sol Ring: {1}, taps for {2}. Auto-include.
+  * High Tide: {U}, each Island adds an extra {U} this turn. The blue ritual-
+    style explosive ramp spell; the foundation of Palinchron / Time Spiral
+    combo decks.
+  * Hurkyl's Recall + Mana Vault / Grim Monolith + High Tide loops cover many
+    of the "infinite blue mana" lines that a Mox Sapphire would have enabled.
+
+For a competitive Commander blue deck (Urza, Lord High Artificer; Kess,
+Dissident Mage; Talrand, Sky Summoner; Niv-Mizzet Reborn; Tasigur, the Golden
+Fang), the legal package above provides most of the blue-mana acceleration
+needed; Sol Ring, Mana Crypt, Mana Vault, and Mox Opal are all near-mandatory
+in cEDH blue lists.
+
+CONCLUSION
+----------
+Mox Sapphire is the strongest blue Mox and one of the most format-defining
+mana sources ever printed. Banned in Commander, restricted in Vintage, banned
+in Legacy, and Reserved List, it is unplayable and unobtainable for typical
+Commander players. The legal substitute package -- Mox Diamond, Mox Opal,
+Chrome Mox, Mana Crypt, Sol Ring, Mana Vault -- closes most of the gap in
+practice.
+
+Sources
+-------
+  * Scryfall, Mox Sapphire:
+    https://scryfall.com/search?q=%21%22Mox+Sapphire%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

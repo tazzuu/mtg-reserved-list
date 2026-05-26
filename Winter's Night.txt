@@ -1,0 +1,112 @@
+WINTER'S NIGHT
+==============
+
+CARD DETAILS
+------------
+Name:        Winter's Night
+Mana Cost:   {R}{G}{W}
+Type:        World Enchantment
+Oracle Text: Whenever a player taps a snow land for mana, that player adds one mana of any type that land produced. That land doesn't untap during its controller's next untap step.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Winter's Night is a three-mana Naya (R/G/W) World Enchantment with a
+two-sided trigger on every snow-land tap for mana. Whenever a player
+taps a snow land for mana, that player adds an additional mana of any
+type the land produced -- a "Mana Flare for snow lands" upside. But
+that same land then doesn't untap during its controller's next untap
+step, paying for the bonus mana with a one-turn freeze on the land.
+
+The effect is symmetric: it affects all players who control snow lands,
+not just you. In a snow-basic-heavy deck it accelerates you in the
+short term but lengthens future turns by tying up the lands that
+produced the bonus. Against opponents on snow basics, you offer them
+the same trade-off.
+
+As a World Enchantment, only one Winter's Night can exist at a time --
+casting a second copy (or another World permanent) sends earlier
+copies to the graveyard. World is a legacy supertype that almost
+entirely fell out of design after Mirage block, so opponents will
+almost never have a way to leverage it.
+
+Historically, snow was a fringe mechanic until Coldsnap and especially
+Modern Horizons (2019) revived it with Arcum's Astrolabe, Ice-Fang
+Coatl, and snow lands like Faceless Haven. Modern Commander snow decks
+-- typically blue-green or four-color "snow good stuff" -- can run
+dozens of snow basics, making Winter's Night a meaningful but
+double-edged mana effect.
+
+Key strengths:
+  * Adds a mana of any type the snow land produced when tapped.
+  * Scales with both your snow basics and opposing snow basics you
+    can punish.
+  * Synergizes with snow-card payoffs and ramps a snow shell in the
+    early turns.
+
+Mechanical drawbacks:
+  * The "doesn't untap next turn" clause caps the long-term ramp; the
+    card is more of a "convert future turns into this turn" effect
+    than a true permanent mana doubler.
+  * Symmetric: helps opponents with snow lands too, also penalizing
+    them on the untap step.
+  * Dead against non-snow opponents.
+  * Three-color RGW identity is restrictive -- it doesn't fit into
+    the typical Simic / Sultai / Bant snow shells that dominate
+    modern snow Commander.
+  * World supertype: only one in play at a time across all players.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Winter's Night has a narrow niche in Naya-aligned snow Commander
+decks. Any commander with R/G/W color identity (Marisi, Breaker of
+the Coil; Gahiji, Honored One; Jared Carthalion; Mayael the Anima
+snow builds) can include it, but the more famous snow commanders
+(Heidar, Rimewind Master; Kaldheim's snow legendaries) don't share its
+identity. Practically, finding a snow shell that wants RGW and
+benefits from a tempo-positive but untap-negative mana effect is
+unusual.
+
+Where the card does work, it acts as a one-turn ramp engine: tap your
+snow basics for double mana on your turn, accept that they enter your
+opponent's turn locked down, then rinse and repeat. Combined with
+land-untap effects (Awakening; Early Harvest; Quirion Ranger pseudo-
+shenanigans) or cards that re-bounce lands (Trade Routes), the
+downside can be partially mitigated.
+
+In a symmetric pod, the card is risky if other players also run snow
+basics: they get the same Mana Flare upside on their own turns. The
+untap restriction does, however, give it the unusual property of
+slowing opposing mana the turn after a big play.
+
+Compared to alternatives, Mana Flare and Heartbeat of Spring are
+strictly more universal mana doublers without the untap restriction;
+Extraplanar Lens with Snow-Covered basics is a stronger asymmetric
+snow-mana doubler in mono-color decks. Winter's Night is narrower
+than all three.
+
+CONCLUSION
+----------
+Winter's Night is a flavorful three-color World Enchantment that turns
+each snow-land tap into bonus mana at the cost of a one-turn untap
+delay. Tightly tied to Naya color identity and to snow-land density,
+it earns slots only in dedicated RGW snow shells. Outside that
+specific niche, it is a Reserved List nostalgia piece rather than a
+competitive ramp tool.
+
+Sources
+-------
+  * Scryfall, Winter's Night:
+    https://scryfall.com/search?q=%21%22Winter%27s+Night%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

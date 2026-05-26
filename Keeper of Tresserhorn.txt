@@ -1,0 +1,108 @@
+KEEPER OF TRESSERHORN
+=====================
+
+CARD DETAILS
+------------
+Name:        Keeper of Tresserhorn
+Mana Cost:   {5}{B}
+Type:        Creature — Avatar
+Oracle Text: Whenever this creature attacks and isn't blocked, it assigns no combat damage this turn and defending player loses 2 life.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Keeper of Tresserhorn is a six-mana ({5}{B}) black Avatar with a unique
+combat-damage replacement effect. Whenever it attacks and isn't blocked,
+it assigns no combat damage this turn -- and the defending player loses
+2 life. The damage that would otherwise be dealt is simply replaced with
+a flat 2 life loss against the defending player, regardless of the
+Keeper's power.
+
+The replacement is severe: a creature with a printed power of (presumably)
+high single digits effectively becomes a 2-damage attacker on connect.
+The reason to play the Keeper, then, is not its raw damage output but the
+nature of "life loss" being separate from "combat damage" in Magic's rules.
+Life loss bypasses damage prevention effects (Story Circle, Circle of
+Protection, Pristine Talisman-style "all damage prevented"), bypasses
+lifelink (no lifelink trigger on a defender from his attack), and is
+unaffected by combat damage prevention effects (Maze of Ith, Holy Day).
+The 2 life loss reliably gets through.
+
+The effect only triggers when the Keeper attacks and is unblocked -- so a
+single blocker, even a 0/1 chump, completely shuts off the trigger and
+nothing happens damage-side either. Without evasion, getting through is
+hard.
+
+Key strengths:
+  * Life loss instead of combat damage bypasses damage prevention,
+    lifelink, and combat-damage-prevention effects.
+  * Mono-black, only single-black on cost -- easy to splash.
+  * Damage trigger generates "life loss" events that synergize with Vito,
+    Thorn of the Dusk Rose; Bloodchief Ascension; and similar loss-of-life
+    payoffs.
+  * 2 life per unblocked attack is symmetric only as much as you can
+    swing reliably.
+
+Mechanical drawbacks:
+  * Six mana for an effect that resolves into just 2 life loss is
+    dramatically below modern rate.
+  * No evasion -- any blocker shuts off the trigger entirely.
+  * If blocked, the Keeper assigns combat damage normally (well, the
+    replacement only triggers when unblocked), but a blocked Keeper deals
+    no damage and gives no life loss either way the trigger is missed.
+  * No recursion, no protection, no built-in evasion.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Keeper of Tresserhorn is one of the weakest Alliances rares for Commander.
+A six-mana creature whose entire damage output is replaced with a flat
+2 life loss is essentially a flavor inclusion. In any deck the slot is
+better spent on a real threat (Massacre Wurm, Sheoldred, the Apocalypse,
+Liliana's Contract avatars) or a real finisher.
+
+The only theoretical synergy is with "opponent loses life" payoffs (Vito,
+Thorn of the Dusk Rose with combat damage doesn't help here since the
+trigger explicitly is life loss; Bloodchief Ascension counts the life
+loss; Sanguine Bond / Exquisite Blood do gain you 2 life from the
+opponent's loss). In a Vito + Sanguine Bond pillow-fort, the Keeper
+swinging unblocked across a four-player game is 2 life lost per opponent
+per swing, plus 2 life gained back to you per loss, plus a Bloodchief
+Ascension counter -- a slow but real value engine if it can keep getting
+through.
+
+The bigger issue is evasion. Without flying, menace, shadow, or
+unblockable, the Keeper rarely connects in Commander, where every
+opponent fields chump blockers. Pairing it with Rogue's Passage,
+Whispersilk Cloak, or a global unblockable effect makes the trigger
+reliable.
+
+There is also a unique micro-niche: in a "all damage is prevented"
+metagame (a table with Story Circle, Inner Sanctum, Glacial Chasm, or a
+Worship-Soul Warden lock), the Keeper's life-loss replacement is one of
+the few clocks that still gets through.
+
+CONCLUSION
+----------
+Keeper of Tresserhorn is a flavor-first Reserved List creature with a
+unique combat-damage-replacement clause: 2 life loss instead of damage,
+bypassing prevention. The six-mana cost and no-evasion body make it
+unplayable on rate, but the life-loss-bypass-prevention angle has a
+narrow application in damage-prevention-heavy pillow-fort metas and in
+loss-of-life-payoff shells.
+
+Sources
+-------
+  * Scryfall, Keeper of Tresserhorn:
+    https://scryfall.com/search?q=%21%22Keeper+of+Tresserhorn%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

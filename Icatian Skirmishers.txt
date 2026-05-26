@@ -1,0 +1,92 @@
+ICATIAN SKIRMISHERS
+===================
+
+CARD DETAILS
+------------
+Name:        Icatian Skirmishers
+Mana Cost:   {3}{W}
+Type:        Creature — Human Soldier
+Oracle Text: First strike; banding (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+             Whenever this creature attacks, all creatures banded with it gain first strike until end of turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Icatian Skirmishers is a four-mana 1/3 white Human Soldier with first
+strike, banding, and a triggered ability that grants first strike to every
+creature banded with it when it attacks. Banding is one of the most arcane
+and complex mechanics in Magic -- it allows creatures with banding to
+declare themselves as a "band" of attackers (or blockers), letting the
+controller choose how damage is assigned among them. In the era of Fallen
+Empires, banding was a powerful tactical tool; in modern Magic, it has been
+phased out and is poorly understood by most players.
+
+The modern oracle adds the "all creatures banded with it gain first strike"
+trigger, which turns the Skirmishers into a banding-tribal payoff: any
+non-first-strike banding creature attacking alongside the Skirmishers
+suddenly gets first strike too. This is a real upgrade in dedicated banding
+shells, where a band of three or four banding creatures all gain first
+strike on the attack, often winning combat outright against any blockers
+that don't also have first strike or higher toughness.
+
+First strike combined with banding makes the Skirmishers both an offensive
+band-leader and a defensive linchpin. In practice the 1/3 stats limit the
+card's solo-attacker value, but in a band of 3-4 it elevates the entire
+band's combat math.
+
+Key strengths:
+  * First strike on a 1/3 body for combat defense.
+  * Banding allows tactical damage assignment in groups.
+  * The attack trigger grants first strike to all banded creatures --
+    a real banding-tribal anthem on the attack step.
+  * Soldier/Human creature types for tribal lists.
+
+Mechanical drawbacks:
+  * Four mana for 1/3 first strike is a poor stat-line as a solo card.
+  * Banding is so arcane that most opponents don't know its full rules.
+  * No evasion for attacking.
+  * Modern banding is essentially deprecated -- the attack trigger only
+    matters in dedicated banding tribal builds, which are extremely rare.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Icatian Skirmishers is essentially unplayable. The
+1/3 first-strike body is too small for four mana, and banding's
+complexity in a 4-player free-for-all is a real liability. Modern white
+4-drops (Wall of Omens, Hero of Bladehold, Brimaz, King of Oreskos) all
+provide more value.
+
+Compared to legal alternatives:
+  * Hero of Bladehold ({2}{W}{W} 3/4 with Battle Cry and token
+    generation).
+  * Brimaz, King of Oreskos (3-mana 3/4 vigilance with token-on-attack).
+  * Soltari Champion (defunct but illustrative; 1/3 first strike).
+
+For a banding-themed Commander deck (Sidar Kondo of Jamuraa; Ayesha
+Tanaka, Old-Hand), the creature type matters and the attack-trigger
+first-strike anthem genuinely helps the band. Outside banding tribal
+flavor, the Skirmishers have no role. In Soldier or Human tribal, every
+other modern Soldier outperforms.
+
+CONCLUSION
+----------
+Icatian Skirmishers is a flavor-rich but obsolete Fallen Empires Soldier
+with banding (a deprecated mechanic). No competitive Commander home.
+Useful only for banding-themed or Icatian Soldier flavor builds.
+
+Sources
+-------
+  * Scryfall, Icatian Skirmishers:
+    https://scryfall.com/search?q=%21%22Icatian+Skirmishers%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

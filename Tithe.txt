@@ -1,0 +1,81 @@
+TITHE
+=====
+
+CARD DETAILS
+------------
+Name:        Tithe
+Mana Cost:   {W}
+Type:        Instant
+Oracle Text: Search your library for a Plains card. If target opponent controls more lands than you, you may search your library for an additional Plains card. Reveal those cards, put them into your hand, then shuffle.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tithe is a one-mana instant that tutors a Plains to hand (not to battlefield).
+If a target opponent has more lands than the controller, the search expands to
+two Plains. This is a catch-up land tutor on a one-mana instant.
+
+Compared to land ramp (e.g., Cultivate puts a land into play; Three Visits
+puts a Forest onto the battlefield), Tithe puts the Plains into hand -- it
+does not provide immediate mana. It is more of a fixing/manabase smoothing
+tool than a ramp spell.
+
+The catch-up clause makes it best in decks that are behind on lands, which
+fits control or removal-heavy white decks that lag opponents on tempo.
+
+Key strengths:
+  * One-mana instant -- minimal commitment.
+  * Tutors specifically a Plains -- fixes white-mana availability in
+    multicolor decks.
+  * Catch-up clause provides asymmetric ramp when behind.
+  * Doesn't take a turn off -- can be cast on an opponent's end step.
+
+Mechanical drawbacks:
+  * Plains goes to hand, not battlefield -- no immediate mana.
+  * Only fetches basic Plains, not nonbasic lands.
+  * Conditional double-search only triggers when behind on lands.
+  * Useless in decks not playing basic Plains.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tithe is a real white-deck inclusion in 1v1 and casual Commander. In a
+multicolor deck (Esper, Bant, Mardu, etc.) the one-mana instant-speed Plains
+search is a smooth fixer. The catch-up clause is especially good in 1v1
+Commander where being behind on lands is a real position; in multiplayer it
+triggers easily because there is usually someone with more lands than the
+controller.
+
+Compared to modern alternatives: Land Tax is the most direct competitor and
+arguably better (also Reserved List, but tutors three basics over time). Path
+to Exile and Plains-fetching effects from removal also exist. As a pure
+fixing card it is fair.
+
+Tithe also synergizes with cards that care about Plains (Emeria, the Sky
+Ruin; Emeria Shepherd; Linvala-style mono-white Plainswalker payoffs).
+
+In cEDH it sees occasional inclusion in white-mana-light builds that need
+fixing on a tight curve. Not a staple but a real card.
+
+CONCLUSION
+----------
+Tithe is a solid Reserved List one-mana white instant-speed land tutor. It
+shines in multicolor decks needing white-mana fixing, and the catch-up
+clause is reliably active in multiplayer. A niche but legitimate Commander
+include.
+
+Sources
+-------
+  * Scryfall, Tithe:
+    https://scryfall.com/search?q=%21%22Tithe%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

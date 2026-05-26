@@ -1,0 +1,83 @@
+GALLOWBRAID
+===========
+
+CARD DETAILS
+------------
+Name:        Gallowbraid
+Mana Cost:   {3}{B}{B}
+Type:        Legendary Creature — Phyrexian Horror
+Oracle Text: Trample
+             Cumulative upkeep—Pay 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gallowbraid is a 4/4 trampling Horror for five mana with a life-payment
+cumulative upkeep. The body and ability are fine -- 4/4 trample at five
+mana is below modern curve but not embarrassing -- and the cost is paid in
+life rather than mana, which makes it asymmetric to other 5-drops. By the
+fourth upkeep you've paid 2 + 4 + 6 + 8 = 20 life, so realistically you
+get four to five strong turns of attack-with-trample out of it before
+either sacrificing or dying to the life loss.
+
+The interesting design space is that life is a renewable resource in
+Commander (40 starting life, plenty of life gain effects), so a Gallowbraid
+in a Vito, Thorn of the Dusk Rose or Karlov of the Ghost Council deck can
+shrug off the upkeep indefinitely with even modest lifegain.
+
+Key strengths:
+  * 4/4 trample is real damage that opponents must answer.
+  * Cumulative upkeep is paid in LIFE, not cards or mana -- the cheapest
+    resource in Commander.
+  * Black creature with trample -- rare for the era.
+
+Mechanical drawbacks:
+  * Five mana for a 4/4 trample with a shrink clock is below the modern
+    curve.
+  * Life payments stack quickly; by turn 4 of the creature being out,
+    you're paying 8 life per turn.
+  * No other abilities -- no deathtouch, no menace, no protection.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gallowbraid's natural home in Commander is a black aggro or "pay life
+matters" deck (K'rrik, Son of Yawgmoth; Vito, Thorn of the Dusk Rose;
+Karlov of the Ghost Council). K'rrik in particular can pay the upkeep
+trivially by replacing colored mana with life payments, and Vito turns the
+life loss into life drain for opponents. In a Lifegain Voltron deck with
+Aetherflux Reservoir or similar life-gain payoffs, Gallowbraid is a
+constant trample threat that costs you almost nothing per turn.
+
+Outside of those niches, Gallowbraid is outclassed by basically every
+modern five-mana black creature -- Sheoldred, the Apocalypse, Massacre Wurm,
+Dread Presence, Drana, the Last Bloodchief, etc. The card has no ETB, no
+death trigger, no on-cast trigger; it is purely a 4/4 trample beater with
+a downside. That makes it primarily a flavor / Reserved List pick rather
+than a power-level inclusion.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Gallowbraid is a perfectly serviceable Reserved List trampling Horror that
+fits in K'rrik / Vito / lifegain-themed Commander decks. The cumulative
+upkeep in life is a real cost that lifegain decks shrug off easily. In any
+other context, it is comfortably outclassed by modern black fatties. Niche
+but charming.
+
+Sources
+-------
+  * Scryfall, Gallowbraid:
+    https://scryfall.com/search?q=%21%22Gallowbraid%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

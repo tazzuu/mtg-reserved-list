@@ -1,0 +1,105 @@
+MUSICIAN
+========
+
+CARD DETAILS
+------------
+Name:        Musician
+Mana Cost:   {2}{U}
+Type:        Creature — Human Wizard
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             {T}: Put a music counter on target creature. If it doesn't have "At the beginning of your upkeep, destroy this creature unless you pay {1} for each music counter on it," it gains that ability.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Musician is a three-mana ({2}{U}) blue Human Wizard with cumulative upkeep
+{1} and a tap ability that places "music counters" on target creatures.
+Each tap puts a music counter on the chosen creature and grafts onto that
+creature a clause: "At the beginning of your upkeep, destroy this creature
+unless you pay {1} for each music counter on it." Subsequent activations
+add additional music counters to the same or other creatures, and the
+counter-destruction cost stacks: a creature with three music counters
+must pay {3} every upkeep or be destroyed.
+
+The card functions as a slow taxing-removal engine. Tap Musician once on
+an opposing creature and that creature now must pay {1} every upkeep or
+die. Tap it again next turn (on the same creature or a different one)
+and the cost grows to {2}. After three or four activations on a single
+target, the opponent is paying an enormous mana toll just to keep their
+creature alive -- which is functionally a removal effect spread over
+several upkeeps.
+
+The catch is Musician's own cumulative upkeep {1}: first upkeep {1},
+second {2}, third {3}, etc. Like other cumulative-upkeep cards,
+Musician's window of value is finite. Within 3-4 turns of activation
+the cost compounds, and you must either let it die or pay aggressively
+to keep stacking music counters.
+
+Key strengths:
+  * Repeatable, on-board soft removal that scales by stacking counters.
+  * Hits any creature, regardless of toughness or hexproof (the trigger
+    is on the creature itself once granted, so protection from blue
+    blocks the targeting but the music counter, once placed, sticks).
+  * Pairs with proliferate (Inexorable Tide, Tezzeret's Gambit) to add
+    extra music counters and force higher per-upkeep taxes.
+  * Three-mana blue cost is cheap enough to land early.
+
+Mechanical drawbacks:
+  * Cumulative upkeep on Musician itself means the engine self-destructs
+    within a few turns absent Solemnity or upkeep-skip effects.
+  * The destruction trigger is on the OPPONENT'S upkeep -- they choose
+    whether to pay, and they can do so as long as they have mana.
+  * Only one music counter per tap, so single-tap value is small.
+  * Vulnerable to all removal -- Musician dies to anything.
+  * Tap-activated, so summoning sick on entry and once-per-turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Musician is a niche, slow-burn taxing-removal piece for mono-blue or
+blue-based Commander decks. The mechanic is unique -- few cards in the
+format add stacking upkeep taxes to opposing creatures -- but the slow
+pace (one counter per turn from Musician alone) limits competitive
+relevance.
+
+The strongest home is a proliferate shell (Atraxa, Praetors' Voice;
+Roalesk, Apex Hybrid; Vorel of the Hull Clade if blue-green). With
+proliferate, each turn doubles the number of music counters on targeted
+creatures, exponentiating the upkeep cost on the opponent. Combined
+with Solemnity, Musician itself never accrues age counters and becomes
+a permanent taxing engine.
+
+The card is heavily outclassed by modern removal -- Pongify, Rapid
+Hybridization, Imprisoned in the Moon, Reality Shift all kill creatures
+outright for two or three mana. Musician's value lies in the SLOW,
+incremental, multi-target taxing that mass removal cannot replicate,
+and in stax / political builds that want to pressure opponents'
+permanents without removing them outright.
+
+Reserved List status keeps it niche. Practical play value is moderate
+in proliferate / Solemnity shells, low elsewhere.
+
+CONCLUSION
+----------
+Musician is a flavorful Reserved List blue Wizard with a unique slow-
+burn taxing-removal mechanic. Best in proliferate or Solemnity shells
+that can stack music counters faster than the cumulative upkeep eats
+the card. Outclassed by modern direct removal but mechanically unique
+enough to earn a slot in dedicated builds. A genuine, if narrow, pet
+card.
+
+Sources
+-------
+  * Scryfall, Musician:
+    https://scryfall.com/search?q=%21%22Musician%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

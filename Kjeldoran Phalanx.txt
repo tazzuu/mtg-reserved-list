@@ -1,0 +1,78 @@
+KJELDORAN PHALANX
+=================
+
+CARD DETAILS
+------------
+Name:        Kjeldoran Phalanx
+Mana Cost:   {5}{W}
+Type:        Creature — Human Soldier
+Oracle Text: First strike; banding (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kjeldoran Phalanx is a six-mana ({5}{W}) white Human Soldier with first
+strike and full banding. It's a large-bodied banding anchor with strong
+toughness and first strike that lets it attack into and survive most
+ground combat.
+
+Because it has full banding (not "bands with other"), the Phalanx can
+attack in a band with any creatures that have banding, and on defense it
+lets you allocate incoming combat damage among blockers. As a standalone
+first striker for six mana, it's slow but durable.
+
+Key strengths:
+  * Bulky toughness means it survives most small-damage sweepers
+    (Pyroclasm, Anger of the Gods) and out-trades most ground threats.
+  * First strike on a large body is excellent in midrange combat.
+  * Full banding pairs with any banding creature, not just other Phalanxes.
+
+Mechanical drawbacks:
+  * Six mana with a single-white pip is still steep for a creature with no
+    enter-the-battlefield triggers, no evasion, and no protection.
+  * Banding's rules complexity creates real interactive tax.
+  * No trample, vigilance, or protection -- it can be chump-blocked or
+    answered by ordinary removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kjeldoran Phalanx is a flavor and Reserved List collector's piece. At
+six mana, modern Commander has dozens of strictly better white creatures:
+Elesh Norn, Grand Cenobite; Avacyn, Angel of Hope; Reya Dawnbringer;
+Sephara, Sky's Blade; Yosei, the Morning Star; Akroma, Vision of Ixidor;
+and so on. All of these provide more impact than a first-striking banding
+soldier.
+
+In a dedicated banding-themed Commander deck (with commanders like
+Adriana, Captain of the Guard), Phalanx, Knight, and other banding
+creatures can collaborate -- a charming flavor build but mechanically
+weak.
+
+For Old School and 93/94 builds, the Phalanx is a powerful late-game
+threat in white weenie that can stabilize a board with its size and first
+strike, and its banding clause has more opportunities to fire in that
+environment.
+
+CONCLUSION
+----------
+Kjeldoran Phalanx is a hefty 1995 white Soldier with first strike and
+full banding. Outclassed in modern Commander but a respectable beater
+in Old School and banding-themed pet decks. Reserved List collector
+piece more than competitive card.
+
+Sources
+-------
+  * Scryfall, Kjeldoran Phalanx:
+    https://scryfall.com/search?q=%21%22Kjeldoran+Phalanx%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

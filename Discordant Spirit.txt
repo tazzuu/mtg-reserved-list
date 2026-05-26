@@ -1,0 +1,122 @@
+DISCORDANT SPIRIT
+=================
+
+CARD DETAILS
+------------
+Name:        Discordant Spirit
+Mana Cost:   {2}{B}{R}
+Type:        Creature — Spirit
+Oracle Text: At the beginning of each end step, if it's an opponent's turn, put a +1/+1 counter on this creature for each 1 damage dealt to you this turn.
+             At the beginning of your end step, remove all +1/+1 counters from this creature.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Discordant Spirit is a four-mana Rakdos-colored Spirit whose size scales with
+the damage you take on each opponent's turn. The mechanism has two
+counter-balancing triggers:
+
+  * At the beginning of each opponent's end step, the Spirit gains a +1/+1
+    counter for every point of damage dealt to you that turn. The more an
+    opponent hurts you, the bigger the Spirit grows -- but the bonus is
+    measured per turn, not cumulative across the game.
+
+  * At the beginning of YOUR end step, every +1/+1 counter is removed. So
+    any counters earned during opponents' turns disappear when your own
+    turn ends.
+
+The net result is that Discordant Spirit is large only during opponents'
+turns -- specifically, from the end step of an opponent's turn until the end
+step of your next turn. The card is essentially a defensive blocker whose
+size is dictated by how much damage your opponents are inflicting on you.
+
+The timing is critical. The counters are applied at the end step of an
+opponent's turn, AFTER combat damage has been dealt that turn. So the
+Spirit cannot block during the turn the damage occurs -- it grows AFTER the
+fact, becoming a large blocker for the NEXT opponent's turn (and your
+own turn's combat, briefly). At your end step, those counters disappear,
+resetting the Spirit to its printed size.
+
+Importantly, the card has no printed power/toughness in the oracle text
+above, but the Scryfall record shows a printed body of 1/1. Combined with
+the upkeep-free design, the card is a small body that briefly inflates
+during multi-opponent combats.
+
+Key strengths:
+  * Scales naturally with multiplayer aggression -- in a four-player
+    Commander pod where three opponents deal damage to you, the Spirit
+    accumulates counters from all of them by their respective end steps.
+  * No upkeep cost, no mandatory sacrifice -- it sits on the board cheaply
+    and reacts to incoming damage.
+  * Rakdos color identity opens up reanimator and sacrifice synergies.
+  * Spirit creature type for tribal inclusion.
+
+Mechanical drawbacks:
+  * Counters reset every one of your end steps -- the card is never
+    permanently large.
+  * Small printed body (1/1) means it is fragile to any removal in
+    between damage events.
+  * The growth trigger requires you to actually take damage, which is
+    itself a losing position.
+  * Cannot block the damage that grows it -- by design, the counters
+    arrive at end of turn, after combat damage has resolved.
+  * Two-color cost ({2}{B}{R}) restricts it to BR or larger color
+    identities.
+  * The "if it's an opponent's turn" gating means damage on your own turn
+    (e.g., from Pestilence, Pyrohemia, or self-damage effects) does NOT
+    grow the Spirit on your own end step -- only the resetting trigger
+    fires.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Discordant Spirit is a niche multiplayer-focused defender. Its design rewards
+sitting in a damage-heavy pod and using the Spirit as a "punish-back" blocker
+on opposing turns. In an aggressive four-player Commander game where
+multiple opponents are swinging at you, the Spirit can balloon to surprising
+sizes by the time your blockers are needed.
+
+The core problem is that the counters reset every one of your end steps, so
+the Spirit only "remembers" damage from the most recent turn cycle. This
+makes it a turn-by-turn reactive blocker rather than a long-term
+accumulating threat (like Geralf's Messenger, Kalitas, or other modern
+Rakdos staples).
+
+Compared to alternatives:
+  * Crawling Sensation, Boneyard Wurm-style growth: more reliable.
+  * Stuffy Doll, Brash Taunter: redirect damage rather than absorb it.
+  * Sun Droplet, Dawn Charm: actually prevent the damage you'd take.
+
+The Rakdos identity suggests homes like Judith, the Scourge Diva; Mogis,
+God of Slaughter; or Kardur, Doomscourge -- all decks that reward attacking
+and being attacked. Even there, the per-turn reset and tiny printed body
+make the Spirit a weak inclusion compared to modern designs.
+
+Verdict: Strictly a flavor / Reserved List collectible. The card is unique
+in its damage-scaling defensive role but is too narrow and too fragile for
+serious modern Commander play.
+
+CONCLUSION
+----------
+Discordant Spirit is a Mirage-era Rakdos oddity whose +1/+1 counters scale
+with damage you take but reset every one of your end steps. The result is a
+reactive blocker that is briefly large during opponents' turns and small
+during yours. Mechanically unique but practically weak: the printed body is
+small, the reset is harsh, and the card requires you to be losing in order
+to function. A Reserved List curiosity rather than a competitive option.
+
+Sources
+-------
+  * Scryfall, Discordant Spirit:
+    https://scryfall.com/search?q=%21%22Discordant+Spirit%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

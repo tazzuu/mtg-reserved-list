@@ -1,0 +1,91 @@
+STORM WORLD
+===========
+
+CARD DETAILS
+------------
+Name:        Storm World
+Mana Cost:   {R}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, this enchantment deals X damage to that player, where X is 4 minus the number of cards in their hand.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Storm World is a one-mana red World Enchantment that punishes players
+with empty or near-empty hands. Each player's upkeep, Storm World
+deals damage equal to (4 - cards in hand). A player with four or more
+cards in hand takes nothing; a player with three takes 1; two takes
+2; one takes 3; empty hand takes 4.
+
+The card is a group-slug effect that synergizes with discard, wheel
+effects, hand-attack strategies, and "no maximum hand size" or
+"empty hand matters" themes (Hellbent). Pair Storm World with
+Mindslicer, Megrim, Liliana's Caress, or a fast aggro shell that
+empties hands quickly. At a single red mana to cast, it slots in on
+turn one in mono-red shells and starts pinging immediately.
+
+Note the "World" supertype: only one World can be on the battlefield at a
+time; another World coming into play causes the older one to be sacrificed.
+In modern play this rarely matters since few cards are Worlds.
+
+Storm World is symmetric -- it damages YOU too if your hand is empty. Build
+around it with card draw (you stay above 3 cards, opponents stay below).
+
+Key strengths:
+  * Recurring damage to all opponents who run low on cards.
+  * One-mana cost ({R}) makes it a turn-one play in any red deck.
+  * Synergizes with discard, wheels, and hand-attack strategies.
+  * Provides a clock against control decks that hold cards (after
+    they spend their hand).
+
+Mechanical drawbacks:
+  * Damage is capped at 4 per player per upkeep -- still a slow
+    clock against fresh-hand opponents.
+  * Symmetric -- you take damage when YOUR hand is empty or near
+    empty.
+  * Players can play around it by simply holding four or more
+    cards.
+  * Enchantment removal trivially answers it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Storm World is a niche group-slug card. In a Rakdos or mono-red discard
+shell (Tergrid, God of Fright; Nath of the Gilt-Leaf hand-attack pivots into
+discard; Mindslicer + Cabal Conditioning), it adds a recurring damage clock
+that opponents can't easily escape once empty-handed.
+
+Modern legal alternatives are stronger:
+  * Underworld Dreams (deal 1 damage per card draw) -- more triggers.
+  * Megrim / Liliana's Caress (2 damage per discard) -- triggers off your
+    discard plan.
+  * Sulfuric Vortex (2 damage to each player each upkeep) -- cheaper, more
+    damage, no hand-size condition.
+  * Pestilence -- creature-and-player damage.
+
+In a heavy discard or Hellbent-themed shell, Storm World fits flavorfully
+but rarely outperforms Sulfuric Vortex or Underworld Dreams. As a flavor
+inclusion in a Tergrid deck it's fun; as a tuned cut it's marginal.
+
+CONCLUSION
+----------
+Storm World is a niche group-slug enchantment with a clear discard-deck
+home. Legal in Commander. Sulfuric Vortex and Underworld Dreams are more
+consistent damage sources in non-Reserved budget shells. Worth playing in
+a dedicated discard or hand-attack deck where opponents stay empty-handed.
+
+Sources
+-------
+  * Scryfall, Storm World:
+    https://scryfall.com/search?q=%21%22Storm%20World%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

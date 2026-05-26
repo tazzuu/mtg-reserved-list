@@ -1,0 +1,95 @@
+VOLRATH'S STRONGHOLD
+====================
+
+CARD DETAILS
+------------
+Name:        Volrath's Stronghold
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: {T}: Add {C}.
+             {1}{B}, {T}: Put target creature card from your graveyard on top of your library.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Volrath's Stronghold is the iconic black creature-recursion land. It taps for
+colorless mana like a Wastes, and for {1}{B} and a tap it returns any creature
+card from your graveyard to the top of your library, where it will be drawn next
+turn. The effect is a recurring, mana-positive Gravedigger that lives in the
+land slot of your deck, which means it dodges most non-land removal entirely.
+
+Because the creature goes to the top of your library rather than to your hand,
+the Stronghold's effect is slightly slower than a true reanimation -- you need a
+draw step (or any "draw a card" effect) to actually re-cast the creature -- but
+this is often a feature rather than a bug. Putting the card on top synergizes
+with tutors, miracles, and "look at top of library" effects, and protects the
+creature from being discarded out of hand. The recursion is also unconditional
+on creature type or mana cost, so it works as well on a 1-drop utility creature
+as it does on a 10-mana game-ending threat.
+
+Key strengths:
+  * Repeatable creature recursion attached to a land -- extremely resilient.
+  * Works with any creature in the graveyard regardless of cost or type.
+  * Free deck slot, since it replaces a Swamp/Wastes-equivalent.
+  * Combos with sacrifice outlets, top-of-library manipulation, and reanimator
+    backup plans.
+
+Mechanical drawbacks:
+  * Only produces colorless mana on its own, which can strain tight mono-color
+    or color-heavy manabases.
+  * Legendary, so multiples don't stack.
+  * Activation costs {1}{B} on top of the tap, so it competes with other
+    mana-sinks in the late game.
+  * Top of library, not hand -- one extra turn of tempo per recursion.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Volrath's Stronghold is an auto-include in essentially every mono-black or
+black-inclusive Commander deck that cares about its creatures. Reanimator,
+aristocrats/sacrifice, voltron, and creature-toolbox shells all benefit
+enormously from a recursion engine that costs them zero deck slots beyond a
+land. In long Commander games the {1}{B} activation cost is trivial, and the
+top-of-library placement is actively desirable because it neutralizes discard
+and hand-attack from opponents.
+
+The card pairs especially well with sacrifice outlets (Phyrexian Altar, Ashnod's
+Altar, Viscera Seer), with "draw a card" triggers (Sensei's Divining Top,
+Sylvan Library) to immediately convert the recursion into a play, and with
+commanders that want to be re-cast from anywhere (Meren of Clan Nel Toth, Sheoldred
+in various forms, Kresh, Karador in Karador-lite black-green builds). It is a
+cornerstone of the "value black" toolbox alongside Cabal Coffers, Urborg, Tomb
+of Yawgmoth, and Bojuka Bog.
+
+The main barrier to play is, again, the Reserved List and its consequent price
+tag (typically $80-$150 depending on printing and condition). There is no
+functional reprint and there will not be one. The closest legal substitutes are
+Phyrexian Tower (sacrifice for {B}{B}, no recursion), Takenuma, Abandoned
+Mire (legendary land that loots and returns a creature to hand on channel for
+{2}{B}), and the various Liliana planeswalkers as backup recursion.
+
+CONCLUSION
+----------
+Volrath's Stronghold is one of the single best utility lands ever printed for
+black-creature strategies, and it is legal everywhere it can be played
+(Vintage, Legacy, Commander). Its recursion is patient rather than explosive --
+top of library rather than to hand -- but the trade-off is a permanent,
+land-slot threat that opponents cannot easily answer. For any black-based
+Commander deck that loves a particular creature, the Stronghold is the gold
+standard. Its only real flaws are price and the colorless-only mana.
+
+Sources
+-------
+  * Scryfall, Volrath's Stronghold:
+    https://scryfall.com/search?q=%21%22Volrath%27s%20Stronghold%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

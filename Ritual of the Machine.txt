@@ -1,0 +1,103 @@
+RITUAL OF THE MACHINE
+=====================
+
+CARD DETAILS
+------------
+Name:        Ritual of the Machine
+Mana Cost:   {2}{B}{B}
+Type:        Sorcery
+Oracle Text: As an additional cost to cast this spell, sacrifice a creature.
+             Gain control of target nonartifact, nonblack creature.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ritual of the Machine is a four-mana ({2}{B}{B}) black sorcery that
+grants permanent control of a target nonartifact, nonblack creature, at
+the cost of sacrificing one of your own creatures as an additional
+casting cost. It is essentially a Mind Control variant that trades a
+creature for a creature, but in black, at sorcery speed, with two
+significant restrictions: no artifact creatures and no black creatures.
+
+Compared to Mind Control ({3}{U}{U}, enchantment, can be removed via
+enchantment hate), Ritual of the Machine is a sorcery -- meaning the
+control gain is permanent and cannot be removed by enchantment hate --
+costs the same total mana ({2}{B}{B} versus {3}{U}{U}), and adds a
+creature sacrifice. The trade-off: you give up a creature and get a
+creature, with the net being whatever value differential exists between
+the two.
+
+In Commander, where opponents routinely play 8-mana monsters, Eldrazi
+titans, and game-winning commanders, stealing such a creature in
+exchange for a chump is genuinely strong. The nonblack clause does
+matter, however -- against mono-B or Rakdos opponents, many of the
+juiciest targets (commander black demons, Sheoldred, Sheoldred the
+Apocalypse, Griselbrand) are completely off-limits. The black flavor
+of "permanent corruption" makes the steal feel earned, and the
+nonblack clause flavor-explains why one's own kin are immune.
+
+Key strengths:
+  * Permanent control gain (sorcery resolution, no aura to remove).
+  * Four mana is now a competitive rate for permanent creature theft.
+  * Steals any nonartifact, nonblack creature -- including most
+    commanders, Eldrazi titans, and high-value targets.
+  * Black: fits any mono-B or B-inclusive deck.
+  * Sacrifice cost synergizes naturally with aristocrats shells.
+
+Mechanical drawbacks:
+  * Sacrifice cost is real -- you need a fodder creature in play
+    when you cast.
+  * Does NOT steal artifact creatures (Steel Hellkite, Wurmcoil Engine).
+  * Does NOT steal black creatures -- a meaningful blind spot in
+    Commander, where black mythics are common targets.
+  * Sorcery speed.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ritual of the Machine is a real Commander card in mono-black aristocrat
+or theft-themed decks. The sacrifice cost is a feature in aristocrats
+decks (Korvold, Fae-Cursed King; Yawgmoth, Thran Physician), and the
+permanent steal is a unique angle for black, which traditionally lacks
+permanent-control-gain effects outside reanimation.
+
+Compared to alternatives: Olivia Voldaren can steal creatures one at a
+time through her ability, Marchesa, the Black Rose can steal via dethrone
+counters, and Treachery ({3}{U}{U} with untap-a-land) steals more
+efficiently in blue. Ritual of the Machine sits in a specific design
+space: it is in black (matters for mono-B), it is permanent (matters
+against enchantment hate), and it pairs with sacrifice synergies. At
+four mana, it is now reasonably priced for what it does.
+
+The nonblack restriction is the main practical drawback at modern
+Commander tables. In an Orzhov, Mardu, or Sultai pod, a meaningful
+fraction of opposing threats may be black-colored and locked out of
+Ritual's reach. Praetor's Grasp; Bribery (in blue); and Beguiler of
+Wills all do similar or stronger work without the color restriction.
+Ritual of the Machine is a black-flavor pick that earns its slot in
+dedicated aristocrats and theft shells, but is not a generic staple.
+
+CONCLUSION
+----------
+Ritual of the Machine is a four-mana permanent, sacrifice-based
+creature steal in mono-black, restricted to nonartifact, nonblack
+creatures. It has homes in aristocrat and mono-black control shells,
+where the sacrifice cost is a feature and the permanent control is
+unique. Outside those shells it is outclassed by blue alternatives
+without the color restriction.
+
+Sources
+-------
+  * Scryfall, Ritual of the Machine:
+    https://scryfall.com/search?q=%21%22Ritual+of+the+Machine%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

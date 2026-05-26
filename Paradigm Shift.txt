@@ -1,0 +1,88 @@
+PARADIGM SHIFT
+==============
+
+CARD DETAILS
+------------
+Name:        Paradigm Shift
+Mana Cost:   {1}{U}
+Type:        Sorcery
+Oracle Text: Exile all cards from your library. Then shuffle your graveyard into your library.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Paradigm Shift is a self-mill / library-swap sorcery. For two mana
+({1}{U}) you exile EVERY card in your library (gone forever), then
+shuffle your graveyard into a fresh library. The net effect: your new
+library consists of whatever was in your graveyard, in random order.
+
+In a graveyard-heavy deck, this is genuinely powerful. If you've milled
+yourself and the graveyard contains your best 30 cards (utility creatures,
+removal, finishers, key combo pieces), you can effectively reset your
+library to a known-quality 30-card pool. In a graveyard-recursion deck
+(Muldrotha, the Gravetide; Sidisi, Brood Tyrant; Tasigur, the Golden Fang;
+The Mimeoplasm), Paradigm Shift can be an enormous power swing.
+
+It also enables Doomsday-style combo lines: stack your graveyard with
+exactly the cards you want, then Paradigm Shift to make those your entire
+library. From there, a single library-cracking effect (Demonic Consultation,
+Tainted Pact, or just draw normally) lets you find specific cards
+deterministically.
+
+Key strengths:
+  * Resets your library to your most powerful cards (whatever's in your
+    yard).
+  * Combo potential -- enables Doomsday-style "set up library" lines.
+  * Two mana is an aggressive rate for an effect that can be a one-card
+    combo setup; cheaper than Doomsday by one mana.
+
+Mechanical drawbacks:
+  * Exiles the entire current library -- you lose any cards in deck that
+    aren't in the yard.
+  * Requires a stacked graveyard to be powerful.
+  * Sorcery speed.
+  * If your graveyard is small, you brick your library to a tiny size,
+    risking deck-out.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Paradigm Shift is a niche but real Commander tool in graveyard-themed
+decks. In Muldrotha, the Gravetide; Sidisi, Brood Tyrant; Tasigur, the
+Golden Fang; The Mimeoplasm; or any "self-mill then play from yard" deck,
+Paradigm Shift converts a 70-card yard into a 70-card fresh library while
+exiling the dross still in your deck.
+
+In Doomsday-style combo decks (Tasigur, Tymna+Thrasios Doomsday, etc.),
+Paradigm Shift can be a backup Doomsday: stack a small graveyard with
+your win-condition cards, then Shift to make them your library, then
+draw or tutor to win. In storm and mill-yourself combo, it's a real
+build-around-able piece.
+
+In casual to mid-power Commander, Paradigm Shift is a flavorful and
+unique recursion sorcery. Compared to Doomsday it's slower and less
+precise; compared to Living Death it doesn't immediately reanimate. But
+in the right deck it's a hidden tool.
+
+CONCLUSION
+----------
+Paradigm Shift is a beautifully unique Reserved List sorcery that finds
+homes in graveyard-as-library decks and as a budget Doomsday alternative.
+A flavorful build-around-able piece, not a generic staple, but a real
+tool for the right archetype.
+
+Sources
+-------
+  * Scryfall, Paradigm Shift:
+    https://scryfall.com/search?q=%21%22Paradigm+Shift%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

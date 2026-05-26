@@ -1,0 +1,109 @@
+VARCHILD'S WAR-RIDERS
+=====================
+
+CARD DETAILS
+------------
+Name:        Varchild's War-Riders
+Mana Cost:   {1}{R}
+Type:        Creature — Human Warrior
+Oracle Text: Cumulative upkeep—Have an opponent create a 1/1 red Survivor creature token. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Trample; rampage 1 (Whenever this creature becomes blocked, it gets +1/+1 until end of turn for each creature blocking it beyond the first.)
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Varchild's War-Riders is a two-mana ({1}{R}) 3/4 red Human Warrior
+with trample, rampage 1, and a cumulative-upkeep cost paid by your
+opponent: each upkeep, an opponent of your choice creates a 1/1 red
+Survivor token (or as many tokens as the age counter total demands).
+The card is a flavor-heavy trade -- an oversized 3/4 trample body for
+two mana, paid for by a slowly growing army of opposing 1/1s.
+
+The math is brutal both ways. Turn 2 the War-Riders enters; turn 3
+upkeep, you put one age counter on it and choose an opponent to make
+one Survivor (paying the upkeep once); turn 4, two age counters, two
+Survivors made; turn 5, three; and so on. By turn 6 the chosen
+opponent has accumulated 1+2+3+4 = 10 Survivor tokens off the upkeep
+cost alone -- a massive army in opposing hands. Skip a payment and
+the War-Riders is sacrificed.
+
+The trample and rampage 1 keywords matter for actually pushing
+damage through. Trample handles single chump-blockers; rampage 1
+gives +1/+1 until end of turn for each blocker beyond the first,
+turning gang-blocks into damage spikes. A 3/4 trampler with rampage
+for two mana is a screaming rate -- modern red rarely beats it on
+stats alone.
+
+Key strengths:
+  * 3/4 trample, rampage 1, for {1}{R} is an absurd rate.
+  * Red: fits any mono-R or R-inclusive deck.
+  * Trample and rampage 1 mean the War-Riders is hard to chump-block
+    or gang-block profitably.
+  * You choose which opponent gets the tokens -- weaponize them
+    politically in multiplayer.
+
+Mechanical drawbacks:
+  * Cumulative upkeep means the cost scales every turn (1, 2, 3, 4...)
+    -- you give one opponent a growing token army each round.
+  * The opposing tokens can swarm back at you (or at any of your other
+    opponents) and become problematic in their own right.
+  * Skipping the upkeep payment sacrifices the War-Riders -- the card
+    has a built-in expiration date unless you commit to feeding it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Varchild's War-Riders has real appeal as a curve-topper for two-mana
+red beatdown openings, but its cumulative-upkeep cost is paid by
+giving opposing tokens -- making it a fit for Commander decks that
+either race fast enough that the opposing army never matters, or
+that actively want opponents to have creatures.
+
+The most interesting Commander applications are political / chaos
+shells (Zedruu the Greathearted, Yusri, Fortune's Flame, Marisi,
+Breaker of the Coil). Marisi in particular cares about combat damage
+to an opponent -- giving one opponent tokens to use defensively or
+offensively against another opponent can be politically valuable.
+
+Note a major trap: token-doubler effects (Mondrak, Glory Dominus;
+Doubling Season; Parallel Lives) ONLY interact with tokens entering
+the battlefield under their controller's control. Because the
+Survivor tokens are created under an opponent's control, your
+doublers do nothing to them -- but that also means they don't double
+into a runaway problem for you the way you might fear.
+
+In dedicated aggressive mono-red shells (Krenko, Mob Boss; Torbran,
+Thane of Red Fell; Anim Pakal, Thousandth Moon), the 3/4 trampler
+with rampage for two mana can simply punch in for damage early; if
+you're closing the game by turn 5-6, the snowballing opposing tokens
+may never matter.
+
+Outside specific political shells or aggressive races, the
+War-Riders' cumulative upkeep is a real cost in slower Commander
+games. The two-mana stat line is excellent, but the ongoing token
+gift caps the upside.
+
+CONCLUSION
+----------
+Varchild's War-Riders is a 3/4 trample, rampage 1 body for just two
+mana with a political / flavor downside -- one of your opponents
+accumulates a growing pile of Survivor tokens for as long as you
+keep paying. In aggressive red shells that race or in dedicated
+politics / chaos decks, the trade is worth it; in slower midrange
+red builds, the cumulative upkeep eventually outpaces the stats.
+
+Sources
+-------
+  * Scryfall, Varchild's War-Riders:
+    https://scryfall.com/search?q=%21%22Varchild%27s+War-Riders%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

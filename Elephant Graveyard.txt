@@ -1,0 +1,89 @@
+ELEPHANT GRAVEYARD
+==================
+
+CARD DETAILS
+------------
+Name:        Elephant Graveyard
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add {C}.
+             {T}: Regenerate target Elephant.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Elephant Graveyard is a colorless land that taps for {C} and has a second
+tap ability that regenerates a target Elephant creature. It is one of the
+earliest examples of a "tribal utility land" -- a land whose secondary
+ability requires a specific creature type to be useful.
+
+The regeneration shield protects an Elephant from being destroyed once;
+the regeneration replacement removes the creature from combat, taps it,
+and removes all damage. It works against most destroy-based removal
+(Doom Blade, Murder, Path to Exile does not -- exile bypasses regen, as
+does sacrifice, -X/-X effects, and the modern "destroy and can't be
+regenerated" language).
+
+The relevant Magic question is: how many Elephants exist, and how many
+of them are good enough to build a Commander deck around? The answer is
+"more than you'd think" -- Loxodon Smiter, Pulse of the Tangle, Spitting
+Hydra was not an Elephant, but cards like Loxodon Warhammer wielders,
+Phytohydra, Whetwheel; there are several Elephant commanders including
+Loxodon Hierarch's lineage and Pir, Imaginative Rascal (Human) -- wait,
+the genuine Elephant tribal commander options are limited: Naya Elephant
+tribal exists as a niche brew with cards like Wildfire Elemental, Loxodon
+Mystic, etc., often led by Hazezon Tamar (Minotaur) or Trostani.
+
+Key strengths:
+  * Untapped colorless land with no drawback.
+  * Repeatable regeneration shield for Elephants.
+  * Free to activate (no mana cost on the regen).
+
+Mechanical drawbacks:
+  * Regeneration is one of the weakest forms of protection in modern Magic
+    -- it loses to exile, sacrifice, -X/-X, and "can't be regenerated."
+  * Tribal restriction limits it to Elephant decks specifically.
+  * The Elephant tribe has no top-tier Commander payoffs.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Elephant Graveyard is essentially a flavor / tribal-collector card in
+modern Commander. The Elephant tribe lacks a strong Commander leader or
+high-impact tribal payoffs, and regeneration has been heavily devalued
+by modern removal patterns. In a dedicated Elephant tribal deck (typically
+Naya colors, led by a partner pair like Ravos + Tana or Ghired, Conclave
+Tactician for token-Elephant ramp), Elephant Graveyard does provide a
+free protection ability, but its rate is poor compared to generic
+utility lands.
+
+For most Commander players, this is a collector's piece. Mishra's Factory,
+Mutavault, and even Karoo lands all do more in non-tribal contexts. The
+card sits in the lower tier of Arabian Nights Reserved List utility.
+
+Price reflects Reserved List Arabian Nights status: low three figures for
+played copies, but climbing for clean ones.
+
+CONCLUSION
+----------
+Elephant Graveyard is a niche tribal utility land whose ability is real
+but rarely impactful. Best suited for dedicated Elephant tribal flavor
+decks or Reserved List collectors. In any other Commander build, the slot
+is better spent on a generic utility land or a fetchable dual. Notable
+mainly as one of the earliest tribal lands in Magic's history.
+
+Sources
+-------
+  * Scryfall, Elephant Graveyard:
+    https://scryfall.com/search?q=%21%22Elephant+Graveyard%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

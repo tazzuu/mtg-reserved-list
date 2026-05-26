@@ -1,0 +1,125 @@
+ENERGY VORTEX
+=============
+
+CARD DETAILS
+------------
+Name:        Energy Vortex
+Mana Cost:   {3}{U}{U}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose an opponent.
+             At the beginning of your upkeep, remove all vortex counters from this enchantment.
+             At the beginning of the chosen player's upkeep, this enchantment deals 3 damage to that player unless they pay {1} for each vortex counter on this enchantment.
+             {X}: Put X vortex counters on this enchantment. Activate only during your upkeep.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Energy Vortex is a five-mana blue enchantment that targets a single chosen
+opponent (selected as it enters the battlefield) and creates a recurring
+"pay or take 3" damage clock. The mechanics are interlocking and require
+careful timing:
+
+  1. On entry, the controller chooses one opponent. That player is the
+     permanent target for the duration of the enchantment.
+  2. On the controller's upkeep, all vortex counters are REMOVED from the
+     enchantment -- the counter pool is wiped clean each cycle.
+  3. On the chosen player's upkeep, Energy Vortex deals 3 damage to that
+     player UNLESS they pay {1} for each vortex counter on it.
+  4. The controller can pay {X} during their upkeep to add X vortex
+     counters to the enchantment.
+
+The timing sequence creates a clear loop: on your upkeep, the counters
+reset; you immediately pay {X} to load X counters back on. The chosen
+opponent then faces a choice on their upkeep -- pay {X} mana to avoid 3
+damage, or eat the 3. Because counters reset every cycle to your upkeep,
+the controller chooses how much pressure to apply each turn based on
+available mana.
+
+The chosen opponent pays exactly the mana the controller spent loading
+the Vortex, but only avoids 3 damage. In Commander with 40 life, 3 damage
+per turn is a 13-14 turn clock, which is slow. The real pressure is the
+mana tax: each turn, the chosen opponent pays {X} or takes 3, draining
+opposing resources without committing more from the controller than the
+X already paid.
+
+Key strengths:
+  * Single-target -- the chosen opponent eats the cost or the damage
+    every turn cycle.
+  * Scalable -- the controller picks how much pressure to apply each
+    turn by adding more or fewer counters.
+  * 3 damage per turn is a recurring source of incremental damage in
+    addition to the mana tax.
+  * Counters reset each cycle, so the controller cannot accidentally
+    over-commit -- the X paid this turn is "spent" only this cycle.
+
+Mechanical drawbacks:
+  * Mana symmetry: every {X} paid by the controller is paid back by the
+    opponent in mana avoided, so the controller spends as much as the
+    opponent does each turn -- you are essentially trading mana for the
+    chance to drain mana, breaking even on resources unless the opponent
+    chooses damage.
+  * Single-target: only the chosen opponent is affected, so in a
+    multiplayer pod the other opponents are untouched.
+  * Five-mana entry cost is steep.
+  * Counter activation restricted to your upkeep, so reactive scaling
+    is impossible.
+  * Standard enchantment removal kills it cleanly.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Energy Vortex is a narrow, focused tool that targets a single opponent.
+In a Commander pod where one player is the obvious threat -- a combo
+deck on the verge of going off, an aggressive opponent racing -- the
+Vortex provides a way to keep pressure on that specific player without
+splashing damage around the table. The chosen opponent must either drain
+mana every turn to maintain a defense or eat 3 damage repeatedly.
+
+The mana-symmetry caveat is important: in resource terms, the controller
+pays {X} to force the opponent to pay {X}, which is a wash unless one of
+two conditions applies. First, if the controller has more mana than the
+chosen opponent can match, the Vortex pressures the opponent into a
+losing race. Second, if the controller is happy to take a 3-damage hit
+per turn as a finisher and lets the counter pool stay small (X=1), the
+exchange leans in the controller's favor over many turns.
+
+In Stax / control shells (Talrand, Sky Summoner; Mistform Ultimus blue
+control; Urza, Lord High Artificer), Energy Vortex contributes to a
+"tax the table" gameplan. Smothering Tithe is generally preferred for
+mana-acceleration-via-tax in white, but the Vortex is the closest blue
+analog and works as a single-target pressure tool. In Duel Commander
+(1v1), the single-target restriction is invisible, making the Vortex
+relatively more powerful.
+
+Compared to other blue stax/disruption -- Stasis, Static Orb, Sphere
+of Resistance -- Energy Vortex is more flexible (the X paid scales) but
+less impactful (single target, mana-symmetric). It is best viewed as a
+political tool that singles out the most threatening opponent in a pod
+rather than a generic prison piece.
+
+CONCLUSION
+----------
+Energy Vortex is a singular-target, scalable tax-or-damage enchantment
+that puts steady pressure on one chosen opponent. The mana-symmetric
+cost structure limits its raw power, but the flexibility of choosing the
+counter count each turn gives it real depth as a politically targeted
+control piece. Best in Duel Commander or in pods with a clear single
+threat; outclassed in multiplayer by board-wide tax effects. Reserved
+List status keeps it niche but the redesigned mechanics make it a more
+interesting card than the older "pay 1 or sacrifice" version.
+
+Sources
+-------
+  * Scryfall, Energy Vortex:
+    https://scryfall.com/search?q=%21%22Energy+Vortex%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

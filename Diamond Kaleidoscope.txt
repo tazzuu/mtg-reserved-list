@@ -1,0 +1,124 @@
+DIAMOND KALEIDOSCOPE
+====================
+
+CARD DETAILS
+------------
+Name:        Diamond Kaleidoscope
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {3}, {T}: Create a 0/1 colorless Prism artifact creature token.
+             Sacrifice a Prism token: Add one mana of any color.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Diamond Kaleidoscope is a four-mana artifact with two linked abilities. The
+first ({3}, {T}) creates a 0/1 colorless Prism artifact creature token --
+the activation costs three mana plus tapping the Kaleidoscope. The second
+ability (sacrifice a Prism) lets you trade a Prism token for one mana of
+any color. There is no per-turn cap on the activations themselves; the cap
+is mana availability.
+
+In effect, the Kaleidoscope is a one-shot color converter: spend three
+mana of any color to create a Prism, then sacrifice it for one mana of any
+color. The net of one activate-and-spend cycle is "three mana in, one mana
+out" -- a one-mana effect for three mana invested, which is wildly
+inefficient as a ramp piece. The Kaleidoscope is really a fixing /
+color-converter rather than a ramp engine: it converts colorless or
+off-color mana into a usable color, at the cost of two extra mana per
+conversion.
+
+The Prism tokens are 0/1 colorless artifact CREATURES that exist on the
+battlefield between creation and sacrifice. They can be saved as
+chump-blockers, used as sacrifice fodder for other engines, or held
+indefinitely as a pool of "stored mana" that can be converted on demand.
+Critically, the Prisms do NOT have a tap ability of their own -- the
+mana production is purely from sacrificing them.
+
+Key strengths:
+  * Color-fixes in any deck: converts three mana into one mana of any
+    color, useful in a pinch when you need an off-color symbol.
+  * Tokens are creatures and artifacts, doubling their synergy footprint:
+    Salvaging Station, Steel Overseer (though 0/1 with no counter benefit),
+    Arcbound Ravager, Krark-Clan Ironworks, affinity-style payoffs.
+  * Repeatable: as long as you have mana to spend, you can create and
+    sacrifice Prisms indefinitely.
+  * Combos with token doublers (Doubling Season, Parallel Lives, Anointed
+    Procession): you get two Prisms per activation, doubling the
+    "stored mana" per cycle.
+
+Mechanical drawbacks:
+  * Wildly inefficient as ramp: net one mana per three spent, with the
+    Kaleidoscope tying up four mana to even start.
+  * Slow: tapping requirement plus three-mana activation cost makes each
+    cycle expensive in tempo.
+  * Tokens are creatures, so board wipes destroy your "stored mana
+    battery" with no warning.
+  * 0/1 tokens are useless as bodies, only valuable as artifact/creature
+    fodder.
+  * Sorcery-speed creation in practice (requires the Kaleidoscope to be
+    untapped, which is during your turn).
+  * Four-mana cost competes for the artifact slot with vastly stronger
+    ramp options (Mind Stone, Coalition Relic, Chromatic Lantern).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Diamond Kaleidoscope's natural home is in five-color or token-and-artifact
+synergy Commander decks. Five-color generals (Atraxa, Sisay, Ramos, Jodah,
+Golos) might value the rainbow fixing in principle, but Chromatic Lantern
+(also four mana) does the job better by simply making all your lands
+produce any color -- no token-creation tax, no sacrifice steps, no
+inefficient mana conversion.
+
+Where the Kaleidoscope earns its slot is the token-creation half:
+
+  * Brudiclad, Telchor Engineer: turn the Prism tokens into copies of
+    any other token type, generating a one-shot army.
+  * Krark-Clan Ironworks, Ashnod's Altar: sacrifice the Prisms for mana
+    or generic value triggers rather than the Kaleidoscope's own
+    sacrifice ability.
+  * Marionette Master, Pia and Kiran Nalaar (death triggers): each Prism
+    sacrificed deals damage or triggers payoffs.
+  * Sharuum the Hegemon, Urza, Lord High Artificer: artifact-creature
+    matters payoffs that benefit from each new Prism.
+
+Compared to alternatives:
+  * Chromatic Lantern ({3}): better universal fixing.
+  * Cultivator's Caravan, Coalition Relic, Astral Cornucopia: cleaner ramp
+    options at similar cost.
+  * Pitiless Plunderer + sacrifice loops: more efficient mana-from-tokens
+    engines.
+
+In cEDH the card is too slow -- four mana invested, then three more for
+each conversion. Faster fixing and ramp options dominate.
+
+Verdict: A flavorful synergy piece in artifact-token Commander decks
+(especially Brudiclad), but functionally weak as either ramp or pure
+fixing.
+
+CONCLUSION
+----------
+Diamond Kaleidoscope is a Visions-era artifact that creates 0/1 Prism
+tokens you can later sacrifice for mana of any color. The conversion rate
+is poor (three mana spent for one mana stored), and the card functions
+more as a token-generation engine than as ramp. Its real home is in
+artifact-and-token synergy Commander decks where each Prism contributes
+both as a token-count payoff and as a future mana source. A niche pick
+sustained primarily by Reserved List collectibility.
+
+Sources
+-------
+  * Scryfall, Diamond Kaleidoscope:
+    https://scryfall.com/search?q=%21%22Diamond%20Kaleidoscope%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

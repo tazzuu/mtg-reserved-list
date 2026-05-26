@@ -1,0 +1,98 @@
+HAZDUHR THE ABBOT
+=================
+
+CARD DETAILS
+------------
+Name:        Hazduhr the Abbot
+Mana Cost:   {3}{W}{W}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: {X}, {T}: The next X damage that would be dealt this turn to target white creature you control is dealt to Hazduhr instead.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hazduhr the Abbot is a five-mana 2/3 legendary Human Cleric whose activated
+ability redirects damage from a target white creature you control onto
+Hazduhr himself. Pay X and tap, and the next X damage that would be dealt
+to that creature is dealt to Hazduhr instead. This is a "damage redirect /
+bodyguard" effect, not a prevention effect: the damage still happens, it
+just lands on Hazduhr rather than the targeted creature.
+
+The mechanic has subtle implications. Because the damage is redirected, not
+prevented, abilities that trigger on dealing damage (deathtouch, lifelink,
+damage-trigger combat tricks) still resolve against Hazduhr. If a 7-power
+Deathtouch creature attacks your other white creature and you activate
+Hazduhr's ability for X=7, that damage now hits Hazduhr -- and the
+deathtouch will kill Hazduhr through his 3 toughness regardless. The cost
+of redirecting big damage is putting Hazduhr in the way of effects he can't
+absorb.
+
+The ability is restricted to white creatures you control. Splashy
+multicolored decks that lean on green or blue creatures get no benefit
+unless those creatures happen to be partially white. In a mono-white
+shell, this restriction is a non-issue.
+
+Key strengths:
+  * Scalable damage redirect on demand.
+  * Mana-tunable -- pay only what you need.
+  * Legendary, so eligible as a Commander.
+  * Three toughness blanks a single Lightning Bolt aimed at Hazduhr -- but
+    note that ANY redirected damage stacks against his toughness too.
+
+Mechanical drawbacks:
+  * Hazduhr soaks the damage himself, so big swings kill him.
+  * Restricted to white creatures you control -- no protecting partners or
+    multicolor creatures unless they're white.
+  * Redirect, not prevention -- damage triggers (deathtouch, lifelink,
+    Curiosity, etc.) still fire against Hazduhr.
+  * Five mana for a 2/3 utility creature is poor rate.
+  * Targets a creature, so hexproof/shroud creatures can't be the target.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hazduhr the Abbot's home is mono-white or white-heavy decks that value a
+bodyguard / damage-soak piece. The combo with indestructibility is
+particularly strong: pair Hazduhr with Darksteel Plate, Avacyn, Angel of
+Hope, or any source of indestructibility, and the redirected damage hits
+him for zero effective cost (indestructible creatures don't die to damage
+regardless of toughness). At that point Hazduhr becomes a permanent
+damage sink for the entire team -- big incoming combat damage, burn
+spells, and ping effects all funnel into a creature that can't die from
+them.
+
+As a commander, mono-white "soak and survive" is a defensible flavor
+archetype: pair Hazduhr with indestructibility, anthems for your white
+creatures, and Worship-style protection. The deck plays slow defensive
+Magic, building a tall board behind Hazduhr's damage redirect.
+
+In a 99 slot, Hazduhr is useful in voltron and weenie shells that want to
+protect a key white attacker (Geist of Saint Traft, Soltari Champion,
+Hokori, Dust Drinker). Compared to other protection effects -- Mother of
+Runes, Selfless Spirit, Heroic Intervention -- Hazduhr is more flexible
+(scalable X) but more fragile (he eats the damage rather than dodging it).
+
+CONCLUSION
+----------
+Hazduhr the Abbot is a niche damage-redirect commander or 99 with real
+applications in mono-white indestructible / soak shells. The redirect-not-
+prevent design is a key wrinkle that limits its application against
+deathtouch and damage-triggers. Paired with indestructibility it becomes a
+genuine team protector; on its own it's a fragile utility piece. A
+defensible flavor pick rather than a power play.
+
+Sources
+-------
+  * Scryfall, Hazduhr the Abbot:
+    https://scryfall.com/search?q=%21%22Hazduhr%20the%20Abbot%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

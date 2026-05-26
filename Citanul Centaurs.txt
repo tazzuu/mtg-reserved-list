@@ -1,0 +1,102 @@
+CITANUL CENTAURS
+================
+
+CARD DETAILS
+------------
+Name:        Citanul Centaurs
+Mana Cost:   {3}{G}
+Type:        Creature — Centaur
+Oracle Text: Shroud (This creature can't be the target of spells or abilities.)
+             Echo {3}{G} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Citanul Centaurs is a four-mana ({3}{G}) Centaur creature with shroud and
+echo {3}{G}. The shroud means the Centaurs cannot be targeted by ANY
+spells or abilities -- including your own -- making it both unkillable
+by targeted removal and unable to receive targeted buffs or auras. The
+echo cost of {3}{G} means you must pay four more mana on the upkeep
+after casting it, or sacrifice it.
+
+In context: Urza's Saga's "echo" mechanic was designed to push reasonably
+sized bodies at reduced upfront cost in exchange for a back-end tax.
+Combined with shroud, Citanul Centaurs is a hard-to-remove beater that
+sits on the battlefield as long as you can keep paying its echo costs.
+The total cost over the first two turns is {3}{G} + {3}{G} = eight mana
+for a shrouded creature -- a real investment, but the shroud upside is
+significant in a 1990s context where targeted removal was the norm.
+
+The shroud is a double-edged sword. You can't enchant the Centaurs with
+auras, can't target them with your own pump spells, can't equip them
+with equipment (equipment uses targeted ability), and can't sacrifice
+them via targeted sacrifice effects. Symmetric protection effects
+(Heroic Intervention's untargetability, board-wide pumps like Overrun)
+do work, however.
+
+Key strengths:
+  * Shroud protects from targeted removal -- Doom Blade, Path to Exile,
+    Swords to Plowshares, all whiff.
+  * Reasonable up-front cost of four mana for a shrouded body.
+  * Functional green threat in an era of targeted removal.
+
+Mechanical drawbacks:
+  * Echo {3}{G} tax on upkeep doubles the effective cost over two turns.
+  * Shroud prevents your OWN targeted buffs -- no auras, no equipment,
+    no targeted protection spells, no Heroic-style triggers.
+  * Vulnerable to board wipes and non-targeted removal (sweepers, edicts,
+    "destroy all creatures" effects ignore shroud).
+  * Echo cost can become unaffordable if your mana base stumbles.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Citanul Centaurs is a deeply niche Commander card. The combination of shroud
+and echo creates an unusual profile: a creature that is hard to remove with
+spot removal, but also impossible to interact with through buffs, equipment,
+or auras. In a Centaur tribal deck (Nethroi, Apex of Death; Trostani,
+Selesnya's Voice; or a dedicated Centaur shell), the Centaurs are tribally
+relevant but the shroud actively works against tribal anthems and buffs --
+many "give all Centaurs +X/+X" effects function as static, non-targeted
+bonuses (which DO apply), but any targeted Centaur-pump goes wide of the
+mark.
+
+The echo cost is a real burden in Commander where each turn cycle is precious
+and a five-color removal-rich environment is the norm. Paying {3}{G} on
+upkeep AFTER paying {3}{G} to cast means eight mana over two turns for a
+shrouded body -- a poor exchange compared to many modern shrouded creatures
+(Witchstalker, Spike Weaver, Carnage Tyrant has hexproof, etc.).
+
+Shrouded green creatures with similar profiles include Troll Ascetic
+(three-mana 3/2 with regeneration and shroud), Spellbreaker Behemoth (a
+massive uncounterable body), and Wickerbough Elder. Citanul Centaurs sits
+mid-tier on raw rate. The card's only real Commander home is in Centaur
+tribal builds where the tribal slot matters, or as a Reserved List
+collectible.
+
+It is, however, a Reserved List card with niche demand, so prices stay low.
+
+CONCLUSION
+----------
+Citanul Centaurs is one of the more interesting Reserved List cards in
+Urza's Saga -- a shrouded green body with an echo cost. In Commander, its
+only real home is dedicated Centaur tribal builds, which themselves are
+rare and casual, or as a shrouded green beater in budget builds. The card
+is a nostalgia and tribal-completionist piece rather than a meaningful
+modern competitive tool.
+
+Sources
+-------
+  * Scryfall, Citanul Centaurs:
+    https://scryfall.com/search?q=%21%22Citanul+Centaurs%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

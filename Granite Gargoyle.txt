@@ -1,0 +1,94 @@
+GRANITE GARGOYLE
+================
+
+CARD DETAILS
+------------
+Name:        Granite Gargoyle
+Mana Cost:   {2}{R}
+Type:        Creature — Gargoyle
+Oracle Text: Flying
+             {R}: This creature gets +0/+1 until end of turn.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Granite Gargoyle is a flying creature for {2}{R} with an activated
+ability that pumps its toughness by 1 for each red mana invested. In
+Alpha-era terms it was a top-shelf aggressive creature: flying, a
+single red pip casting cost (a meaningful flavor signifier in 1993),
+and a mana sink that turned dead late-game red mana into improved
+combat math.
+
+In modern templating, the +0/+1 ability means Granite Gargoyle survives any
+combat with a 2-power flyer at base, and with mana available, it survives
+trades against 3- and 4-power flyers as well. Notably the ability only buffs
+toughness, not power -- so the Gargoyle does not become a faster clock, only a
+sturdier blocker / attacker. This means it is a "stalemate-breaker" only via
+attrition, not via burst damage.
+
+Compared to modern red flyers, Granite Gargoyle is mostly outclassed. Two mana
+red flyers like Goblin Cratermaker, Falkenrath Pit Fighter (2/1 with menace,
+not flying), and Tibalt's Trickery's friends do not directly compete -- but
+three-mana red flyers and four-mana red flyers do. Goldspan Dragon (5 mana,
+4/4 flying haste, treasures), Glorybringer (5 mana, 4/4 flying haste, exile-
+zaps), and Bogardan Hellkite represent the modern bar.
+
+Key strengths:
+  * Flying body for three mana is still relevant for evasion in combat.
+  * Activated toughness pump uses mana you would otherwise float, turning
+    excess red into a defensive buff.
+  * Creature type Gargoyle is rare enough that it occasionally matters in
+    tribal contexts.
+
+Mechanical drawbacks:
+  * Three mana for a vanilla flyer with a toughness-only mana sink is
+    below the modern curve, even with the single-pip cost.
+  * The activated ability does not affect power, so it does not threaten to
+    win games -- only to survive blocks.
+  * Outclassed at every comparable mana cost by modern red flyers.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Granite Gargoyle is legal but essentially unplayable in serious Commander.
+The format expects three-mana creatures to either generate card advantage,
+provide a relevant tribal payoff, or threaten a meaningful clock; a 2/2 flyer
+with a toughness-only pump does none of these. Modern red three-drops easily
+outclass it for any aggressive role.
+
+The only homes for the Gargoyle in 2026 are: Gargoyle tribal builds (Brago,
+King Eternal-adjacent flicker decks that pick up Gargoyle Sentinel, Stone-
+Throwing Devils-era flavor commanders); Reserved List flex shells that prize
+old-bordered Alpha pieces for aesthetic and historical reasons; and Pauper /
+Old School / Premodern formats where the card-pool is constrained enough that
+a 2/2 flyer with mana sink genuinely competes (though Premodern in particular
+has a Granite Gargoyle community of enthusiasts).
+
+Price-wise, Granite Gargoyle is one of the most affordable Reserved List Alpha
+creatures -- played copies can be found in the tens of dollars, and even mint
+Alpha copies are well under most Power Nine and dual lands. A casual flavor
+pickup rather than a competitive choice.
+
+CONCLUSION
+----------
+Granite Gargoyle is a flavorful, historically significant Alpha creature that
+modern Commander has comfortably outpaced. Legal, unbanned, but mechanically
+obsolete. Play it for flavor, for Old School / Premodern, or as a budget-
+friendly Reserved List collectible -- not as a competitive Commander
+inclusion.
+
+Sources
+-------
+  * Scryfall, Granite Gargoyle:
+    https://scryfall.com/search?q=%21%22Granite+Gargoyle%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,117 @@
+SPIRIT OF THE NIGHT
+===================
+
+CARD DETAILS
+------------
+Name:        Spirit of the Night
+Mana Cost:   {6}{B}{B}{B}
+Type:        Legendary Creature — Demon Spirit
+Oracle Text: Flying, trample, haste, protection from black
+             Spirit of the Night has first strike as long as it's attacking.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spirit of the Night is a nine-mana legendary Demon Spirit (a 6/5
+in its original Mirage printing) with a stacked keyword suite:
+flying, trample, haste, protection from black, and conditional first
+strike while attacking. The mana cost is steep ({6}{B}{B}{B}, three
+black pips of nine total) but the body is loaded.
+
+Protection from black is unusual on a black creature and has a
+specific functional impact: Spirit of the Night cannot be targeted
+by black spells or abilities, cannot be blocked by black creatures,
+takes no damage from black sources, and cannot be enchanted /
+equipped by black auras / equipment. Most importantly for the
+modern meta, it dodges black removal -- Doom Blade, Hero's
+Downfall, Murder, Go for the Throat (which already excludes
+artifacts but still hits non-black creatures generally; this card
+is a black creature so a hexproof-style check is moot, but the
+protection clause overrides that). In Commander, where black
+single-target removal is plentiful, protection from black is a
+meaningful shield.
+
+The "first strike while attacking" clause is a slick design: the
+Spirit hits first when swinging (good for tramplers, since
+trample damage past first-strike blockers reaches the opposing
+player) but not when blocking, so the defender's tactics matter.
+
+Key strengths:
+  * Eight-mana 6/5 with flying, trample, haste, and protection
+    from black is a finisher-tier threat in mono-black or
+    black-splash decks.
+  * Haste means immediate combat the turn it enters the
+    battlefield -- ideal for reanimator strategies.
+  * Protection from black blanks much of the black removal suite
+    and many black creature blockers.
+  * Trample + first strike (while attacking) compounds combat
+    favorably: first-strike damage with trample can carry
+    leftover damage past blockers.
+  * Powerful reanimator target -- "cheat into play" is the
+    intended deployment path.
+
+Mechanical drawbacks:
+  * Nine-mana cost with three black pips is realistically uncastable
+    in casual ramp builds, and even fast mana decks pay full price.
+    Reanimator is its natural path to the battlefield.
+  * Protection from black is exactly the shield that's least
+    useful in mirror matches; against non-black opponents it
+    contributes nothing.
+  * No card advantage or board-impact ETB / death trigger --
+    Spirit of the Night just attacks.
+  * Modern reanimator targets (Griselbrand, Razaketh the Foulblooded,
+    Atraxa, Praetors' Voice; Sheoldred, the Apocalypse) provide
+    far more board impact than a pure beater.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a reanimator target in mono-black or black-splash Commander
+(Chainer, Nightmare Adept; Tergrid, God of Fright; K'rrik, Son of
+Yawgmoth; Sedris, the Traitor King), Spirit of the Night offers
+haste, trample, and protection from black for finishing games.
+Drop it from the graveyard with Reanimate, Animate Dead, or
+Necromancy, swing for 6 trample with flying, and the protection
+from black makes it durable against same-color mirrors.
+
+As a commander, the {6}{B}{B}{B} cost is high enough that command-zone
+tax escalation hits hard quickly. As a 99 in a Spirit tribal deck
+or a Demon tribal deck (Liesa, Shroud of Dusk; Belzenlok,
+Demonlord; Vaevictis Asmadi), it provides on-tribe support with a
+genuinely scary body.
+
+Compared to modern reanimator targets, Spirit of the Night is
+more of a beatdown plan than a value engine. Griselbrand draws
+seven cards on ETB; Razaketh tutors; Atraxa proliferates; Spirit
+of the Night just kills people -- which, in the right deck, is
+exactly what you want. The protection-from-black clause makes it
+particularly nice in mono-B mirrors and any meta heavy in black
+removal.
+
+The Reserved List status preserves the card's flavor and scarcity.
+
+CONCLUSION
+----------
+Spirit of the Night is a nine-mana flying, trampling, hasty
+Demon Spirit with protection from black and first strike while
+attacking. In modern Commander it is a quality reanimator finisher,
+especially in mono-black builds and against black-heavy metas,
+though it is outpaced by reanimator targets that supply card
+advantage on top of stats. A solid Reserved List pick for
+black-aligned beatdown / reanimator strategies.
+
+Sources
+-------
+  * Scryfall, Spirit of the Night:
+    https://scryfall.com/search?q=%21%22Spirit+of+the+Night%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,96 @@
+RIVER DELTA
+===========
+
+CARD DETAILS
+------------
+Name:        River Delta
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land doesn't untap during your untap step if it has a depletion counter on it.
+             At the beginning of your upkeep, remove a depletion counter from this land.
+             {T}: Add {U} or {B}. Put a depletion counter on this land.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+River Delta is the Dimir (UB) member of the Ice Age depletion land
+cycle. Under the current Oracle, it functions as a "self-throttling"
+dual land: it enters the battlefield untapped, taps to add {U} or {B},
+and puts a depletion counter on itself with each tap. It does not
+untap during its controller's untap step while a depletion counter is
+on it, and at the beginning of each of its controller's upkeeps a
+single depletion counter is removed. The net effect is that River Delta
+produces colored mana once per turn cycle (tap to add U or B, then sit
+tapped for an opponent's-and-your turn while the counter ticks down,
+then untap on the following turn cycle).
+
+Unlike the original Ice Age templating, River Delta no longer destroys
+itself after a fixed number of uses -- it is a permanent fixture that
+simply produces mana more slowly than an unconditional UB dual.
+
+In the 1995 metagame, this was a reasonable UB fixing option. In 2026
+Commander, the UB slot has the original Underground Sea, Watery Grave
+(shock), Underground River (pain), Darkslick Shores (fast), Drowned
+Catacomb (check), Sunken Hollow (Battle), Choked Estuary, Polluted
+Delta (fetch), and dozens of utility UB lands.
+
+Key strengths:
+  * Two-color UB fixing in a single land slot.
+  * Enters untapped, unlike many "enters tapped" duals.
+  * Permanent on the battlefield -- does NOT destroy itself in the
+    modern Oracle (a meaningful upgrade over its original templating).
+  * Reserved List collectible.
+
+Mechanical drawbacks:
+  * Produces mana only once per turn cycle -- effectively half a land
+    in terms of mana per round.
+  * No basic land types, so no fetch land synergy.
+  * Untap-all effects (Early Harvest, Garruk Wildspeaker's +1) can
+    bypass the depletion lockout, but most are conditional or narrow.
+  * Comprehensively outclassed by every later UB dual cycle for raw
+    speed, even if it is no longer self-destructive.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+River Delta is unplayable in serious modern Commander. UB fixing options
+are abundant and better. A Dimir deck has every reason to choose
+Underground Sea (best ever), Watery Grave (cheap, enters untapped for 2
+life), Drowned Catacomb (untapped late), Darkslick Shores (untapped early),
+Polluted Delta (fetches Underground Sea or Watery Grave), Sunken Hollow,
+and Underground River (pain).
+
+Reserved List status preserves River Delta's collector value -- foil and
+pristine copies command a premium. Its actual game value in serious
+Commander is low: a once-per-cycle dual is a real handicap in a format
+where mana density and on-curve plays decide games.
+
+For Old School and Premodern formats, River Delta is a budget
+alternative to Underground Sea when the budget for Sea is unattainable.
+Even there it's strictly worse than Sea on every axis, but the modern
+Oracle's removal of the self-destruct clause makes it at least a
+permanent fixture rather than a disposable.
+
+CONCLUSION
+----------
+River Delta is a Reserved List collector's piece with limited Commander
+play value. The depletion mechanic -- now reduced to a once-per-cycle
+mana production rhythm rather than self-destruction -- is still a
+downgrade from every subsequent UB dual cycle. Collector's binder rather
+than active decklist.
+
+Sources
+-------
+  * Scryfall, River Delta:
+    https://scryfall.com/search?q=%21%22River+Delta%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

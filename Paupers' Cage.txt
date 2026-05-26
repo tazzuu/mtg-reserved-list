@@ -1,0 +1,91 @@
+PAUPERS' CAGE
+=============
+
+CARD DETAILS
+------------
+Name:        Paupers' Cage
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: At the beginning of each opponent's upkeep, if that player has two or fewer cards in hand, this artifact deals 2 damage to that player.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Paupers' Cage is a one-sided hand-size punisher under its current oracle.
+It triggers only on each opponent's upkeep, and it only fires when that
+opponent has two or fewer cards in hand, dealing a flat 2 damage at that
+point. The controller is never damaged by their own Cage. This is a clean
+asymmetric design: discard-heavy or hand-emptying strategies that keep
+opponents at low hand size are richly rewarded, while the controller can
+play and refill their own hand freely.
+
+The threshold of "two or fewer" means the Cage starts dealing damage as
+soon as an opponent dips to a typical late-game hand state. Pair it with
+wheels (Wheel of Fortune, Windfall), discard (Hymn to Tourach, Mind
+Twist), or hand-emptying engines (Cabal Conditioning, Liliana of the
+Veil), and the Cage pings the table consistently.
+
+Key strengths:
+  * Three-mana colorless artifact, plays in any deck.
+  * Fully asymmetric -- damages opponents only, never you.
+  * Triggers on each opponent's upkeep, so in a four-player Commander game
+    it can deal 6 damage per turn cycle (2 per opponent) if all three
+    opponents are below the threshold.
+  * Scales naturally with discard and hand-attack strategies.
+
+Mechanical drawbacks:
+  * Damage is a flat 2 per opponent per turn, and only when the threshold
+    is met. Against opponents with full hands the Cage is dormant.
+  * Two damage on a 40-life Commander total is small unless paired with
+    discard pressure or multiple punisher cards.
+  * Three-card or larger hands turn off the trigger entirely, so against
+    card-draw-heavy opponents it never fires.
+  * No effect on the active player.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, hand-attack and discard strategies (Nath of the Gilt-Leaf,
+Tinybones, Megrim-style decks, Notion Thief plus wheel shells) make
+Paupers' Cage a respectable slow-burn punisher. In a four-player pod, the
+Cage can deal 6 damage per turn cycle when all three opponents are
+hellbent or near-hellbent, which adds up fast over a few rotations.
+
+Compared with alternatives, Paupers' Cage is more conditional than Black
+Vise (Reserved, deals damage based on hand size with no upper threshold)
+and Iron Maiden (similar to Vise but scales the opposite direction --
+damage equal to cards over 4). It is also less explosive than per-discard
+punishers like Megrim, Liliana's Caress, and Bottomless Pit, which
+trigger every time a card is discarded rather than once per turn at low
+hand size.
+
+Stax and hand-attack shells could include it as a redundant punisher, but
+better options often compete for the same slot. The asymmetric nature is
+the main improvement over older readings of the card: there's no longer
+any cost to running it in a deck that doesn't actively empty its own
+hand.
+
+CONCLUSION
+----------
+Paupers' Cage is a colorless three-mana asymmetric hand-size punisher
+that rewards keeping opponents below three cards. With its one-sided
+oracle text, the Cage is a low-risk include in any dedicated discard or
+hand-attack Commander deck. Still outclassed by Black Vise and per-discard
+triggers in most slots, but a flavorful and legal Reserved List option
+for the archetype.
+
+Sources
+-------
+  * Scryfall, Paupers' Cage:
+    https://scryfall.com/search?q=%21%22Paupers%27+Cage%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

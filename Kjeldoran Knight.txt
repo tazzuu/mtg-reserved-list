@@ -1,0 +1,83 @@
+KJELDORAN KNIGHT
+================
+
+CARD DETAILS
+------------
+Name:        Kjeldoran Knight
+Mana Cost:   {W}{W}
+Type:        Creature — Human Knight
+Oracle Text: Banding (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+             {1}{W}: This creature gets +1/+0 until end of turn.
+             {W}{W}: This creature gets +0/+2 until end of turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kjeldoran Knight is a {W}{W} white Knight with full banding plus two
+activated pump abilities: {1}{W} for +1/+0 and {W}{W} for +0/+2, each
+until end of turn. The body is small but the pump abilities make it a
+genuine mana sink, and full banding (not the narrower "bands with other")
+means it bands with any creature that has banding.
+
+Banding lets a band of attackers behave as a unit and, on defense,
+allows the controller of banded blockers to allocate the attacker's
+combat damage. Combined with the {W}{W} +0/+2 activation, Kjeldoran
+Knight can become a surprisingly durable defender that absorbs hits
+on behalf of the band.
+
+Key strengths:
+  * Full banding -- combos with any banding creature, not just other
+    Kjeldoran Knights.
+  * Two mana sinks ({1}{W} for offense, {W}{W} for defense) give it
+    relevance across the game.
+  * Heavy {W}{W} casting cost is offset by a flexible kit for the era.
+
+Mechanical drawbacks:
+  * No first strike, evasion, or protection -- a small unpumped body.
+  * The pump abilities are mana-hungry, especially {W}{W} for only +0/+2.
+  * Banding rules complexity is a real interactive tax, and double-white
+    casting cost narrows the decks that can run it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kjeldoran Knight is a flavor card for dedicated Knight tribal or banding-
+themed Commander decks. The modern Knight commanders include Syr Gwyn,
+Hero of Ashvale and Halvar, Divine Presenter. In any of those builds,
+Kjeldoran Knight is a small body with mana sinks and marginal tribal
+synergy.
+
+Full banding does at least pair with other banding cards (Benalish
+Hero, Icatian Javelineers with banding-adjacent crews, Adarkar
+Valkyrie, Master of the Hunt, etc.), but the meaningful overlap is
+shallow and the {W}{W} mana cost is restrictive. Even in a white weenie
+build the slot is better spent on Thalia, Guardian of Thraben, Giver of
+Runes, or any modern two-mana white creature with built-in evasion or
+protection.
+
+For Old School 93/94 builds, Kjeldoran Knight is a playable white
+weenie creature where its pump abilities and banding clause have more
+opportunity to matter.
+
+CONCLUSION
+----------
+Kjeldoran Knight is a banding-flavored white weenie pet card with two
+pump-mana-sink activations. Reserved List for collector reasons but
+heavily outclassed by modern two-mana white creatures. A flavor or Old
+School pick only.
+
+Sources
+-------
+  * Scryfall, Kjeldoran Knight:
+    https://scryfall.com/search?q=%21%22Kjeldoran+Knight%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

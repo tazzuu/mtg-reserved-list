@@ -1,0 +1,97 @@
+DRACONIAN CYLIX
+===============
+
+CARD DETAILS
+------------
+Name:        Draconian Cylix
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {2}, {T}, Discard a card at random: Regenerate target creature.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Draconian Cylix is a three-mana colorless artifact that provides a
+repeatable regeneration effect. The activation cost -- two mana, a tap,
+and a random discard -- regenerates a single target creature, allowing it
+to survive lethal damage or destruction once. Because the discard is at
+random, the controller does not choose which card is exiled from hand,
+which is a real cost: a key creature or removal spell can be lost to the
+randomization.
+
+Regeneration in modern rules text means "the next time the target would
+be destroyed this turn, instead remove all damage from it, tap it, and
+remove it from combat." It does not stop exile, sacrifice, or
+"destroy without regeneration" effects, and it doesn't prevent damage
+that would reduce a creature's toughness below zero (creatures with 0
+toughness are put into the graveyard as a state-based action, ignoring
+regeneration).
+
+Key strengths:
+  * Colorless source of regeneration -- accessible to any deck regardless
+    of colors.
+  * Repeatable: as long as the Cylix is untapped and you have cards in
+    hand, you can regenerate any creature you control (or even an
+    opponent's, since the ability targets any creature).
+  * Three-mana cost to enter play is reasonable, and it does not
+    sacrifice itself on use.
+
+Mechanical drawbacks:
+  * Random discard is a real cost -- you have no control over which card
+    leaves your hand on activation.
+  * Two mana plus tap per activation is expensive for one regeneration.
+  * Useless when hand is empty (no card to discard, ability can't be
+    activated).
+  * Regeneration is a weak form of protection in modern Magic -- many
+    removal spells exile or use "destroy without regeneration" wording,
+    or sacrifice the creature outright.
+  * No proactive value -- the Cylix does nothing on the turn it enters
+    unless a creature is currently threatened.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Draconian Cylix is a deeply outdated regeneration tool. In Commander, the
+modern equivalent effects -- indestructible (Heroic Intervention,
+Teferi's Protection, Boros Charm's indestructibility mode), hexproof, or
+"return from graveyard" effects -- are vastly more reliable. Regeneration
+itself is a niche keyword that fails against the most common Commander
+removal: exile (Swords to Plowshares, Path to Exile, Anguished Unmaking,
+Generous Gift) and sacrifice (edict effects, sacrifice-based removal).
+
+Repeatable regeneration on a colorless artifact has a thin niche in
+colorless or fringe Commander decks (Karn, Silver Golem; Kozilek, the
+Great Distortion) that want protection for a single key creature without
+splashing colors. Even there, options like Darksteel Plate (grants
+indestructibility, one-time cost of {2} to equip) are clearly better:
+indestructible beats regeneration on every axis except for cost-per-save.
+
+The random discard cost is the biggest practical problem: in Commander,
+where players cycle through powerful spells, losing a random card from
+hand to save a creature is often worse than simply letting the creature
+die.
+
+CONCLUSION
+----------
+Draconian Cylix is a flavorful Fallen Empires curiosity that provides
+repeatable but very expensive colorless regeneration at the cost of
+randomly discarding from hand. Regeneration is a weak form of protection
+in modern Magic, and the random discard adds insult to injury. There is
+no realistic competitive home for the card. A collector's piece and
+Reserved-List footnote rather than a playable Commander artifact.
+
+Sources
+-------
+  * Scryfall, Draconian Cylix:
+    https://scryfall.com/search?q=%21%22Draconian+Cylix%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

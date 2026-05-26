@@ -1,0 +1,96 @@
+NULL ROD
+========
+
+CARD DETAILS
+------------
+Name:        Null Rod
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: Activated abilities of artifacts can't be activated.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Null Rod is a format-defining stax piece. For two mana, it shuts down EVERY
+activated ability on artifacts -- importantly, this now includes mana
+abilities under the current oracle text. Sol Ring cannot tap for mana, Mana
+Crypt cannot tap for mana, Mana Vault cannot tap for mana, Mox Opal cannot
+tap for mana, Chrome Mox is dead. Equip costs, fetch costs, Sensei's
+Divining Top's draw and shuffle, Aether Vial's pop, Skullclamp's equip,
+Cursed Scroll's activation -- everything that says "activated ability" on
+an artifact stops.
+
+Triggered abilities on artifacts (Sword of Feast and Famine's combat
+trigger, Birthing Pod-style etb effects on artifact creatures, etc.) still
+work, because triggers are not activated abilities. Static abilities of
+artifacts also still function (Winter Orb's "creatures don't untap during
+their controllers' untap steps," Pithing Needle's denial, etc.).
+
+In a meta where artifact ramp is the foundation of most decks -- Sol Ring,
+Mana Crypt, Mana Vault, signets, talismans, Moxen -- Null Rod functions as
+a colorless Armageddon for the artifact mana base of the player who isn't
+running it. It is a one-card meta-shaper.
+
+Key strengths:
+  * Format-defining stax piece -- a single card shuts down whole
+    archetypes including the artifact-ramp curve.
+  * Now hits mana abilities, so Sol Ring, Mana Crypt, and the Moxen all
+    stop producing mana.
+  * Colorless, fits any deck regardless of color identity.
+  * Two-mana cost is fast and cheap to deploy before opponents are set up.
+
+Mechanical drawbacks:
+  * Fully symmetric -- you cannot use your own artifact mana or activated
+    artifact abilities either. Decks running Null Rod must avoid Sol Ring,
+    Mana Crypt, signets, equipment, and most artifact utility entirely.
+  * Doesn't stop triggered or static abilities of artifacts.
+  * Vulnerable to artifact removal, which then leaves you with whatever
+    artifact-free game plan you built around it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Null Rod is an auto-include in any Commander deck that doesn't rely on
+artifacts for ramp or utility. With the current oracle hitting mana
+abilities, the lockdown is more thorough than it used to be -- decks
+running Sol Ring, signets, and talismans are reduced to playing one land
+per turn. Stax shells (Hokori, Derevi, Winter Orb), aggressive non-artifact
+decks (Zur tax, Boros midrange, Selesnya enchantress), and any
+land/creature-based ramp deck (Azusa, Omnath, elf-tribal) can run Null Rod
+as a meta-warping asymmetric stax piece.
+
+Comparable cards include Stony Silence and Collector Ouphe, both of which
+also shut off non-mana activated abilities of artifacts. Both of those
+spare mana abilities, so Null Rod under its current text is actually the
+strictest of the three -- a notable upgrade in stax power, balanced by
+fewer windows where the controller can cheat their own artifacts through.
+
+In cEDH, Null Rod is a defining piece of any non-artifact-based disruption
+deck. Decks like Tymna + Tana stax and various land-based control shells
+run it to neuter the heavily artifact-dependent opposing fast-mana
+packages.
+
+CONCLUSION
+----------
+Null Rod is the single most format-defining card on the Reserved List from
+Weatherlight. As a colorless, two-mana, repeatable artifact-lockdown piece
+that now stops mana abilities too, it shapes deck construction across all
+eternal formats and is an auto-include in any stax-leaning or non-artifact
+Commander deck. The gold-standard Reserved List stax tool, and stricter
+than its modern white and green successors.
+
+Sources
+-------
+  * Scryfall, Null Rod:
+    https://scryfall.com/search?q=%21%22Null+Rod%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

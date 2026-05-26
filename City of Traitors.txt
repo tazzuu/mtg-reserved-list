@@ -1,0 +1,91 @@
+CITY OF TRAITORS
+================
+
+CARD DETAILS
+------------
+Name:        City of Traitors
+Mana Cost:   --
+Type:        Land
+Oracle Text: When you play another land, sacrifice this land.
+             {T}: Add {C}{C}.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+City of Traitors is one of the most efficient sources of fast colorless mana ever
+printed on a land. It enters the battlefield untapped, produces two colorless
+mana for a single tap, and costs no mana to deploy because it is itself a land
+drop. The catch is the self-sacrifice trigger: any subsequent land you play
+forces you to sacrifice City of Traitors. In practice this means it functions
+like an extra Mox-style burst on the turn it comes down, accelerating you ahead
+of curve in the early turns where tempo matters most.
+
+The card is functionally similar to Ancient Tomb (which also taps for two but
+deals you two damage instead of sacrificing). Where Ancient Tomb is a sustained
+two-mana source at the cost of life, City of Traitors is a one-shot burst that
+trades long-term land economy for an extra mana right now. This trade is very
+favorable in decks that aim to dump their hand on turn one or two -- Sneak and
+Show, MUD/Stax, Eldrazi -- and much less favorable in slower midrange or control
+shells that want to make a land drop every turn.
+
+Key strengths:
+  * Free two-mana acceleration on turn one with no life cost.
+  * Colorless mana fuels artifacts, Eldrazi, and big mana spells.
+  * Stacks with Ancient Tomb for explosive turn-one plays like Chalice on 0 or
+    a fast Sneak Attack.
+
+Mechanical drawbacks:
+  * Hard anti-synergy with playing additional lands -- it actively punishes the
+    most basic action in Magic.
+  * Top-decking it in the mid- or late game when you still want to make land
+    drops can be a near-blank.
+  * Colorless only -- it does not fix colors in multicolor decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Legacy and Vintage, City of Traitors is a defining card -- it is the engine
+that powers Sneak and Show, MUD, and many Eldrazi variants. The decks that play
+it are built around dumping high-impact threats on turns one and two, where the
+sacrifice clause is mostly irrelevant because you intend to win before running
+out of lands matters.
+
+In Commander, the story is more complicated. Most Commander decks play 36-38
+lands and want to make every land drop for the first six or seven turns. The
+sacrifice clause is therefore a real cost in the format that values it least.
+That said, City of Traitors still sees play in cEDH and in dedicated artifact /
+big-mana lists (Urza, Lord High Artificer; Kozilek; various Eldrazi-titan
+brews) where the turn-one burst into a Sol Ring + signet hand or an early
+artifact lock is more important than long-term land economy. Outside cEDH and
+high-power tables, it is generally a worse Ancient Tomb -- which itself is
+already a premium upgrade most casual tables do not need.
+
+Price is also a barrier: as a Reserved List rare from a small 1998 set, City of
+Traitors regularly sells in the high hundreds of dollars, putting it out of
+reach for most players.
+
+CONCLUSION
+----------
+City of Traitors is a premier fast-mana land in Legacy and Vintage and an
+excellent inclusion in cEDH and dedicated big-mana Commander decks. For typical
+casual Commander it is overkill and actively awkward with the format's normal
+land-drop cadence. Reserved List status and a high secondary-market price keep
+it niche. If you want the effect cheaply and legally, Ancient Tomb is the
+closest substitute and is itself a more flexible card outside of pure
+turn-one-burst contexts.
+
+Sources
+-------
+  * Scryfall, City of Traitors:
+    https://scryfall.com/search?q=%21%22City+of+Traitors%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

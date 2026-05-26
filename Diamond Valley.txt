@@ -1,0 +1,89 @@
+DIAMOND VALLEY
+==============
+
+CARD DETAILS
+------------
+Name:        Diamond Valley
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}, Sacrifice a creature: You gain life equal to the sacrificed creature's toughness.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Diamond Valley is a colorless utility land with a built-in sacrifice outlet
+that converts a creature's toughness into life. It costs no mana to
+activate -- only the tap and the sacrifice -- which makes it an
+exceptionally efficient engine when paired with creatures that benefit
+from being sacrificed or that have high toughness.
+
+The toughness clause is the interesting part. Most sacrifice-outlet lifegain
+(Spawning Pool, Soul's Attendant triggers) trades a body for one life or for
+combat utility. Diamond Valley scales with toughness specifically, so a
+Wall of Denial (0/8) yields 8 life per sacrifice; a Phyrexian Processor token
+can yield massive life totals; and "indestructible" or "ETB recursive"
+creatures like Reassembling Skeleton turn the land into a repeatable life
+engine.
+
+Key strengths:
+  * Free sacrifice outlet on a land -- doesn't compete with a creature slot.
+  * Lifegain scales with toughness, rewarding "fatty" decks (Trostani,
+    Karlov, Heliod) and walls/defenders.
+  * Repeatable across turns; no per-turn limit.
+  * Synergy with Bloodghast, Reassembling Skeleton, Squee, the Immortal,
+    and other recursive creatures for arbitrarily large lifegain.
+
+Mechanical drawbacks:
+  * Produces no mana.
+  * Sorcery-speed activation (no instant-speed text -- but {T} can be
+    activated at instant speed, so this is actually instant-speed; the
+    drawback is that the creature has to be on the battlefield untapped
+    issue is irrelevant because tapping isn't required of the creature).
+  * Vulnerable to Wasteland, Strip Mine, and Field of Ruin.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Diamond Valley is one of the more genuinely playable Reserved List Arabian
+Nights cards in modern Commander. Free sacrifice outlets that don't take a
+creature slot are extremely valuable -- the closest equivalents are High
+Market (gain 1 life, doesn't scale), Phyrexian Tower (sacrifice for {B}{B}),
+and Miren, the Moaning Well (sacrifice + {2} for life equal to toughness).
+Diamond Valley is essentially Miren without the mana cost, which makes it
+a strict upgrade in any deck that runs Miren.
+
+Decks that want it: any aristocrats/sacrifice-themed Commander (Teysa
+Karlov, Korvold, Meren of Clan Nel Toth), any high-toughness lifegain deck
+(Karlov of the Ghost Council, Heliod, Sun-Crowned), any deck with infinite
+ETB/recursion loops looking for a "win the game" outlet via Aetherflux
+Reservoir or similar.
+
+Price: as a Reserved List Arabian Nights rare, Diamond Valley typically
+trades in the mid-three-figure range. That cost is significant relative to
+how often the effect actually swings games -- Miren and High Market provide
+80% of the function for under a dollar each.
+
+CONCLUSION
+----------
+Diamond Valley is a genuinely good Commander card hampered only by its
+Reserved List price tag. In aristocrats and lifegain shells it earns its
+slot as a free, scalable sacrifice outlet on a land. For players unable
+to afford a copy, Miren, the Moaning Well is the cleanest functional
+substitute. Among Arabian Nights Reserved List cards, this is one of the
+better "actually plays well in Commander today" options.
+
+Sources
+-------
+  * Scryfall, Diamond Valley:
+    https://scryfall.com/search?q=%21%22Diamond+Valley%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

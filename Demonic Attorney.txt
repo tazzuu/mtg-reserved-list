@@ -1,0 +1,93 @@
+DEMONIC ATTORNEY
+================
+
+CARD DETAILS
+------------
+Name:        Demonic Attorney
+Mana Cost:   {1}{B}{B}
+Type:        Sorcery
+Oracle Text: Remove this card from your deck before playing if you're not playing for ante.
+             Each player antes the top card of their library.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Demonic Attorney is one of the small handful of "ante" cards printed in the very
+earliest days of Magic. For three mana ({1}{B}{B}), it forces every player at the
+table -- including its controller -- to remove the top card of their library
+from the game and place it into the "ante" zone, where the winner of the game
+keeps the entire stack of anted cards as a wager. It is structurally a coercion
+spell: even players who did not agree to play for ante are dragged into the
+gambling subsystem the moment this card resolves.
+
+Mechanically the card is almost incidental as a "Magic spell." The interesting
+text is the ante rules themselves, which are now a defunct subsystem. Ante was
+removed from the DCI's tournament rules almost immediately after the format
+began, in the 1990s, and the official tournament rules explicitly ban any card
+referencing the ante mechanic. Cards in the small ante cycle (Contract from
+Below, Darkpact, Demonic Attorney, Jeweled Bird, Rebirth, Tempest Efreet,
+Amulet of Quoz, Timmerian Fiends, Bronze Tablet) are all DCI-illegal and have
+been since the earliest days of organized play.
+
+Key strengths:
+  * It is, in raw rules-text terms, a black sorcery that produces a one-card
+    swing for the caster (the opponent loses a card from the top of their
+    library to the ante zone too, so it can also be read as a soft mill effect
+    plus a wager).
+  * Historical and collectible value -- as a Reserved List Alpha card with a
+    legendary "we can't print this any more" status, it has cultural weight far
+    beyond its rules effect.
+
+Mechanical drawbacks:
+  * Ante is illegal in every sanctioned format and explicitly disallowed by the
+    DCI tournament rules. The card cannot be cast in any sanctioned game.
+  * Symmetric -- it anted your own card too, so even in casual play it is not a
+    pure upside.
+  * Forces a play-for-ante variant of Magic that virtually no modern playgroup
+    runs.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+There is no viable path to playing Demonic Attorney in modern Commander. The
+Commander rules committee bans ante cards categorically, and the DCI has
+prohibited ante in sanctioned play since the mid-1990s. Even if a casual table
+chose to ignore the ban, the card requires that all players agree to play for
+ownership of their cards, which is a social and legal arrangement well outside
+how Commander tables operate today.
+
+Compared to legal black "punisher" or "deck disruption" effects, Demonic
+Attorney does not really have analogues -- it is not a removal spell, not a
+disruption spell, and not a card-advantage engine. Modern black sorceries that
+trade resources between players (Mindslaver, Bottomless Pit, Sadistic Hypnotist)
+do not interact with ante and are not balanced against it.
+
+Practically, Demonic Attorney exists today as a curiosity, a Reserved List
+collectible, and a piece of Magic history. Reserved List status means it will
+never be functionally reprinted, and the ante mechanic itself means even a
+reprint would carry the same DCI ban.
+
+CONCLUSION
+----------
+Demonic Attorney is unplayable in modern Commander -- it is banned by the
+format, banned by the DCI for using the ante mechanic, and otherwise has no
+near-equivalent legal substitute because the effect it generates (forced
+gambling for card ownership) is not part of the modern game. Its standing in
+2026 is as a Reserved List collectible and a fossil of Magic's earliest
+rules-design experiments.
+
+Sources
+-------
+  * Scryfall, Demonic Attorney:
+    https://scryfall.com/search?q=%21%22Demonic+Attorney%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,106 @@
+RECYCLE
+=======
+
+CARD DETAILS
+------------
+Name:        Recycle
+Mana Cost:   {4}{G}{G}
+Type:        Enchantment
+Oracle Text: Skip your draw step.
+             Whenever you play a card, draw a card.
+             Your maximum hand size is two.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Recycle is a build-around card-draw engine that fundamentally restructures
+how a deck draws cards. You skip your normal draw step entirely, but every
+time you play a card (cast a spell or play a land), you draw a card. This
+effectively turns Recycle into a "play a card, draw a card" engine -- as
+long as you have a card to play each turn, you stay at parity, and if you
+can play multiple cards per turn, you go positive.
+
+The third clause is the punishing leg: your maximum hand size becomes
+two. At the end of every turn, you discard down to two cards. This means
+Recycle is not a "stockpile resources" engine -- it is an "empty your
+hand and chain" engine. You must spend cards as fast as you draw them,
+or watch them be discarded at end of turn. Combined with effects that
+let you cast cards for free (Aluren, Cloud of Faeries with Earthcraft,
+ritual chains, Storm-like sequences), Recycle becomes an engine that
+draws and burns through your entire deck.
+
+The original "Recycle combo" in Standard 1998-1999 used Squandered
+Resources plus lands plus Recycle to chain ritual mana into draw-and-play
+loops -- play a land, draw a card, sac the land for mana, repeat. In
+Commander, modern equivalents include Aluren chains, Helm of Awakening +
+Sensei's Divining Top loops, and cost-reduction engines.
+
+Key strengths:
+  * Powerful card-advantage engine in low-curve / chain-cast decks.
+  * Combos with cost-reduction and free-spell effects.
+  * Triggers on EVERY card played -- lands too.
+  * Hand-size restriction is harmless if your engine is firing and you
+    are emptying your hand on the same turn.
+
+Mechanical drawbacks:
+  * Six mana is steep, especially in green with double-green requirement.
+  * Skips your normal draw -- if you can't play a card, you fall behind.
+  * Maximum hand size of two is brutal if the engine stalls -- you will
+    discard down to two cards at the end of any turn you fail to spend.
+  * Vulnerable to enchantment removal mid-combo.
+  * "Play a card" is narrower than modern "cast a spell" -- requires you to
+    actually be playing cards each turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Recycle in Commander is a niche, build-around engine. It shines in decks
+that can reliably play multiple cards per turn -- Storm decks, cost-reduction
+shells, "lands matter" decks with Crucible of Worlds, and any green-based
+combo deck that chains free spells. Commanders like Yisan, the Wanderer
+Bard; Selvala, Heart of the Wilds; or Aesi, Tyrant of Gyre Strait can all
+benefit.
+
+The six-mana cost is the biggest barrier. Most decks running Recycle want
+it on the battlefield by turn 5 or 6, and most decks that pay six mana for
+a single enchantment expect a bigger immediate payoff. The "skip your draw
+step" and "maximum hand size of two" clauses compound the risk -- if your
+engine breaks and you can't chain cards, you draw less than normal AND
+get pruned down to two cards at end of turn. Recycle punishes decks that
+cannot reliably empty their hands.
+
+Modern alternatives are often better. Sylvan Library, Mystic Remora, Rhystic
+Study, and Esper Sentinel all provide card advantage without the
+restructuring cost. Recycle's unique strength is in dedicated chain-cast
+decks, which are a small slice of the Commander metagame. It's a build-
+around piece, not a generic include.
+
+Recycle is one of the cheaper Reserved List green enchantments by price,
+making it accessible. If you have a deck that wants to chain free spells or
+play many cards per turn, Recycle deserves a slot. For most other green
+decks, it's not the right pick.
+
+CONCLUSION
+----------
+Recycle is a flavorful, build-around Reserved List card-draw engine that
+shines in decks chaining multiple cards per turn. Six mana is a real cost,
+the "skip your draw step" clause hurts on stall turns, and the two-card
+maximum hand size punishes any failure to empty your hand. Legal,
+affordable, and rewarding for players who build around it; outclassed in
+generic green builds by modern draw alternatives.
+
+Sources
+-------
+  * Scryfall, Recycle:
+    https://scryfall.com/search?q=%21%22Recycle%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

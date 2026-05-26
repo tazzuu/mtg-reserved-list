@@ -1,0 +1,89 @@
+SU-CHI
+======
+
+CARD DETAILS
+------------
+Name:        Su-Chi
+Mana Cost:   {4}
+Type:        Artifact Creature — Construct
+Oracle Text: When this creature dies, add {C}{C}{C}{C}.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Su-Chi is a 4/4 artifact creature for four mana with a death trigger that
+adds {C}{C}{C}{C} when it dies. The card is a clean "deploy threat, get
+mana back when killed" piece, providing four mana of value on death --
+effectively refunding the cost when removed by an opponent.
+
+The mana from the death trigger is added immediately to the controller's
+mana pool, but it does not persist between phases without a way to hold
+it. In practice this means Su-Chi's death generates mana at the moment
+of death, which is most useful when sacrificed during your own turn for
+a follow-up play, or when the death triggers during a complex combat
+exchange.
+
+Mechanically: Su-Chi pairs naturally with sacrifice outlets. Sacrificing
+Su-Chi to a free outlet (Phyrexian Tower for {B}{B}, Ashnod's Altar for
+{C}{C}, Krark-Clan Ironworks for {C}{C}) yields net mana when combined
+with Su-Chi's death trigger. The KCI loop is particularly notable: Su-Chi
++ Krark-Clan Ironworks generates 4 colorless from death + 2 from KCI =
+6 colorless for a 4-mana investment.
+
+Key strengths:
+  * 4/4 body for 4 mana is fair rate.
+  * Death trigger generates 4 mana, refunding the cost.
+  * Pairs naturally with sacrifice outlets and recursion.
+  * Artifact creature, so it counts for artifact-tribal payoffs (Affinity
+    in Vintage / Legacy contexts, artifact-density Commander shells).
+
+Mechanical drawbacks:
+  * 4 mana for a 4/4 is fair but not premium.
+  * Death trigger mana can be wasted if no immediate spell is ready to
+    cast.
+  * Vulnerable to exile (Path to Exile, Swords to Plowshares) which
+    bypasses the death trigger.
+  * No evasion or protection.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Su-Chi is a quietly playable Reserved List Commander card in artifact-
+themed decks, particularly those with sacrifice outlets. Notable homes:
+Daretti, Scrap Savant (which sacrifices artifacts as part of its
+loyalty cost); Krark-Clan Ironworks combo shells; Breya, Etherium Shaper;
+Sydri, Galvanic Genius; and any artifact-storm deck.
+
+Compared to alternatives: Solemn Simulacrum (4 mana, 2/2, ETB tutors a
+basic land, death triggers card draw) provides a more flexible value
+package. Pilgrim's Eye / Wayfarer's Bauble provide ramp without the
+combat body. Su-Chi's specific niche is the 4-power body plus 4-mana
+death trigger -- it's a threat that also functions as a ritual on death.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+dollars for played copies. Accessible for a Reserved List card.
+
+CONCLUSION
+----------
+Su-Chi is a solid mid-tier Reserved List Commander card for artifact-
+sacrifice decks. The 4/4 body plus 4-mana death trigger provides clean
+value, and the artifact-creature type enables tribal synergies. Not a
+top-tier card by modern standards, but a flavorful and functional
+piece for the right shell. Notable as the original "die for mana"
+artifact creature in Magic's history.
+
+Sources
+-------
+  * Scryfall, Su-Chi:
+    https://scryfall.com/search?q=%21%22Su-Chi%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,89 @@
+THE ABYSS
+=========
+
+CARD DETAILS
+------------
+Name:        The Abyss
+Mana Cost:   {3}{B}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, destroy target nonartifact creature that player controls of their choice. It can't be regenerated.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+The Abyss is one of the most punishing creature-control enchantments ever printed.
+Every turn, on every player's upkeep (including the controller's), the active
+player must sacrifice -- effectively -- a nonartifact creature they control.
+Because it triggers on every upkeep, a single Abyss in play creates a steady,
+inexorable creature kill engine that grinds boards into dust.
+
+The "It can't be regenerated" clause was a Type-I-era effort to make the
+destruction stick against the regenerating creatures of the period (Sedge Troll,
+Drudge Skeletons). Note also that The Abyss is a World Enchantment under modern
+templating -- only one World permanent can exist at a time, and any new one
+causes all earlier World permanents to be put into their owners' graveyards.
+
+Key strengths:
+  * Repeatable, mana-free removal each upkeep on a permanent.
+  * Hits both players, but the controller can blank it with artifact creatures,
+    indestructible permanents, or by simply not committing creatures.
+  * Devastating against creature-based strategies -- effectively a one-sided
+    Smokestack for nonartifact decks.
+
+Mechanical drawbacks:
+  * Does NOT affect artifact creatures (Su-Chi, Triskelion, Karn, modern artifact
+    Commanders, etc.).
+  * Indestructible creatures and creatures with protection from black/enchantments
+    sidestep it.
+  * As a World Enchantment, only one can be on the battlefield; opponents can
+    intentionally play their own World cards to displace it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, The Abyss is a slow-but-crushing piece of stax. It punishes the
+three or four other players at the table simultaneously, which means every
+upkeep you watch the rest of the pod lose a creature. In any matchup full of
+nonartifact creature decks, this is back-breaking; few permanents repeatedly
+trade one-for-one with the entire table at no further mana cost.
+
+That said, modern Commander has shifted heavily toward indestructibility,
+artifact creatures, token swarms, and commanders that can dodge targeted
+destruction. Pillowforts, Voltron Eldrazi (often artifact creatures), and
+artifact-heavy decks (Urza, Sai, Breya) all laugh at The Abyss. It also paints a
+huge target on its controller, often making it correct to deploy under a
+protective shell (Solitary Confinement, Greater Auramancy).
+
+Practically, the bigger barrier is price. The Abyss is Reserved-List Legends
+rare with no functional reprint, and physical copies trade in the four-figure
+range. Most players who want this effect substitute Grave Pact, Dictate of
+Erebos, Massacre Wurm, or repeatable Edict effects (Liliana of the Veil,
+Plaguecrafter, Fleshbag Marauder) which are vastly cheaper and only slightly
+worse in practice.
+
+CONCLUSION
+----------
+The Abyss is a top-tier black control card that remains genuinely powerful in
+2026 Commander -- if your meta is creature-heavy and not artifact-dominated. It
+is legal where its Power Nine cousins are not, making it a real option for
+mono-black control or stax decks that want a recurring asymmetric threat. The
+combination of Reserved-List scarcity and the rise of artifact creatures in
+modern Commander, however, means most players will reach for cheaper, more
+flexible substitutes such as Grave Pact or repeatable Edicts before investing in
+The Abyss.
+
+Sources
+-------
+  * Scryfall, The Abyss:
+    https://scryfall.com/search?q=%21%22The+Abyss%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

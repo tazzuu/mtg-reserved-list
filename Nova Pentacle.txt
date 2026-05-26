@@ -1,0 +1,95 @@
+NOVA PENTACLE
+=============
+
+CARD DETAILS
+------------
+Name:        Nova Pentacle
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {3}, {T}: The next time a source of your choice would deal damage to you this turn, that damage is dealt to target creature of an opponent's choice instead.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Nova Pentacle is a damage-redirection artifact. For four mana up front, then
+{3} and a tap to activate, you choose a source; the next time that source
+would deal damage to YOU this turn, the damage is redirected to a creature
+chosen by an opponent. The activation is once per turn at most (it taps),
+and crucially the opponent picks which of their creatures (or any creature)
+takes the hit -- you don't get to direct it.
+
+Practical example: opponent points a Lightning Bolt at your face; you
+respond by tapping Nova Pentacle and naming Lightning Bolt; when Bolt would
+resolve, that opponent chooses any creature for the 3 damage to hit
+instead. They will almost always pick a worthless creature or a token, so
+the redirect effectively cancels the damage but doesn't function as
+removal.
+
+It can also redirect non-targeted damage to you -- a Pyrohemia tick, a
+Sulfuric Vortex trigger, a Manabarbs ping, an attacking creature's combat
+damage to you. Combat damage redirection is particularly interesting: a
+giant trampling attacker's damage to you can be shunted onto a creature
+chosen by the opponent (likely one of their own that they're happy to
+lose).
+
+Key strengths:
+  * Repeatable damage prevention for you on a colorless artifact.
+  * Handles non-targeted damage (sweepers, pings, combat trample) that
+    typical counters and protection spells miss.
+  * Once-per-turn shield against burn aimed at your face.
+
+Mechanical drawbacks:
+  * Six mana total to deploy and use the first time ({4} cast + {3} activate)
+    -- enormous for an effect that prevents one instance of damage.
+  * Opponent chooses the redirection target, so it cannot be used as removal
+    against their meaningful creatures.
+  * Only redirects damage that would be dealt to YOU; doesn't protect your
+    creatures, planeswalkers, or battles.
+  * Once per turn at most.
+  * Many modern decks deal damage in non-redirectable ways (life loss, mill,
+    counters, exile-based removal).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Nova Pentacle has a narrow defensive niche. In Commander where 40 life means
+burn and incidental damage matter less, the artifact's main appeal is
+shrugging off an Earthquake, a Sulfuric Vortex, or a big Banefire aimed at
+the face. It is a colorless option for decks without access to white or
+blue prevention.
+
+Compared to legal alternatives, the card is outclassed. Lightning Greaves
+and Swiftfoot Boots protect creatures (different role). Deflecting Palm
+({R}{W}, instant) returns damage to its source -- much cheaper and also
+removal. Spellskite and Brash Taunter redirect/return damage as creatures
+with bodies. Even something as humble as Circle of Protection: Red prevents
+damage outright and can target the activator. Nova Pentacle's
+opponent-chooses clause makes it strictly worse than most of these.
+
+The card slots into very theme-specific Legends or Reserved List Commander
+decks where flavor wins out over function. It is not competitive in any
+modern meta.
+
+CONCLUSION
+----------
+Nova Pentacle is a flavorful but expensive damage-redirector whose key
+weakness is the "opponent's choice" clause -- it shields you but can't be
+turned into a weapon. Six mana to redirect one damage event is not a rate
+modern Commander supports. Legal but essentially a collector's card on the
+Reserved List.
+
+Sources
+-------
+  * Scryfall, Nova Pentacle:
+    https://scryfall.com/search?q=%21%22Nova%20Pentacle%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

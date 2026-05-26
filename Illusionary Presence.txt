@@ -1,0 +1,88 @@
+ILLUSIONARY PRESENCE
+====================
+
+CARD DETAILS
+------------
+Name:        Illusionary Presence
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Illusion
+Oracle Text: Cumulative upkeep {U} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of your upkeep, choose a land type. This creature gains landwalk of the chosen type until end of turn. (It can't be blocked as long as defending player controls a land of that type.)
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Illusionary Presence is a three-mana ({1}{U}{U}) blue Illusion. At the
+beginning of each of your upkeeps, you choose a land type, and the Presence
+gains landwalk of that type until end of turn -- meaning it can't be blocked
+that turn as long as the defending player controls a land of that type. With
+cumulative upkeep {U}, it costs {U}, {U}{U}, {U}{U}{U}, and so on, paid in
+addition to choosing the land type each turn or be sacrificed.
+
+The card's value comes from its naming flexibility: against a mono-color
+opponent (Mountain, Island, Swamp, Forest, Plains) it becomes effectively
+unblockable on the turn you choose that type. Against a multicolor opponent
+it can pick the player's most common basic each upkeep. The body for three
+mana is reasonable, the landwalk is strong, but the cumulative upkeep -- in
+double blue, no less -- bleeds your mana base in three to four turns.
+
+Key strengths:
+  * Effectively unblockable in matchups where the chosen land type is
+    plentiful on the opponent's side (mono-color decks, dual-land-heavy
+    multicolor decks); the choice is re-made each turn, which lets you
+    track the live board state.
+  * Triple-blue commitment but only three mana total to deploy.
+  * Landwalk is one of the harder evasion types to interact with -- only
+    nonbasic-removal really stops it.
+
+Mechanical drawbacks:
+  * Cumulative upkeep ramps quickly, and because it's paid in {U} the burden
+    eats into your blue-mana action budget every turn.
+  * Landwalk only lasts the turn it was chosen; if you don't get attacks in
+    that turn it provides no defensive benefit.
+  * Landwalk is only as good as the metagame's basic distribution -- in
+    Snow-Covered, basic-light, or shock-land-heavy meta it can miss.
+  * No keywords other than landwalk -- no trample, flying, hexproof, etc.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Illusionary Presence is heavily outclassed in modern blue Commander.
+Cheaper unblockable threats (Inkfathom Witch, Looter il-Kor, Triton
+Shorestalker, Tetsuko Umezawa, Slither Blade) provide better evasion at
+lower cost. Phantasmal Image, Mistform Ultimus, and Lord of the Unreal
+build better around the Illusion tribe.
+
+In a dedicated Illusion tribal deck (a flavor-build around Lord of the
+Unreal or Phantasmal Bear cards), Illusionary Presence is a tribal body
+that can attack through a single opponent's land-type defenses. The
+Solemnity combo applies: with Solemnity in play, age counters can't be put
+on the Presence, so the cumulative-upkeep sacrifice clause never triggers,
+and the Presence becomes a permanent body with selectable landwalk each
+upkeep at no further mana cost.
+
+For a casual or pet build, that's reasonable. Outside those niches the
+card is a flavor pick at best.
+
+CONCLUSION
+----------
+Illusionary Presence is a flavorful 1995 Illusion with situational evasion
+and a self-destructive upkeep clause. Legal in Commander but outclassed
+by modern unblockable threats. Plays best in a Solemnity shell or
+dedicated Illusion tribal build. Reserved List, niche use.
+
+Sources
+-------
+  * Scryfall, Illusionary Presence:
+    https://scryfall.com/search?q=%21%22Illusionary+Presence%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

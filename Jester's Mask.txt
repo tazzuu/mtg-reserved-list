@@ -1,0 +1,98 @@
+JESTER'S MASK
+=============
+
+CARD DETAILS
+------------
+Name:        Jester's Mask
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: This artifact enters tapped.
+             {1}, {T}, Sacrifice this artifact: Target opponent puts the cards from their hand on top of their library. Search that player's library for that many cards. That player puts those cards into their hand, then shuffles.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Jester's Mask is a five-mana ({5}) artifact that enters tapped, so it
+cannot be activated on the turn it comes down. The activation costs {1},
+tap, and sacrifice: the targeted opponent puts the cards from their hand
+on top of their library, then you search that player's library for that
+many cards and place those cards in their hand. The opponent then
+shuffles their library. The net effect is that you replace the opponent's
+hand with the worst possible cards (from your perspective) drawn from
+their deck, while removing whatever they had in hand for the moment.
+
+This is one of the most powerful single-target hand-and-library
+manipulation effects in the game. You don't simply discard their hand --
+you choose what their replacement hand looks like. You can hand them
+seven basic lands, or seven cards that are uncastable in the current
+board state, or seven copies of their worst card if available. The
+opponent then shuffles, so the choice is one-shot rather than persistent,
+but the immediate game state can be devastated.
+
+Key strengths:
+  * Replaces an opponent's hand with cards of YOUR choosing from their
+    own library -- arguably stronger than mass discard because the
+    opponent now has dead cards rather than no cards.
+  * Artifact base, so any color of deck can play it.
+  * Hits a chosen opponent regardless of color or hand contents.
+  * In a control or stax shell, hand-and-deck disruption stapled to a
+    colorless artifact is a flexible inclusion.
+
+Mechanical drawbacks:
+  * Five mana to cast plus enters tapped means the earliest activation
+    is turn six on a normal curve.
+  * Activation costs {1}, tap, and sacrifice -- a one-shot.
+  * Affects only ONE opponent in a multiplayer pod, so two other
+    opponents are untouched.
+  * Cards that were in the opponent's hand are returned to their
+    library, not exiled, so over time they may be drawn back.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Jester's Mask is a powerful but slow single-target hand-replacement tool.
+In Commander it targets a single opponent, which limits its multiplayer
+impact, but the swing on that opponent can be enormous. Compared to true
+mass discard (Mind Twist, Hymn to Tourach, Cabal Therapy, Liliana of the
+Veil) it is slower and colorless, but it does something those spells
+cannot: it forces the opponent to hold a specific hand of cards of your
+choosing.
+
+The card finds homes in artifact-themed decks (Urza, Lord High Artificer;
+Mishra, Eminent One; Arcum Dagsson; Sharuum the Hegemon; Breya, Etherium
+Shaper) where any colorless artifact slot is defensible, especially if
+the deck can recur or untap it (Hellkite Tyrant-adjacent recursion,
+Manifold Key for the untap). In Sen Triplets, Empress Galina, or other
+"interact with opponents' hands and libraries" commanders, it is a real
+hosing tool against a specific opponent.
+
+For competitive Commander it sees little play because of the six-mana
+practical floor (cast turn five, activate turn six), but in slow,
+attrition-oriented pods the hand-replacement effect is unique and
+powerful. Praetor's Grasp and Bitter Ordeal pick specific cards out of
+a library, but Jester's Mask is the only effect that fills an opponent's
+hand with cards of your choosing.
+
+CONCLUSION
+----------
+Jester's Mask is a flavorful, slow, but uniquely powerful hand-and-deck
+manipulation artifact. The five-mana cost and enters-tapped clause make
+it too slow for competitive play, but in casual or pet Commander decks
+that want to hard-disrupt a specific opponent, it is one of a kind.
+Reserved List, real game-warping potential against the targeted player.
+
+Sources
+-------
+  * Scryfall, Jester's Mask:
+    https://scryfall.com/search?q=%21%22Jester%27s+Mask%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

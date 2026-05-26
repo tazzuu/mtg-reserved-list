@@ -1,0 +1,92 @@
+KUDZU
+=====
+
+CARD DETAILS
+------------
+Name:        Kudzu
+Mana Cost:   {1}{G}{G}
+Type:        Enchantment — Aura
+Oracle Text: Enchant land
+             When enchanted land becomes tapped, destroy it. That land's controller may attach this Aura to a land of their choice.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kudzu is a three-mana green Aura that latches onto an opponent's land and
+destroys it the moment they tap it for mana. The opponent then chooses one of
+their remaining lands to be the next victim, and the Aura keeps hopping turn
+after turn, eating one land per cycle. It is one of the very few green
+land-destruction effects ever printed, and its design intent in 1993 was to
+let green answer mana-fixing strategies via a slow, attritional grind.
+
+In practice, Kudzu has two big mechanical issues. First, the destroyed
+land's controller chooses which land receives the Aura after each hop,
+which means they will pick the land that hurts them least -- typically a
+basic that they have multiples of, or a land they were planning to
+sacrifice anyway. Second, the modern oracle wording specifies that
+reattachment is optional ("may attach this Aura to a land of their
+choice"). If the controller declines to reattach -- or has no legal
+land to reattach to -- the Aura is put into the graveyard, so Kudzu can
+be effectively skipped in many board states.
+
+Key strengths:
+  * One of the few green land-destruction effects, which makes it color-pie
+    distinctive.
+  * Recurring effect -- destroys a land per turn cycle, in theory forever.
+  * Three-mana investment for a permanent attrition engine is a reasonable
+    rate against fragile manabases.
+
+Mechanical drawbacks:
+  * Opponent chooses which land Kudzu hops to, so they protect their
+    important lands and feed it basics.
+  * Does nothing against opponents with mana rocks, treasure tokens, dorks,
+    or simply enough lands to absorb the attrition.
+  * Aura on an opponent's permanent is fragile to bounce effects and to mass
+    enchantment removal that benefits them.
+  * No effect on the turn it enters -- you have to wait for the next tap.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kudzu is legal but extremely marginal in modern Commander. Land destruction
+in Commander is a politically contentious strategy, and even decks that lean
+into it (Stax, Tergrid, Lord Windgrace + Strip Mine loops, Sunder / Armageddon
+shells) prefer more decisive options: Strip Mine, Wasteland, Ghost Quarter,
+Field of Ruin, Crucible of Worlds + Strip loops, Sundering Titan, Armageddon,
+Cataclysm, or Jokulhaups.
+
+In a green deck that wants to repeatedly attack one opponent's mana base,
+legal alternatives are abundant and superior. Sylvan Scrying / Crop Rotation /
+Tireless Tracker / Field of the Dead all interact with lands more constructively;
+for green land-hate specifically, the modern options include Bramblecrush
+({2}{G}{G}, destroys any noncreature) and Reclamation Sage style targeted
+removal. Kudzu's "destroy one land every turn cycle, opponent picks the next
+target" rate is too slow for Commander's multiplayer pacing.
+
+Reserved List status keeps Kudzu in moderate-collector territory price-wise
+(typically tens to low-hundreds of dollars), but it is one of the more
+affordable Alpha enchantments because demand is low.
+
+CONCLUSION
+----------
+Kudzu is a legal, flavorful, but mechanically obsolete green Aura that does
+not meet the bar for serious Commander inclusion. Its opponent-chooses-the-
+target clause, slow attrition rate, and the existence of better legal green
+disruption options put it firmly in the "flavor pick" tier. Reserved List
+collectible first, casual political include second, competitive choice never.
+
+Sources
+-------
+  * Scryfall, Kudzu:
+    https://scryfall.com/search?q=%21%22Kudzu%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

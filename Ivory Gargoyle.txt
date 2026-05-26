@@ -1,0 +1,102 @@
+IVORY GARGOYLE
+==============
+
+CARD DETAILS
+------------
+Name:        Ivory Gargoyle
+Mana Cost:   {4}{W}
+Type:        Creature — Gargoyle
+Oracle Text: Flying
+             When this creature dies, return it to the battlefield under its owner's control at the beginning of the next end step and you skip your next draw step.
+             {4}{W}: Exile this creature.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ivory Gargoyle is a five-mana ({4}{W}) flying white creature with a
+self-recursion death trigger and a self-exile activated ability. When it
+dies, a delayed trigger returns it to the battlefield at the beginning of
+the next end step under its owner's control, and you skip your next draw
+step. Separately, you can pay {4}{W} to exile it from the battlefield --
+which permanently removes it before it can die-and-return, useful if you
+need to clear your own board or want to dodge an opposing reanimation
+target.
+
+The card is a kind of self-recurring threat -- it cannot be permanently
+killed by ordinary destroy effects, because the destroy-and-return loop
+brings it back at the next end step. The cost is paid in card flow: each
+death cycle costs you a draw step. True exile-from-the-battlefield effects
+(Path to Exile, Swords to Plowshares, Anguished Unmaking) bypass the
+return entirely. The owner can also voluntarily exile their own Gargoyle
+with the {4}{W} activation -- there is no card-draw payoff for doing so,
+just clean removal from the loop.
+
+Key strengths:
+  * Recursive flier that comes back at the end of the next end step for
+    free after each death.
+  * Hard to remove permanently -- needs true exile-from-battlefield.
+  * Synergizes with dies-matter and ETB-matter shells: each cycle is a
+    death trigger followed by an enters-the-battlefield trigger one
+    end step later.
+
+Mechanical drawbacks:
+  * The "skip your next draw step" cost stacks across multiple deaths in
+    quick succession, so chain-sacrificing the Gargoyle for value can
+    starve you of cards.
+  * Five mana for a recursive flier (P/T not large for the cost) is
+    expensive on raw rate.
+  * The self-exile activation costs {4}{W} -- a steep tax just to opt out
+    of the recursion loop.
+  * The card no longer draws a card on death (an older oracle reading);
+    its only value-engine output is the body itself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ivory Gargoyle has a niche in white-based Commander decks that lean into
+"creature dies, value triggers." Commanders like Karador, Ghost Chieftain;
+Teysa, Orzhov Scion; and Teysa Karlov can extract value from each death
+even though the Gargoyle itself no longer draws on death. Each death
+triggers Karador / Teysa / Pitiless Plunderer-style payoffs, and each
+end-of-turn return triggers ETB effects. With Teysa Karlov, "whenever a
+creature dies" effects trigger twice, which doubles the value of any
+death-payoff in play.
+
+The "skip your next draw step" downside is also mitigated by any deck
+that draws cards through other means: wheels (Wheel of Fortune,
+Forgotten Cave cycles), upkeep draw effects (Sylvan Library, Phyrexian
+Arena), or repeatable tutor effects. In those decks the draw skip is
+meaningful but not crippling.
+
+Outside dies-matter shells, the Gargoyle is an overcosted flier with a
+small self-recursion engine -- usable but unspectacular. Modern white
+has cleaner recursive threats (Adanto Vanguard, Welcoming Vampire,
+Solitude flicker shenanigans, Phyrexian Reclamation as recursion glue)
+that pull ahead of the Gargoyle in raw rate. The {4}{W} self-exile
+activation is rarely worth the mana cost -- it serves mostly to opt out
+of opposing graveyard recursion at a steep price.
+
+CONCLUSION
+----------
+Ivory Gargoyle is a recursive flier in white dies-matter Commander
+decks. The free end-step return makes it a sticky death-trigger battery
+in the right shell, but the loss of the older "draw a card on death"
+rider and the five-mana cost make it a fair-rate engine rather than a
+standout. Outside dies-matter strategies, it is overpriced for what it
+does.
+
+Sources
+-------
+  * Scryfall, Ivory Gargoyle:
+    https://scryfall.com/search?q=%21%22Ivory+Gargoyle%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

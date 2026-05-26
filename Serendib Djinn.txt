@@ -1,0 +1,105 @@
+SERENDIB DJINN
+==============
+
+CARD DETAILS
+------------
+Name:        Serendib Djinn
+Mana Cost:   {2}{U}{U}
+Type:        Creature — Djinn
+Oracle Text: Flying
+             At the beginning of your upkeep, sacrifice a land. If you sacrifice an Island this way, this creature deals 3 damage to you.
+             When you control no lands, sacrifice this creature.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Serendib Djinn is a 5/6 flying creature for {2}{U}{U} (four mana) with a
+brutal "sacrifice a land each upkeep" drawback. Critically, if you
+sacrifice an ISLAND this way, the Djinn deals 3 damage to you -- the
+self-damage trigger fires on Island sacrifice, not on non-Island
+sacrifice. The Djinn also self-destructs ("sacrifice this creature")
+when you control no lands. The rate of 5/6 flying for four mana is
+enormous; the combined drawback of land sacrifice plus Island-specific
+self-damage is also enormous.
+
+The unusual inversion means a non-Island deck (or one running plenty of
+non-Island duals, shocks, fetches) sacrifices a non-Island each upkeep
+to avoid the 3-damage ping -- but eats a strictly worse mana-base hit.
+A mono-Island deck must sacrifice Islands and absorb 3 damage every
+upkeep (a 4-turn clock plus mana erosion). The "when you control no
+lands, sacrifice this creature" clause means the Djinn cannot eat your
+last land cycle after cycle -- once you're landless, the Djinn dies.
+
+In modern terms its rate is competitive only with significant land
+recursion (Crucible of Worlds, Splendid Reclamation) or sacrifice-
+synergy payoffs (Titania, Protector of Argoth; Tatyova, Benthic Druid).
+
+Key strengths:
+  * 5/6 flying for four mana is an outstanding stat line.
+  * Pairs with Crucible of Worlds, Life from the Loam, Titania for
+    land-sacrifice payoffs.
+  * Sacrifice trigger fires lands into the graveyard -- valuable for
+    landfall, dredge, and lands-matter graveyard decks.
+  * Sacrificing a non-Island (where possible) avoids the 3 damage.
+
+Mechanical drawbacks:
+  * Sacrifice a land per upkeep -- crippling mana erosion.
+  * 3 damage to you per upkeep IF you sacrifice an Island this way --
+    so an all-Island deck eats both the mana hit AND the damage.
+  * Self-destructs when you control no lands.
+  * Sacrifice effects are mandatory -- you cannot skip.
+  * Best mitigated by having lots of non-Island lands and recursion.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Serendib Djinn is the rare Reserved List card that has a genuine modern
+home: lands-matter / land-sacrifice decks. In a Lord Windgrace, Aesi,
+Tyrant of Gyre Strait, or Tatyova, Benthic Druid deck, the upkeep land
+sacrifice isn't a drawback -- it's a feature. Each sacrificed land
+triggers landfall on re-play (Crucible of Worlds + fetch), feeds
+Titania to make 5/3 Elementals, and accelerates Splendid Reclamation
+payoffs. In multicolor lands shells, you'll typically sacrifice
+non-Island duals to dodge the 3-damage ping, so the Djinn's flip
+condition is a real planning consideration.
+
+In mono-blue Commander decks with an all-Island mana base (Talrand, Sky
+Summoner; Baral, Chief of Compliance), every sacrifice triggers the
+3-damage clause -- 12 damage over 4 upkeep cycles even before mana
+erosion. That makes mono-blue decks the WORST home for the Djinn,
+opposite the conventional wisdom for older blue fatties. Best home is
+in Simic / Bant / Sultai lands-matter decks that can recur lands faster
+than the Djinn discards them AND that run enough non-Island lands to
+choose what to sacrifice each upkeep.
+
+Compared to alternatives: Vesuvan Doppelganger and Serra Sphinx-style
+fliers are mana-equivalent without the drawback. Serendib Djinn's
+specific upside (sacrifice-trigger synergy on a 5/6 flying body) is
+unique but narrow.
+
+Price: Reserved List Arabian Nights rare, low-three-figure dollars for
+played copies.
+
+CONCLUSION
+----------
+Serendib Djinn is one of the more interesting Reserved List Arabian Nights
+cards for modern Commander. In a lands-matter shell, the upkeep sacrifice
+is a feature rather than a flaw, and the 5/6 flying body is exceptional.
+Outside of land-recursion decks, the drawback is prohibitive. A solid
+niche pick for Lord Windgrace, Titania, and similar generals.
+
+Sources
+-------
+  * Scryfall, Serendib Djinn:
+    https://scryfall.com/search?q=%21%22Serendib+Djinn%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

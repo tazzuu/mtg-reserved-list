@@ -1,0 +1,104 @@
+MISFORTUNE
+==========
+
+CARD DETAILS
+------------
+Name:        Misfortune
+Mana Cost:   {1}{B}{R}{G}
+Type:        Sorcery
+Oracle Text: An opponent chooses one —
+             • You put a +1/+1 counter on each creature you control and gain 4 life.
+             • You put a -1/-1 counter on each creature that player controls and Misfortune deals 4 damage to that player.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Misfortune is a four-mana Jund-colored sorcery ({1}{B}{R}{G}) with a two-mode
+"opponent chooses" template. The chosen opponent must pick one of:
+  Mode 1: You put a +1/+1 counter on each creature you control AND gain 4
+  life. Pure value for you with no downside to them other than your gains.
+  Mode 2: You put a -1/-1 counter on each creature THAT player controls AND
+  Misfortune deals 4 damage to that player. Punishes them directly on board
+  and at the face.
+
+Both modes are positive-EV for the caster -- there is no "do nothing" out.
+The opponent picks the option that hurts them less, but every selection
+produces real value. Mode 1 is incredible with wide creature boards or
+already-counter-loaded creatures (it permanently scales every creature by
++1/+1 and tops you off 4 life). Mode 2 is incredible with low-toughness
+opposing boards (one -1/-1 counter wipes their 1/1 tokens, their 1/X
+mana dorks, and combined with 4 face damage finishes a race).
+
+Critically, this is NOT the Alliances original three-mode card; the current
+oracle has only two modes (board buff/life vs. board punish/burn), and the
+mana cost is now a three-color {1}{B}{R}{G}, locking the card into Jund
+or higher color-identity shells.
+
+Key strengths:
+  * Both modes produce real value -- no "wasted" line.
+  * Mode 1 (your board grows, you gain 4 life) scales linearly with the
+    number of creatures you control.
+  * Mode 2 (their board shrinks, they take 4) acts as a partial sweeper
+    plus burn against low-toughness boards.
+  * +1/+1 and -1/-1 counters interact with proliferate, modular,
+    persist, undying, and Hapatra-style payoffs.
+
+Mechanical drawbacks:
+  * {1}{B}{R}{G} demands Jund-identity (or wider) mana, not the original
+    Rakdos cost.
+  * Opponent picks the mode, so you get the less-bad option for them.
+  * Sorcery speed.
+  * Single-target: only one opponent gets to choose, and Misfortune
+    affects only them.
+  * Mode 2 is symmetric in flavor only -- a board of large opposing
+    creatures takes minimal damage from -1/-1 counters.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Misfortune is a niche but real Commander card for Jund-based decks
+(Prossh, Skyraider of Kher; Korvold, Fae-Cursed King; Lord Windgrace)
+and any deck running the BRG color identity or wider. The three-color
+cost prevents inclusion in two-color shells; this is firmly a Jund-or-
+larger-identity card.
+
+The most interesting home is Hapatra, Vizier of Poisons (BG, not red,
+so Misfortune is out by color identity), or any -1/-1 counter shell --
+which means the legitimate landing spot is Jund -1/-1 brews (Korvold,
+say) or four/five-color counters.dec where -1/-1 counters trigger
+Hapatra-equivalent payoffs. In Atraxa, Praetors' Voice (BGWU,
+includes the three colors needed for Misfortune) the +1/+1 mode is
+the obvious target for proliferate payoffs; the -1/-1 mode also works
+with proliferate but in the opposite direction.
+
+In go-wide token Jund (Marisi, Breaker of the Coil; Korvold), Mode 1
+permanently buffs every creature -- a board of ten 1/1 Sap tokens
+becoming ten 2/2 tokens for one card is enormous, and the 4 life is
+gravy. In aggressive Jund builds with low-toughness opposing meta,
+Mode 2's combination of -1/-1 counters and 4 face damage closes
+games.
+
+CONCLUSION
+----------
+Misfortune is a flexible, both-modes-are-real opponent-choose sorcery
+that demands Jund (or wider) mana. Its ceiling in wide-board or
+counters-matters Jund is excellent; its floor (board buff plus 4 life,
+or board punish plus 4 damage) is acceptable. A niche but genuinely
+playable Reserved List card in the right shell; limited mostly by the
+three-color mana requirement.
+
+Sources
+-------
+  * Scryfall, Misfortune:
+    https://scryfall.com/search?q=%21%22Misfortune%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

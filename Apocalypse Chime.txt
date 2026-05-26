@@ -1,0 +1,81 @@
+APOCALYPSE CHIME
+================
+
+CARD DETAILS
+------------
+Name:        Apocalypse Chime
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {2}, {T}, Sacrifice this artifact: Destroy all nontoken permanents with a name originally printed in the Homelands expansion. They can't be regenerated.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Apocalypse Chime is one of the most famously bizarre cards in Magic's history:
+a board wipe whose only legal targets are cards originally printed in a single
+(notoriously weak) expansion. Two mana to cast, two mana plus tap plus
+sacrifice to activate, and the payoff is destroying every nontoken Homelands
+permanent on the battlefield -- including your own.
+
+In practice this is a joke card. The set's full of fragile, low-rate creatures
+that almost never see play; the chance of multiple Homelands permanents being
+on the battlefield in any given game is essentially zero. The card is, by
+construction, a punchline at Homelands' own expense -- a self-aware admission
+that the design team knew the set had problems.
+
+Mechanically the rules text is more interesting than it looks. The modern
+oracle wording -- "nontoken permanents with a name originally printed in
+the Homelands expansion" -- is a name-based check tied to first printing.
+Any printing of those cards qualifies (including later reprints and promos),
+as long as the card name originally appeared in Homelands. The
+"can't be regenerated" clause matters because several Homelands creatures
+(Baron Sengir, Veldrane of Sengir) have regeneration.
+
+Key strengths:
+  * Hard removal that ignores regeneration.
+  * Hilarious flavor and a centerpiece for any Homelands-themed deck.
+
+Mechanical drawbacks:
+  * Targets a specific, almost-empty card pool.
+  * Four mana total across two turns for a contingent effect.
+  * Destroys your own Homelands cards too.
+  * Sacrifices itself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Apocalypse Chime has effectively zero competitive value in modern Commander.
+The pool of Homelands permanents that anyone actually plays is tiny -- Baron
+Sengir, Serra Aviary, Autumn Willow, Koskun Falls -- and you would never build
+around blowing them up specifically. The card's home is gimmick decks: a
+"Homelands tribal" 100-card pile, a stax pod betting on Baron Sengir
+opponents, or a flavor showcase.
+
+The card's value is almost entirely cultural and collector-driven. Reserved
+List status guarantees it will never be reprinted, and its place in Magic
+folklore (the card that admits its own set is bad) sustains demand among
+historians and oddity collectors. Among Reserved List cards, it is one of the
+cheaper acquisitions.
+
+CONCLUSION
+----------
+Apocalypse Chime is a flavor card and a Magic in-joke, not a tournament
+threat. Its sole genuine use is in dedicated Homelands-themed decks or as a
+conversation piece. Reserved List status preserves it as a historical
+curiosity; functional reprints would defeat the point of the joke anyway.
+
+Sources
+-------
+  * Scryfall, Apocalypse Chime:
+    https://scryfall.com/search?q=%21%22Apocalypse%20Chime%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

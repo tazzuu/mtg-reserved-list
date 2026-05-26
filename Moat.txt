@@ -1,0 +1,88 @@
+MOAT
+====
+
+CARD DETAILS
+------------
+Name:        Moat
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: Creatures without flying can't attack.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Moat is one of the most iconic and powerful pillow-fort enchantments ever
+printed. For four mana, it categorically prevents every non-flying creature
+on the battlefield (including your own) from attacking. Because the
+restriction is "can't attack" rather than "can't be declared as an attacker,"
+it cannot be circumvented by effects that force creatures to attack -- those
+effects produce illegal action and simply fail.
+
+The flying-only restriction is the entire game. Against any deck without
+significant flying threats (mono-green stompy, most aggro builds, many
+combo decks), Moat is a hard lock on combat damage. White itself has plenty
+of flying creatures (angels, spirits), so the symmetry is broken in favor
+of the controller in a typical mono-white or Azorius build.
+
+Key strengths:
+  * Hard lock against ground-based aggro and midrange.
+  * Four mana is cheap for a board-defining effect.
+  * Enchantment -- harder to remove than artifacts in most decks; immune to
+    creature removal.
+  * Combines with Solitary Confinement, Story Circle, Ghostly Prison and
+    similar pillow-fort cards for layered defense.
+
+Mechanical drawbacks:
+  * Symmetric -- shuts down your own ground attackers too. (Use evasive
+    finishers, planeswalker damage, or alternative win cons.)
+  * Useless against decks loaded with flyers, reach creatures with flash,
+    or non-combat damage (burn, mill, drain).
+  * Enchantment removal (Naturalize, Krosan Grip, Disenchant) trivially
+    answers it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Moat is one of the most-wanted Reserved List cards for Commander. It is the
+gold standard of "you do not attack me" enchantments. In white or Azorius
+control / pillow-fort decks (Marchesa, Resolute Monarch; Sigarda, Heron's
+Grace; Queen Marchesa; Derevi, Empyrial Tactician control), Moat single-
+handedly turns ground-based opponents into spectators while you assemble a
+win condition.
+
+Legal substitutes do exist but none match the rate:
+  * Magus of the Moat -- creature version, dies to removal, costs {3}{W}{W}.
+  * Ghostly Prison -- taxes attacks but doesn't prevent them.
+  * Propaganda / Norn's Annex -- tax effects, not hard locks.
+  * Silent Arbiter -- limits attackers to one per turn.
+  * Crawlspace -- restricts to two attackers per opponent.
+
+The Magus is the closest functional substitute. In a Commander pod, Moat is
+typically a "must-answer" piece the turn it resolves; it will earn an
+archenemy mark in casual pods but is powerful enough that some metas have
+informally regulated it. It remains fully legal at any rules level.
+
+CONCLUSION
+----------
+Moat is one of the most powerful and iconic Reserved List cards for modern
+Commander. Legal at every rules level, it provides a hard lock on ground-
+based offense for just four mana. Its only meaningful weaknesses are
+enchantment removal and decks built around flying or non-combat damage.
+For anyone with the budget or already-owned copy, it is an automatic
+inclusion in any white pillow-fort or control shell.
+
+Sources
+-------
+  * Scryfall, Moat:
+    https://scryfall.com/search?q=%21%22Moat%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

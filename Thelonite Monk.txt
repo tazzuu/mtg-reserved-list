@@ -1,0 +1,111 @@
+THELONITE MONK
+==============
+
+CARD DETAILS
+------------
+Name:        Thelonite Monk
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Insect Monk Cleric
+Oracle Text: {T}, Sacrifice a green creature: Target land becomes a Forest. (This effect lasts indefinitely.)
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thelonite Monk is a four-mana green Insect Monk Cleric with an
+activated ability that permanently turns a target land into a Forest.
+The cost is steep -- tap the Monk and sacrifice another green creature
+-- and the effect lasts indefinitely (until the land leaves the
+battlefield or another type-change effect replaces it).
+
+The mechanic is a niche form of land transformation. By turning an
+opposing nonbasic land into a Forest, the Monk strips the land of all
+its abilities (utility lands like Maze of Ith, mana fixers like Hall
+of the Bandit Lord, manlands like Mishra's Factory, even fetches and
+shocks) and reduces them to a single Forest producing only {G}. The
+effect can also be used on your own lands to make them Forests for
+Forest-care synergies (Skyshroud Forest, Earthcraft, Quirion Ranger,
+Untaidake the Cloud Keeper-style ramps, Land Tax, basic-search
+effects).
+
+The cost of sacrificing a green creature each activation is the major
+limitation. You need a green creature on the battlefield each
+activation, which limits the Monk's usefulness in non-token, non-
+sacrifice shells.
+
+Key strengths:
+  * Permanently neutralizes opposing utility/nonbasic lands by
+    converting them to Forests.
+  * Forest type can be exploited by your own ramp and search effects
+    (Cultivate, Nature's Lore, Three Visits, Skyshroud Claim).
+  * Sacrifice clause enables sac-payoffs (Korvold, Marchesa, Yawgmoth).
+  * Green creature type for tribal Elf, Druid, or Insect-tribal flavor.
+
+Mechanical drawbacks:
+  * Costs a green creature per activation -- limits frequency in non-
+    token decks.
+  * Sorcery-speed (tap = no instant-speed land-strip mid-combat).
+  * Lands are not destroyed, just retyped -- if an opposing land's
+    abilities are not blocking, the strip is wasted.
+  * Four mana for a 1/1 body with an expensive activation is well below
+    modern rate.
+  * Vulnerable to removal between activations.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thelonite Monk has a real niche home as an opposing-land hoser in
+green sacrifice or token Commander shells. In a deck like Korvold,
+Fae-Cursed King (sacrifice payoffs), Slimefoot, the Stowaway (Saproling
+tokens for sacrifice fodder), or Ghave, Guru of Spores (counters and
+tokens), the Monk's activation cost is a feature -- sacrificing a green
+creature is free value in those shells.
+
+The land-into-Forest effect is genuinely useful against:
+  * Manlands (Inkmoth Nexus, Mutavault, Faerie Conclave) -- strip their
+    creature ability.
+  * Utility lands (Maze of Ith, Cabal Coffers, Gaea's Cradle) -- shut
+    them down.
+  * Fetch lands -- though once used they're gone, so this is rare.
+  * Strip Mine, Wasteland, Field of the Dead -- neutralize the threat.
+
+The Monk also enables landfall-style synergies on the controller's
+side. Converting your own Plains into a Forest fixes basic-search
+effects (Land Tax becomes able to grab the new Forest), and combined
+with Quirion Ranger or Crucible of Worlds, the retyped land becomes a
+permanent ramp anchor.
+
+Compared to legal alternatives:
+  * Tsabo's Web -- shuts off non-mana abilities on opposing lands.
+  * Yavimaya, Cradle of Growth -- ALL your lands become Forests (so
+    your fetches/shocks gain Forest type).
+  * Urborg, Tomb of Yawgmoth -- swamp equivalent.
+  * Sunken Hollow, Underground Sea-style lands -- pre-typed.
+
+The Monk is unique in being a creature-based, repeatable activation
+that targets a single opposing land. Slow but functional. A niche
+Reserved List green hate piece.
+
+CONCLUSION
+----------
+Thelonite Monk is a sacrifice-based green land hoser that permanently
+converts opposing lands into Forests, neutralizing utility lands and
+manlands. Has a real, if niche, home in green sacrifice and token
+Commander decks. The sacrifice cost is a feature in the right shell;
+outside it, the Monk is too slow to matter. A Reserved List flavor
+piece with genuine if narrow application.
+
+Sources
+-------
+  * Scryfall, Thelonite Monk:
+    https://scryfall.com/search?q=%21%22Thelonite+Monk%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

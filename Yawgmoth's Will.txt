@@ -1,0 +1,85 @@
+YAWGMOTH'S WILL
+===============
+
+CARD DETAILS
+------------
+Name:        Yawgmoth's Will
+Mana Cost:   {2}{B}
+Type:        Sorcery
+Oracle Text: Until end of turn, you may play lands and cast spells from your graveyard.
+             If a card would be put into your graveyard from anywhere this turn, exile that card instead.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Yawgmoth's Will is one of the most iconic broken cards in Magic's history. For
+three mana ({2}{B}), it converts your entire graveyard into a second hand for
+one turn. In any deck that has cast cheap cantrips, used Moxen, played Lotus
+Petals, or otherwise dumped resources into the yard, Will represents one of
+the most explosive single turns possible in the game.
+
+The "exile if it would go to the graveyard" clause is what makes Will work as a
+combo engine: cards that would normally be discarded, sacrificed, or
+self-milled exile instead, which means rituals and small artifacts can be cast
+again and not waste the effect by ending up back in the yard for the next Will.
+Replaying a Black Lotus, two Moxen, a Dark Ritual, and a Demonic Tutor off a
+single Will is a textbook Vintage line.
+
+Key strengths:
+  * Effectively doubles your resources for a turn.
+  * Replays fast mana (Lotus, Moxen, Petal, Rituals) and tutors (Vampiric,
+    Demonic) for explosive combo turns.
+  * A central piece of nearly every Vintage Storm and Doomsday line ever built.
+
+Mechanical drawbacks:
+  * Requires a stocked graveyard to be worth casting.
+  * Vulnerable to graveyard hate (Rest in Peace, Leyline of the Void).
+  * Sorcery speed, so it telegraphs the combo turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Yawgmoth's Will is one of the strongest single-card combo enablers a black
+Commander deck can run. In a format with 99-card singleton decks, 40
+starting life, and abundant ramp / fast mana, Will is a near auto-include
+for any black storm or graveyard-recursion build (Muldrotha, the Gravetide;
+Kess, Dissident Mage; Korvold, Fae-Cursed King; Yawgmoth, Thran Physician;
+Tergrid, God of Fright). Replaying tutors, rituals, and small artifacts on
+the same turn lets it serve as a one-card combo finisher.
+
+The reduction from {2}{B}{B} to {2}{B} ({2}{B}{B}'s historical templating
+notwithstanding) only sharpens its competitive edge: three mana to recast
+your graveyard is among the best rate-per-effect efficiencies in the
+format. cEDH lists that can support black -- particularly Storm-style
+shells -- treat Will as one of the deck's centerpiece win-turn pieces.
+
+The closest legal analogs are Underworld Breach (red, restricted in
+Vintage and previously banned in Legacy), Past in Flames (red, sorcery
+flashback only), and Bolas's Citadel (top-of-library, not graveyard). All
+play in the same broad "extra resources for a turn" space; Will's
+graveyard-cast text is the most flexible.
+
+CONCLUSION
+----------
+Yawgmoth's Will is a format-defining black sorcery whose ability to recast
+your entire graveyard for one turn at three mana makes it one of the most
+explosive combo pieces ever printed. Restricted in Vintage and legal in
+Commander, it slots into virtually any competitive black combo or
+graveyard-recursion shell, with table awareness recommended given how
+hard it can end games when properly set up.
+
+Sources
+-------
+  * Scryfall, Yawgmoth's Will:
+    https://scryfall.com/search?q=%21%22Yawgmoth%27s+Will%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,88 @@
+GRIFFIN CANYON
+==============
+
+CARD DETAILS
+------------
+Name:        Griffin Canyon
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add {C}.
+             {T}: Untap target Griffin. If it's a creature, it gets +1/+1 until end of turn.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Griffin Canyon is a land that taps for colorless mana and has a second
+activated ability: tap (no mana cost) to untap target Griffin and, if
+it's a creature, give it +1/+1 until end of turn. The untap effect is
+the more valuable piece -- it lets a Griffin that has already attacked
+or tapped for an ability untap and either block, attack again with a
+vigilance-like effect, or reactivate a tap ability. The +1/+1 rider is
+small but stacks across multiple activations across turns.
+
+In Griffin tribal, the canyon lets you double-attack with your
+commander, untap a Griffin that tapped to use its own ability, or
+provide an emergency blocker out of nowhere. The type line shows
+plain "Land," so it is not legendary -- multiples in play would all
+function (limited in Commander by singleton rule, but two players
+could each have their own copy in a multiplayer format).
+
+Key strengths:
+  * Repeatable untap-a-Griffin for zero mana, just the land's tap.
+  * Can enable double-attacks or block-after-attack interactions
+    without needing vigilance.
+  * The +1/+1 rider stacks with itself across multiple activations
+    over multiple turns (counters are not used; the +1/+1 is end of
+    turn only, so technically only one activation per turn matters).
+  * Doubles as colorless mana source.
+
+Mechanical drawbacks:
+  * Only works on Griffins -- the tribe is small in white/blue.
+  * The pump is only +1/+1 until end of turn, often irrelevant.
+  * Tapping the land for the ability means no mana from it that turn.
+  * Single Griffin Canyon can only untap one Griffin per turn (since
+    the land itself can only tap once per turn under normal rules).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Griffin Canyon is a dedicated Griffin tribal land. In a Kangee, Aerie
+Keeper deck (the canonical Griffin commander) or any Bant/Azorius
+Griffin tribal build, it is a reasonable inclusion because there are
+very few Griffin-specific lands in Magic. The untap clause lets a
+Griffin attack and then block, attack twice with a haste/extra-combat
+effect, or use a tap-ability and then refresh -- all useful in
+incremental-value tribal builds.
+
+Outside Griffin tribal it does nothing useful. The untap only works
+on Griffins. As a colorless mana source it is strictly worse than a
+basic Plains/Island in nearly any deck.
+
+The card has gotten slightly more attention in recent years as more Griffins
+have been printed (Empyrean Eagle, Kangee, Sky Cleanser, Skyhunter Skirmisher),
+but the tribe remains small and casual-focused. Reserved List status keeps
+it scarce.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Griffin Canyon is a tribal Reserved List land whose ability untaps a
+Griffin (with a small +1/+1 rider) at no mana cost. Niche but a
+reasonable include in Griffin tribal Commander, dead anywhere else.
+
+Sources
+-------
+  * Scryfall, Griffin Canyon:
+    https://scryfall.com/search?q=%21%22Griffin%20Canyon%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

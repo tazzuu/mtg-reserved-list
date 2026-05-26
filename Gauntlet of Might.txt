@@ -1,0 +1,104 @@
+GAUNTLET OF MIGHT
+=================
+
+CARD DETAILS
+------------
+Name:        Gauntlet of Might
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: Red creatures get +1/+1.
+             Whenever a Mountain is tapped for mana, its controller adds an additional {R}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gauntlet of Might is a four-mana artifact that does two things for red mages.
+First, every red creature on the battlefield -- yours and opponents' -- gets
++1/+1. Second, every Mountain on the battlefield, regardless of who controls
+it, produces an additional {R} when tapped for mana. Both abilities are
+unconditional, both are symmetric, and both scale very effectively in mono-red
+or red-heavy Commander shells.
+
+The mana-doubling clause is the standout. In a mono-red Commander deck where
+nearly every land is a Mountain (or a Mountain-type dual like Taiga, Plateau,
+Volcanic Island, Stomping Ground, Sacred Foundry, etc., which all carry the
+Mountain subtype), a Mountain that previously tapped for {R} now taps for
+{R}{R}. The effect is comparable to Mana Reflection (doubling every land) but
+restricted to Mountains, and the rate ({4} for the Gauntlet vs. {4}{G}{G} for
+Mana Reflection) is significantly better in color-restricted shells.
+
+The +1/+1 buff to red creatures is a smaller effect in modern Commander but
+still relevant in red-creature-tribal decks: Goblin tribal (Krenko, Mob Boss),
+Dragon tribal (Lathliss, Dragon Queen; Miirym, Sentinel Wyrm), and Slivers
+that happen to be red. The symmetric clause means opposing red creatures get
+the buff too, which can be a minor liability in mirror matches.
+
+Key strengths:
+  * Effectively doubles Mountain mana production for any red-heavy deck --
+    {4} for a "Mana Reflection on Mountains" effect.
+  * Stacks with itself in theory: a second Gauntlet of Might would add an
+    additional {R} per Mountain tapping, and Gauntlet of Power is a non-
+    Reserved-List functional successor that stacks in mono-red.
+  * Buffs red creatures for free as a bonus.
+
+Mechanical drawbacks:
+  * Symmetric -- opposing red creatures and opposing Mountains also benefit.
+    Bad in red mirror matches.
+  * Four mana is real tempo cost, and a Gauntlet that dies to artifact removal
+    after one untap step is a tempo loss.
+  * Only buffs red creatures and Mountains; off-color decks splashing red
+    barely benefit.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gauntlet of Might is legal and quite playable in mono-red Commander decks
+that want to ramp into big red X-spells or pump out huge attacks. It sits in
+the same role as Caged Sun, Gauntlet of Power, Extraplanar Lens, and Mana
+Reflection, with the trade-off that it is color-restricted to red but cheaper
+than several of those.
+
+The natural homes are: Purphoros, God of the Forge (where extra Mountain mana
+chains into more creature spells); Krenko, Mob Boss (the +1/+1 to every red
+goblin token plus mana doubling is devastating); Torbran, Thane of Red Fell
+(damage doubling plus mana ramp); Neheb, the Eternal (post-combat ramp scaling);
+and Jeska, Thrice Reborn / Heartless Hidetsugu / Drakuseth burn-style mono-red.
+In each of these, Gauntlet effectively functions as a one-card mana doubler
+for the deck's entire land base.
+
+The legal competition is real. Caged Sun ({6}) doubles in any single color and
+buffs your own creatures (not opponents'); Gauntlet of Power ({5}) is the
+direct mono-color successor; Extraplanar Lens ({3}, sac'd lands) is the
+most-mana-efficient option if you commit to snow-covered basics; Mana
+Reflection ({4}{G}{G}) is the gold standard in green decks. Gauntlet of Might
+sneaks under most of those on mana cost ({4}), which makes it appealing for
+mono-red ramp.
+
+Reserved List pricing puts Gauntlet of Might in the multi-hundred-dollar range
+for played copies. For a player not chasing the original, Gauntlet of Power
+is a near-functional reprint at a small fraction of the price.
+
+CONCLUSION
+----------
+Gauntlet of Might is a legal, genuinely useful mono-red Commander ramp piece
+that does exactly what mono-red wants: more mountain mana, plus a +1/+1 rider
+for creature decks. It is outclassed only by its non-Reserved-List successor
+Gauntlet of Power for budget builds, and is the strongest version of the
+"Mountains-double" effect on a hard-mana-cost rate. A respectable competitive
+choice in mono-red Commander.
+
+Sources
+-------
+  * Scryfall, Gauntlet of Might:
+    https://scryfall.com/search?q=%21%22Gauntlet+of+Might%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

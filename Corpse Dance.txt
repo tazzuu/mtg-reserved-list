@@ -1,0 +1,88 @@
+CORPSE DANCE
+============
+
+CARD DETAILS
+------------
+Name:        Corpse Dance
+Mana Cost:   {2}{B}
+Type:        Instant
+Oracle Text: Buyback {2} (You may pay an additional {2} as you cast this spell. If you do, put this card into your hand as it resolves.)
+             Return the top creature card of your graveyard to the battlefield. That creature gains haste until end of turn. Exile it at the beginning of the next end step.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Corpse Dance is one of the most powerful instant-speed reanimation effects
+ever printed. For three mana at instant speed, you bring back the top
+creature in your graveyard with haste -- a temporary effect (it exiles at
+end of turn), but more than enough time to attack, trigger ETB effects, or
+use it as combo fuel. The buyback cost of {2} means with five mana
+available you can return it to your hand instead of the graveyard,
+allowing repeated casts.
+
+The "top creature" clause is a real constraint -- you need to know what's on
+top of your graveyard, which means careful sequencing or graveyard
+manipulation. Tools like Buried Alive, Entomb, and self-mill effects let you
+stack the deck precisely. Combined with creatures that have powerful ETB
+triggers or generate value on attack, Corpse Dance becomes a recursive engine
+that simply doesn't stop.
+
+Key strengths:
+  * Three-mana instant-speed reanimation -- cheap for the effect.
+  * Buyback enables repeated use, turning into a permanent engine.
+  * Haste lets you immediately attack or sacrifice the creature.
+  * Strong with ETB-trigger creatures and "when you sacrifice" payoffs.
+
+Mechanical drawbacks:
+  * Only returns the top creature in the graveyard -- requires graveyard
+    ordering knowledge and manipulation.
+  * Exiles the creature at end of turn unless buyback is paid.
+  * Buyback cost of {2} adds up to a full five-mana investment.
+  * Doesn't work if your graveyard has no creature on top.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Corpse Dance is genuinely powerful in Commander, particularly in dedicated
+reanimator and "loops" decks. In a Karador, Ghost Chieftain or Meren of Clan
+Nel Toth shell, it functions as a recurring reanimation spell that can be
+chained off graveyard ordering tricks. Buried Alive into Corpse Dance is a
+classic line -- drop key creatures in your graveyard, then immediately
+reanimate them.
+
+The card also slots into combo builds. With infinite mana, Corpse Dance with
+buyback becomes infinite reanimations, which can chain ETB triggers,
+sacrifice triggers, or combat damage triggers indefinitely. A graveyard
+loaded with a Gravecrawler, a sacrifice outlet, and a drain effect plus
+Corpse Dance is a Commander-viable kill condition.
+
+Compared to modern alternatives, Corpse Dance is unique in being a
+three-mana instant-speed reanimator with buyback. Animate Dead and
+Necromancy are similar in cost but sorcery-speed (or aura-based and more
+vulnerable). Reanimate is one mana but sorcery-speed and not recursive.
+Corpse Dance fills a specific niche -- instant speed, recursive -- that
+no modern card has matched.
+
+CONCLUSION
+----------
+Corpse Dance is an elite Reserved List reanimation tool that remains highly
+viable in Commander. Three-mana instant speed reanimation with buyback is
+a unique effect that no modern reprint has replicated. It rewards graveyard
+manipulation and shines in dedicated black graveyard strategies. If you build
+around it, Corpse Dance is one of the best cards in your deck.
+
+Sources
+-------
+  * Scryfall, Corpse Dance:
+    https://scryfall.com/search?q=%21%22Corpse+Dance%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

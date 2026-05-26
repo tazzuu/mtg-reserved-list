@@ -1,0 +1,92 @@
+ROFELLOS, LLANOWAR EMISSARY
+===========================
+
+CARD DETAILS
+------------
+Name:        Rofellos, Llanowar Emissary
+Mana Cost:   {G}{G}
+Type:        Legendary Creature — Elf Druid
+Oracle Text: {T}: Add {G} for each Forest you control.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rofellos, Llanowar Emissary is a two-mana mana dork that scales linearly with
+your Forest count. On turn three he typically taps for three or four green;
+by turn five or six in a dedicated mono-green ramp deck he can be tapping for
+six, eight, or more green mana. That ramp rate is comparable to Gaea's Cradle
+(also Urza's Destiny, also Reserved) -- and unlike Cradle, Rofellos costs only
+{G}{G} and is a creature, meaning he benefits from anthems, Heroic Intervention,
+and reanimation/tutor effects available to creatures.
+
+The card is the platonic ideal of "broken on rate." Llanowar Elves taps for one;
+Rofellos taps for arbitrarily many. He is also legendary, which is the only
+real check on him -- you can only have one in play, and the legend rule means
+if he dies, the second copy doesn't immediately replace him in tournament
+formats where it matters.
+
+Key strengths:
+  * Scales with your land count, generating absurd mana in long games.
+  * Cheap to deploy at {G}{G}.
+  * Creature-typed, so he benefits from every Elf, Druid, and creature tribal
+    synergy and is fetchable by Worldly Tutor, Green Sun's Zenith (as a 1-cost
+    target, kind of -- he's CMC 2), Chord of Calling, etc.
+  * Pairs explosively with untap effects (Maraxus, Umbral Mantle, Sword of
+    Feast and Famine, Wirewood Symbiote).
+
+Mechanical drawbacks:
+  * Legendary, so only one at a time.
+  * Dies to every removal spell in the format (toughness 1).
+  * Only adds green mana, no fixing.
+  * Requires Forests specifically -- non-basic green sources like Breeding
+    Pool don't count unless they have the Forest subtype (a shock land does,
+    a Treetop Village does not).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rofellos's Commander story is unusual. He was originally one of the most
+popular mono-green generals because a two-mana commander who taps for unlimited
+green mana enables turn-three Craterhoof Behemoth lines and absurd
+X-spell finishers. The Rules Committee banned him AS A COMMANDER (he remains
+legal in the 99) for exactly that reason: a two-cost ramp commander out of the
+command zone is uniquely abusable in a way the same card in the 99 is not.
+
+In the 99, Rofellos is excellent. He is an auto-include in essentially every
+green-heavy Commander deck that runs a meaningful Forest count -- Azusa, Lost
+But Seeking; Omnath, Locus of Mana; Selvala, Heart of the Wilds; Marwyn, the
+Nurturer; and any Elf tribal build led by Ezuri, Marrow-Gnawer/the others. He
+plays especially well with untap effects (Umbral Mantle, Sword of Feast and
+Famine, Wirewood Symbiote bouncing him to dodge removal and re-tapping next
+turn).
+
+The main limitations are the Forest dependency and his fragile body. In
+heavy-multicolor decks with few basic Forests he is mediocre, and in any
+matchup with cheap creature removal he's a one-mana investment for the
+opponent to kill. As a Reserved List inclusion he is also expensive -- the
+card commands a real premium for what amounts to a "ramp creature."
+
+CONCLUSION
+----------
+Rofellos is one of the strongest mana creatures ever printed and, for any
+dedicated green ramp Commander deck with a real Forest count, he's a near
+auto-include in the 99. The headline caveat is the unique-among-Reserved-List
+ban on him as a commander: if you wanted to lead a deck with him, you can't.
+Slot him into the 99 of any Forest-heavy green deck and he immediately earns
+his keep.
+
+Sources
+-------
+  * Scryfall, Rofellos, Llanowar Emissary:
+    https://scryfall.com/search?q=%21%22Rofellos%2C+Llanowar+Emissary%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

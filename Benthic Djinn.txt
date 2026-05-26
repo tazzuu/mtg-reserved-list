@@ -1,0 +1,92 @@
+BENTHIC DJINN
+=============
+
+CARD DETAILS
+------------
+Name:        Benthic Djinn
+Mana Cost:   {2}{U}{B}
+Type:        Creature — Djinn
+Oracle Text: Islandwalk (This creature can't be blocked as long as defending player controls an Island.)
+             At the beginning of your upkeep, you lose 2 life.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Benthic Djinn is a four-mana ({2}{U}{B}) Dimir Djinn with islandwalk and
+a flat 2-life-loss upkeep cost. The body is a 5/3 -- solid offense for
+four mana, and islandwalk makes it unblockable against any opponent with
+at least one Island in play. The drawback is mandatory: every upkeep
+you lose 2 life, no payment option available.
+
+The 2 life is unconditional and not redirectable. Over five upkeeps you
+lose 10 life. In Commander with a 40-life buffer, the math is meaningful
+but manageable: 20 turns of upkeep ticks to self-kill, which is far longer
+than a typical game. In 20-life formats the drain is sharper but still
+slow enough to outpace with normal lifegain.
+
+The key positive interaction is islandwalk. In any pod with a blue
+opponent running Islands -- common in Commander, near-universal in
+cEDH -- the Djinn is effectively unblockable against that player. Six
+power evasive damage per swing closes games quickly.
+
+Key strengths:
+  * Four mana for a 5/3 islandwalk threat is a strong rate.
+  * Islandwalk targets the strongest opposing color in most Commander
+    pods (blue is the most-played color in the format).
+  * Splashable colors (Dimir) with plenty of recursion and protection.
+  * Reanimator-friendly: even cheating it into play four mana early is
+    just upside, since the life loss is mild.
+
+Mechanical drawbacks:
+  * Mandatory 2 life loss per upkeep with no opt-out.
+  * Islandwalk does nothing against opponents with no Islands -- mono-red,
+    mono-green, mono-black, or 4/5-color decks that skip basics.
+  * The life loss cannot be redirected away from you.
+  * No flying or trample means a non-Island-controlling opponent can
+    block it normally.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Benthic Djinn has a real home in Dimir aggro or reanimator builds in
+Commander. Four mana for a 6-power islandwalker is a rate that competes
+with modern blue beaters; in a blue-heavy meta the islandwalk is close
+to "unblockable by the most threatening opponent." Reanimating it as
+early as turn three is pure value -- the 2-life-per-upkeep drawback is
+trivial in a 40-life format.
+
+The card slots cleanly into Dimir lifegain shells (Oloro, Ageless
+Ascetic-adjacent splashes), Marchesa, the Black Rose attrition shells
+where life payments fuel +1/+1 counters, and Djinn tribal lists. Against
+non-blue opponents the islandwalk is dead text, but cards like Spreading
+Seas, Sea's Claim, and Phantasmal Terrain can turn any opponent's land
+into an Island and re-enable the evasion.
+
+For most lists, Benthic Djinn is a budget-friendly nostalgia inclusion
+that genuinely earns its slot in blue-heavy pods. It is outperformed by
+modern Dimir staples (Drown in the Loch, Sheoldred, Vilis), but the rate
+on a four-mana 5/3 evasive body remains real.
+
+CONCLUSION
+----------
+Benthic Djinn is a respectable Mirage-era Dimir threat. The current
+oracle (four-mana islandwalk Djinn with a mild upkeep life-loss) is
+substantially better than nostalgia might suggest, particularly in
+blue-heavy Commander metas. Reserved List status keeps it from being
+widely adopted, but in the right pod it is a real, splashable threat.
+
+Sources
+-------
+  * Scryfall, Benthic Djinn:
+    https://scryfall.com/search?q=%21%22Benthic+Djinn%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

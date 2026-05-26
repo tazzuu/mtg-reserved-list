@@ -1,0 +1,92 @@
+ASHNOD'S CYLIX
+==============
+
+CARD DETAILS
+------------
+Name:        Ashnod's Cylix
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {3}, {T}: Target player looks at the top three cards of their library, puts one of them back on top of their library, then exiles the rest.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ashnod's Cylix is a colorless artifact that costs two mana up front, then {3}
+and a tap to activate. Crucially, the activated ability targets ANY player --
+so the Cylix can sculpt your own top of library, or it can be aimed at an
+opponent to look at and permanently exile two of the top three cards of their
+deck. The chosen player sees their own three cards and decides which one to
+leave on top; the other two are exiled face-up.
+
+That "target player" wording is the most interesting part of the card. Pointed
+at yourself, it is an expensive Impulse-minus (one selected top-deck, two cards
+exiled). Pointed at an opponent, it becomes a targeted mini-mill / disruption
+piece: the opponent gets to choose which card to keep, but you still strip two
+cards permanently from their library every activation. In Commander, repeatedly
+exiling two cards from a key opponent's deck slowly chips at a tutor- or combo-
+based gameplan.
+
+Key strengths:
+  * Targets any player -- can disrupt opponents by exiling two of their top
+    three cards each activation, or smooth your own draws.
+  * Colorless: castable in any deck.
+  * Survives shuffle effects on the cards it exiles -- those cards are gone,
+    not shuffled back in.
+  * Reasonable casting cost ({2}) means it lands on turn two and starts
+    chipping in immediately, even if each activation is pricey.
+
+Mechanical drawbacks:
+  * Activation is expensive -- {3} and a tap per use -- and only filters or
+    mills two cards at a time.
+  * The targeted player chooses which card stays, so you can't strip a
+    specific known card out of their library.
+  * When self-targeted, it does not draw a card; it only fixes the top of
+    your library and exiles real resources.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ashnod's Cylix is not a Commander staple, but it is more interesting than it
+looks. Two mana to cast plus three to activate is steep for self-filtering,
+but the ability to target opponents reframes it as a slow, repeatable
+disruption tool. In a long Commander game, six or seven activations against
+the same opponent can strip a meaningful chunk of their deck -- particularly
+useful against decks that want a specific tutored win condition.
+
+For your own decks, top-of-library manipulation matters in shells that care
+about the top card -- Future Sight, Magus of the Future, Vexing Sphinx,
+Bolas's Citadel, Sensei's Divining Top synergies. Cylix can guarantee the
+next card you draw, which has real value alongside "play the top of your
+library" effects, though most modern alternatives are cheaper or more
+flexible.
+
+For most tables, simpler tools exist: Sensei's Divining Top (legal in
+Commander), Scroll Rack, Mystic Speculation, and Soothsaying do self-filter
+work more efficiently, while mill payoffs like Bruvac the Grandiloquent or
+targeted exile-mill from cards like Surgical Extraction handle the opponent-
+disruption angle more pointedly.
+
+CONCLUSION
+----------
+Ashnod's Cylix is a Reserved List curiosity rather than a power card, but
+the current oracle wording -- target ANY player -- gives it a genuine, if
+slow, role as a disruption piece in addition to a self-filter. The mana cost
+keeps it firmly in budget or thematic builds; in modern Commander it is
+outclassed by cheaper selection and mill effects but remains perfectly legal
+and occasionally clever in the right shell.
+
+Sources
+-------
+  * Scryfall, Ashnod's Cylix:
+    https://scryfall.com/search?q=%21%22Ashnod%27s+Cylix%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

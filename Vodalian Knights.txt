@@ -1,0 +1,105 @@
+VODALIAN KNIGHTS
+================
+
+CARD DETAILS
+------------
+Name:        Vodalian Knights
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Merfolk Knight
+Oracle Text: First strike
+             This creature can't attack unless defending player controls an Island.
+             When you control no Islands, sacrifice this creature.
+             {U}: This creature gains flying until end of turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Vodalian Knights is a three-mana ({1}{U}{U}) 2/2 blue Merfolk Knight
+with first strike, a {U} activated ability to grant itself flying
+until end of turn, and two significant restrictions. The Knights
+can't attack unless the defending player controls an Island, and if
+you ever control no Islands, you must sacrifice the Knights. The
+card combines Merfolk and Knight creature types (a rare crossover --
+historically, this is one of the only Merfolk Knights), and the
+first-strike + on-demand flying mode makes it a flexible combat
+threat against Island-running opponents.
+
+The {U} activation is cheap, so the Knights can effectively attack
+with flying every turn for one blue mana, but ONLY into players who
+control an Island themselves. Against a non-blue deck with no
+Islands at all, the Knights cannot attack at all -- they're stuck on
+defense (where the first strike and the optional flying still
+matter for blocking purposes).
+
+The "sacrifice if you control no Islands" clause means the Knights
+require their controller to lean into Islands, not generic blue
+sources like Reflecting Pool or off-color shock lands without basic
+land types. Most mono-blue or blue-heavy Commander manabases naturally
+keep an Island on the battlefield, but artifact-mana ramps or land-
+destruction edge cases can put the Knights at risk.
+
+Key strengths:
+  * Merfolk + Knight tribal counts (rare crossover).
+  * First strike is permanent.
+  * On-demand flying for {U}.
+  * Cheap to activate repeatedly.
+  * Three-mana 2/2 first striker is at least a fair rate in blue.
+
+Mechanical drawbacks:
+  * Can only attack opponents who control an Island -- in pods without
+    blue opponents, the Knights are stuck blocking.
+  * Sacrifices itself if you ever control no Islands, demanding an
+    Island-based manabase.
+  * Activation costs {U} per turn for flying.
+  * Vulnerable to flying-removal and ground sweepers alike.
+  * Modern blue Merfolk and Knights provide better rates without the
+    Island-attack and self-sacrifice riders.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a Merfolk tribal Commander deck (Kumena, Tyrant of Orazca; Sygg,
+River Guide), Vodalian Knights add Merfolk creature type and a
+combat-flexible body. The Knight subtype is also a tribal hook --
+Knight tribal Commander decks (Syr Gwyn, Hero of Ashvale) might include
+it for the dual-type synergy.
+
+Compared to legal alternatives:
+  * Lord of Atlantis (Merfolk lord, +1/+1 and islandwalk).
+  * Master of the Pearl Trident (Merfolk lord).
+  * Merfolk Trickster ({1}{U} 2/2 flash, tap-and-strip an attacker's
+    abilities).
+  * Tideshaper Mystic / Coralhelm Commander.
+  * Knight Exemplar (white Knight lord with indestructible).
+
+Vodalian Knights' argument is the rare Merfolk+Knight type combination,
+which lets it qualify for two tribal lords simultaneously. In a Sygg
+River Guide or Kumena Merfolk deck with Knight-tribal splash, the dual-
+typing has value. Outside that, the card is outclassed.
+
+For a flavor-rich Merfolk + Knight crossover Commander build, Vodalian
+Knights is a legitimate flavor pick. In competitive Merfolk it doesn't
+make the cut.
+
+CONCLUSION
+----------
+Vodalian Knights is a flavor-rich Fallen Empires Merfolk Knight with a
+rare creature-type crossover. Has a small niche in dual-tribal Commander
+flavor decks. Outclassed by modern Merfolk lords and Knight tribal
+options. Collector's piece with minor tribal utility.
+
+Sources
+-------
+  * Scryfall, Vodalian Knights:
+    https://scryfall.com/search?q=%21%22Vodalian+Knights%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,88 @@
+BAZAAR OF BAGHDAD
+=================
+
+CARD DETAILS
+------------
+Name:        Bazaar of Baghdad
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Draw two cards, then discard three cards.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bazaar of Baghdad is a colorless land that, when tapped, draws two cards and
+then forces the controller to discard three. On paper this is "card
+disadvantage": you go from one card (the draw step) plus what you tap into,
+to a net -1 card per activation. In a deck designed around the graveyard,
+however, every "drawback" is upside -- and that is exactly the engine that
+defines this card's role in modern Magic.
+
+The Bazaar produces no mana, which is significant: it costs you a land drop
+and a tap, but its activation has no mana cost, so it can be cycled every
+turn for free in addition to your normal mana. The "draw two, discard three"
+text means Bazaar is essentially a graveyard-loading engine that filters
+five cards per activation (two seen, three pitched). In Vintage Dredge, the
+draw two is replaced by dredge triggers from Bridge from Below enablers
+like Stinkweed Imp and Golgari Grave-Troll, milling the deck into the
+graveyard for Bridge from Below and Bloodghast loops.
+
+Key strengths:
+  * Free activation -- no mana cost, just a tap.
+  * Massive graveyard fill, especially with Dredge.
+  * Filters dead cards out of hand into useful graveyard resources.
+  * Legendary, so multiple copies still only allow one in play, but the
+    activated ability stacks across turns regardless.
+
+Mechanical drawbacks:
+  * Produces no mana. In a non-graveyard deck, it's a strictly negative
+    land slot.
+  * Card disadvantage at face value (-1 card per activation).
+  * Vulnerable to Wasteland, Strip Mine, and other land destruction.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bazaar of Baghdad is one of the strongest Reserved List cards that is legal
+in Commander, but its applicability is narrow: it shines exclusively in
+graveyard-centric decks. In a Muldrotha, the Gravetide, Karador, Ghost
+Chieftain, The Mimeoplasm, Sidisi, Brood Tyrant, or Yawgmoth, Thran Physician
+deck, the Bazaar functions as a turn-after-turn graveyard engine that costs
+no mana and chains beautifully with dredge cards, recursion creatures, and
+flashback/escape payoffs.
+
+Compared to legal alternatives, the closest mana-free graveyard loader is
+probably Cephalid Coliseum (one-shot, requires a mana to activate) or
+Magus of the Bazaar (a 2/2 for {2}{U} with the same effect, fragile).
+Nothing else replicates the rate. Other tools -- Faithless Looting, Thrill
+of Possibility, Tortured Existence -- cost mana per activation.
+
+Price is the main barrier. Even though Wizards reprinted it in From the
+Vault: Lore (and the card has Magic Online printings via Vintage Masters),
+the original Reserved List Arabian Nights copies command four-figure prices,
+and even the FTV reprint is several hundred dollars.
+
+CONCLUSION
+----------
+Bazaar of Baghdad is a top-tier Reserved List Commander card *if* you are
+building around the graveyard. It is the single best mana-free looter ever
+printed and remains a centerpiece of Vintage Dredge. Outside of graveyard
+decks it is unplayable -- a land that produces no mana and provides no
+material card advantage. For Muldrotha, Karador, and similar generals, it
+is as close to an auto-include as Reserved List economics allow.
+
+Sources
+-------
+  * Scryfall, Bazaar of Baghdad:
+    https://scryfall.com/search?q=%21%22Bazaar+of+Baghdad%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

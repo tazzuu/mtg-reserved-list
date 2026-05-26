@@ -1,0 +1,110 @@
+WANDERING MAGE
+==============
+
+CARD DETAILS
+------------
+Name:        Wandering Mage
+Mana Cost:   {W}{U}{B}
+Type:        Creature — Human Cleric Wizard
+Oracle Text: {W}, Pay 1 life: Prevent the next 2 damage that would be dealt to target creature this turn.
+             {U}: Prevent the next 1 damage that would be dealt to target Cleric or Wizard creature this turn.
+             {B}, Put a -1/-1 counter on a creature you control: Prevent the next 2 damage that would be dealt to target player or planeswalker this turn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wandering Mage is a three-mana 0/3 Esper-colored (WUB) Human Cleric
+Wizard with three activated damage-prevention abilities, each gated
+behind one of its colors. White and 1 life prevents 2 damage to a
+creature; blue alone prevents 1 damage to a Cleric or Wizard creature;
+black plus a -1/-1 counter placed on one of your creatures prevents
+2 damage to a player or planeswalker. All three are repeatable so
+long as you have the mana and the resource (life, a target Cleric /
+Wizard, or a creature to receive the -1/-1 counter).
+
+The card is a defensive triple-color toolbox -- it doesn't generate
+card advantage, doesn't kill anything, and doesn't put pressure on
+the opponent. Its job is to be a permanent on the battlefield that
+soaks small chip damage off your creatures, your face, and your
+planeswalkers for as long as it survives.
+
+The blue mode is the cheapest (no extra cost beyond {U}) but only
+hits Cleric or Wizard creatures, narrowing it to tribal-flavored
+boards. The white mode taxes 1 life per 2 damage prevented, which
+nets you 1 effective life per activation. The black mode trades a
+-1/-1 counter on one of your own creatures for 2 damage prevented
+on a player or planeswalker, which is an awkward cost in any deck
+not built to weaponize -1/-1 counters.
+
+Key strengths:
+  * Repeatable damage prevention -- no built-in usage cap, so the
+    Mage can sit on the battlefield ticking for many turns.
+  * Three modes covering creatures (white), tribal-tagged creatures
+    (blue), and players / planeswalkers (black).
+  * 0/3 body has enough toughness to block X/1 creatures profitably.
+  * Cleric and Wizard creature types give it relevance in tribal
+    builds.
+
+Mechanical drawbacks:
+  * Each individual activation prevents only 1 or 2 damage -- in any
+    burn-heavy or aggressive matchup the Mage can't keep up with
+    incoming pressure.
+  * The white ability costs 1 life every time; chip-life from your
+    own activations adds up.
+  * The black ability puts a -1/-1 counter on your own creature, a
+    real cost on small bodies and a steady drain on big ones.
+  * Triple-color WUB cost locks the Mage to Esper-identity decks.
+  * No offensive output -- the Mage doesn't pressure the opponent at
+    all.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wandering Mage is a marginal Esper toolbox creature. As a three-mana
+0/3 with three small damage-prevention modes, it has a hard time
+keeping pace with Commander's scale -- 1 or 2 damage prevented per
+activation is essentially irrelevant against the burn finishers,
+infinite-damage combos, and Voltron Commander damage that ends games
+in the format.
+
+Commanders that might give it a slot: Cleric tribal builds (Orah,
+Skyclave Hierophant for BW; Trelasarra, Moon Dancer for GW only --
+not WUB) and Wizard tribal builds (Inalla, Archmage Ritualist; Adrix
+and Nev, Twincasters for blue-green only) where the creature-type
+synergies matter on top of the prevention effects. Esper "answer
+everything" shells (Sen Triplets, Aminatou the Fateshifter, Zur the
+Enchanter) could fit it as flavor, but better defensive options
+exist.
+
+The -1/-1 counter cost on the black ability has some interaction with
+Hapatra, Vizier of Poisons (BG, wrong colors) or the various -1/-1
+counter shells, but again the colors don't line up. In dedicated
+Esper Commander it's a stand-alone toolbox slot more than a synergy
+hub.
+
+In cEDH the Mage has no role; its trickle-damage prevention is too
+small for the format's burst-damage finishes.
+
+CONCLUSION
+----------
+Wandering Mage is a flavorful but underpowered Reserved List Esper
+toolbox creature whose damage-prevention modes are too small to keep
+up with modern Commander. Its Cleric / Wizard tribal tags and Esper
+color identity preserve a small flavor niche, but in any serious
+build the card is below the bar.
+
+Sources
+-------
+  * Scryfall, Wandering Mage:
+    https://scryfall.com/search?q=%21%22Wandering+Mage%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

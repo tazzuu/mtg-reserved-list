@@ -1,0 +1,102 @@
+STORM SPIRIT
+============
+
+CARD DETAILS
+------------
+Name:        Storm Spirit
+Mana Cost:   {3}{G}{W}{U}
+Type:        Creature — Elemental Spirit
+Oracle Text: Flying
+             {T}: This creature deals 2 damage to target creature.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Storm Spirit is a six-mana Bant (GWU) Elemental Spirit (a 2/2 in
+its original Ice Age printing) with flying and a tap ability that
+deals 2 damage to a target creature. The pinger ability is free
+to activate -- no mana required, just a tap -- and produces a
+respectable 2 damage rather than the typical 1 of Prodigal-Sorcerer-
+style designs.
+
+Functionally, Storm Spirit is an evasive 2/2 attacker with a
+recurring "deal 2 damage to a creature" trigger every turn. The
+damage can only be aimed at creatures (not players or planeswalkers),
+which limits the card to a removal / utility role rather than a
+clock or burn finisher.
+
+Key strengths:
+  * Repeatable 2 damage to a creature once per turn, free of mana
+    cost (just a tap).
+  * Flying body provides evasion and air-defense.
+  * Two damage is enough to kill most utility creatures in a
+    single activation -- Birds of Paradise, Llanowar Elves, Mother
+    of Runes, Snapcaster Mage, Selfless Spirit, etc.
+  * Untap effects (Quicksilver Dagger-style synergies, Maddening
+    Imp untappers, Seedborn Muse) let you ping multiple times per
+    turn cycle.
+
+Mechanical drawbacks:
+  * Six-mana three-color cost ({3}{G}{W}{U}) is harsh on
+    consistency -- needs a Bant or 4/5-color mana base.
+  * 2/2 body is fragile for a six-mana investment.
+  * Can only target creatures -- can't pressure life totals or
+    burn down planeswalkers.
+  * Summoning sickness delays the first activation by a turn.
+  * Two damage is too small to threaten large Commander threats
+    without doubling effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Storm Spirit is a niche utility creature in Bant or 4/5-color
+Commander decks. As a 99 in Chulane, Teller of Tales; Roon of the
+Hidden Realm; Derevi, Empyrial Tactician; Atraxa, Praetors' Voice;
+or Kynaios and Tiro of Meletis, it provides a flying body plus
+recurring small-creature removal -- a respectable utility profile
+for the six-mana cost.
+
+The flying body matters: even without the tap ability the Spirit
+can chump-attack or chump-block in the air, and the recurring ping
+clears one small utility creature per turn. Combined with untap
+effects (Seedborn Muse, Wilderness Reclamation-adjacent effects
+that grant untaps, Awakening), Storm Spirit becomes a multi-ping
+removal engine.
+
+Compared to legal alternatives, the Spirit is outclassed in raw
+power by Walking Ballista (any number of targets, scales with
+counters), Cunning Sparkmage (1 damage but flexible, two mana),
+and most modern flying removal-creatures. Its niche is the
+combination of flying evasion plus 2-damage ping, in a Bant color
+identity where direct creature removal is otherwise white-heavy
+exile rather than recurring damage.
+
+Damage-doubling effects (Furnace of Rath, Gratuitous Violence,
+Fiery Emancipation) push the ping into actual removal range for
+mid-size creatures (4 / 6 / 6+ damage respectively). In a deck
+running such doublers, Storm Spirit becomes meaningfully better.
+
+CONCLUSION
+----------
+Storm Spirit is a niche but legitimately useful Bant flying utility
+creature with a recurring 2-damage ping aimed at creatures. In a
+metagame with small-utility-creature-heavy opponents and a
+multicolor mana base, it's a tech inclusion with charming flavor.
+Reserved List, modest play value, sees the most use as a value
+pinger in Bant blink / flicker shells.
+
+Sources
+-------
+  * Scryfall, Storm Spirit:
+    https://scryfall.com/search?q=%21%22Storm+Spirit%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

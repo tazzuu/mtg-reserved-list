@@ -1,0 +1,100 @@
+RADIANT, ARCHANGEL
+==================
+
+CARD DETAILS
+------------
+Name:        Radiant, Archangel
+Mana Cost:   {3}{W}{W}
+Type:        Legendary Creature — Angel
+Oracle Text: Flying, vigilance
+             Radiant gets +1/+1 for each other creature on the battlefield with flying.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Radiant, Archangel is a five-mana 4/4 flying, vigilance legendary Angel whose
+power and toughness scale with every other flying creature on the battlefield.
+With two other flyers in play she is already a 6/6 evasive threat for five
+mana, and with four she is an 8/8 -- well above curve for white. As a legend
+she is also eligible to be a Commander, which is the role most players will
+actually slot her into today.
+
+The effect is a static ability, so it works in combat math, around removal,
+and stacks with other anthem effects (Honor of the Pure, Coat of Arms, Door of
+Destinies on Angels). Because she counts "other creature on the battlefield
+with flying" -- not just creatures you control -- opposing flyers feed her
+size too, which is a meaningful asymmetric upgrade in any pod with a flyers
+deck across the table. Utility flyers such as tokens, Spirit/Bird producers,
+and even your ramp Angels (e.g., a Dragonlord Ojutai) all add to her power
+and toughness. Vigilance lets her attack and still untap to block, which
+matters since her size scales with the whole table's flyer count.
+
+Key strengths:
+  * Free anthem-for-self that scales with EVERY flyer on the battlefield,
+    including opponents' -- a rare asymmetric upgrade in white.
+  * Evasive body in her own right -- flying makes her hard to chump and easy
+    to swing past ground stalls in multiplayer.
+  * Vigilance lets her attack and still untap to block.
+  * Eligible commander for an Angel or "go-wide flyers" deck.
+  * No activation cost, no upkeep, no echo cost -- her bonus is pure static.
+
+Mechanical drawbacks:
+  * Five mana for a 4/4 with no other flyers on the battlefield is a poor
+    rate in 2026.
+  * Legend rule keeps you to one copy on the battlefield.
+  * Counting opponents' flyers cuts both ways -- a wipe that kills the
+    table's flyers also shrinks her back to 4/4.
+  * No protection, no hexproof, no ward -- a Path to Exile or Swords to
+    Plowshares ends her cheaply.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Radiant, Archangel is a perfectly serviceable budget-tier Angel-
+or flyers-tribal commander. The 99 of an Angel deck typically already wants
+cards like Lyra Dawnbringer, Sephara, Sky's Blade, and Archangel of Thune;
+Radiant rewards exactly the kind of board state those decks already build.
+She is, however, outclassed at the command zone by more modern designs --
+Giada, Font of Hope, Kaalia of the Vast, and Sigarda, Host of Herons all
+offer more inherent card-advantage or tempo than Radiant does.
+
+Where she shines is as a 99 in a deck whose commander is a flyers payoff
+(Derevi, Empyrial Tactician; Kangee, Aerie Keeper; The Ur-Dragon for a
+Dragons twist), or as a "tier 3, theme-first" Angel commander for casual
+pods. A 6/6 to 10/10 flyer for five mana that turns on more anthem-style
+math is genuinely a real clock, and unlike many of Urza's Legacy's other
+Reserved-List Angels she has no echo or upkeep tax.
+
+The Reserved List status is the practical wrinkle. There is no functional
+reprint coming, and the original Urza's Legacy printing -- with its iconic
+DiTerlizzi art -- carries a meaningful collector premium versus an equivalent
+new-frame Angel. Players who already own one have a fine casual commander;
+players who don't should weigh whether the card is doing anything that
+Lyra Dawnbringer, Serra the Benevolent, or Giada doesn't do better and
+cheaper.
+
+CONCLUSION
+----------
+Radiant, Archangel is a solid, on-theme Angel/flyers payoff that ages
+reasonably well: the static anthem is free and uncounterable once she resolves,
+and as a legend she has a clear home in the command zone of casual Angel
+decks. She is not pushed by 2026 standards -- newer Angels offer card draw,
+lifegain, or built-in protection she lacks -- but she is unambiguously legal
+in Commander, mechanically clean, and a perfectly reasonable build-around for
+players who like the flavor.
+
+Sources
+-------
+  * Scryfall, Radiant, Archangel:
+    https://scryfall.com/search?q=%21%22Radiant%2C%20Archangel%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

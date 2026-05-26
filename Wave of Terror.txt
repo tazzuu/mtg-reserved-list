@@ -1,0 +1,122 @@
+WAVE OF TERROR
+==============
+
+CARD DETAILS
+------------
+Name:        Wave of Terror
+Mana Cost:   {2}{B}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of your draw step, destroy each creature with mana value equal to the number of age counters on this enchantment. They can't be regenerated.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wave of Terror is a three-mana ({2}{B}) black enchantment that, each
+turn, destroys every creature in the game whose mana value is exactly
+equal to the number of age counters on it. It uses cumulative upkeep
+{1}, so each of your upkeeps adds an age counter and you must pay
+that many {1} (generic) mana to keep the enchantment in play.
+
+The interaction sequence each turn is:
+  1. Beginning of your upkeep: add an age counter, then pay {1} per
+     counter or sacrifice Wave of Terror.
+  2. Beginning of your draw step: destroy each creature with mana
+     value EQUAL to the current age counter total. They can't be
+     regenerated.
+
+So immediately after entering, on your next upkeep Wave of Terror
+has 1 age counter (you pay {1} or sacrifice), and on the next draw
+step it destroys every 1-mana-value creature in play. The following
+turn it has 2 counters, you pay {2}, and 2-mana-value creatures
+die. By age 5, you're paying {5} per upkeep and sweeping every
+mana-value-5 creature (including most commanders).
+
+The destruction rule is important: it kills creatures whose mana
+value is EXACTLY equal to the counter total, not less than or equal.
+That makes Wave of Terror a "sliding window" sweeper that wipes one
+mana value at a time -- 1-drops on the first wipe, 2-drops on the
+second, and so on. It will NOT retroactively kill 1-drops on the
+turn the counter is 2; once you've passed a given mana value, that
+mana value is safe forever (from this Wave, at least). Token
+creatures with mana value 0 are never hit because the counter total
+never equals 0 after the first upkeep.
+
+The "can't be regenerated" clause is a strict upgrade over plain
+destruction effects and shuts down older regeneration-based
+defenses, but indestructibility, protection from black, and bounce
+still save targeted creatures.
+
+Key strengths:
+  * Punishes go-wide and small-creature strategies one mana value at
+    a time.
+  * "Can't be regenerated" overrides regeneration shields.
+  * Three-mana initial cost is very cheap for a sweeper enchantment.
+  * Black enchantment plays into recursion-based shells.
+  * Cumulative upkeep is paid in generic mana, so any color of mana
+    can keep it alive.
+
+Mechanical drawbacks:
+  * Only kills creatures whose mana value EXACTLY matches the
+    counter total -- a creature that survives one wipe is forever
+    immune to that wave's later destructions.
+  * Trigger is your draw step only, so it fires once per turn cycle
+    (not on each opponent's end step).
+  * Cumulative upkeep escalates: at age 5 you're paying {5} every
+    upkeep just to keep the enchantment in play.
+  * Destroy effect, so indestructibility, protection from black,
+    and exile all bypass it.
+  * Token creatures (mana value 0) are essentially immune.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wave of Terror is a flavorful and effective mass-removal piece for
+mono-black control or attrition-style decks. The three-mana entry
+cost is quite cheap for an enchantment that sweeps creatures over
+multiple turns, and the generic-mana cumulative upkeep makes it
+splashable in any deck that touches black.
+
+The "exactly equal" mana-value clause is a real planning constraint.
+In dedicated control / wipe shells (K'rrik, Son of Yawgmoth; Toshiro
+Umezawa; Sheoldred, Whispering One), you can plan around it -- hold
+your own creatures off until the relevant wave has passed, or run
+indestructible / hexproof finishers that survive the sweeps. With
+proliferate (Atraxa, Praetors' Voice; Karn's Bastion; Inexorable
+Tide) you can add extra age counters between draw steps to skip
+mana-value tiers you don't want hit -- a real synergy.
+
+Compared to one-shot mono-black sweepers (Toxic Deluge, Black Sun's
+Zenith, Damnation, Languish), Wave of Terror is slower and more
+selective but renewable -- a multi-turn sweeper that escalates
+naturally. It also slots into recursion shells where, if you have
+to let it die to skip an upkeep, you can return it with a Replenish
+analog or Enchantress recursion later.
+
+In cEDH it's too slow and conditional -- the format ends before
+the sweep cycle reaches relevant mana values.
+
+CONCLUSION
+----------
+Wave of Terror is a unique escalating board-wipe enchantment for
+mono-black or black-inclusive Commander decks. Its three-mana entry
+and generic-mana upkeep make it cheap to deploy and maintain, while
+its mana-value-equals-counters trigger gives it a planning-puzzle
+flavor that rewards smart deck-building. A solid Reserved List
+niche pick for control and attrition shells.
+
+Sources
+-------
+  * Scryfall, Wave of Terror:
+    https://scryfall.com/search?q=%21%22Wave+of+Terror%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

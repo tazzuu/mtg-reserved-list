@@ -1,0 +1,81 @@
+EYE OF SINGULARITY
+==================
+
+CARD DETAILS
+------------
+Name:        Eye of Singularity
+Mana Cost:   {3}{W}
+Type:        World Enchantment
+Oracle Text: When this enchantment enters, destroy each permanent with the same name as another permanent, except for basic lands. They can't be regenerated.
+             Whenever a permanent other than a basic land enters, destroy all other permanents with that name. They can't be regenerated.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Eye of Singularity enforces a "highlander" rule on the battlefield: only one
+copy of each non-basic-land card name can exist in play. When it enters, it
+destroys all duplicate names. After that, whenever a new permanent enters,
+all other permanents with the same name die.
+
+In Commander, where decks are already singleton, the etb is usually a soft
+effect targeting only token armies, mana rocks shared across players, or
+duplicate Sol Rings. Where it shines is its ongoing trigger: an opponent's
+token-go-wide strategy (Mycoloth, Avenger of Zendikar, Hornet Queen, Squirrel
+Nest, Saproling, etc.) becomes self-destructive -- every token after the first
+destroys the previous tokens of the same name.
+
+Key strengths:
+  * Hard counter to token-based strategies in Commander.
+  * Reasonably costed at four mana for a one-sided token shutdown.
+  * Wipes duplicated mana rocks (every Sol Ring at the table) on etb.
+  * Asymmetric in singleton formats where the controller has no duplicates.
+
+Mechanical drawbacks:
+  * World enchantment -- only one Eye in play at a time across the table.
+  * Symmetric on the controller's own tokens (Spirits, Soldiers, etc.).
+  * Useless against decks with no token output and no duplicate effects.
+  * Etb destroys the controller's own duplicates too.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Eye of Singularity is a strong piece of token hate in white-based decks expecting
+heavy token/Saproling/Treasure/Clue/Food metas. Decks like Elesh Norn, Grand
+Cenobite stax shells; Avacyn, Angel of Hope big mana white; or Kambal, Consul
+of Allocation can deploy Eye and shut down go-wide opponents.
+
+It is also a quiet beating against Treasure-token decks (Goldspan Dragon
+ramp, Dockside Extortionist value loops). Every new Treasure destroys the
+previous ones, neutering Dockside-fueled storm lines.
+
+The card is fragile to enchantment removal but cheap to replay; in a long
+game, having Eye in the command zone of strategy can absolutely tilt a token
+matchup. Outside the right meta call, the card sits dead and even hurts the
+controller's own duplicate-named tokens (which is rare in singleton Commander
+but happens with Saproling makers).
+
+In cEDH it is a marginal hate piece against specific tokens-based combo
+shells; mostly outclassed by faster permanent answers.
+
+CONCLUSION
+----------
+Eye of Singularity is one of the most flavorful hate cards in white's history:
+a "singletons only" enforcement that punishes token strategies and duplicated
+mana rocks. In token-heavy metas it is a strong, cheap answer; in other metas
+it is dead. Niche but powerful when correctly metagamed.
+
+Sources
+-------
+  * Scryfall, Eye of Singularity:
+    https://scryfall.com/search?q=%21%22Eye%20of%20Singularity%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

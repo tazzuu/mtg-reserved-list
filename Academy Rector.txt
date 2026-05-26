@@ -1,0 +1,84 @@
+ACADEMY RECTOR
+==============
+
+CARD DETAILS
+------------
+Name:        Academy Rector
+Mana Cost:   {3}{W}
+Type:        Creature — Human Cleric
+Oracle Text: When this creature dies, you may exile it. If you do, search your library for an enchantment card, put that card onto the battlefield, then shuffle.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Academy Rector is one of the most famous tutor effects ever printed because it
+finds an enchantment AND puts it directly onto the battlefield -- skipping the
+"draw it, then cast it" step and skipping the mana cost of whatever enchantment
+it fetches. The trigger is a dies-trigger (technically "put into a graveyard
+from the battlefield"), so it pairs naturally with any sacrifice outlet and is
+also triggered by ordinary combat, board wipes, and targeted removal.
+
+Because the Rector grabs ANY enchantment, the ceiling of the card scales with
+the format's enchantment pool. In Commander this includes pieces like Omniscience,
+Necropotence, Sigil of the Empty Throne, Doomsday-style locks, Approach-of-the-
+Second-Sun-style Form of the Dragon plans, and -- most notoriously -- the
+Replenish / Opalescence shells that defined Urza-block Standard.
+
+Key strengths:
+  * Cheats an enchantment into play, bypassing its mana cost entirely.
+  * Triggers on any death, so a sacrifice outlet turns it into a reliable tutor.
+  * White, so castable in any deck that touches white.
+  * Color-of-pie appropriate: white has historically been the strongest
+    enchantment color, so the pool of targets is enormous.
+
+Mechanical drawbacks:
+  * Four mana for a 1/2 body that does nothing immediately is fragile.
+  * The trigger goes on the stack and can be countered (Stifle, Disallow).
+  * Requires either a sacrifice outlet or a removal spell from the opponent to
+    actually fire -- naked Rector just sits there.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Academy Rector is a premier enchantment-toolbox card. Pair it
+with a free sacrifice outlet (Phyrexian Altar, Viscera Seer, Carrion Feeder) or
+a recursion engine and it becomes one of the best tutors white has access to.
+Decks built around it routinely fetch Omniscience to combo off, Pattern of
+Rebirth chains, or Greater Auramancy/Sterling Grove protection packages.
+
+It is a staple of enchantress decks (Sythis, Tuvasa, Daxos the Returned), and
+shows up in any white combo deck that needs an enchantment to land for free.
+In the Heliod, Sun-Crowned + Walking Ballista combo decks, Rector can find
+Heliod itself. The card is also a strong "removal as resource" piece: if an
+opponent kills it, you get a free enchantment anyway, so spending a Swords or
+Path on it is usually a bad trade for the controlling player.
+
+The main constraint is price and availability. Academy Rector has had judge-
+promo and Masters-set printings (Conspiracy, Ultimate Masters), so it is more
+accessible than most Reserved List cards, but the original Urza's Destiny
+printing itself is locked by the Reserved List.
+
+CONCLUSION
+----------
+Academy Rector is a defining white tutor that has held its value across nearly
+thirty years of Magic because the "fetch an enchantment onto the battlefield"
+ability scales with every new enchantment Wizards prints. In Commander it is a
+top-tier enabler for any enchantment-themed or white combo deck, and is fully
+legal. For a Reserved List card it is unusually accessible thanks to the
+Ultimate Masters reprint of the non-RL-locked frame.
+
+Sources
+-------
+  * Scryfall, Academy Rector:
+    https://scryfall.com/search?q=%21%22Academy+Rector%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

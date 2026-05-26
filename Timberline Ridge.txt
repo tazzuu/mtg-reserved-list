@@ -1,0 +1,101 @@
+TIMBERLINE RIDGE
+================
+
+CARD DETAILS
+------------
+Name:        Timberline Ridge
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land doesn't untap during your untap step if it has a depletion counter on it.
+             At the beginning of your upkeep, remove a depletion counter from this land.
+             {T}: Add {R} or {G}. Put a depletion counter on this land.
+
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Timberline Ridge is the Gruul (RG) entry in the Ice Age depletion land
+cycle. Unlike its older oracle wording (which sacrificed the land after
+two taps), the modern templating gives Timberline Ridge a recurring,
+non-destructive depletion loop: tap to produce {R} or {G}, put a
+depletion counter on it. The next untap step it doesn't untap (because
+of the counter). At your next upkeep the counter comes off, and the
+following untap step the land untaps normally. So the practical pattern
+is: tap turn N for mana, sit idle on turn N+1, tap again on turn N+2,
+and so on.
+
+Net result: Timberline Ridge produces RG-fixing mana every other turn,
+permanently. It never self-destructs in the modern wording -- the
+sacrifice clause is gone.
+
+In 2026 Commander, RG mana fixing has a deep bench: Taiga (original
+dual), Stomping Ground (shock), Karplusan Forest (pain), Copperline
+Gorge (fast), Rootbound Crag (check), Cinder Glade (Battle), Game
+Trail, Wooded Foothills (fetch), Sheltered Thicket (cycle), Kazandu
+Refuge, Naya Panorama, and so on. Most are untapped on every turn.
+
+Key strengths:
+  * Two-color RG fixing in a single land slot.
+  * Permanent (no longer self-destructs).
+  * Reserved List collectible.
+
+Mechanical drawbacks:
+  * Only available every other turn (turn N tap, turn N+1 idle).
+  * No basic land types, no fetch land synergy.
+  * Crucible of Worlds / Ramunap Excavator effects don't help (no
+    death = no recursion benefit).
+  * Outclassed by every RG dual that is untapped every turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Timberline Ridge is unplayable in serious modern Commander. A Gruul
+deck has every reason to choose Taiga, Stomping Ground, Karplusan
+Forest, Copperline Gorge, Rootbound Crag, Cinder Glade, Wooded
+Foothills (fetch), or any one of the dozen better RG lands available
+that produce mana every turn.
+
+The depletion mechanic specifically interacts poorly with basic-search
+effects (no basic types) and is functionally an "every other turn"
+land. Even compared to ETB-tapped lands like Stomping Ground (which
+can be played untapped for 2 life), Timberline Ridge produces less
+total mana over a game.
+
+Its only genuine upgrade from the old wording is that it no longer
+self-destructs, so its long-term value in a stax / land-disruption
+meta improves marginally. In a deck with proliferate effects (which
+would speed up depletion counter accumulation, making it WORSE) it
+remains poor.
+
+Reserved List status preserves Timberline Ridge's collector value. Its
+practical play value remains nearly nil.
+
+For Old School 93/94, Timberline Ridge is a legal RG fixing option in
+formats where Taiga is banned or unavailable, but is strictly inferior
+to Taiga on every axis.
+
+CONCLUSION
+----------
+Timberline Ridge is a Reserved List collector's piece with limited
+modern Commander play value. The depletion mechanic restricts it to
+every-other-turn mana production, and the lack of basic land types
+removes fetch / ramp synergy. The modern oracle update at least
+prevents self-destruction, but the card is still well below the rate
+of every modern RG dual. A collector's piece, not a deckbuilding
+choice.
+
+Sources
+-------
+  * Scryfall, Timberline Ridge:
+    https://scryfall.com/search?q=%21%22Timberline+Ridge%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

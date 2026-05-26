@@ -1,0 +1,97 @@
+MOX JET
+=======
+
+CARD DETAILS
+------------
+Name:        Mox Jet
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}: Add {B}.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Jet is the black member of the original Mox cycle from Alpha -- a
+zero-mana artifact that taps for one black mana, with no drawback, no
+condition, and no upkeep. It is one of the Power Nine, alongside Black Lotus,
+the four other Moxen, Time Walk, Timetwister, and Ancestral Recall, and it
+represents one of the most efficient mana sources ever printed in Magic.
+
+Black mana specifically is the engine fuel for many of Magic's most format-
+defining spells: Dark Ritual chains, Necropotence, Hymn to Tourach, Demonic
+Tutor, Vampiric Tutor, Imperial Seal, Bitterblossom, Yawgmoth's Will. Mox Jet
+on turn one accelerates the controller into a turn-one Dark Ritual into a
+turn-one Hypnotic Specter or Necropotence, which is the explosive cascade
+that defined black mid-1990s Type 1 / Vintage play.
+
+In a vacuum, the rate is essentially the same as every Mox: free to cast,
+taps for one colored mana, no downside. The reason it matters across
+formats is the strength of the spells you can chain off of it.
+
+Key strengths:
+  * Free to cast and free to maintain; produces {B} every turn forever.
+  * Enables turn-one acceleration plays in any black deck.
+  * Pairs especially well with one-mana black tutors and Dark Ritual chains.
+
+Mechanical drawbacks:
+  * Restricted in Vintage (one copy per deck) and banned in Commander.
+  * Reserved List, so functionally unreprintable; market prices are extreme.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mox Jet is banned in Commander. The Commander rules committee bans the
+entire Power Nine on the grounds of explosive turn-one acceleration, scarcity,
+and price -- the same rationale used for Black Lotus and the other Moxen. The
+ban is not under consideration for change, and the Reserved List guarantees
+the card will never be functionally reprinted.
+
+Legal substitutes that approximate the "free black mana on turn one" effect:
+  * Mox Diamond: discard a land to put into play, taps for any color. The
+    closest legal Mox-rate effect, though it costs a card.
+  * Mox Opal: free if you have metalcraft (three artifacts).
+  * Chrome Mox: imprint a card from hand to power it.
+  * Lotus Petal: {0}, sacrifice for one mana of any color (one shot).
+  * Mana Crypt: free, taps for {2} colorless, dings you for 3 randomly.
+  * Sol Ring: auto-include {1} two-mana ramp.
+  * Dark Ritual: {B}, add {B}{B}{B} -- a different shape of acceleration, but
+    arguably the most "Mox Jet replacement" black ramp in the format because
+    it specifically accelerates into the turn-one explosive plays.
+  * Cabal Ritual: {1}{B}, add {B}{B}{B} (or {B}{B}{B}{B}{B} with threshold).
+  * Bubbling Muck: {1}{B}, each Swamp adds {B} in addition to its other
+    abilities until end of turn -- a temporary Mox-Jet-on-every-Swamp.
+
+For mono-black or black-heavy Commander decks, the legal package above
+provides much of what Mox Jet would have provided. The card-slot constraints
+of singleton Commander mean you rarely "miss" Mox Jet -- you just play Sol
+Ring, Mana Crypt, Mox Diamond, and Dark Ritual instead.
+
+Pricing: Mox Jet is one of the more expensive Power Nine cards, in part
+because of its color identity (black is a popular Commander color) and in
+part because of supply scarcity. Played copies start in the low five-figure
+range, and pristine Alpha copies clear $50,000 routinely.
+
+CONCLUSION
+----------
+Mox Jet is one of the most format-defining mana sources ever printed and is
+banned in Commander, restricted in Vintage, and banned in Legacy. The
+Reserved List ensures it will never be functionally reprinted. For a
+Commander player who wants the effect, the legal substitute package -- Mox
+Diamond, Mox Opal, Chrome Mox, Mana Crypt, Sol Ring, Dark Ritual -- covers
+most of the gap.
+
+Sources
+-------
+  * Scryfall, Mox Jet:
+    https://scryfall.com/search?q=%21%22Mox+Jet%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

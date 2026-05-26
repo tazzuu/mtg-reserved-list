@@ -1,0 +1,98 @@
+AFIYA GROVE
+===========
+
+CARD DETAILS
+------------
+Name:        Afiya Grove
+Mana Cost:   {1}{G}
+Type:        Enchantment
+Oracle Text: This enchantment enters with three +1/+1 counters on it.
+             At the beginning of your upkeep, move a +1/+1 counter from this enchantment onto target creature.
+             When this enchantment has no +1/+1 counters on it, sacrifice it.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Afiya Grove is a slow-rolled creature buff: pay {1}{G} once, then over
+three of your upkeeps you must move a +1/+1 counter from the Grove onto
+any creature. The upkeep migration is not optional, and once the Grove
+empties out it sacrifices itself, so the card has a hard built-in lifespan
+of exactly three upkeeps. Total output is three +1/+1 counters
+distributed across three turns for two mana -- excellent rate per counter
+at the cost of slow tempo.
+
+The flexibility is real: you can spread the counters across three
+different creatures, including political plays onto an opponent's creature
+to redirect aggression. There is no restriction on whose creature receives
+the counter (the card just says "target creature"), which makes it a
+political tool in multiplayer. And because the buffs come as counters,
+they synergize with proliferate, Hardened Scales-style multipliers, and
+creature-type strategies that care about size.
+
+The mandatory upkeep trigger is worth noting: if you have no legal target
+creature when the trigger resolves, the counter stays on the Grove (the
+move has no target), buying you time. But if any creature exists on the
+battlefield, you must pick a target -- including an opponent's creature
+if you have no creatures of your own.
+
+Key strengths:
+  * Excellent rate -- three +1/+1 counters distributed for only {1}{G}.
+  * Counters trigger and feed proliferate, Doubling Season, Hardened
+    Scales, and Pir, Imaginative Rascal.
+  * Can buff any creature, allowing political plays.
+
+Mechanical drawbacks:
+  * One counter per upkeep is glacially slow.
+  * Self-sacrifices when empty -- a hard three-upkeep lifespan, no parking
+    it as a permanent.
+  * Mandatory trigger means you can be forced to buff an opposing creature
+    if you have nothing of your own on the board.
+  * Vulnerable to enchantment removal before all counters are spent.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Afiya Grove is a fringe inclusion in dedicated +1/+1 counters Commander
+decks. The two-mana cost is genuinely cheap, but it competes with more
+flexible options. The Ozolith costs {1} and accumulates counters from
+dying creatures with no upper limit. Hardened Scales and Branching
+Evolution multiply counters you already produce. Inspiring Call protects
+them. Compared to those, three counters spread across three turns -- and
+the Grove self-destructing afterward -- is a moderate rate.
+
+Where the Grove gets interesting is proliferate. In an Atraxa, Praetors'
+Voice or Roalesk, Apex Hybrid deck, proliferating the Grove itself adds
+counters to it and extends its lifespan beyond the default three upkeeps,
+turning it into a longer-running counter battery. It is essentially a
+slow drip of fuel into your proliferate engine, with the upside that it
+can also feed counters onto a target creature each turn.
+
+Outside of dedicated counter strategies, the card is too slow. The same
+two mana can buy you a single Llanowar Reborn, Power Conduit, or
+Throne of the God-Pharaoh-style permanent that does more work in the
+same slot.
+
+CONCLUSION
+----------
+Afiya Grove is a charming, slow value engine that asks you to wait three
+turns to extract its full payoff. In a +1/+1 counter or proliferate
+Commander deck it has a thin lane as a counter battery, but virtually
+every modern counter-producer outclasses it on raw efficiency. As a
+Reserved List card it is more interesting as a relic of early
+counter-themed design than as a deck-building staple.
+
+Sources
+-------
+  * Scryfall, Afiya Grove:
+    https://scryfall.com/search?q=%21%22Afiya+Grove%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

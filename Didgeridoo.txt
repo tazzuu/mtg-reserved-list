@@ -1,0 +1,116 @@
+DIDGERIDOO
+==========
+
+CARD DETAILS
+------------
+Name:        Didgeridoo
+Mana Cost:   {1}
+Type:        Artifact
+Oracle Text: {3}: You may put a Minotaur permanent card from your hand onto the battlefield.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Didgeridoo is a one-mana artifact whose activated ability lets you cheat
+Minotaur permanents into play directly from your hand for {3} -- no tap
+required, no creature-type restriction beyond "Minotaur permanent." The
+effect bypasses the actual mana cost of the Minotaur and bypasses the
+stack -- the permanent enters directly without being cast. This means it
+dodges counterspells like Counterspell, Mana Drain, and Force of Will, and
+it lets you put expensive Minotaurs (Boldwyr Heavyweights, Kragma
+Warcaller, Neheb, the Eternal) onto the battlefield for a flat three-mana
+activation regardless of their printed cost.
+
+Because there is no tap requirement, you can technically activate the
+ability multiple times in a single turn provided you have the mana and
+multiple Minotaur cards in hand. The activation is an activated ability of
+a non-mana, non-loyalty type, so it can be activated at instant speed --
+notably useful for end-of-turn surprise drops. The "permanent" wording (as
+opposed to "creature") is broader than typical tribal-cheat artifacts: it
+covers any Minotaur-typed permanent card, including the rare Minotaur
+enchantments or other Minotaur permanent types that exist.
+
+The card is the centerpiece of any Minotaur tribal deck. Drop Didgeridoo
+on turn one, then on a subsequent turn pay {3} to drop a five- or six-drop
+Minotaur for less than its printed cost. The fact that the Minotaur
+"enters the battlefield" rather than being cast also matters for various
+ETB triggers (they all still resolve since ETB is "enters," not "is cast").
+
+Key strengths:
+  * Cheats around mana cost of expensive Minotaurs at a flat {3} per
+    activation.
+  * Dodges counterspells entirely (the Minotaur is put onto the battlefield
+    rather than cast).
+  * Repeatable each turn with no tap requirement -- if you have multiple
+    Minotaurs in hand, you can chain activations.
+  * One-mana cast cost, so it lands turn one and curves perfectly into a
+    turn-two Minotaur cheat with three lands.
+  * Activated ability has no speed restriction (instant-speed by default),
+    enabling end-of-turn deployments.
+
+Mechanical drawbacks:
+  * Requires a Minotaur permanent in hand to activate -- dead card if your
+    draws miss tribal.
+  * Restricted to a narrow tribal type with limited tribal support compared
+    to Elves, Goblins, Slivers, etc.
+  * Vulnerable to artifact removal -- a single Disenchant or Vandalblast
+    shuts the engine off.
+  * Doesn't trigger "cast" triggers on the Minotaur (Storm, prowess,
+    cascade, magecraft).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Didgeridoo is one of a small handful of Homelands cards that actively
+earns its slot in a modern Commander deck. In any Minotaur tribal build --
+Neheb, the Worthy or Neheb, the Eternal as commander are the most natural
+shells -- Didgeridoo is a near-mandatory inclusion. By Theros and Amonkhet,
+Minotaur tribal received enough substantive payoffs (Rageblood Shaman,
+Kragma Warcaller, Felhide Petrifier, Didgeridoo's own old companion Anaba
+Spirit Crafter) to support a coherent tribal list, and the one-mana
+casting cost makes it trivially easy to land on turn one.
+
+The Reserved List status drives Didgeridoo's price -- it is the most
+expensive playable Minotaur tribal piece by a wide margin and one of the
+few Homelands cards with consistent secondary-market demand. WotC cannot
+reprint it functionally. For a Minotaur Commander player, it remains an
+aspirational inclusion: clearly the right card, but acquisition is the
+friction point.
+
+Compared to other tribal cheat enablers:
+  * Cavern of Souls / Boseiju, Who Endures: protect cast spells from
+    counters but don't reduce cost.
+  * Belbe's Portal ({5}): puts a creature of chosen type onto battlefield
+    for {3}, similar effect at a higher artifact cost.
+  * Quicksilver Amulet ({4}): puts any creature card into play for {4} at
+    instant speed.
+  * Elvish Piper ({1}{G}{G}): puts any creature card into play for {G}
+    (with tap restriction).
+
+Didgeridoo at one mana to cast and {3} to activate is one of the cheapest
+"put a creature into play from hand" enablers available, with the
+restriction that it only works for Minotaurs.
+
+CONCLUSION
+----------
+Didgeridoo is the rare Homelands card that is unambiguously good in its
+intended role. At one mana to cast and {3} per activation (no tap), it is
+the centerpiece tribal-cheat artifact for Minotaur decks in Commander and
+is well worth running. Reserved List status makes it unique and not cheap,
+but for a Minotaur tribal Commander player it is the correct slot.
+
+Sources
+-------
+  * Scryfall, Didgeridoo:
+    https://scryfall.com/search?q=%21%22Didgeridoo%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

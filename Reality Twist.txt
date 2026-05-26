@@ -1,0 +1,89 @@
+REALITY TWIST
+=============
+
+CARD DETAILS
+------------
+Name:        Reality Twist
+Mana Cost:   {U}{U}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1}{U}{U} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             If tapped for mana, Plains produce {R}, Swamps produce {G}, Mountains produce {W}, and Forests produce {B} instead of any other type.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Reality Twist is a three-blue ({U}{U}{U}) enchantment with cumulative
+upkeep {1}{U}{U} that scrambles the colors of basic land mana production.
+When tapped for mana, Plains produce {R}, Swamps produce {G}, Mountains
+produce {W}, and Forests produce {B} instead of any other type. Islands
+are unaffected, so blue mana continues to flow normally for the
+controller. Effectively this swaps W<->R and B<->G across the affected
+basics while leaving Islands intact.
+
+The card's purpose was a multi-color disruption spell that breaks mono-
+color decks' mana bases. In a 1995 environment where mono-color decks
+were common, Reality Twist could be a devastating soft-lock against a
+Mono-White or Mono-Red deck.
+
+Key strengths:
+  * Highly disruptive against mono-color or two-color decks reliant on
+    one or two basic types.
+  * Leaves Islands untouched, so your own blue deck still functions.
+  * Sits in mono-blue's color identity natively.
+
+Mechanical drawbacks:
+  * Triple-blue casting cost ({U}{U}{U}) locks the card to mono-blue
+    or heavy-blue decks.
+  * Cumulative upkeep {1}{U}{U} is brutal -- the second upkeep already
+    costs {2}{U}{U}{U}{U} total, the third {3}{U}{U}{U}{U}{U}{U}, and
+    so on. Without Solemnity or counter-removal support, Reality Twist
+    will typically be sacrificed within two or three upkeeps.
+  * Modern Commander mana bases mostly use dual lands, fetches, and
+    non-basics -- Reality Twist only affects basic lands, which are a
+    shrinking fraction of typical Commander mana bases.
+  * Doesn't stop mana fixing from non-basic lands, treasure tokens, mana
+    rocks, or Forest-to-anywhere ramp.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Reality Twist is a niche stax / mana disruption piece in mono-blue
+Commander shells. In a deck like Talrand, Sky Summoner; Thassa, Deep-
+Dwelling; Empress Galina; or any mono-blue stax build, Reality Twist
+disrupts opponents' mana bases. The Solemnity combo (which prevents age
+counters from being placed) renders the cumulative upkeep completely
+irrelevant, transforming Reality Twist into a permanent fixture for
+{U}{U}{U} -- a very real synergy for stax shells.
+
+The main limitation is the prevalence of dual lands and treasure-based
+ramp in 2026 Commander. A typical Commander mana base might run 10-15
+basic lands and 20-25 non-basics; Reality Twist only scrambles the
+basics. Against a heavy-fetch / dual-land deck, the effect is muted.
+
+Against a Snow / Lush basic-heavy deck, Reality Twist is brutal: most of
+their mana production becomes wrong-color. In any pod where you know one
+opponent is running a basic-heavy mana base, it's a tech piece.
+
+CONCLUSION
+----------
+Reality Twist is a niche mana disruption enchantment with real
+applications against basic-heavy mana bases. Combined with Solemnity it
+becomes permanent. Limited by modern mana base diversity but a real
+sideboard / tech piece in mono-blue stax. Reserved List, expensive,
+genuinely interesting.
+
+Sources
+-------
+  * Scryfall, Reality Twist:
+    https://scryfall.com/search?q=%21%22Reality+Twist%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

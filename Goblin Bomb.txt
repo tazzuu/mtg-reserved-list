@@ -1,0 +1,95 @@
+GOBLIN BOMB
+===========
+
+CARD DETAILS
+------------
+Name:        Goblin Bomb
+Mana Cost:   {1}{R}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, you may flip a coin. If you win the flip, put a fuse counter on this enchantment. If you lose the flip, remove a fuse counter from this enchantment.
+             Remove five fuse counters from this enchantment and sacrifice it: It deals 20 damage to target player or planeswalker.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Goblin Bomb is a coin-flip win condition: each upkeep, you MAY flip a
+coin -- on a win, add a fuse counter; on a loss, remove one. The flip is
+optional, so you can choose to skip the flip in turns when you're worried
+about losing counters you've already accumulated (though in practice
+you'll usually flip, since you can't gain counters any other way without
+proliferate). Once you have five fuse counters, you can remove them all
+and sacrifice the enchantment to deal 20 damage to target PLAYER or
+PLANESWALKER. The activation cost is just the counters and the sacrifice
+-- no mana required.
+
+Critically, the Bomb cannot target creatures or other permanents -- it's
+strictly a player/planeswalker finisher. That makes it a clean kill on a
+40-life Commander player (20 damage doubled by Commander life total
+isn't a kill alone, though it's a major chunk) and a planeswalker
+nuke for any planeswalker.
+
+Without coin-flip manipulation, the expected number of turns to reach
+five counters is a random walk that takes many turns and is not
+guaranteed to ever resolve. With coin-flip manipulation (Krark's Thumb,
+Okaun & Zndrsplt commanders), you can manufacture wins reliably.
+Krark's Thumb in particular -- flip two coins and ignore one -- turns
+each upkeep into a near-certain counter gain.
+
+Key strengths:
+  * 20 damage to a player is roughly half a Commander life total in one
+    shot; combined with prior damage, frequently lethal.
+  * Hits planeswalkers as well -- a clean answer to any walker on board.
+  * Cheap (two mana) to put down, slow ticker but durable.
+  * No mana required on the activation -- just remove counters and sac.
+  * Excellent in coin-flip themed Commander decks (Okaun & Zndrsplt,
+    Yusri, Fortune's Flame, Krark's Thumb).
+
+Mechanical drawbacks:
+  * Pure variance without coin-flip help -- can take many turns to
+    "charge."
+  * Cannot target creatures or other nonplaneswalker permanents -- not
+    a generic removal spell.
+  * Five counters is a long ramp without manipulation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Goblin Bomb is a centerpiece for coin-flip Commander decks. Okaun &
+Zndrsplt, Eternal Partners is the obvious build: Krark's Thumb plus the
+partner commanders means you flip multiple coins per upkeep and can stack
+fuse counters fast. Yusri, Fortune's Flame also benefits. In any deck
+with proliferate, you can also add fuse counters artificially -- though
+note proliferate adds counters of the type already present, so it works
+nicely on the fuse counters.
+
+Outside of coin-flip / proliferate decks, Goblin Bomb is too random to
+rely on. You'd be better off with Banefire, Comet Storm, or any X-burn
+spell with consistent output.
+
+That said, Goblin Bomb in a dedicated coin-flip deck is a real, satisfying
+win condition. Reserved List + on-flavor + iconic art make it a desirable
+inclusion for collectors and theme players.
+
+CONCLUSION
+----------
+Goblin Bomb is a delightful, variance-driven Reserved List win condition
+that finds a real home in coin-flip Commander decks. In Okaun & Zndrsplt
+or any Krark's Thumb shell, it's a legitimate 20-damage finisher. In any
+other deck, the randomness makes it unreliable. A perfect example of "fun
+beats efficient" design.
+
+Sources
+-------
+  * Scryfall, Goblin Bomb:
+    https://scryfall.com/search?q=%21%22Goblin+Bomb%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

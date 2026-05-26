@@ -1,0 +1,112 @@
+ERTAI, WIZARD ADEPT
+===================
+
+CARD DETAILS
+------------
+Name:        Ertai, Wizard Adept
+Mana Cost:   {2}{U}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: {2}{U}{U}, {T}: Counter target spell.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ertai, Wizard Adept is a three-mana 1/1 mono-blue legendary Wizard whose
+only ability is a repeatable counterspell. For {2}{U}{U} and a tap, the
+controller may counter any target spell on the stack -- effectively a
+hard counter on a stick. The activation requires tapping Ertai, so the
+ability can fire at most once per turn cycle barring untap effects.
+
+The mana cost of the activated ability is the major balancing factor.
+{2}{U}{U} is a four-mana activation that demands double blue, and the
+requirement to tap Ertai means the controller cannot stack multiple
+counters per turn without untap support (Seedborn Muse, Quest for
+Renewal, Awakening, or instant-speed untap spells). Combined with the
+three-mana cost to cast Ertai, the total commitment is seven mana to
+deploy and fire the first counter, which is steep.
+
+That said, a permanent on the battlefield that says "you may counter
+spells" represents ongoing pressure on the entire table -- opponents
+must always play around it or commit to removing it before deploying
+key spells.
+
+Key strengths:
+  * Repeatable hard counter from a permanent.
+  * Counters any spell type, including creatures, planeswalkers, and
+    noncreature spells.
+  * Mono-blue activation makes Ertai splashable in any blue deck without
+    needing white sources.
+  * Strong threat-of-activation effect -- opponents must respect the
+    counter every turn.
+
+Mechanical drawbacks:
+  * 1/1 body is extremely fragile -- dies to any creature or
+    damage-based removal.
+  * Four-mana activation ({2}{U}{U}) is expensive and requires double
+    blue, meaning the controller must hold up significant mana every
+    turn.
+  * Tap requirement on the activation limits use to once per turn cycle
+    without untap support.
+  * Legendary, so no doubling up.
+  * Slow to come online -- gets out-tempoed by anything that resolves
+    before turn three plus the four mana for the first activation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Vintage and Legacy, Ertai is virtually unplayable -- the formats run
+on one- and two-mana counterspells (Force of Will, Daze, Counterspell,
+Spell Pierce), and a fragile three-mana creature whose ability costs
+four more mana cannot compete on rate.
+
+In Commander, Ertai has a small but real niche as a budget mono-blue
+commander or as a 99-card inclusion in Wizard-tribal builds. As a
+commander, he gives a mono-blue deck a guaranteed permanent-based counter
+engine, which can be the backbone of a "stax-style" pillowfort strategy
+alongside cards like Propaganda, Mystic Remora, and Rhystic Study. The
+1/1 body is a problem, but cards like Lightning Greaves, Whispersilk
+Cloak, and Swiftfoot Boots can protect him.
+
+The tap-to-activate clause synergizes well with untap support in blue:
+Seedborn Muse turns Ertai into a counter machine that fires on every
+player's turn, and Quest for Renewal does similar work. Paired with
+Training Grounds, the activation cost drops from {2}{U}{U} to {U}{U} --
+a meaningful efficiency gain.
+
+For modern Commander play, however, there are stronger Wizard commanders
+for similar slots: Talrand, Sky Summoner; Baral, Chief of Compliance;
+Ertai Resurrected (a newer, far stronger Ertai); and Raff Capashen all
+offer better rates or stronger synergies. Ertai, Wizard Adept appeals
+mostly to flavor fans of the Weatherlight saga, players seeking a
+budget "permanent counterspell" effect, or collectors of Reserved List
+Wizards.
+
+Reserved List status keeps the card from being reprinted, but
+secondary-market prices remain modest because demand is limited.
+
+CONCLUSION
+----------
+Ertai, Wizard Adept is a flavorful, recognizable Weatherlight character
+and a functional but slow counter-engine commander in mono-blue. The
+shift to a tap-required ability means he is no longer a multi-counter
+threat in a single turn without untap support, but his per-turn counter
+threat is still a real political tool. He is comfortably outclassed by
+newer Wizards and by dedicated counter-engine cards in modern
+Commander, but he is a legitimate, playable choice for a casual or
+thematic mono-blue Wizard deck.
+
+Sources
+-------
+  * Scryfall, Ertai, Wizard Adept:
+    https://scryfall.com/search?q=%21%22Ertai%2C+Wizard+Adept%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

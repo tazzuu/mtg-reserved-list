@@ -1,0 +1,92 @@
+NORTH STAR
+==========
+
+CARD DETAILS
+------------
+Name:        North Star
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {4}, {T}: For one spell this turn, you may spend mana as though it were mana of any type to pay that spell's mana cost. (Additional costs are still paid normally.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+North Star is a Legends-era mana-fixer that, once activated, lets you spend
+mana as though it were mana of any type to pay one spell's mana cost that
+turn. Activating costs {4} and a tap, and it fixes exactly one spell per
+activation.
+
+The fixing is genuinely universal: a Force of Will ({3}{U}{U}) could be cast
+entirely with colorless mana (or red mana, or any other source) after
+activating North Star. Same for any color combination, including
+heavy-colored cards like Cryptic Command. This was a big deal in Legends, a
+set without modern mana fixing -- and unlike most modern fixers, it allows
+spending any type for any type, not just producing colored mana.
+
+The activation cost is steep, though. You spend {4} and a tap to enable
+fixing for a single spell, and the artifact itself cost {4} to deploy, so
+North Star demands at least eight mana across two turns before it does
+anything. In modern Commander, fixing is essentially solved. Command Tower,
+Path of Ancestry, Reflecting Pool, City of Brass, Mana Confluence, the
+shock and fetch lands, Chromatic Lantern, and Prismatic Omen all provide
+easy access to any color of mana. North Star's once-per-activation
+restriction also means it cannot fix a multi-spell turn without multiple
+expensive activations.
+
+Key strengths:
+  * Universal color fixing -- any spell, any colors, with any mana type.
+  * Colorless artifact, fits any deck regardless of color identity.
+  * Additional costs (life payments, sacrifices) are paid normally and not
+    interfered with.
+
+Mechanical drawbacks:
+  * Four mana up front for the artifact, plus {4} and a tap to activate --
+    eight mana minimum before any spell benefits.
+  * Activation fixes only one spell, so it can't enable a combo turn or
+    storm chain without repeated expensive activations.
+  * Taps to activate, so it competes with other tap effects and can't be
+    used the turn it enters under normal circumstances.
+  * Modern fixing is dramatically cheaper and continuous.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+North Star is essentially a curiosity in modern Commander. Even in five-color
+decks where color fixing matters, Chromatic Lantern (3 mana, fixes EVERY
+land permanently) and Prismatic Omen (3 mana enchantment, all lands are
+every basic type) do the same job better -- they fix every spell every
+turn, not just one per expensive activation.
+
+The only niche where North Star might appear is a heavily-themed Reserved
+List or Legends-set Commander deck (e.g., a Sol'kanar or Princess Lucrezia
+brew that wants original Legends cards for flavor). Even there, the card is
+strictly worse than Lantern in raw function.
+
+There is one obscure interaction worth noting: because North Star allows
+mana to be spent as though it were any type, it can pay for hybrid or
+Phyrexian portions of a cost using colorless mana, which can matter in
+corner-case rules questions but not in real deck-building.
+
+CONCLUSION
+----------
+North Star is a relic of Legends-era mana fixing, completely powercrept by
+modern artifacts and lands. Eight mana minimum to cast and activate, for a
+single spell's worth of fixing, is unplayable when Chromatic Lantern exists
+at three mana with continuous effect. Legal in Commander but never played
+outside of nostalgia builds.
+
+Sources
+-------
+  * Scryfall, North Star:
+    https://scryfall.com/search?q=%21%22North%20Star%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,81 @@
+PHYREXIAN PURGE
+===============
+
+CARD DETAILS
+------------
+Name:        Phyrexian Purge
+Mana Cost:   {2}{B}{R}
+Type:        Sorcery
+Oracle Text: This spell costs 3 life more to cast for each target.
+             Destroy any number of target creatures.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Purge is a four-mana ({2}{B}{R}) sorcery whose total cost scales
+in LIFE -- not mana -- with the number of targets. The mana portion is fixed
+at {2}{B}{R}; the spell additionally costs 3 life more for each target. You
+pick any number of creatures, pay 3 life per target, and destroy them all.
+
+In Commander, where life totals start at 40, three life per target is a real
+but workable cost. Hitting three creatures for nine life and {2}{B}{R} can
+be a better deal than Wrath of God when you only want to clear specific
+threats without losing your own board. The four-mana fixed cost is the
+genuine surcharge: it is markedly more expensive than older readings of the
+card that put the cost at {R}{B}, but the underlying flexibility -- a
+selective sweeper that scales only in life -- remains.
+
+Key strengths:
+  * Fixed four-mana cost for any number of targets -- mana stays flat as
+    the kill count grows.
+  * Targets creatures individually, allowing selective board sweeps that
+    preserve your own creatures.
+  * Hits non-indestructible creatures across the table; only requires
+    "target".
+
+Mechanical drawbacks:
+  * Targets, so it whiffs against hexproof, shroud, and protection.
+  * Three life per creature adds up against wide boards.
+  * Sorcery speed, so no combat tricks or response to abilities.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Phyrexian Purge is a solid niche pick for Rakdos Commander decks that want
+flexible, selective removal at a low mana cost. Compared to Damnation (also
+Reserved-adjacent and now reprinted), Toxic Deluge, and Blasphemous Act, the
+Purge has the advantage of one-sided targeting and the disadvantage of paying
+life and targeting individually.
+
+In a life-loss-as-resource deck (K'rrik, Son of Yawgmoth; Vito; any
+Phyrexian-Arena style shell), the life cost is a feature rather than a
+drawback. K'rrik in particular can reduce mana costs but not life costs, so
+the Purge complements that engine, even letting you keep board control while
+the commander snowballs.
+
+Overall it is a fine but second-tier removal piece in 40-life formats. Most
+Rakdos lists will pick Toxic Deluge first.
+
+CONCLUSION
+----------
+Phyrexian Purge is a flexible Rakdos creature sweeper that trades mana cost
+for life cost. It is a reasonable pick in life-as-resource Commander shells
+and a solid sideboard-style option in Legacy when colors permit. The Reserved
+List status and competition from Toxic Deluge and Blasphemous Act keep it from
+top-tier slots.
+
+Sources
+-------
+  * Scryfall, Phyrexian Purge:
+    https://scryfall.com/search?q=%21%22Phyrexian+Purge%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

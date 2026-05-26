@@ -1,0 +1,83 @@
+AYSEN CRUSADER
+==============
+
+CARD DETAILS
+------------
+Name:        Aysen Crusader
+Mana Cost:   {2}{W}{W}
+Type:        Creature — Human Knight
+Oracle Text: Aysen Crusader's power and toughness are each equal to 2 plus the number of Soldiers and Warriors you control.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aysen Crusader is a four-mana white Human Knight whose power and toughness
+are each equal to 2 plus the number of Soldiers and Warriors you control.
+Critically, the Crusader is a Knight -- it does not have the Soldier or
+Warrior subtype -- so it does NOT count itself. With no other Soldiers or
+Warriors in play it is a 2/2 for four mana; one supporting body makes it a
+3/3, two makes it a 4/4, and so on.
+
+This is a tribal anthem-style payoff for Soldier and Warrior decks, but it
+demands real tribal setup before it earns its mana cost. Note that white
+overlaps strongly with Soldier and (to a lesser degree) Warrior, but Warriors
+are predominantly red, green, and black; in a mono-white shell the Warrior
+half of the trigger rarely matters.
+
+Key strengths:
+  * Counts two creature types (Soldier and Warrior), giving it some
+    flexibility in mixed-tribe builds.
+  * 2/2 baseline ensures it is never literally a 0/0 wreck even alone.
+  * White is the natural home of Soldier tribal, so support is easy to
+    find.
+
+Mechanical drawbacks:
+  * Four mana for a 2/2 body if cast in a vacuum -- abysmal rate.
+  * Does NOT count itself toward its own power and toughness (it is a
+    Knight, not a Soldier or Warrior).
+  * No evasion -- a big Crusader can still be chump-blocked indefinitely.
+  * Dies to any creature removal regardless of size; even a 6/6 dies to
+    Path to Exile.
+  * No anthem effect -- it grows itself but doesn't pump the team.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Aysen Crusader has a marginal role in dedicated
+Soldier tribal lists -- and a niche corner-case role in Soldier/Warrior
+hybrid builds. Decks led by Adeline, Resplendent Cathar; Kytheon, Hero
+of Akros; or Najeela, the Blade-Blossom (Warrior tribal) can use the
+Crusader as a scaling beater behind a wider board, but the four-mana
+cost is a significant tempo cost for a payoff with no anthem or evasion.
+
+It competes -- and loses -- against much better tribal beaters: Knight
+Exemplar (indestructibility for your Knights, though it does not buff
+Soldiers), Worthy Knight (token engine), Field Marshal (anthem for
+Soldiers with first strike), Catapult Master (board control), Preeminent
+Captain (cheats Soldiers into play). Aysen Crusader gives you a single big
+body but no team buff and no evasion. In any optimized list it gets cut for
+one of those alternatives. In casual, theme-heavy Soldier/Warrior lists it
+earns a slot on flavor and as a rare double-tribe payoff.
+
+CONCLUSION
+----------
+Aysen Crusader is a flavorful but unremarkable tribal payoff. It costs four
+mana, scales with your Soldiers and Warriors (not itself), and dies to most
+removal at any size. A reasonable budget or flavor-driven inclusion in a
+Soldier or Warrior deck, nothing more.
+
+Sources
+-------
+  * Scryfall, Aysen Crusader:
+    https://scryfall.com/search?q=%21%22Aysen%20Crusader%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,109 @@
+MINION OF TEVESH SZAT
+=====================
+
+CARD DETAILS
+------------
+Name:        Minion of Tevesh Szat
+Mana Cost:   {4}{B}{B}{B}
+Type:        Creature — Demon Minion
+Oracle Text: At the beginning of your upkeep, this creature deals 2 damage to you unless you pay {B}{B}.
+             {T}: Target creature gets +3/-2 until end of turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Minion of Tevesh Szat is a seven-mana ({4}{B}{B}{B}) black Demon Minion
+with two abilities: a self-damaging upkeep tax of {B}{B} (or take 2
+damage), and a tap ability that gives target creature +3/-2 until end of
+turn. Crucially, the upkeep does NOT sacrifice the Minion if you skip
+paying -- it just deals you 2 damage. The card never destroys itself for
+non-payment, so the "tax" is really an optional life-or-mana toll.
+
+The tap ability is the heart of the card and is open-ended in two
+directions. Pointed at your own creature, it is a +3/-2 pump (good on
+something with high toughness or trample), but the toughness drop means
+it kills your own 1- and 2-toughness creatures outright. Pointed at an
+opponent's creature, it functions as soft removal: any creature with
+toughness 2 or less dies (because power buffs do not save it from the
+-2 toughness reduction), and the +3 power matters only briefly --
+typically the opponent's own creature now hits harder for one turn,
+which can be irrelevant if you intend to kill it via the toughness
+reduction or if you can block it. Effectively, on opposing creatures it
+is a repeatable "kill a 1- or 2-toughness creature" each turn, at the
+cost of giving them +3 power for that turn.
+
+For its seven-mana cost, the body is a vanilla 4/4 (in original
+printing) with no evasion. The card's primary appeal in modern play is
+the repeatable activated ability and the iconic name.
+
+Key strengths:
+  * Repeatable tap-activated soft removal -- kills any creature with
+    toughness 2 or less every turn.
+  * Doubles as a combat trick on your own high-toughness, low-power
+    creature (e.g., a Wall or a deathtouch attacker), turning it into a
+    real attacker.
+  * +3 power on a deathtoucher kills anything it hits.
+  * Upkeep tax is optional -- choose to pay {B}{B} or take 2 damage. The
+    card never self-sacrifices.
+  * In mono-black mana, paying {B}{B} every upkeep is sustainable, and
+    K'rrik turns the toll into 4 life per upkeep, trivial in that shell.
+
+Mechanical drawbacks:
+  * Seven mana for a 4/4 is well below modern rate.
+  * Triple-black is locked into mono-black or near-mono-black manabases.
+  * Upkeep is 2 damage to YOU even if you "skip" it -- that's a chip-
+    damage clock against yourself in a long game.
+  * Tap-activated, so summoning sick on entry and can only fire once per
+    turn.
+  * The +3 power on opposing creatures is a real cost -- combo combat
+    math against you that turn.
+  * Outclassed by modern black removal and modern mass-removal threats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Minion of Tevesh Szat is a curiosity-tier creature for mono-black
+Commander builds. At seven mana for a 4/4 with repeatable
++3/-2 ping, it is well behind the curve. In Sheoldred, the Apocalypse;
+Liliana of the Dark Realms; or K'rrik, Son of Yawgmoth (where mono-
+black mana is plentiful and {B}{B} upkeep is just 4 life), the
+repeatable toughness-2 kill is consistent utility, and the +3 pump
+is a real combat trick on creatures with deathtouch (Acidic Slime,
+Demonlord Belzenlok) or trample.
+
+The competition is fierce. Modern seven-mana black creatures include
+Massacre Wurm, Demonlord Belzenlok, Razaketh the Foulblooded, and
+many others -- all of which produce more impact for the same mana.
+Even four- to five-mana removal-on-a-stick (Murderous Rider, Ravenous
+Chupacabra) is more efficient per mana than the Minion's tap
+activation.
+
+For a casual or budget mono-black build, Minion of Tevesh Szat is a
+flavor inclusion. The most legitimate competitive home is a deathtouch
+shell where the +3/-2 turns any 1-power deathtoucher into a 4-power
+deathtoucher, killing absolutely anything it points at.
+
+CONCLUSION
+----------
+Minion of Tevesh Szat is an overcosted seven-mana Demon with a
+repeatable +3/-2 tap ability that doubles as soft removal and combat
+trick. The voluntary 2-damage upkeep is manageable in mono-black but
+the body and rate are well below modern standards. A flavor / budget
+mono-black inclusion; outclassed in any tuned list. Reserved List
+collector piece with marginal play value.
+
+Sources
+-------
+  * Scryfall, Minion of Tevesh Szat:
+    https://scryfall.com/search?q=%21%22Minion+of+Tevesh+Szat%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

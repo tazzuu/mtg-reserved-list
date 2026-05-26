@@ -1,0 +1,86 @@
+ALUREN
+======
+
+CARD DETAILS
+------------
+Name:        Aluren
+Mana Cost:   {2}{G}{G}
+Type:        Enchantment
+Oracle Text: Any player may cast creature spells with mana value 3 or less without paying their mana costs and as though they had flash.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aluren is one of the most famous combo enablers ever printed. For four mana, it
+transforms every small creature in every player's deck into a free, flash-speed
+spell. The symmetry of the effect is real -- opponents get the same break -- but
+in practice the player who built around Aluren is the one who reaps the rewards,
+because every relevant creature in the deck has already been chosen with this
+enchantment in mind.
+
+The classic infinite combo is Aluren + Cavern Harpy + a "comes into play"
+payoff like Parasitic Strix, Wirewood Savage, or Soul Warden. Cavern Harpy can
+be repeatedly bounced and recast for free under Aluren, drawing cards, draining
+opponents, or generating tokens with each loop. Even outside the infinite line,
+Aluren is a powerful "free spells" engine for any creature toolbox built on
+three-mana-value bodies -- Shardless Agent, Eternal Witness, Phantasmal Image,
+Trinket Mage, and so on all become free at instant speed.
+
+Key strengths:
+  * Massive mana discount on a huge swath of utility creatures.
+  * Grants flash, enabling instant-speed combat tricks and counterspell baits.
+  * Direct enabler of multiple infinite combos (Cavern Harpy, Parasitic Strix).
+  * Stays on the battlefield, so every subsequent draw can chain into it.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents also get free three-drops, which matters in some
+    metagames (token strategies, Aether Vial decks, opposing creature combo).
+  * Vulnerable to enchantment removal; losing Aluren mid-combo can be fatal.
+  * Four mana with a double-green requirement is non-trivial to cast on curve.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Aluren is a top-shelf build-around in Commander. In any deck that can support
+green and wants a creature-based engine -- particularly Sultai, Bant, or
+four-color piles -- it's a one-card win condition. Commanders like Tymna the
+Weaver / Thrasios, Triton Hero, Kraum / Tymna, Vannifar, and Roon of the Hidden
+Realm all leverage Aluren extremely well. The card has seen real cEDH play in
+Hulk-style builds where Protean Hulk fetches the combo creatures directly.
+
+Outside of dedicated combo, Aluren is also a powerful value engine. In a deck
+loaded with three-mana ETB creatures, it effectively reads "your three-drops
+cost zero and have flash." Building around mana value 3 or less is a real cost,
+though -- if your deck wants Craterhoof Behemoth or Avenger of Zendikar, Aluren
+doesn't help cast them, and the symmetric clause means leaving Aluren in play
+against a creature-heavy opponent can be a liability.
+
+It is also reasonably accessible by Reserved List standards: Tempest was a
+heavily-opened set, the card is uncommon, and copies are typically a moderate
+cost rather than an astronomical one. That makes Aluren one of the more
+"buildable" Reserved List combo pieces for a Commander player.
+
+CONCLUSION
+----------
+Aluren is one of the defining combo enchantments in Magic's history, and it
+remains a powerhouse Commander build-around almost three decades after
+printing. If you want a green-based, creature-driven combo deck with multiple
+two-card kills and a strong value floor, Aluren is the centerpiece. Its main
+costs are deckbuilding (commit to three-or-less creatures) and the symmetric
+clause, both of which are easy to manage in deck construction.
+
+Sources
+-------
+  * Scryfall, Aluren:
+    https://scryfall.com/search?q=%21%22Aluren%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

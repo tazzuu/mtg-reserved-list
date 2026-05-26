@@ -1,0 +1,101 @@
+SCARWOOD BANDITS
+================
+
+CARD DETAILS
+------------
+Name:        Scarwood Bandits
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Human Rogue
+Oracle Text: Forestwalk (This creature can't be blocked as long as defending player controls a Forest.)
+             {2}{G}, {T}: Unless an opponent pays {2}, gain control of target artifact for as long as this creature remains on the battlefield.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Scarwood Bandits is a four-mana 1/1 with forestwalk and a repeatable
+artifact-stealing activated ability. The activation costs {2}{G}, {T} and
+targets ANY artifact -- but an opponent may pay {2} to stop the theft.
+The card combines a niche green mechanic (forestwalk for unblockability)
+with one of green's rarer effects (artifact theft) onto a single body.
+
+The "unless an opponent pays {2}" clause makes this a tax-style steal: in
+practice you'll often pay 3 mana and tap the Bandits to make any opponent
+pay 2 mana off-turn to keep their artifact. If they don't have the mana
+open (or don't want to spend it), you walk away with the artifact for as
+long as the Bandits stay alive. This is much more flexible than the older
+templating, because there is no Forest condition restricting when you can
+activate -- you can attack any artifact in any pod.
+
+Key strengths:
+  * Repeatable artifact theft on a creature body, with no opponent-Forest
+    condition.
+  * Forestwalk gives evasion against any Forest-controlling opponent.
+  * Three mana activation + a 2-mana tax is real value: even if every
+    opponent pays the {2}, you've drained mana across the table for
+    {2}{G} and a tap.
+  * Steals Sol Ring, Mana Crypt, Sensei's Divining Top, and other powerful
+    artifacts indefinitely (until the Bandits leave the battlefield).
+
+Mechanical drawbacks:
+  * Activation costs {2}{G} on top of a tap -- a real mana investment
+    per attempt.
+  * Double-green casting cost ({2}{G}{G}) makes it mono-green-favorable.
+  * 1/1 body dies to any combat or removal -- and on death every stolen
+    artifact returns to its owner.
+  * Steal lasts only "as long as this creature remains on the battlefield"
+    -- a single removal spell unwinds an entire chain of thefts.
+  * Sorcery-speed-feel activation, opening removal windows for opponents.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Scarwood Bandits is an interesting niche pick for green Commander decks
+that want repeatable artifact theft. Comparable legal alternatives:
+
+  * Beast Within: green's traditional one-shot removal, unconditional.
+  * Reclamation Sage: ETB-destroy an artifact for {2}{G}.
+  * Acidic Slime: destroy any of three non-creature types.
+  * Memnarch: blue, repeatable, but enormously expensive.
+
+Scarwood Bandits' edge is repeatable theft (not destruction) gated by a
+{2} tax that opponents must pay each time. Unlike a hard steal effect, the
+Bandits double as a mana-drain: opponents who scrape together {2} to keep
+their Sol Ring still spent a mana investment to defend it, while you've
+only spent {2}{G} and a tap. Over multiple turns this attrition adds up,
+and the threat of activation alone forces opponents to hold up mana.
+
+In a pod running powerful artifacts (Sol Ring, Mana Crypt, Sensei's
+Divining Top, mana rocks generally), the Bandits can permanently move
+those artifacts under your control, snowballing mana advantage. Note that
+forestwalk only matters when an opponent controls a Forest -- it is a
+genuine evasion bonus against green opponents and dead text otherwise.
+
+The 1/1 body and the on-death "return all stolen artifacts" clause are
+the major fragility points: a single Lightning Bolt or removal spell
+unwinds everything. Protection (Lightning Greaves, Whispersilk Cloak,
+Heroic Intervention) is essential to make the Bandits a real engine.
+
+CONCLUSION
+----------
+Scarwood Bandits is a flavorful, niche artifact-theft creature for green
+Commander. The {2}-tax theft ability and built-in forestwalk make it a
+small but real recurring threat against artifact-heavy pods. Reserved
+List status keeps the price up, but it is a flavor and metagame-call
+pick rather than a generic Commander staple.
+
+Sources
+-------
+  * Scryfall, Scarwood Bandits (The Dark):
+    https://scryfall.com/search?q=%21%22Scarwood+Bandits%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

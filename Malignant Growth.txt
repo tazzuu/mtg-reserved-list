@@ -1,0 +1,105 @@
+MALIGNANT GROWTH
+================
+
+CARD DETAILS
+------------
+Name:        Malignant Growth
+Mana Cost:   {3}{G}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of your upkeep, put a growth counter on this enchantment.
+             At the beginning of each opponent's draw step, that player draws an additional card for each growth counter on this enchantment, then this enchantment deals damage to the player equal to the number of cards they drew this way.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Malignant Growth is a five-mana Simic-color (green/blue) enchantment with
+cumulative upkeep {1} and a punishing growth-counter mechanic. Each of your
+upkeeps, two things happen in sequence: you add an age counter for the
+cumulative upkeep (paying {1} for each age counter, otherwise sacrificing
+the enchantment), and you add a growth counter to Malignant Growth itself.
+Then, during each opponent's draw step, that opponent draws an additional
+card for every growth counter on the enchantment AND takes damage equal to
+the number of cards drawn this way.
+
+The card is, in effect, a one-sided escalating Howling Mine that bills the
+opponents in life for every extra card they receive. It only triggers on
+opponents' draw steps, not yours, so you do not pay the life cost yourself,
+and you do not draw extra cards from it -- this is purely an asymmetric
+punishment engine.
+
+The mathematics are brutal. Turn 5 cast: turn 6 the enchantment has 1 growth
+counter, each opponent draws +1 card and takes 1. Turn 7: 2 growth counters,
++2 cards and 2 damage. Turn 8: 3 growth counters, +3 cards and 3 damage. By
+turn 10 each opponent is drawing +5 cards and taking 5 damage every cycle --
+unsustainable for the opponents.
+
+The catch is your own cumulative upkeep, which compounds at the same rate.
+By turn 8 you are paying {3} per upkeep, by turn 10 you are paying {5}. The
+card is a race between killing the table and bleeding yourself out of mana.
+
+Key strengths:
+  * Asymmetric forced-draw + damage to every opponent -- no symmetric cost
+    to you.
+  * Scaling damage and card-draw makes it a real win condition in mid-to-
+    late game.
+  * Punishes opponents who cannot interact with enchantments quickly.
+
+Mechanical drawbacks:
+  * Cumulative upkeep escalates rapidly, eating your mana base.
+  * Five mana up front for an effect that takes several turns to become
+    lethal.
+  * Vulnerable to enchantment removal at any time; opponents will Disenchant
+    aggressively.
+  * Forces opponents to draw extra cards, which is a real downside if they
+    are looking for combo pieces or answers.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Malignant Growth is a sleeper inclusion in Simic enchantment punishment decks
+or in Stax / "punish opponent draws" shells. As a one-sided escalating
+Howling Mine + damage trigger, it punishes any opponent who cannot remove it
+quickly. In group-slug or punishment-themed decks (Niv-Mizzet, Parun-adjacent
+draw-punishers; Underworld Dreams effects), the additional cards opponents
+draw stack with global "punish drawing" pieces for compounding damage.
+
+Stifle / Trickbind effects can cancel the cumulative upkeep trigger and let
+you keep the enchantment indefinitely. Pairing Malignant Growth with
+permanent age-counter removers (Vorel of the Hull Clade, Power Conduit) or
+upkeep-skip cards is a classic Simic combo angle.
+
+Compared to Howling Mine (cheaper, simpler, no upkeep, but symmetric and
+no damage), Malignant Growth is a far more aggressive engine: asymmetric,
+damaging, and scaling. The cumulative upkeep is the price, and decks that
+ignore or sidestep that price get an extremely powerful punishment engine
+for five mana.
+
+Reserved List status keeps it niche, but the gameplay is genuinely powerful
+in the right shell. Worth considering for any Simic deck built around
+forcing opposing card draws or punishing them for it.
+
+CONCLUSION
+----------
+Malignant Growth is a one-sided, escalating Howling-Mine-plus-damage
+enchantment that punishes every opponent every turn. The cumulative upkeep
+keeps it from being broken, but in the right Simic shell -- with Stifle
+effects or counter-removal tricks -- it is a real win condition. Reserved
+List status preserves it as a powerful niche pick rather than a casual
+toy.
+
+Sources
+-------
+  * Scryfall, Malignant Growth:
+    https://scryfall.com/search?q=%21%22Malignant+Growth%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

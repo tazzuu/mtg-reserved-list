@@ -1,0 +1,95 @@
+SKELETON SHIP
+=============
+
+CARD DETAILS
+------------
+Name:        Skeleton Ship
+Mana Cost:   {3}{U}{B}
+Type:        Legendary Creature — Skeleton
+Oracle Text: When you control no Islands, sacrifice Skeleton Ship.
+             {T}: Put a -1/-1 counter on target creature.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Skeleton Ship is a five-mana ({3}{U}{B}) 0/3 Legendary Dimir Skeleton
+with two abilities: it self-destructs when you control no Islands, and
+it taps to put a -1/-1 counter on target creature. The Island
+requirement is a hard deckbuilding constraint -- a mono-black Dimir
+splash would lose the Ship the moment its last Island is removed -- and
+the 0 power means the Ship is purely a defensive removal piece, not a
+threat.
+
+For five mana, an offense-free body with built-in repeatable removal is
+a slow but persistent control package. Stacking -1/-1 counters kills
+creatures permanently (when total counters meet or exceed toughness),
+and the effect persists through the game.
+
+Key strengths:
+  * Repeatable -1/-1 counter removal.
+  * Counters stack permanently -- six activations kills a 6-toughness
+    creature, no matter how many turns it takes.
+  * Pairs strongly with proliferate effects (Karn's Bastion, Inexorable
+    Tide, Tezzeret's Gambit, Atraxa) to multiply counters.
+  * 0/3 body blocks profitably and survives most early attackers.
+  * Skeleton typing for Skeleton tribal builds.
+
+Mechanical drawbacks:
+  * 0 power -- offensively useless, contributes nothing in combat.
+  * Five mana with two-color requirement ({U}{B}) plus the
+    "control an Island" maintenance is heavy color/land tax.
+  * If you ever stop controlling an Island, the Ship is sacrificed
+    immediately -- bad against Wasteland, Strip Mine, Field of Ruin,
+    Bojuka Bog-style land destruction targeting your Islands.
+  * Doesn't kill creatures with hexproof or shroud.
+  * Tap ability means one counter per turn -- slow to kill larger
+    creatures.
+  * Legendary, so multiples don't help.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Skeleton Ship is a legitimate piece in Dimir -1/-1 counter shells. As a
+99 in The Scarab God, Atraxa, Praetors' Voice (with proliferate),
+Vraska, Golgari Queen, or any -1/-1 counter-themed deck, Skeleton Ship
+provides repeatable counter generation. The proliferate synergy is the
+main draw -- with Atraxa, one activation followed by a proliferate
+becomes -2/-2 effective.
+
+For Skeleton tribal decks (Wilhelt, the Rotcleaver; Pestilence Demon;
+Erebos, Bleak-Hearted), it's a tribal body with utility but no
+offensive presence. The Island maintenance clause means the Ship must
+be played in a deck that runs Islands -- a Dimir deck rather than a
+mono-black list -- and is genuinely vulnerable to opposing Wasteland,
+Strip Mine, or Blood Moon (which would turn Islands into Mountains and
+trigger the sacrifice).
+
+The competition includes Vraska, Golgari Queen (planeswalker with
+similar ability); Black Sun's Zenith (mass -X/-X); Necroskitter and
+Skinrender (immediate -1/-1 placement); and the Atraxa proliferate
+package. Skeleton Ship's edge is its on-demand repeatability on a
+creature body that scales with proliferate.
+
+CONCLUSION
+----------
+Skeleton Ship is a real Commander piece in Dimir -1/-1 counter decks,
+particularly with proliferate support. The combination of repeatable
+counter generation on a Skeleton body makes it more than a flavor pick,
+though the 0 power and Island-maintenance clause are real liabilities.
+Reserved List, niche but genuinely playable in the right shell.
+
+Sources
+-------
+  * Scryfall, Skeleton Ship:
+    https://scryfall.com/search?q=%21%22Skeleton+Ship%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

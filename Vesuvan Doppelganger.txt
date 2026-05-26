@@ -1,0 +1,113 @@
+VESUVAN DOPPELGANGER
+====================
+
+CARD DETAILS
+------------
+Name:        Vesuvan Doppelganger
+Mana Cost:   {3}{U}{U}
+Type:        Creature — Shapeshifter
+Oracle Text: You may have this creature enter as a copy of any creature on the battlefield, except it doesn't copy that creature's color and it has "At the beginning of your upkeep, you may have this creature become a copy of target creature, except it doesn't copy that creature's color and it has this ability."
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Vesuvan Doppelganger is one of the most mechanically distinctive blue
+creatures in Magic history -- a five-mana clone that, unlike most
+clones, can change its target every upkeep. At entry, you may have it
+enter as a copy of any creature on the battlefield; on each subsequent
+upkeep, you may have the Doppelganger become a copy of any other
+creature on the battlefield. The recursive clause -- "and it has this
+ability" -- ensures the upkeep-clone trigger sticks across copy
+changes, so the Doppelganger maintains its shape-changing power
+forever.
+
+The "doesn't copy that creature's color" clause is a small flavor wrinkle:
+the Doppelganger remains blue regardless of what it copies. This matters
+for color-based effects (protection from blue is a real interaction), and
+it preserves the Doppelganger's identity as a blue spell for blue-color-
+matters synergies. It does not affect what abilities or stats are copied.
+
+The upkeep-clone is enormously flexible. If an opponent plays a 10/10, the
+Doppelganger becomes a 10/10 the next upkeep. If an opponent plays a 0/1
+mana dork, the Doppelganger can shrink to that and become a vulnerable
+target. If you control a powerful creature you'd like to duplicate, the
+Doppelganger can copy your own creatures too. In a Commander deck with
+combo creatures (Triskelion, Phyrexian Devourer, Mikaeus the Unhallowed,
+Devoted Druid), the Doppelganger becomes a recursive clone of any combo
+piece that hits the battlefield.
+
+Key strengths:
+  * Upkeep-clone is recursive -- can change target every turn, forever.
+  * Five mana for an arbitrary-stat-and-ability creature is a strong
+    rate in late-game Commander.
+  * Color-clause preserves it as blue, which matters for synergies and
+    protection-from-blue effects.
+  * Combos with on-ETB abilities of expensive creatures by entering as
+    that creature.
+
+Mechanical drawbacks:
+  * Double-blue in {3}{U}{U} requires real blue commitment, though it's
+    splashable in most blue-based multicolor decks.
+  * Upkeep-only retarget means you can't change shape at instant speed
+    in response to removal.
+  * Vulnerable to bounce / exile / counterspells before it copies.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Vesuvan Doppelganger is legal in Commander and is one of the more
+distinctive Reserved List blue creatures still seeing genuine play. Its
+natural homes are clone-style or shapeshifter-tribal Commander decks
+(Lazav, the Multifarious; Lazav, Dimir Mastermind; Volrath, the Shapestealer
+-- though Volrath uses counters, not raw copy; Maelstrom Wanderer; Brago,
+King Eternal flicker shells), and combo decks that want a flexible body that
+can become a key combo piece.
+
+Compared to legal clone alternatives:
+  * Clone ({3}{U}): one-shot copy at ETB, never changes target.
+  * Phantasmal Image ({U}): cheap clone with sacrifice-on-target trigger.
+    Strict upgrade on cost, but no upkeep retarget.
+  * Phyrexian Metamorph ({3}{U/P}): clones creatures or artifacts; one-shot.
+  * Stunt Double ({2}{U}): flash clone; one-shot.
+  * Quicksilver Gargantuan ({5}{U}{U}{U}): clones, then becomes 7/7 if
+    smaller.
+  * Sakashima of a Thousand Faces: legendary, partner-enabled, copies
+    legendaries.
+  * Sakashima the Imposter: copies a creature and the original is exiled.
+
+Among all of these, Vesuvan Doppelganger's unique selling point is the
+upkeep-retarget ability. No other clone in Magic can change its shape every
+turn while retaining the retarget ability. That makes it especially strong
+in a politically dynamic Commander game -- you can become whatever's
+strongest, switch to whatever's strongest next turn, and never be locked
+into a single bad clone choice.
+
+Reserved List pricing keeps Vesuvan Doppelganger in the low-hundreds-to-
+mid-hundreds-of-dollars range for played copies. Pristine Alpha and Beta
+copies are several thousand dollars. Reasonable for a competitive
+Commander pickup if you have a clone-heavy deck that wants the unique
+upkeep retarget.
+
+CONCLUSION
+----------
+Vesuvan Doppelganger is a genuinely competitive, mechanically distinctive
+Reserved List clone that has no functional reprint and no exact legal
+equivalent. Legal in Commander, unbanned, and a real consideration for
+clone-tribal or shapeshifter-tribal decks. Among the more playable Reserved
+List creatures in the format.
+
+Sources
+-------
+  * Scryfall, Vesuvan Doppelganger:
+    https://scryfall.com/search?q=%21%22Vesuvan+Doppelganger%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

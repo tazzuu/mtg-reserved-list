@@ -1,0 +1,90 @@
+TRAILBLAZER
+===========
+
+CARD DETAILS
+------------
+Name:        Trailblazer
+Mana Cost:   {2}{G}{G}
+Type:        Instant
+Oracle Text: Target creature can't be blocked this turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Trailblazer is a four-mana green instant ({2}{G}{G}) that makes a target
+creature unblockable for the turn. It is a one-shot evasion spell, used at
+instant speed -- typically after blockers are declared on the opponent's
+side to push through damage from a creature that would otherwise be chumped.
+
+The effect is straightforward: target creature simply can't be blocked this
+turn. It does not grant trample, flying, or other keywords; it just renders
+the chosen attacker un-blockable for one combat. Pair with high-power
+attackers, commander-damage threats, or trigger-on-damage creatures (Yuriko,
+Curiosity-style payoffs) and Trailblazer becomes a single-turn finisher.
+
+At four mana, the cost is steep for a single-target, single-turn
+unblockability instant. Modern Magic has substantially cheaper alternatives:
+Slip Through Space ({U}), Aqueous Form (Aura), Distortion Strike, Spectral
+Flight, Whispersilk Cloak (Equipment, permanent unblockability), and the
+omnipresent green options for granting trample / evasion. In its original
+1995 context, "this creature can't be blocked" was a meaningful effect at
+this cost; today it is a strict downgrade compared to the cheap alternatives.
+
+Key strengths:
+  * Instant speed -- can be played after blockers are declared.
+  * Unconditional: no requirements on the defender's lands, creature types,
+    or boardstate.
+  * Green color identity for green-stompy decks that lack other evasion.
+
+Mechanical drawbacks:
+  * Four mana is expensive for a one-shot unblockability instant.
+  * Double-green ({G}{G}) makes it color-intensive.
+  * One creature, one turn -- single-use, single-target.
+  * Outclassed by cheaper one-mana unblockability instants in blue and
+    cheaper Aura / Equipment options in colorless.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Trailblazer is essentially obsolete in modern Commander. Mono-green
+Commander decks that want one-shot evasion at instant speed have far better
+options for less mana, and decks in other colors have access to {U} cantrips
+that grant unblockability while also drawing a card (Slip Through Space).
+The four-mana, double-green cost is uncompetitive even in mono-green
+strategies.
+
+In a green commander-damage Voltron deck (Yeva, Nature's Herald; Kamahl,
+Heart of Krosa; Omnath, Locus of Mana), Trailblazer can serve as a backup
+"push lethal through" spell, but Triumph of the Hordes, Berserk, and
+Overwhelming Stampede are all stronger versions of the same effect for
+similar or less mana.
+
+In cEDH, no role -- the format does not need unconditional unblockability
+at four mana when faster combo finishes exist.
+
+The Reserved List status is the card's primary distinguishing feature
+today.
+
+CONCLUSION
+----------
+Trailblazer is a Reserved List green instant that makes one creature
+unblockable for one turn. Outclassed in every relevant axis by cheaper,
+faster, broader evasion-granting cards in modern Magic. Functions as a
+collector / nostalgia piece more than a deck-build choice. Niche playable
+in a green Voltron pinch, but better options exist.
+
+Sources
+-------
+  * Scryfall, Trailblazer:
+    https://scryfall.com/search?q=%21%22Trailblazer%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

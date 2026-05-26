@@ -1,0 +1,121 @@
+CHAINS OF MEPHISTOPHELES
+========================
+
+CARD DETAILS
+------------
+Name:        Chains of Mephistopheles
+Mana Cost:   {1}{B}
+Type:        Enchantment
+Oracle Text: If a player would draw a card except the first one they draw in each of their draw steps, that player discards a card instead. If the player discards a card this way, they draw a card. If the player doesn't discard a card this way, they mill a card.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chains of Mephistopheles is one of the most notorious cards in Magic history,
+a two-mana black enchantment that warps every extra card-draw event in the
+game. Every card draw OTHER than the first one a player draws in their draw
+step is replaced: the player discards a card instead. If they do discard a
+card, they then draw a card. If they DON'T discard a card (because their
+hand is empty), they mill a card from the top of their library instead.
+
+In effect, extra draws become loots for any player who has cards in hand --
+trade a card you don't want for a fresh card off the top. For a player with
+an empty hand, extra draws become mills (one card from the top of library
+into the graveyard) with no replacement card. This is a punishing combination
+for hellbent or topdeck-mode players, and a serious tax on cantrip-heavy
+decks: every extra "draw a card" effect costs a card from hand or, when out
+of cards, costs deck depth without giving anything back.
+
+So Brainstorm with Chains on the battlefield reads: "Discard a card, then
+draw a card. Discard a card, then draw a card. Discard a card, then draw a
+card." You loot three times rather than gaining three cards. That's still
+much weaker than the original Brainstorm but no longer a strict loss --
+the controller still cycles their hand. Wheel of Fortune becomes a series
+of seven loots. Mystic Remora's triggers become loots. Rhystic Study's
+triggers become loots.
+
+Crucially, Chains targets EVERY non-draw-step draw, including the
+controller's. It is symmetric. Players with empty hands simply mill the top
+of their library when they "would draw."
+
+Key strengths:
+  * Converts every cantrip and bonus-draw effect into a discard-then-draw
+    loot, neutralizing the card-advantage component while preserving
+    selection -- a massive nerf to draw-heavy strategies in Commander.
+  * Two mana for a permanent-on-the-battlefield effect of this scope is
+    excellent rate.
+  * Black hates card draw -- a unique color-pie effect that Chains uniquely
+    captures.
+  * Hellbent / empty-hand opponents convert each extra draw into a self-mill,
+    starving them of resources entirely.
+  * Particularly punishing in mono-black or aggressive shells that draw few
+    extra cards themselves.
+
+Mechanical drawbacks:
+  * Symmetric -- hits you too if you play card-draw spells, though it
+    becomes a loot (not a net loss) when you have cards in hand.
+  * The "discard, then draw" replacement effectively gives opponents card
+    selection on their draws, partially mitigating the lock for resourced
+    opponents.
+  * Multiplayer Commander has many "draw step" interactions; only EXTRA draw
+    is punished (first draw step draw is untouched), but cards like Rhystic
+    Study triggers are still affected.
+  * Vulnerable to enchantment removal (Naturalize, Disenchant, Krosan Grip,
+    Anguished Unmaking).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chains of Mephistopheles is a legitimately powerful card in Commander, but
+its social-political dynamics make it a hostile inclusion in casual pods. In
+a four-player game, Chains converts every cantrip, every bonus draw, every
+Rhystic Study trigger, every Mystic Remora draw, every Esper Sentinel draw,
+every Sensei's Divining Top activation that draws, every Phyrexian Arena
+upkeep draw, and so on, into a loot-or-mill replacement. The list of cards
+Chains warps is enormous, even if the impact per draw is less brutal than
+the old "discard then mill" wording suggested.
+
+The "discard, then draw" replacement also synergizes well with the
+controller's own discard-matters package: looting a Reanimator-style fat
+creature into the graveyard, then drawing a fresh card, is exactly what
+black graveyard decks want to do. Hellbent opponents fare worst -- their
+extra draws become straight mills with no compensation.
+
+This makes Chains a TOP-tier Stax piece in cEDH and in any mono-black or
+black-x control deck that wants to throttle card flow. Stax shells centered
+on Sheoldred, the Apocalypse, Liliana's Caress, and Megrim love Chains. In
+casual pods, it makes the controller a public enemy quickly, and tables
+often pre-game agree to ban or restrict it.
+
+Closest analogues: Spirit of the Labyrinth (limits each player to one card
+per turn), Notion Thief (steals draws), Narset, Parter of Veils (limits
+opponents to one draw per turn). Each is more focused and more politically
+palatable than Chains; Chains is unique in turning extra draws into a
+forced discard-then-draw or empty-hand-mill choice.
+
+CONCLUSION
+----------
+Chains of Mephistopheles is an iconic, deeply powerful stax piece that
+remains a top-tier inclusion in any black control deck where the table will
+tolerate it. It is one of the few Legends rares whose power level has aged
+UP rather than down -- modern Commander is awash in card-draw engines, and
+Chains punishes them all. Reserved-List status keeps prices in the
+three-figure-plus range, but the card is real, legal, and game-warping.
+Bring it out in a meta that tolerates stax; leave it home for casual games
+with new players.
+
+Sources
+-------
+  * Scryfall, Chains of Mephistopheles:
+    https://scryfall.com/search?q=%21%22Chains+of+Mephistopheles%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

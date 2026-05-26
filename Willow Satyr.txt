@@ -1,0 +1,106 @@
+WILLOW SATYR
+============
+
+CARD DETAILS
+------------
+Name:        Willow Satyr
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Satyr
+Oracle Text: You may choose not to untap this creature during your untap step.
+             {T}: Gain control of target legendary creature for as long as you control this creature and this creature remains tapped.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Willow Satyr is a four-mana ({2}{G}{G}) 1/1 green Satyr with a
+Control Magic-style ability targeting legendary creatures. For a
+tap (no mana, just the tap), it gains control of any legendary
+creature for as long as you control Willow Satyr AND Willow Satyr
+remains tapped. Crucially, Willow Satyr has the supporting clause
+"You may choose not to untap this creature during your untap step,"
+which means you can deliberately leave him tapped each turn to
+maintain the control lock indefinitely.
+
+In modern Commander, where every player has a legendary creature
+(their commander), Willow Satyr is a potential repeating Commander-
+steal. Tap him to grab an opposing Commander, then choose not to
+untap during your untap step so he stays tapped and the steal
+persists. The opponent loses their Commander effects; you gain
+whatever the Commander does.
+
+The catch: stealing a Commander does NOT cause the legend rule to
+trigger (if you don't already control one of that name), and the
+Commander stays on the battlefield. If Willow Satyr dies OR untaps
+for any reason (an opponent's Twiddle, your own miscalculation, a
+forced untap effect), the controlled creature returns to its
+original controller.
+
+Four mana for a tap-to-control-target-legendary is solid value in a
+multiplayer Commander pod. And the small body (1/1) is hard to
+remove with non-spot removal -- it dodges most sweepers that hit
+larger creatures.
+
+Key strengths:
+  * Four mana for indefinitely lockable Commander-theft, as long as
+    you keep the Satyr tapped.
+  * Tap ability has no mana cost -- just tap.
+  * "May choose not to untap" clause makes the lock sustainable
+    without external effects.
+  * Small body (1/1) sometimes ducks board wipes.
+  * Targets any legendary creature -- great in a Commander pod.
+
+Mechanical drawbacks:
+  * 1/1 body is fragile.
+  * Steal ends if Willow Satyr ever untaps (whether by your choice
+    or by forced untap effects).
+  * Once tapped on one target, retargeting requires untapping (which
+    breaks the current steal) and tapping again.
+  * Vulnerable to spot removal -- opponents will prioritize killing
+    him.
+  * If Willow Satyr dies, the controlled creature returns to its
+    owner.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Willow Satyr is a genuinely useful Commander card in pods with strong
+Commander threats. In a Sisay-style deck or a Yarok creature-control
+shell, he provides legendary-only control magic. Note that "untap
+effects" (Voyaging Satyr, Wirewood Channeler, Awakening) BREAK the
+control lock when they untap him -- so the synergy goes the other
+way: you generally want to KEEP him tapped, and the "may choose not
+to untap" clause is the natural maintenance tool.
+
+Legal alternatives include Threaten, Word of Seizing, Captivating
+Crew, Mind Control, Control Magic, Treachery, and Sower of Temptation.
+None target only legendaries -- they hit any creature. Willow Satyr's
+edge is the indefinite duration (as long as he stays tapped and
+alive) and the tap-only activation (no mana commitment beyond the
+body).
+
+In a multiplayer Commander pod, Willow Satyr is a sleeper. The card is
+underplayed relative to its real power -- stealing an opponent's Commander
+is often game-defining.
+
+CONCLUSION
+----------
+Willow Satyr is one of the more genuinely useful Reserved List Legends cards
+for modern Commander. Legal at every rules level, real and underplayed
+Commander-theft tool. Worth slotting into green decks looking for political
+disruption or for stealing problematic commanders.
+
+Sources
+-------
+  * Scryfall, Willow Satyr:
+    https://scryfall.com/search?q=%21%22Willow%20Satyr%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

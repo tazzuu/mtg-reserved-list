@@ -1,0 +1,90 @@
+DONATE
+======
+
+CARD DETAILS
+------------
+Name:        Donate
+Mana Cost:   {2}{U}
+Type:        Sorcery
+Oracle Text: Target player gains control of target permanent you control.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Donate gives control of a permanent you own to another player. On its face the
+effect is anti-synergistic -- giving the opponent your stuff is bad -- but the
+card was designed as the missing half of a specific combo: pair it with a
+permanent that has a punitive ETB or upkeep cost that you can dump on someone
+else. The textbook example is Illusions of Grandeur, an enchantment that gains
+20 life when it enters but demands a {U}{U}{2} cumulative upkeep payment -- you
+take the 20 life, donate the Illusions, and the opponent either bleeds out
+paying upkeep or loses 20 life when it falls off.
+
+Other classic Donate targets include Bronze Tablet (forces an opponent to pay
+to keep their permanents), Steel Golem (prevents the controller from casting
+creatures), Demonic Pact (kills its controller after four turns), and Sulfuric
+Vortex / Wound Reflection (mass damage). The card is a true combo enabler --
+it has essentially no "fair" use case.
+
+Key strengths:
+  * Combo-defining: the closest thing in Magic to "deal 20 damage at instant--
+    well, sorcery -- speed" via Illusions or Pact.
+  * Three mana is very cheap for what is effectively a wincon.
+  * Functions even better in multiplayer: choose the most pressured opponent or
+    the one with the fewest answers.
+
+Mechanical drawbacks:
+  * Sorcery speed, so cannot be played reactively as protection or trick.
+  * Requires a build-around target -- naked Donate is a blank.
+  * Telegraphs your plan; once you cast Illusions, opponents will hold removal
+    or counters specifically for the Donate.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Donate is a flagship combo piece for "Donate decks" -- typically
+Grixis or Izzet shells helmed by commanders like Zedruu the Greathearted (whose
+ability rewards you for letting opponents own your permanents), or by Nekusar,
+the Mindrazer paired with wheel effects after a Hive Mind line. The Illusions
+of Grandeur kill is functional but slow in a multiplayer pod; the modern best-
+in-class Donate target is usually Demonic Pact (auto-kills the controller after
+four upkeeps) or Wishclaw Talisman / Bazaar Trader-style chains.
+
+Hive Mind + a free-cast pact (Slaughter Pact, Pact of Negation, etc.) is the
+most famous "Donate effect" line in Commander, though it uses Hive Mind rather
+than Donate itself. Where Donate shines is in Zedruu, where every opposing-
+controlled permanent that you own draws you a card and gains you life each
+upkeep. Donate plus Zedruu plus a Steel Golem or Demonic Pact is both a clock
+and a card-draw engine.
+
+The card is on the Reserved List, but there is a fully legal functional
+reprint: Harmless Offering ({3}{R}, sorcery, exactly the same text). Harmless
+Offering is in Eldritch Moon and has been printed multiple times, so the
+"Donate effect" itself is freely available -- meaning Donate is collectible
+rather than uniquely needed. Bazaar Trader and Puca's Mischief also fill the
+role at different rates.
+
+CONCLUSION
+----------
+Donate is a Reserved List combo classic whose effect lives on through Harmless
+Offering and other functional analogues. It remains legal in Commander and is
+the foundation of Zedruu and various Demonic Pact / Illusions of Grandeur combo
+shells. Because the effect is functionally reprinted, Donate is more a piece of
+Magic history than a card you need to track down -- but if you own one, it
+slots straight into any deck that wants to weaponize the "gift" plan.
+
+Sources
+-------
+  * Scryfall, Donate:
+    https://scryfall.com/search?q=%21%22Donate%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

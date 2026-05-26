@@ -1,0 +1,95 @@
+HUMILITY
+========
+
+CARD DETAILS
+------------
+Name:        Humility
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: All creatures lose all abilities and have base power and toughness 1/1.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Humility is one of the most famous "lock piece" enchantments in Magic's
+history. For four mana, every creature on the battlefield loses all
+abilities (keyword, activated, triggered, and static) and becomes a 1/1. The
+effect is permanent and continuous as long as Humility is in play, and the
+layered nature of how Magic resolves these effects means Humility's
+power-and-toughness clobbering happens in layer 7b -- AFTER abilities are
+removed but in a specific layer interaction that makes the card a notorious
+rules-engine puzzle.
+
+In gameplay terms, Humility neutralizes virtually every creature-based
+strategy. Big mythic threats become 1/1s. Ability-driven creatures (Birds of
+Paradise, Llanowar Elves, Eternal Witness, every commander with a triggered
+ability) become functionally vanilla 1/1s. Even commanders themselves get
+neutered -- though they retain their commander identity, all their text is
+ignored. It's a tempo-positive board freeze that, combined with very small
+flying creatures or non-creature win conditions, has been used as a soft
+lock for decades.
+
+Key strengths:
+  * Single-card hoser of creature-based strategies.
+  * Levels the playing field against high-power Commander tables.
+  * Synergizes with flying-creature beatdowns (Soltari Priest, Spirit of the
+    Labyrinth's previous-life equivalent) that don't need their abilities
+    to attack.
+  * Famous "stax" piece and pillowfort tool.
+
+Mechanical drawbacks:
+  * Symmetric -- your creatures are also 1/1s.
+  * Doesn't stop noncreature threats (planeswalkers, artifacts, enchantments).
+  * Vulnerable to enchantment removal.
+  * Notorious rules complexity -- Humility + Opalescence is one of the most
+    famous rules questions in Magic's history.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Humility is a defining stax piece in Commander. It is most at home in
+white-based control / stax decks led by commanders like Grand Arbiter
+Augustin IV, Heliod, Sun-Crowned, or Avacyn, Angel of Hope (where Avacyn's
+indestructibility-granting ability is itself shut off, but the deck has
+non-creature wincons). In any deck whose own creatures don't rely on
+abilities (or whose plan doesn't involve creatures at all), Humility is a
+devastating asymmetric weapon.
+
+Humility works particularly well with anthem effects -- Glorious Anthem,
+Honor of the Pure, Crusade -- because those effects buff your 1/1s back to
+2/2 or larger while opposing creatures remain neutered. The card also pairs
+with damage-based wincons that don't care about creatures (Approach of the
+Second Sun, mill, infinite damage combos).
+
+The card is moderately expensive on the Reserved List due to ongoing
+Commander demand. It is one of the more notorious "rules layer" cards in
+Magic, and at competitive Commander tables, you should expect both
+removal-priority and some politicking when it hits the board. It's a power
+play that signals "I'm running a stax / control deck," and the table will
+respond accordingly.
+
+CONCLUSION
+----------
+Humility is an iconic Reserved List stax enchantment that fundamentally
+reshapes any game in which it sticks. It's a perfect tool for white-based
+control decks, pillowfort builds, and asymmetric-creature strategies. The
+combination of low power and toughness reduction and total ability removal
+makes it one of the most powerful single-card lock pieces in Magic. Legal in
+Commander, prized in stax circles, and one of the most distinctive cards in
+the Tempest set.
+
+Sources
+-------
+  * Scryfall, Humility:
+    https://scryfall.com/search?q=%21%22Humility%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

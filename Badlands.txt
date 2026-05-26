@@ -1,0 +1,101 @@
+BADLANDS
+========
+
+CARD DETAILS
+------------
+Name:        Badlands
+Mana Cost:   --
+Type:        Land — Swamp Mountain
+Oracle Text: ({T}: Add {B} or {R}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Badlands is one of the ten original "dual lands" from Alpha. Because it carries
+the basic land types Swamp and Mountain, it inherits the intrinsic mana abilities
+of those basic types -- it can be tapped for {B} or {R} -- without itself being
+a basic land. Critically, it has *no other text*: it enters the battlefield
+untapped, it does not deal damage to its controller, it does not require a
+condition to produce colored mana, and it has no activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic. Because
+Badlands has the subtype Swamp, it is a legal target for every "search your
+library for a Swamp" effect -- and the same for Mountain. That makes the dual
+lands fetchable by every fetch land in their color pair (Bloodstained Mire for
+the Rakdos pair, plus Wooded Foothills, Marsh Flats, etc., depending on which
+basic types share with Badlands), as well as by tutors like Farseek and
+ramp pieces like Cultivate that look for basic types.
+
+Key strengths in a vacuum:
+  * Two colors of mana on an untapped land with no payment, no condition, and
+    no drawback. This is the cleanest possible "good dual land."
+  * Fetchable. Crucially, fetch lands can grab it, which means a deck running
+    Badlands can search it up at instant speed, dodge shuffle effects, fix mana
+    on demand, and trigger landfall.
+  * Multiple basic land subtypes interact positively with Urborg, Tomb of
+    Yawgmoth (which gives lands Swamp) and Blood Moon (which is *bad* against
+    you -- see below).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon, Magus of the Moon, Back to Basics, and a wide
+    range of nonbasic-land hate, since it is a nonbasic.
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               on the Reserved List and will not be reprinted into Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Legal and effectively an auto-include in any Rakdos deck.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Badlands is one of the single best Rakdos (black/red) mana fixers ever printed,
+and it is the gold standard for two-color manabases in Commander. Compared to
+the legal alternatives, the trade-offs look like this:
+
+  * Blood Crypt (shock land): comes in tapped unless you pay 2 life. Reprintable,
+    so its price floats around $10. Mechanically a strict downgrade because of
+    the 2-life cost and tapped-by-default mode.
+  * Dragonskull Summit (check land): enters tapped unless you control a Swamp
+    or Mountain. Fine on turn 2+, awkward on turn 1.
+  * Blackcleave Cliffs (fast land): comes in untapped on turns 1-2 only.
+  * Sulfurous Springs (pain land): untapped, but {B} or {R} costs 1 life and it
+    only taps for colorless without paying.
+
+Badlands is strictly better than every one of those on rate -- untapped, no
+life cost, no condition. The reason it isn't an auto-include in every Rakdos
+deck is *price*, not power: even moderately-played copies are several hundred
+dollars and pristine Alpha copies run into five figures.
+
+In Commander specifically, Badlands' two basic land types matter even more than
+in Legacy. With Urborg, Tomb of Yawgmoth in play every land is a Swamp, but the
+reverse interaction -- having a Swamp/Mountain in play to enable Cabal Coffers,
+Crucible of Worlds + fetch loops, or Valakut, the Molten Pinnacle -- benefits
+from the natural typing on Badlands.
+
+Verdict: Maximally viable. If price weren't a barrier, every Rakdos Commander
+deck would play Badlands. Players who cannot source one should default to the
+Revised reprint (also Reserved List, but typically cheaper than Alpha/Beta) or
+fall back to Blood Crypt + Dragonskull Summit + check/fast/pain lands.
+
+CONCLUSION
+----------
+Badlands is among the most playable Reserved List cards in Commander -- legal,
+unbanned, and a strict upgrade over every Rakdos dual that has been printed
+since. Its only "drawback" is its market price, which exists precisely because
+the Reserved List guarantees it will never receive a functional reprint.
+
+Sources
+-------
+  * Scryfall, Badlands (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Badlands%22+s%3Alea
+  * Scryfall, Badlands (Revised):
+    https://scryfall.com/search?q=%21%22Badlands%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

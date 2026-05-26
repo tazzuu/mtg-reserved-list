@@ -1,0 +1,95 @@
+TAINTED SPECTER
+===============
+
+CARD DETAILS
+------------
+Name:        Tainted Specter
+Mana Cost:   {3}{B}
+Type:        Creature — Specter
+Oracle Text: Flying
+             {1}{B}{B}, {T}: Target player discards a card unless they put a card from their hand on top of their library. If that player discards a card this way, this creature deals 1 damage to each creature and each player. Activate only as a sorcery.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tainted Specter is a four-mana flying Specter with an unusual sorcery-
+speed tap ability. For {1}{B}{B} and a tap, you choose a target player.
+That player either discards a card OR puts a card from their hand on top
+of their library. If they discard (i.e., don't tuck a card), Tainted
+Specter deals 1 damage to each creature AND each player -- including you.
+
+The discard-or-top-of-library "choice" is functionally a soft-discard
+effect: opponents will routinely choose to tuck their worst card on top
+of their library rather than discard. That makes the activation a
+combination of slow Jace's-Erasure-style top-deck disruption and a
+conditional 1-damage Pyroclasm. Against opponents with a key card in
+hand they refuse to discard, the upside is at least disrupting their
+next draw. Against opponents willing to discard, you sweep 1 damage
+across the board -- a real Pyroclasm-on-a-stick effect against X/1
+boards.
+
+Note that the damage clearly hits you and your own creatures as well, so
+the symmetric sweep is a real cost. The activation is also
+sorcery-speed, leaving the body open for removal between turns.
+
+Key strengths:
+  * Flying body keeps the Specter as a credible aerial attacker.
+  * The activated ability has multiple modes -- targeted hand
+    disruption AND 1-damage sweep -- in one click.
+  * Black tap-ability with built-in board-control synergy (1 damage to
+    each creature shines against go-wide token strategies).
+  * Forces opponents into a Hobson's choice: lose tempo by tucking their
+    best card, or eat a board-wide ping.
+
+Mechanical drawbacks:
+  * Five mana total (4 to cast, then {1}{B}{B} per activation) is slow.
+  * Sorcery-speed activation and a tap, so easily disrupted.
+  * Symmetric: the 1 damage hits you and your own creatures too.
+  * Opponents control the choice -- they will usually tuck rather than
+    discard unless their hand is empty or their cards are all
+    irreplaceable.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tainted Specter is a niche Commander card with two distinct ways to add
+value: as a Specter tribal flier and as a sorcery-speed combo of
+top-decking disruption plus 1-damage Pyroclasm. In a mono-black deck
+with toughness-1 hate (Goblin and Faerie tokens, Elf tribal opponents),
+the 1-damage trigger is genuinely useful. The hand-disruption clause is
+generally weaker than random or opponent-chosen discard, since the
+target player decides whether to tuck or discard.
+
+Specter tribal builds (under partner pairings or as a 99 in a
+discard-themed deck like Tinybones, Trinket Thief, or a Hypnotic-Specter
+nostalgia deck) can find slot space for Tainted Specter as redundancy,
+but Hypnotic Specter, Augur of Skulls, and Liliana's Specter all
+typically out-rate it on raw discard.
+
+The 1-damage-to-all-creatures clause is the most interesting upside.
+Paired with toughness-boosting effects for your own creatures (Glorious
+Anthem, Bad Moon, Crusade-equivalents) the sweep becomes one-sided.
+
+CONCLUSION
+----------
+Tainted Specter is a flexible but slow Specter that combines weak
+top-deck disruption with a 1-damage symmetric sweep. Outclassed by
+Hypnotic Specter for pure discard value, but its anti-token sweep
+component gives it a niche use in mono-black builds with small-creature
+hate. A Reserved List curiosity with genuine multi-mode play.
+
+Sources
+-------
+  * Scryfall, Tainted Specter:
+    https://scryfall.com/search?q=%21%22Tainted+Specter%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

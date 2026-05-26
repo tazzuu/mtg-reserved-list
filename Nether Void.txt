@@ -1,0 +1,87 @@
+NETHER VOID
+===========
+
+CARD DETAILS
+------------
+Name:        Nether Void
+Mana Cost:   {3}{B}
+Type:        World Enchantment
+             modern rules -- the "world" supertype interacts with the legend
+             rule for worlds)
+Oracle Text: Whenever a player casts a spell, counter it unless that player pays {3}.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Nether Void is one of the most aggressive tax effects ever printed. For four
+mana, it imposes a {3} tax on every spell cast by every player. Unlike Mana
+Leak or other one-shot counters, Nether Void's counter resolves automatically
+on every spell until either the tax is paid or the spell is countered.
+
+In Commander, where many spells cost four or more anyway, the {3} tax is
+backbreaking on early-game development -- ramp, removal, and threats that
+were going to cost three or four mana now cost six or seven. Crucially, the
+controller of Nether Void is subject to the tax too, but you have the upside
+of choosing when to deploy spells around it (and you've usually built mana
+to outpace the tax before resolving it).
+
+Note the "world" supertype: only one World permanent can be on the battle-
+field at a time, so a new World coming into play causes the older one to be
+sacrificed. In practice, the world supertype rarely matters today since few
+modern cards have it.
+
+Key strengths:
+  * Universal tax on EVERY spell, not just creatures or noncreatures.
+  * {3} is a punishing tax in fast formats and in early Commander.
+  * Black, fits in mono-B and any black-inclusive stax deck.
+  * Sphere-of-Resistance-style asymmetry: you can build to play around it.
+
+Mechanical drawbacks:
+  * Symmetric -- you pay the tax too.
+  * Enchantment removal is everywhere; once it's gone, the lock breaks.
+  * Doesn't stop lands, abilities, or triggered/activated effects -- modern
+    decks lean on those heavily.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Nether Void is a top-tier stax piece in Commander. It is the centerpiece of
+many mono-black or Rakdos-style stax shells (K'rrik, Son of Yawgmoth; Sheoldred,
+Whispering One; Sedris, the Traitor King) where the controller can either
+power through with rituals (Dark Ritual, Cabal Ritual, Bubbling Muck) or
+generate mana through alternative means.
+
+Legal substitutes include Thorn of Amethyst (taxes noncreatures by 1), Sphere
+of Resistance (all spells by 1), Trinisphere (minimum 3 -- arguably tougher
+than Nether Void), and Defense Grid (taxes off-turn). Nether Void's main edge
+is the SIZE of the tax: 3 mana per spell is significantly more punishing
+than 1 from most alternatives.
+
+In high-power and cEDH metagames, Nether Void is a marquee card -- it can
+shut down combo and counter-heavy decks single-handedly. In casual pods it
+often draws archenemy attention quickly.
+
+CONCLUSION
+----------
+Nether Void is one of the most powerful tax stax pieces in Commander, and
+arguably the second-most powerful "tax everyone" enchantment ever printed
+after Trinisphere. Legal at every rules level. Its Reserved List status
+makes it expensive to acquire, but for a dedicated stax pilot it is one of
+the format's defining cards. Sphere of Resistance and Thorn of Amethyst are
+budget alternatives, but neither approaches Nether Void's raw lock power.
+
+Sources
+-------
+  * Scryfall, Nether Void:
+    https://scryfall.com/search?q=%21%22Nether%20Void%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

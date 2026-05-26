@@ -1,0 +1,120 @@
+PLATEAU
+=======
+
+NOTE ON THIS ENTRY
+------------------
+Both "Plateau (Brudi)" and "Plateau (Tucker)" entries on the Wizards of the
+Coast Reserved List refer to the same card, Plateau, the white/red original
+dual land from Limited Edition Alpha. The (Brudi) and (Tucker) parentheticals
+reflect the two different artists whose artwork appeared on Plateau across
+the Alpha / Beta / Unlimited / Revised printings, and Wizards lists them
+separately on the official Reserved List page to make the distinction
+explicit for collectors. Mechanically, the two versions are identical -- they
+share the same name, the same type line, the same oracle text, and the same
+format legality. This analysis applies equally to both.
+
+CARD DETAILS
+------------
+Name:        Plateau
+Mana Cost:   --
+Type:        Land — Mountain Plains
+Oracle Text: ({T}: Add {R} or {W}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Plateau is one of the ten original "dual lands" from Alpha. Because it
+carries the basic land types Mountain and Plains, it inherits the intrinsic
+mana abilities of those basic types -- it can be tapped for {R} or {W} --
+without itself being a basic land. Critically, it has no other text: it
+enters the battlefield untapped, it does not deal damage to its controller,
+it does not require a condition to produce colored mana, and it has no
+activation cost beyond {T}.
+
+The "land type" aspect is enormously important in modern Magic. Because
+Plateau has the subtypes Mountain and Plains, it is a legal target for every
+"search your library for a Mountain" effect and every "search your library
+for a Plains" effect. That makes Plateau fetchable by every fetch land in
+the Boros pair (Arid Mesa primarily, plus Wooded Foothills, Bloodstained
+Mire, etc., depending on which basic types they share with Plateau), as well
+as by tutors like Land Tax (white), Path to Exile (basics only -- no), and
+ramp pieces like Cultivate or Skyshroud Claim that look for basics or basic
+types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition, and
+    no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Arid Mesa and other Plains-and-Mountain fetches grab it at
+    instant speed, fix mana, dodge shuffle effects, and enable landfall
+    triggers.
+  * Multiple basic land subtypes interact positively with effects that care
+    about Mountains (Valakut, the Molten Pinnacle; Koth of the Hammer) and
+    Plains (Land Tax, Emeria, the Sky Ruin).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon (turns it into a Mountain, removing the white)
+    and Magus of the Moon. Also vulnerable to Back to Basics, Path to Exile-
+    type land-hate, and other nonbasic-land disruption.
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Plateau is one of the single best Boros (white/red) mana fixers ever printed
+and is the gold standard for two-color manabases in Commander. Compared to
+the legal alternatives, the trade-offs look like this:
+
+  * Sacred Foundry (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $10-15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Clifftop Retreat (check land): enters tapped unless you control a
+    Mountain or Plains. Fine on turn 2+, awkward on turn 1.
+  * Inspiring Vantage (fast land): comes in untapped on turns 1-2 only.
+  * Battlefield Forge (pain land): untapped, but {W} or {R} costs 1 life
+    and it only taps for colorless without paying.
+  * Needleverge Pathway (modal dual): enters untapped as one color or the
+    other; flexible but commits you to one color choice per game.
+
+Plateau is strictly better than every one of those on rate -- untapped, no
+life cost, no condition. The reason it isn't an auto-include in every Boros
+deck is price, not power: even moderately-played copies are several
+hundred dollars and pristine Alpha copies run into five figures.
+
+In Commander specifically, Plateau's two basic land types matter even more
+than in Legacy. With Land Tax in play, Plateau still counts as a Plains for
+finding more basics; with Valakut, the Molten Pinnacle in play (a different
+strategy), the Mountain subtype matters for the trigger.
+
+Verdict: Maximally viable. If price weren't a barrier, every Boros Commander
+deck would play Plateau. Players who cannot source one should default to the
+Revised reprint (also Reserved List, but typically cheaper than Alpha/Beta)
+or fall back to Sacred Foundry + Clifftop Retreat + Inspiring Vantage +
+Battlefield Forge.
+
+CONCLUSION
+----------
+Plateau is among the most playable Reserved List cards in Commander -- legal,
+unbanned, and a strict upgrade over every Boros dual that has been printed
+since. Its only "drawback" is its market price, which exists precisely
+because the Reserved List guarantees it will never receive a functional
+reprint.
+
+Sources
+-------
+  * Scryfall, Plateau (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Plateau%22+s%3Alea
+  * Scryfall, Plateau (Revised):
+    https://scryfall.com/search?q=%21%22Plateau%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

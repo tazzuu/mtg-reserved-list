@@ -1,0 +1,108 @@
+RING OF IMMORTALS
+=================
+
+CARD DETAILS
+------------
+Name:        Ring of Immortals
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {3}, {T}: Counter target instant or Aura spell that targets a permanent you control.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ring of Immortals is a five-mana colorless artifact that protects your
+permanents from instants and Aura spells aimed at them. For {3} + {T}
+it counters target instant or Aura spell that targets a permanent you
+control. This is a defensive role: it shields your battlefield from a
+specific subset of targeted interaction.
+
+The card has a precise -- and quite narrow -- scope. It counters only
+instants and Aura spells, and only if those spells target one of your
+permanents. It does NOT counter:
+  * Sorceries (Putrefy, Vindicate, Sundering Stroke)
+  * Creature, artifact, enchantment (non-Aura), or planeswalker spells
+  * Activated or triggered abilities (a Reclamation Sage ETB destroying
+    your enchantment is NOT a spell, so Ring of Immortals does not
+    intervene)
+  * Board wipes that don't target individual permanents
+
+It DOES counter, for example:
+  * An instant like Path to Exile or Swords to Plowshares targeting
+    your creature
+  * An instant like Disenchant or Naturalize aimed at your enchantment
+    or artifact
+  * A bestowed Aura entering as a spell targeting your creature
+  * An opponent's Pacifism or Control Magic targeting your creature
+
+Key strengths:
+  * Repeatable, colorless, in-color-for-any-deck protection at instant
+    speed (you can activate during an opponent's turn).
+  * Counters the actual SPELL, so it doesn't matter what its targeting
+    rules text says -- if it's an instant or Aura on the stack with
+    your permanent as a target, it can be countered.
+  * Covers a meaningful slice of common removal (most spot creature
+    removal in white and black is sorcery speed -- but instants like
+    Swords to Plowshares, Path to Exile, Anguished Unmaking, Generous
+    Gift are all caught).
+
+Mechanical drawbacks:
+  * Eight mana total to deploy and activate first time ({5} + {3}).
+  * Only counters instants and Auras -- sorceries, abilities, board
+    wipes, and creature/artifact/planeswalker spells all pass through.
+  * Only protects permanents you control -- cannot be used as a
+    generic counterspell.
+  * Mana-intensive every turn ({3} per activation).
+  * Vulnerable to artifact removal before it pays off.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ring of Immortals is a niche protective piece for permanent-centric
+Commander decks that want repeatable instant-speed protection without
+splashing blue. It naturally fits Voltron shells (Bruna, Light of
+Alabaster; Uril, the Miststalker; Sram, Senior Edificer) and big-creature
+decks worried about Swords to Plowshares, as well as enchantment-heavy
+decks worried about instant-speed Disenchant variants.
+
+Critically, the scope is narrower than it looks. Many of the most common
+Commander removal spells are sorceries (Vindicate, Toxic Deluge) or
+abilities (Reclamation Sage, Manglehorn, planeswalker -X) which Ring of
+Immortals cannot interact with. Against an Anguished Unmaking, Swords
+to Plowshares, or instant-speed Aura steal like Control Magic on the
+stack, however, Ring of Immortals is decisive.
+
+Legal alternatives that overlap include Greater Auramancy (shroud on
+your enchantments and creatures with auras), Sterling Grove (hexproof
+on your enchantments), Privileged Position (hexproof on all your
+permanents), Lightning Greaves and Swiftfoot Boots (shroud/hexproof on
+a single creature). These prevent the targeting in the first place
+rather than counter after the fact, and most do not require mana to
+work. In a tuned shell, Privileged Position usually comes first; Ring
+of Immortals is a backup or a budget alternative for non-green decks.
+
+CONCLUSION
+----------
+Ring of Immortals is a niche colorless protection artifact that
+counters target instant or Aura spell aimed at one of your permanents,
+for {3} and a tap. Five mana to deploy and three mana per use is steep,
+and the instant/Aura-only scope misses most modern removal types.
+Hexproof- or shroud-granting alternatives are usually better. Worth
+playing in dedicated permanent-protection shells if you already own a
+copy.
+
+Sources
+-------
+  * Scryfall, Ring of Immortals:
+    https://scryfall.com/search?q=%21%22Ring%20of%20Immortals%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

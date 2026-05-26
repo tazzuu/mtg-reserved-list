@@ -1,0 +1,93 @@
+PURGATORY
+=========
+
+CARD DETAILS
+------------
+Name:        Purgatory
+Mana Cost:   {2}{W}{B}
+Type:        Enchantment
+Oracle Text: Whenever a nontoken creature is put into your graveyard from the battlefield, exile that card.
+             At the beginning of your upkeep, you may pay {4} and 2 life. If you do, return a card exiled with this enchantment to the battlefield.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Purgatory is a four-mana Orzhov enchantment ({2}{W}{B}) that exiles every
+nontoken creature put into YOUR graveyard from the battlefield, then lets
+you pay {4} and 2 life on your upkeep to return one of those exiled cards
+to the battlefield (under your control, since the new oracle does not
+restrict it to "under its owner's control"). It is a one-sided value
+engine -- the exile trigger only fires off your own creatures dying, not
+opponents'.
+
+Because Purgatory exiles your own creatures on death, it shuts off your
+graveyard strategies (Reanimate, Living Death, Meren-style recursion) on
+your own side. In exchange you bank dead creatures in an exile zone tied
+to Purgatory itself, and you can pay six effective mana ({4} plus 2 life,
+which Orzhov treats as roughly two mana of value) each upkeep to bring
+one back.
+
+Key strengths:
+  * One-sided: only your creatures are exiled, not opponents', so opposing
+    graveyard strategies are unaffected.
+  * Banks your own creatures for later reanimation -- a value engine that
+    converts board wipes into a queue of replays.
+  * Indefinite duration -- the exiled pile grows over time.
+  * Returns ANY exiled card, including legendaries and high-value creatures
+    that died to wipes or removal.
+
+Mechanical drawbacks:
+  * Self-replacement only -- you no longer steal opposing creatures the way
+    earlier templating implied.
+  * {4} and 2 life per upkeep is a steep recurring cost; six mana of value
+    per recursion is more expensive than most reanimation alternatives.
+  * Sorcery-style timing: one creature per turn, only on your upkeep.
+  * Vulnerable to enchantment removal; losing Purgatory strands all
+    exiled cards permanently.
+  * Locks your own graveyard-matters synergies out of the game.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Purgatory has applications in Orzhov Commander as a self-recursion engine
+for big or high-value creatures. In a board-wipe-heavy deck (Teysa Karlov,
+Elenda, or a slow value Orzhov deck) you can sweep the board, bank your
+own dead creatures in Purgatory's exile pile, and slowly bring them back
+over subsequent turns.
+
+It is a poor fit for sacrifice-aristocrats shells -- the trigger steals
+your sacrifice fodder out of the graveyard, breaking Bloodghast loops,
+Reassembling Skeleton chains, and Reveillark / Karmic Guide-style
+reanimator engines. The best partners are decks that already keep their
+creatures alive (indestructibility, hexproof, ETB-stacking decks like
+Roon or Brago in flicker shells) and lose them only occasionally.
+
+Compared to modern alternatives like Liesa, Forgotten Archangel or the
+classic Athreos, God of Passage, Purgatory is slower (one creature per
+upkeep at six total mana of cost) and one-sided in the wrong direction
+(your creatures, not opponents'). It is a flavor niche tool in Orzhov
+Commander rather than a powerhouse.
+
+CONCLUSION
+----------
+Purgatory is one of the more interesting Reserved List enchantments: a
+one-sided creature-banking and recursion engine. It rewards board-control
+Orzhov decks that lose their own creatures to wipes and want to recycle
+them, but its high upkeep cost and self-only trigger make it a build-
+around rather than a casual include.
+
+Sources
+-------
+  * Scryfall, Purgatory:
+    https://scryfall.com/search?q=%21%22Purgatory%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

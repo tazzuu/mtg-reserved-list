@@ -1,0 +1,102 @@
+MISERS' CAGE
+============
+
+CARD DETAILS
+------------
+Name:        Misers' Cage
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: At the beginning of each opponent's upkeep, if that player has five or more cards in hand, this artifact deals 2 damage to that player.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Misers' Cage is a three-mana colorless artifact that punishes opponents
+who keep large hands. At the beginning of each opponent's upkeep, if
+that opponent has five or more cards in hand, the Cage deals a flat 2
+damage to them. The damage is binary -- you take 2 if you're at 5+
+cards, nothing otherwise -- and the Cage only targets opponents, so you
+are never hurt by your own hand size.
+
+The asymmetry is significant. In modern multiplayer Commander, the
+"intended" hand-management posture is often 6-7 cards (one drawn per
+turn, played sparingly), so opponents will reliably trigger the 2
+damage in most pods until they start spending cards. Against decks that
+hoard hand size -- control, big-mana shells, draw-engine decks running
+Rhystic Study, Mystic Remora, or Necropotence -- the Cage produces a
+steady 2 damage per opponent per upkeep.
+
+The Cage pairs synergistically with mass draw effects (Wheel of Fortune,
+Windfall) that refill opponents to high counts before their upkeeps,
+and it punishes "drawgo" control players who sit on counterspells in
+hand. Conversely, against fast aggro or storm decks that empty their
+hands quickly, the Cage does nothing.
+
+Key strengths:
+  * Colorless -- splashable in any deck.
+  * Cheap at three mana.
+  * Asymmetric -- never hurts you, only opponents at 5+ cards.
+  * Reliably triggers in a multiplayer pod where opponents naturally
+    hold larger hands.
+  * Stacks with mass-draw effects to inflate opponents' counts before
+    their upkeeps.
+
+Mechanical drawbacks:
+  * Low damage rate (2 per opponent per upkeep maximum).
+  * Binary threshold (5 cards) -- a single discard or play drops a
+    player below the trigger.
+  * Does nothing to opponents with empty or near-empty hands.
+  * Vulnerable to artifact removal, which trades a 3-mana investment
+    for a 2-damage payoff.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Misers' Cage is a niche group-slug or hand-punisher Commander inclusion.
+Because the Cage only hits opponents and is fully asymmetric, it slots
+easily into any deck that wants to punish opponents for holding cards
+-- not just mono-black discard or storm shells.
+
+Combined with mass-draw effects (Wheel of Fortune, Windfall, Geier
+Reach Sanitarium) the Cage spikes opponents' hand counts above five
+before their upkeeps, guaranteeing the trigger. Combined with hand-
+size matters punishers (Black Vise, Liliana's Caress, Sword of Hours
+and Anguish-style effects), the chip damage stacks.
+
+The main competitor is Black Vise -- a similar effect that scales
+linearly with hand size and is the more famous of the two. Misers'
+Cage has the advantage of being a flat threshold (no scaling but no
+risk of doing nothing to a 4-card hand because of the bottom end,
+where Vise does zero), and the two cards run well together in a
+dedicated "punish big hands" Commander shell.
+
+In a casual Commander pod, Misers' Cage produces low-level steady
+damage that won't end games on its own but contributes to attrition
+strategies that also include Underworld Dreams, Wound Reflection, or
+Liliana's Caress. Reserved List status keeps it niche, but the
+gameplay value is real in the right shell, and the no-downside
+asymmetry makes it strictly better than the old symmetric version it
+replaced.
+
+CONCLUSION
+----------
+Misers' Cage is a niche but viable group-slug artifact for Commander
+decks built around hand-size manipulation. Best paired with discard
+effects or Wheel of Fortune-style mass refills. Reserved List status
+preserves it as a specialty pick.
+
+Sources
+-------
+  * Scryfall, Misers' Cage:
+    https://scryfall.com/search?q=%21%22Misers%27+Cage%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

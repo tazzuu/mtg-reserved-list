@@ -1,0 +1,105 @@
+TRANSMUTE ARTIFACT
+==================
+
+CARD DETAILS
+------------
+Name:        Transmute Artifact
+Mana Cost:   {U}{U}
+Type:        Sorcery
+Oracle Text: Sacrifice an artifact. If you do, search your library for an artifact card. If that card's mana value is less than or equal to the sacrificed artifact's mana value, put it onto the battlefield. If it's greater, you may pay {X}, where X is the difference. If you do, put it onto the battlefield. If you don't, put it into its owner's graveyard. Then shuffle.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Transmute Artifact is a two-mana blue sorcery that tutors any artifact
+from the library directly onto the battlefield, with the cost of
+sacrificing an existing artifact and potentially paying a mana
+difference if the searched artifact costs more than the sacrificed
+one. It is one of the most efficient artifact tutors ever printed.
+
+The mechanic is essentially "swap one artifact for another at a mana
+difference." Sacrifice Sol Ring (mana value 1), search for Mishra's Workshop
+or Memnarch (mana value 7); the mana difference is 6, which YOU may pay to
+put the artifact onto the battlefield. If you decline (or can't pay), the
+found artifact goes into its owner's graveyard, not back into the library
+-- so a failed cast still bins a target. In a deck running low-mana-value
+artifact ramp (Sol Ring, Mana Vault, Mind Stone, Mox-style permanents),
+Transmute Artifact functions as an "any artifact" tutor for two blue mana
+plus an artifact sacrifice.
+
+Because the mana-difference payment is the controller's choice (not "any
+player may pay"), opponents cannot tax or deny the tutor by paying mana
+themselves. The only interaction is counterspells on Transmute Artifact
+itself, or hand disruption before the cast.
+
+Compared to alternatives: Demonic Tutor (2 mana, any card to hand);
+Vampiric Tutor (1 mana, any card to top of deck); Whir of Invention (X
++ artifact mana, an artifact to battlefield as instant); Fabricate (3
+mana, any artifact to hand). Transmute Artifact's edge is putting the
+artifact directly onto the battlefield for just 2 blue mana plus a
+sacrifice.
+
+Key strengths:
+  * 2-mana artifact tutor onto the battlefield.
+  * Blue-color tutor (one of few in blue's color pie for non-instants).
+  * Pairs with low-CMC sacrifice fodder (Mox-style cards, Mana Vault,
+    Mind Stone, Mana Crypt).
+  * Searches for any artifact -- combo, ramp, utility, or finisher.
+
+Mechanical drawbacks:
+  * Requires an artifact to sacrifice.
+  * If the searched artifact's mana value exceeds the sacrificed one, you
+    must pay the difference yourself -- or the artifact is binned to the
+    graveyard.
+  * Sorcery speed -- can't be flashed in response.
+  * Vulnerable to counterspells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Transmute Artifact is one of the genuinely strong Reserved List combo
+tutors for blue-color Commander decks. In Urza, Lord High Artificer;
+Breya, Etherium Shaper; Sydri, Galvanic Genius; Brago, King Eternal;
+and any artifact-combo deck, it functions as a 2-mana "find your
+combo piece" tutor.
+
+Notable combo applications: searching for the missing half of Time
+Vault (Voltaic Key combo); tutoring Sol Ring or Mana Vault for ramp;
+finding Walking Ballista as a finisher; finding Aetherflux Reservoir as
+a wincon. Effectively a Demonic Tutor for artifacts at the same mana
+cost, but with the upside of going directly to battlefield rather than
+hand.
+
+Compared to alternatives: Whir of Invention provides a similar effect
+at instant speed but costs more total mana. Inventors' Fair (1-mana
+land that taps for {C} and has a 5-life cost activation) is a slower
+tutor. Reshape (3 mana, sacrifice artifact, search for any artifact
+to battlefield) is an upgraded reprint-style equivalent but costs more.
+
+Price: Reserved List Antiquities uncommon, typically low- to mid-three-
+figure dollars for played copies. Among the more valuable Reserved List
+combo enablers.
+
+CONCLUSION
+----------
+Transmute Artifact is a top-tier Reserved List Commander tutor for any
+blue-color artifact-themed deck. The 2-mana tutor-to-battlefield rate
+is among the most efficient in Magic. Highly recommended for combo,
+artifact-storm, and Urza-style decks. One of the cleanest mechanically
+playable Reserved List cards from Antiquities.
+
+Sources
+-------
+  * Scryfall, Transmute Artifact:
+    https://scryfall.com/search?q=%21%22Transmute+Artifact%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

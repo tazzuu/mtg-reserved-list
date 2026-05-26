@@ -1,0 +1,85 @@
+UNDISCOVERED PARADISE
+=====================
+
+CARD DETAILS
+------------
+Name:        Undiscovered Paradise
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add one mana of any color. During your next untap step, as you untap your permanents, return this land to its owner's hand.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Undiscovered Paradise is a land that taps for one mana of any color, but
+returns to the controller's hand during their next untap step. Effectively, it
+is a "one-mana, any color" fixer that resets every turn -- never a permanent
+land drop, always a temporary one.
+
+The "returns to hand" clause has interesting interactions. It does not enter
+the graveyard, so it dodges some land-destruction triggers. It also re-enables
+land-drops-matter effects (landfall triggers from Lotus Cobra, Roil Elemental,
+Tatyova; Aesi card-draw on land plays; Omnath value chains).
+
+Crucially, the land returns DURING untap, before the controller can re-play
+it. So they must re-cast it as a land drop on the same turn. This means the
+controller gets a landfall trigger every turn cycle from the same card.
+
+Key strengths:
+  * Repeatable landfall trigger.
+  * Five-color mana fixing in any deck.
+  * Doesn't go to graveyard, dodges Wasteland/Strip Mine in a sense (still
+    can be destroyed in response to tapping it).
+  * Combos with landfall payoffs for value loops.
+
+Mechanical drawbacks:
+  * Doesn't increase land count -- you always re-play it as your land
+    drop for the turn.
+  * Re-playing it as a land drop means you can't play another land that
+    turn.
+  * Vulnerable to graveyard-recursion lockouts if Wasteland'd while tapped.
+  * If hand is full at untap, no problem -- but Reliquary Tower-style
+    benefits help.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Undiscovered Paradise has a strong home in landfall and land-recursion
+Commander decks. Lord Windgrace, Omnath Locus of Creation, Aesi Tyrant of
+Gyre Strait, Tatyova Benthic Druid, and any deck that triggers landfall
+each turn gain a guaranteed landfall trigger from Undiscovered Paradise
+every turn cycle. The rainbow fixing is icing.
+
+In multicolor decks needing fixing without committing a permanent slot, it
+is a useful "rainbow basic" alternative -- though most modern manabases
+prefer Command Tower, City of Brass, Mana Confluence, and the like.
+
+Compared to Forsaken City, Reflecting Pool, and other unconditional rainbow
+lands, Undiscovered Paradise is unique in being a recurring landfall trigger.
+That alone earns it a slot in landfall-heavy decks.
+
+In cEDH the card sees marginal play in landfall combo shells but is
+generally too slow.
+
+CONCLUSION
+----------
+Undiscovered Paradise is a flavorful Reserved List rainbow land whose niche
+in Commander is landfall recursion. Aesi, Tatyova, Windgrace, and similar
+"land-drops matter" decks find real value in its guaranteed turn-by-turn
+landfall trigger. A real card in the right shell.
+
+Sources
+-------
+  * Scryfall, Undiscovered Paradise:
+    https://scryfall.com/search?q=%21%22Undiscovered%20Paradise%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

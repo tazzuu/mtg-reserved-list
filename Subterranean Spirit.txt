@@ -1,0 +1,113 @@
+SUBTERRANEAN SPIRIT
+===================
+
+CARD DETAILS
+------------
+Name:        Subterranean Spirit
+Mana Cost:   {3}{R}{R}
+Type:        Creature — Elemental Spirit
+Oracle Text: Protection from red
+             {T}: This creature deals 1 damage to each creature without flying.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Subterranean Spirit is a five-mana double-red Elemental Spirit (a 3/3
+in its original Mirage printing) with two abilities: protection from
+red, and a tap ability that pings every creature without flying for 1
+damage. Both effects are unusual on a red creature: protection from
+red on a red creature, and a symmetric ground-only Pyroclasm-like
+mini-sweep that fires repeatedly.
+
+Because of protection from red, Subterranean Spirit cannot be
+damaged by its own ability (protection from red prevents red damage
+to it, and a red source pinging a red creature with protection from
+red is blocked). It also cannot be targeted or damaged by red spells
+or abilities, cannot be blocked by red creatures, and cannot be
+enchanted or equipped by red Auras / equipment.
+
+The activated ability deals 1 damage to every non-flying creature
+on the battlefield, regardless of controller. That includes your
+own non-flying creatures (other than the Spirit itself, since
+protection from red protects it). So the ability is symmetric to
+the ground, asymmetric to the air: fliers escape entirely, and
+your own ground creatures take the damage along with opponents'.
+
+Key strengths:
+  * Repeatable ground-only mini-sweeper -- 1 damage to every
+    non-flying creature on the battlefield, every turn the Spirit
+    can be tapped.
+  * Protection from red gives the Spirit a unique anti-red mirror
+    role; it blanks red removal, can't be blocked by red creatures,
+    and immunizes against red burn.
+  * Particularly powerful in a flying-creature build, since your
+    own fliers are safe while the ground board gets ground down.
+  * Mono-red colors, despite the protection clause.
+
+Mechanical drawbacks:
+  * Symmetric ground-sweep: your own ground creatures take 1
+    damage per activation. In a token-flooded or X/1-heavy
+    build, this wipes your own board too.
+  * Five-mana double-red cost is steep; the body is fragile
+    (3/3 in original printing) for that investment.
+  * Cannot pressure life totals or planeswalkers -- the ability
+    only damages creatures.
+  * Protection from red is irrelevant against non-red opponents,
+    which is most of the multiplayer field.
+  * Sorcery-speed-feeling cadence: only one ping per turn cycle
+    means the sweeper accumulates slowly.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Subterranean Spirit has a real niche in mono-red Commander shells
+that lean on flying creatures or want a recurring ground-sweep.
+In a Krenko-resistant build, a Goblin Sharpshooter / Pestilence-
+style attrition shell, or any deck running Dragon / Phoenix tribal
+where your team is in the air, the Spirit grinds down opposing
+ground boards while your fliers go unmolested.
+
+The protection-from-red clause matters most in mono-red mirrors
+and in pods with significant red creature presence. Against blue,
+white, or black opponents the protection is a dead clause, but
+the recurring ground-sweep ability remains valuable.
+
+Damage-doubling effects (Furnace of Rath, Gratuitous Violence,
+Fiery Emancipation) compound the sweep: 2, 3, or 6 damage per
+activation, respectively. Combined with Furnace of Rath, the
+Spirit becomes a recurring 2-damage Pyroclasm on the ground,
+killing most utility creatures and bothering mid-size threats.
+
+Comparable cards in red include Pestilence (B, but the closest
+"recurring ground sweep" analog), Goblin Sharpshooter (untaps
+on death triggers, can target anything), Cunning Sparkmage
+(1 damage to anything, more flexible target), and Walking
+Ballista (any color, fully flexible). Most outperform the Spirit
+in raw flexibility, but the protection-from-red rider is unique.
+
+CONCLUSION
+----------
+Subterranean Spirit is a five-mana double-red Elemental Spirit with
+protection from red and a repeatable 1-damage-to-each-non-flying-
+creature ping. It functions as a slow ground sweeper that spares
+fliers (including its own), with a niche role in red mirrors thanks
+to protection from red. In flying-heavy mono-red builds with damage
+doublers, it's a real engine; outside that, modern red removal
+creatures outclass it. A flavorful Reserved List pick with genuine
+synergy in the right shell.
+
+Sources
+-------
+  * Scryfall, Subterranean Spirit:
+    https://scryfall.com/search?q=%21%22Subterranean+Spirit%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

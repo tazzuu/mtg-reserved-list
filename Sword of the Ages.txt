@@ -1,0 +1,124 @@
+SWORD OF THE AGES
+=================
+
+CARD DETAILS
+------------
+Name:        Sword of the Ages
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: This artifact enters tapped.
+             {T}, Sacrifice this artifact and any number of creatures you control: This artifact deals X damage to any target, where X is the total power of the creatures sacrificed this way, then exile this artifact and those creature cards.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sword of the Ages is a six-mana colorless artifact that functions as
+a one-shot mass-Fling finisher. It enters tapped (so the earliest
+activation is the turn after you cast it). To activate, you tap it,
+sacrifice the artifact, and sacrifice any number of your creatures
+in the same cost; the artifact then deals damage equal to the total
+power of the sacrificed creatures to any target, after which both
+the artifact and the sacrificed creature cards are exiled.
+
+The card is binary: either it kills its target or it's been a wasted
+six mana plus your sacrificed board. In a creature-heavy board,
+sacrificing five creatures with total power 20 deals 20 damage --
+enough to lethal a Commander player. The exile-after-damage clause
+means the artifact and the creatures are removed from the game (not
+returned to graveyard), so death-trigger payoffs (Korvold's draw,
+Pitiless Plunderer's mana) miss out: the creatures are sacrificed
+(triggering "dies" / "sacrificed" payoffs from sacrifice itself),
+but the exile step prevents recursion via graveyard effects like
+Reanimate or Sun Titan.
+
+"Any target" -- the damage can be aimed at any single target,
+creature, player, or planeswalker (battle types as appropriate).
+Hexproof and shroud opponents' creatures cannot be targeted, and
+protection from artifacts likewise blocks the damage entirely.
+
+Key strengths:
+  * One-shot finisher capable of 20+ damage in a creature-heavy
+    deck, all funneled into one target.
+  * Colorless artifact -- fits into any deck regardless of color
+    identity.
+  * "Any target" flexibility for face damage, opposing planeswalker
+    kill, or massive single-creature removal.
+  * Stacking your token board on top of a Fling effect: a board of
+    ten 1/1 tokens becomes a 10-damage blast in a single activation,
+    where Fling can only sacrifice one creature.
+
+Mechanical drawbacks:
+  * Enters tapped: earliest activation is the turn after casting.
+    With a six-mana cost and an enter-tapped clause, the artifact
+    is effectively a turn-eight finisher at the earliest in a fair
+    game.
+  * One-shot: the artifact exiles itself on activation, so no
+    repeat use.
+  * Exiles the sacrificed creatures, denying graveyard recursion
+    and Korvold-style "creature died" cards that key off the
+    graveyard (the sacrifice triggers still fire from the
+    sacrificing event, but cards looking at the graveyard
+    afterward see nothing).
+  * Six mana to cast plus a tap activation is a slow setup; easy
+    to disrupt with artifact removal between drop and activation.
+  * Doesn't bypass hexproof, shroud, indestructible (well,
+    indestructible blocks lethal damage but doesn't prevent it),
+    or protection from artifacts / protection from colorless.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sword of the Ages is a real Commander finisher in token or
+creature-heavy shells. In a Krenko Goblin deck, an Avenger of
+Zendikar / Hornet Queen shell, or a Hazezon Tamar Sand-token deck,
+the artifact converts a wide board into a single lethal blast at
+one opponent. The colorless mana cost makes it splashable into
+any color identity, which is unusual for finishers of this size.
+
+Legal alternatives include Fling (one creature for its power, less
+flexible but easier), Soul's Fire, Goblin Bombardment (sacrifice
+creatures to ping, repeatable), Goblin War Strike (Goblins-only,
+1 mana, deal damage equal to Goblin count), Mob Justice, and the
+strictly-better-against-multiple-opponents Insurrection. The
+closest direct analog is Brion Stoutarm / Greater Gargadon-style
+"sacrifice multiple for damage" effects.
+
+Sword's main edge over Fling is the multi-creature sacrifice in a
+single activation -- a board of 10 tokens becomes 10 damage in one
+activation, where Fling requires ten copies. Compared to Insurrection,
+Sword is much cheaper to cast (six vs. eight mana) and works on
+your own board without needing combat to resolve.
+
+Worth playing in dedicated token decks as a "Plan B" win condition,
+particularly in colorless or off-color decks that lack red
+finishers. The exile clause on the sacrificed creatures, however,
+is a real cost in graveyard / recursion shells -- play it only
+when the creatures going under the artifact would have died anyway
+or are dedicated fodder.
+
+CONCLUSION
+----------
+Sword of the Ages is a six-mana colorless artifact that converts
+your board of creatures into a single targeted damage blast, then
+exiles the artifact and the sacrificed creature cards. The enter-
+tapped clause and exile-on-resolution rider slow it down and reduce
+graveyard recursion synergy, but the raw damage potential in a
+wide-board shell is genuine. Reserved List status keeps it
+expensive; in dedicated token Commander decks it remains a
+flavorful and viable colorless finisher.
+
+Sources
+-------
+  * Scryfall, Sword of the Ages:
+    https://scryfall.com/search?q=%21%22Sword%20of%20the%20Ages%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,93 @@
+KING SULEIMAN
+=============
+
+CARD DETAILS
+------------
+Name:        King Suleiman
+Mana Cost:   {1}{W}
+Type:        Creature — Human Noble
+Oracle Text: {T}: Destroy target Djinn or Efreet.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+King Suleiman is a 1/1 Human Noble for {1}{W} (two mana) with a tap
+ability that destroys target Djinn or Efreet. It is one of the earliest
+"tribal hoser" creatures in Magic -- a card whose existence is almost
+entirely defined by its targeted hate effect.
+
+The destroy effect is unconditional but no longer prevents regeneration
+in the current oracle text, so a Djinn or Efreet with regenerate (or one
+that has a regeneration shield up) can survive the destruction. It also
+does not exile, so creatures with death triggers or recursion shells
+benefit from being put in the graveyard. It does not bypass
+indestructibility (a Djinn or Efreet with indestructible would survive).
+
+In Arabian Nights flavor, this card is "Solomon" -- the legendary biblical
+king who held authority over the Djinn. In gameplay terms, it is a free
+recurring removal effect that costs only a tap, but it is bound to a
+narrow target pool. Djinns and Efreets are uncommon types -- a few
+notable ones include Juzam Djinn (Arabian Nights), Erhnam Djinn, Ifh-Biff
+Efreet, Aether Charge, Captivating Crew (not a Djinn), Cyclonic Rift (not
+a creature), and several modern Djinn/Efreet creatures.
+
+Key strengths:
+  * Free repeatable removal (just a tap, no mana cost).
+  * Cheap two-mana body.
+  * Tribal flavor synergy.
+
+Mechanical drawbacks:
+  * Hyper-narrow target pool -- useless if no Djinn or Efreet is on the
+    battlefield.
+  * 1/1 body is fragile.
+  * Tap ability is subject to summoning sickness on entry (one-turn
+    delay).
+  * Doesn't exile, so death-trigger creatures still benefit.
+  * No longer prevents regeneration -- a regenerator can shrug off the
+    destruction.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+King Suleiman is essentially a collector / flavor card in modern Commander.
+The Djinn/Efreet creature type is too narrow to support a hate-card slot
+in most builds -- you'll rarely encounter a tribe-relevant target, and
+when you do, generic single-target removal (Swords to Plowshares, Path to
+Exile, Generous Gift) handles it more flexibly.
+
+Niche use cases:
+- Arabian Nights / themed-tribute decks where the flavor of "Solomon
+  banishes Djinns" is the point.
+- Pod-specific metagame: if your playgroup runs Juzam Djinn, Erhnam Djinn,
+  or other Djinn-centric Commander decks, Suleiman becomes a free
+  recurring removal piece.
+- Sister card to King Suleiman in flavor sets / cube design.
+
+For broad Commander play, this card is unplayable: too narrow, too
+fragile, and outclassed by generic white removal. As a Reserved List
+Arabian Nights card it carries modest collector value (low-three-figure
+range for played copies).
+
+CONCLUSION
+----------
+King Suleiman is a tribal-hate curiosity from Arabian Nights whose mechanical
+effect is real but targets a vanishingly small pool of creatures in modern
+Commander. Recommended only for flavor decks or specific anti-Djinn pod
+metagame calls. A historical and lore-relevant card more valuable in a
+binder than in a deck.
+
+Sources
+-------
+  * Scryfall, King Suleiman:
+    https://scryfall.com/search?q=%21%22King+Suleiman%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

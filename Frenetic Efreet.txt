@@ -1,0 +1,100 @@
+FRENETIC EFREET
+===============
+
+CARD DETAILS
+------------
+Name:        Frenetic Efreet
+Mana Cost:   {1}{U}{R}
+Type:        Creature — Efreet
+Oracle Text: Flying
+             {0}: Flip a coin. If you win the flip, this creature phases out. If you lose the flip, sacrifice this creature. (While it's phased out, it's treated as though it doesn't exist. It phases in before you untap during your next untap step.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Frenetic Efreet is a three-mana 2/1 Izzet flier with a coin-flip
+"escape" ability. For zero mana, with NO per-turn limit on activations,
+you flip a coin: win and the Efreet phases out (becoming temporarily
+non-existent on the battlefield until your next untap), lose and you
+sacrifice it outright. Because the activation cost is {0} and there is
+no activation cap, in principle the ability can be activated repeatedly
+in a single turn -- though each loss permanently sacrifices the Efreet.
+
+The phasing-out interaction is the centerpiece. Phased-out permanents
+are treated as if they did not exist for any purpose -- spells cannot
+target them, they cannot be destroyed by board wipes, they ignore
+triggered abilities affecting them. The Efreet returns to the
+battlefield untapped on your next untap step, fully restored.
+
+The combination of "free activation" and "coin flip" makes this the
+poster child for coin-flip combo decks. With Krark's Thumb (flip two
+coins, choose either), the win probability spikes from 50% to 75%.
+With Frenzied Saddlebrute, with re-rolling effects, the Efreet can be
+made nearly indestructible.
+
+Phasing also has interaction tricks: phase out an Aura-laden Efreet to
+strip the Auras (they fall off when the creature phases out under
+older rules, though current rules may differ -- in 2026 rules, Auras
+phase out with the creature). Phase out the Efreet to dodge a Wrath
+of God in response to the wipe.
+
+Key strengths:
+  * Free activation cost, with no per-turn cap on activations.
+  * Phasing-out dodges removal and wipes.
+  * Synergizes with coin-flip themes (Krark, Yusri).
+  * Multiple-activation potential: in a turn where opponents have removal
+    on the stack, you can repeatedly flip until you either successfully
+    phase out or sacrifice the Efreet, denying opponents value off their
+    removal spell.
+
+Mechanical drawbacks:
+  * 50% loss probability on each activation.
+  * Sacrificed if you lose ANY flip (no second chance per Efreet).
+  * Three-mana 2/1 flier base body is weak.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Frenetic Efreet is a premier coin-flip deck inclusion. In Krark, the
+Thumbless or Okaun, Eye of Chaos and Zndrsplt, Eye of Wisdom partner
+builds, the Efreet is a constant value engine. Krark's Thumb pushes the
+phase-out probability to 75%, and stacked with Karplusan Minotaur,
+Yusri, Fortune's Flame, or Frenetic Sliver-style triggers, the Efreet
+becomes a recurring win-condition.
+
+The Krark's Thumb + Frenetic Efreet combo specifically is a
+near-infinite phasing engine: every turn, flip with 75% odds, phase out,
+phase back in next turn, repeat. Combined with on-attack or on-ETB
+triggers, the Efreet can chain triggered abilities.
+
+Outside of coin-flip decks, the Efreet is mostly a curiosity. The 2/1
+flying body is too small for a three-mana creature in Izzet decks
+(Niv-Mizzet, Parun and Mizzix of the Izmagnus are better options at
+the same slot).
+
+Reserved List status keeps Frenetic Efreet valuable as a combo piece.
+Its price has historically reflected its competitive value in
+coin-flip casual builds.
+
+CONCLUSION
+----------
+Frenetic Efreet is the iconic coin-flip combo creature of Mirage. In
+Krark, the Thumbless or other coin-flip Commander decks, it is a key
+piece of the gameplan. Outside of that niche, it is mostly a flavor
+card. Reserved List status preserves it as a specialty combo piece.
+
+Sources
+-------
+  * Scryfall, Frenetic Efreet:
+    https://scryfall.com/search?q=%21%22Frenetic+Efreet%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

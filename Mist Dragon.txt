@@ -1,0 +1,108 @@
+MIST DRAGON
+===========
+
+CARD DETAILS
+------------
+Name:        Mist Dragon
+Mana Cost:   {4}{U}{U}
+Type:        Creature — Dragon
+Oracle Text: {0}: This creature gains flying. (This effect lasts indefinitely.)
+             {0}: This creature loses flying. (This effect lasts indefinitely.)
+             {3}{U}{U}: This creature phases out. (While it's phased out, it's treated as though it doesn't exist. It phases in before you untap during your next untap step.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mist Dragon is a six-mana ({4}{U}{U}) mono-blue Dragon. The body itself is a
+vanilla 4/4 (original printing) with three switchable abilities. The first
+two are paired: for {0} the Dragon GAINS flying (indefinitely -- meaning
+the effect persists across turns until reversed), and for {0} the Dragon
+LOSES flying (also indefinitely). The two zero-cost activations toggle the
+Dragon's flying state on or off at instant speed at any time you have
+priority.
+
+The third ability is a self-phasing effect for {3}{U}{U}: the Dragon phases
+out, treating itself as nonexistent until your next untap step, when it
+phases back in. Crucially, a phased-out creature is not on the battlefield
+for any game-state check -- it cannot be targeted, cannot be blocked,
+cannot be wiped, and triggers tied to "leaves the battlefield" do not fire
+when it phases out.
+
+The two key plays are: (1) toggle flying on or off in response to whichever
+combat is taking place -- gain flying to evade ground blockers, or LOSE
+flying so you can block a non-flying threat that has reach or other
+restrictions (rare but real); (2) phase out in response to removal or a
+board wipe by paying {3}{U}{U}, which is steep but absolutely saves the
+Dragon. Coming back in on your next untap step, the Dragon is ready to
+attack.
+
+Note the card does NOT have flash -- it can only be cast at sorcery speed
+on your own main phase, which is a significant change from many older
+descriptions of the card. It also no longer has shroud or any kind of
+hexproof; it's protected only by the optional phase-out activation.
+
+Key strengths:
+  * Free toggle of flying on/off, instant-speed, at any time.
+  * Self-phasing dodges targeted removal and board wipes.
+  * 4/4 body for six mana is on rate for a vanilla blue creature with
+    upside.
+  * The Dragon subtype enables tribal synergies.
+
+Mechanical drawbacks:
+  * Six mana with double-blue is a steep cost.
+  * No flash -- can only be cast at sorcery speed.
+  * Phase-out costs {3}{U}{U} -- expensive to use repeatedly.
+  * Activations cost mana that competes with countermagic and other
+    interaction.
+  * Returns phased-in but tapped/untapped depending on prior state; in
+    practice it untaps normally on the same untap step, but cannot
+    attack on the turn it phases in (no haste).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mist Dragon is a sleeper-tier inclusion in mono-blue Dragon Commander
+decks. The combination of free flying-toggle plus self-phasing makes it
+surprisingly resilient. In a mono-blue Atemsis, All-Seeing or Talrand,
+Sky Summoner shell, Mist Dragon is a flexible six-mana threat that
+dodges removal at a five-mana premium.
+
+The Dragon subtype matters for tribal builds. In a five-color The Ur-
+Dragon or Tiamat deck, Mist Dragon is one of the few mono-blue Dragon
+options. With cost-reduction (The Ur-Dragon's eminence ability,
+Dragonlord's Servant), the six-mana cost becomes manageable, but the
+{3}{U}{U} phase-out activation is harder to reduce.
+
+The phase-out trick is the real reason to consider Mist Dragon: in
+removal-heavy metas, paying five mana to save a six-mana threat from
+a board wipe is a fair trade, and it cannot be countered or interacted
+with on the stack the way a regenerate or Counterspell can.
+
+Compared to other six-mana blue dragons and finishers, Mist Dragon is
+niche but uniquely resilient. Reserved List status keeps it
+collectible.
+
+CONCLUSION
+----------
+Mist Dragon is a six-mana mono-blue Dragon with free toggleable flying
+and a self-phasing escape hatch. Niche in mono-blue Dragon Commander
+or removal-heavy metas where the phase-out trick saves it from
+targeted spells and sweepers. One of the more playable Mirage Reserved
+List dragons, though the lack of flash and the steep phase-out cost
+limit its application.
+
+Sources
+-------
+  * Scryfall, Mist Dragon:
+    https://scryfall.com/search?q=%21%22Mist+Dragon%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

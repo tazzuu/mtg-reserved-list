@@ -1,0 +1,106 @@
+SELENIA, DARK ANGEL
+===================
+
+CARD DETAILS
+------------
+Name:        Selenia, Dark Angel
+Mana Cost:   {3}{W}{B}
+Type:        Legendary Creature — Phyrexian Angel
+Oracle Text: Flying
+             Pay 2 life: Return Selenia to its owner's hand.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Selenia, Dark Angel is a five-mana 3/3 flying legendary Phyrexian Angel
+with a unique self-bounce ability: pay 2 life to return Selenia to her
+owner's hand. The ability has no activation-timing restriction beyond
+normal sorcery vs. instant-speed activated ability rules (any time you
+have priority), and crucially has no tap requirement -- so she can be
+bounced from the battlefield at any moment for 2 life.
+
+The pay-2-life-to-bounce effect is a defensive escape hatch first and a
+recasting engine second. Bouncing Selenia in response to a removal spell
+saves her at the cost of recasting (5 mana to redeploy plus 2 life). In
+practice this makes Selenia very hard to permanently remove, which is
+unusual for an Angel of this era -- most contemporary Angels die to a
+single Murder. The bounce also resets ETB triggers on her recast (none,
+since Selenia has no ETB), and lets you replay her after a board wipe.
+
+The most powerful application is in lifegain / drain shells. With Aetherflux
+Reservoir, Sanguine Bond + Exquisite Blood, Vito, Thorn of the Dusk Rose,
+or any infinite-lifegain engine, the 2-life cost becomes trivial. Bouncing
+Selenia repeatedly while you have infinite mana is also a way to repeatedly
+trigger cast-from-hand effects (Storm count, Aetherflux ping per cast,
+Thalia/Eidolon tax punishment of opponents). With Aetherflux Reservoir
+specifically, each bounce-and-recast triggers another lifegain.
+
+Pure-rate-wise, a 3/3 flier for five mana is below curve. The bounce
+ability is what makes Selenia worth considering -- she's a survivability
+package and combo enabler more than a standalone threat.
+
+Key strengths:
+  * Bounces herself to escape removal at the modest cost of 2 life.
+  * Can be activated at any time -- defensive flexibility on opponents'
+    turns is intact.
+  * Repeatable cast triggers for Aetherflux Reservoir, Storm, lifegain
+    payoffs, and similar engines.
+  * Orzhov color identity (W/B) opens lifegain / lifedrain combo lines.
+  * Legendary -- usable as a commander for combo / lifegain decks.
+
+Mechanical drawbacks:
+  * 3/3 flying for five mana is below the rate curve.
+  * The bounce ability returns her to hand, not the battlefield -- you
+    still pay 5 mana to recast.
+  * Pay-2-life cost compounds over multiple bounces.
+  * No protection or evasion beyond flying.
+  * No tap requirement on the bounce, but the cost is life, not mana,
+    so commander tax and mana resources still bite on recast.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a Commander, Selenia leads a niche Orzhov lifegain / combo deck. Pair
+her with Aetherflux Reservoir for repeatable bounce-cast-ping loops, or
+with Sanguine Bond + Exquisite Blood, Vito, or Test of Endurance to make
+the 2-life bounce cost essentially free. The ceiling is in storm-style
+recast loops: with sufficient mana, repeatedly cast Selenia, pay 2 life
+to return her to hand, recast for 5 mana plus commander tax, and trigger
+cast-from-hand payoffs each iteration.
+
+In the 99, Selenia is a marginal inclusion. Most Orzhov Commander decks
+have better five-mana plays (Angel of Despair, Vish Kal, Blood Arbiter;
+or in the 99 of Angels tribal, Lyra Dawnbringer / Avacyn). Her bounce
+ability provides resilience to spot removal but does not advance her own
+board, and the rate is too low for a pure Angel beatdown deck.
+
+Selenia is one of the more affordable Reserved List Angels by dollar
+value, making her a candidate for budget Orzhov nostalgia builds. She
+also has a small following in Karlov of the Ghost Council and other
+lifegain-themed lists where the bounce-recast pattern triggers lifegain
+payoffs.
+
+CONCLUSION
+----------
+Selenia, Dark Angel is a niche, flavorful Reserved List Orzhov Angel
+with a unique pay-life-bounce ability that supports combo and
+"recast for trigger" lines. Outclassed in most generic five-mana slots
+by modern alternatives, but viable as a budget Orzhov Commander or
+combo enabler in lifegain-centric builds. Legal, affordable, and a
+charming piece of Tempest-era design.
+
+Sources
+-------
+  * Scryfall, Selenia, Dark Angel:
+    https://scryfall.com/search?q=%21%22Selenia%2C+Dark+Angel%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

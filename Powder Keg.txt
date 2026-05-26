@@ -1,0 +1,94 @@
+POWDER KEG
+==========
+
+CARD DETAILS
+------------
+Name:        Powder Keg
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: At the beginning of your upkeep, you may put a fuse counter on this artifact.
+             {T}, Sacrifice this artifact: Destroy each artifact and creature with mana value equal to the number of fuse counters on this artifact.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Powder Keg is a slow-burn, scalable sweeper packaged on a two-mana colorless
+artifact. Each upkeep you can choose to add a fuse counter, and at any point
+you can tap and sacrifice it to destroy every artifact and creature whose mana
+value matches the current counter count. The "you may" wording is crucial -- it
+means you can hold the Keg at a specific counter total to threaten a specific
+mana-value cluster on the board.
+
+In practice the Keg is a tempo-positive, mana-efficient answer to go-wide token
+strategies and low-curve creature decks. At zero counters it instantly kills
+every 0-cost token (Saproling, Soldier, Thopter, etc.); at one counter it sweeps
+Goblin Guides, Birds of Paradise, Mox-likes, and Signets; at two counters it
+takes out Tarmogoyfs and Lotus Cobras. Because both halves of the card are
+colorless and only two mana to deploy, it slots into any deck, and because
+it's an artifact, it survives well in blue or mono-black shells that can't
+otherwise interact with permanents efficiently.
+
+Key strengths:
+  * Mana-efficient: {2} to deploy, {T} + sacrifice to use, no further mana
+    required to fire.
+  * Colorless, so it fits anywhere, including artifact decks and mono-color
+    builds short on removal.
+  * Asymmetric in the right matchup: you can build around it (high curve, few
+    creatures) so your own board survives the detonation.
+  * Modal -- you choose whether to add a counter each turn, so you can hold
+    on the right number.
+
+Mechanical drawbacks:
+  * Sorcery-speed in effect (you tap it, and tapping artifacts as an activated
+    ability is typically not a great surprise on opponents' turns).
+  * One-shot: you sacrifice it to use it.
+  * Hits only one mana value, so spread-curve boards dodge it.
+  * Doesn't hit planeswalkers, enchantments, lands, or anything indestructible.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Powder Keg is a solid utility piece in Commander, particularly in colorless
+or artifact-heavy decks that lack good mass removal. It is excellent against
+token strategies, mana-dork ramp decks, and Treasure-token combo lines, and
+it is one of the few colorless answers that scales upward. In a Karn, Silver
+Golem or Bosh, Iron Golem-style stax build, the Keg buys you turns by
+threatening to wipe an opponent's mana base of dorks and Signets.
+
+The card does show its age in three ways. First, Commander's average mana value
+distribution is much higher than 1999 Magic's, so the Keg rarely hits more than
+a few permanents at once. Second, Engineered Explosives -- legal in Commander
+and broadly comparable -- is instant-speed and hits all permanent types except
+land at its set mana value, making EE the strict upgrade in most lists. Third,
+the "tap" activation is awkward; you can't deploy and fire it the same turn it
+enters unless you have a way to untap it, and summoning sickness applies.
+
+That said, it's cheap, accessible, and a Reserved List card that did not
+explode in price the way many do. For thematic Urza-block decks, colorless
+shells, or budget builds without access to Engineered Explosives, it remains
+a perfectly defensible 99-card inclusion.
+
+CONCLUSION
+----------
+Powder Keg is a clean, durable design that ages reasonably well -- a colorless,
+scalable sweeper at two mana is always going to find homes. It is outclassed
+in most lists by Engineered Explosives, but it remains a viable, on-flavor
+artifact-deck removal piece in Commander. As Reserved List cards go, it is
+also one of the more attainable: an excellent gateway "Reserved List card
+that actually does something" for new collectors.
+
+Sources
+-------
+  * Scryfall, Powder Keg:
+    https://scryfall.com/search?q=%21%22Powder+Keg%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

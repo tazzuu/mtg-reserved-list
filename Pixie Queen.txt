@@ -1,0 +1,85 @@
+PIXIE QUEEN
+===========
+
+CARD DETAILS
+------------
+Name:        Pixie Queen
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Faerie
+Oracle Text: Flying
+             {G}{G}{G}, {T}: Target creature gains flying until end of turn.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Pixie Queen is a four-mana mono-green Faerie with flying and an activated
+ability that grants flying to a target creature until end of turn. The body
+is small for the cost and the activation is expensive -- three green mana
+plus a tap to give one creature flying for the turn, which is well below
+the rate that modern green flying-granters provide.
+
+Because the activation grants flying to "target creature" (no controller
+restriction), the ability can in theory help an opponent's creature, but
+that is almost never useful. The realistic play pattern is to give Pixie
+Queen herself or another of your creatures flying for a combat turn, or to
+sneak a ground beater past a defender's all-ground board for one swing.
+The triple-green requirement on the activation makes it strictly a deep
+mono-green / green-heavy commitment.
+
+Pixie Queen is unusual as a mono-green flyer in her own right -- green
+historically pays a premium for evasion, so even a small green flyer with
+upside has flavor value, particularly inside the Faerie creature type.
+
+Key strengths:
+  * Mono-green Faerie with built-in flying -- a rare profile in the color.
+  * Activated ability is repeatable for as many turns as you can afford
+    the {G}{G}{G} commitment.
+  * Faerie creature type for tribal interactions.
+
+Mechanical drawbacks:
+  * Body is small for a four-mana creature.
+  * Triple-green activation cost is restrictive and uses a lot of mana for
+    a one-turn flying grant.
+  * Flying granted only lasts until end of turn -- not a permanent buff.
+  * No protection, hexproof, or evasion-doubling synergies built in.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Pixie Queen is a flavor-and-tribal pick in mono-green Commander. As a
+Faerie, she fits into Faerie tribal shells, though the dominant Faerie
+commanders (Alela, Artful Provocateur in Esper; Oona, Queen of the Fae
+in Dimir) operate in blue/black colors and Pixie Queen does not share
+those colors. She is essentially the only notable mono-green Faerie of
+her era, which makes her a curiosity in mono-green tribal builds rather
+than a competitive piece.
+
+The flying-grant activation is too expensive to fuel a real flying-tribal
+strategy -- modern green has cheaper, more efficient evasion granters
+(Akroma's Memorial, Levitation effects via blue splashes, equipment like
+Whispersilk Cloak for unblockability). In the 99 of a tuned deck she is
+not played; her best home is as a thematic inclusion in a Legends-era
+nostalgia build or a mono-green Faerie tribal joke deck.
+
+CONCLUSION
+----------
+Pixie Queen is a flavor-only Reserved List mono-green Faerie. Legal in
+Commander but mechanically outclassed by modern evasion granters and
+unable to anchor a real tribal shell on her own. Worth the slot only
+for collection display or Legends-themed builds.
+
+Sources
+-------
+  * Scryfall, Pixie Queen:
+    https://scryfall.com/search?q=%21%22Pixie%20Queen%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

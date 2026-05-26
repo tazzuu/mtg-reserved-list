@@ -1,0 +1,97 @@
+HATRED
+======
+
+CARD DETAILS
+------------
+Name:        Hatred
+Mana Cost:   {3}{B}{B}
+Type:        Instant
+Oracle Text: As an additional cost to cast this spell, pay X life.
+             Target creature gets +X/+0 until end of turn.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hatred is the iconic one-shot kill spell of the Exodus era. For five mana
+({3}{B}{B}) at instant speed, plus an additional cost of X life paid as you
+cast it, it gives a target creature +X/+0 until end of turn. The life
+payment is part of the spell's casting cost, so it must be paid up front --
+opponents can't counter the spell to "save" your life. With twenty starting
+life points (or forty in Commander), the upper bound is enormous: in
+Commander you can realistically swing a 5-power creature into a wide-open
+opponent and pump it into a thirty- or forty-power lethal swing.
+
+The pump grants only +X/+0, not +X/+X, so it boosts damage output without
+helping the creature survive combat -- if a blocker is anywhere on the
+board it will trade evenly and your investment dies. The card pairs
+particularly well with evasive creatures (flying, unblockable, shadow,
+fear, menace) and with commander-damage strategies, where a single
+unblocked hit for 21 ends a player. It is the prototypical "Voltron
+finisher" in mono-black: hold mana up, swing with your equipped or
+enchanted creature, and pay the life to deliver a one-shot kill.
+
+Key strengths:
+  * Scales with your life total -- a one-card lethal swing in Commander.
+  * Instant speed allows it to be cast post-combat-damage triggers or after
+    blockers are declared.
+  * No upper limit on X -- pay all your life if it ends the game.
+  * Only two colored pips ({B}{B}), so it splashes into multi-color black
+    decks more easily than the original Exodus quad-black version.
+
+Mechanical drawbacks:
+  * The life cost is real -- if the swing does not kill, you may have left
+    yourself at one or two life and very vulnerable.
+  * Requires an evasive or unblocked attacker to deliver the damage --
+    +X/+0 doesn't give toughness, so blockers trade cleanly against the
+    pumped creature.
+  * Five mana is a real chunk; you need to hold it up while still pressuring
+    the table.
+  * Vulnerable to instant-speed creature removal in response.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hatred is a beloved finisher in Commander, particularly in mono-black Voltron
+shells. Commanders like Drana, Liberator of Malakir; Yargle and Multani; K'rrik,
+Son of Yawgmoth; Shirei, Shizo's Caretaker; and the classic Erebos, God of the
+Dead all want to be the recipient of a Hatred swing. K'rrik in particular is a
+natural partner: he lets you pay 2 life instead of each black mana, so the
+{B}{B} portion of Hatred's cost can be replaced with 4 life, leaving only the
+three generic mana to pay -- and the X-life additional cost becomes part of a
+unified life-as-resource pool you are already spending freely.
+
+In cEDH, Hatred is generally too narrow -- the format prefers infinite combos
+and counterspells over single-target combat tricks -- but in high-power casual
+and mid-power Commander, it is a premier mono-black finisher. It is also a
+flavor staple: the card's art and name capture the essence of the color, and
+many mono-black players include it as a signature piece.
+
+Reserved List status keeps it from being reprinted, and Hatred is one of the
+more in-demand Reserved List Commander cards. Prices are moderate but rising,
+typically in the $40-$80 range depending on condition and printing.
+
+CONCLUSION
+----------
+Hatred is one of the signature one-shot kill spells in Magic and a top-tier
+finisher in mono-black Commander Voltron strategies. It scales perfectly with
+the format's larger life totals, it punishes opponents who tap out, and it
+has natural synergy with K'rrik, Son of Yawgmoth and any deck that turns life
+into resources. Reserved List status guarantees no reprint, but the card
+remains accessible enough that committed mono-black players generally consider
+it a worthwhile pickup.
+
+Sources
+-------
+  * Scryfall, Hatred:
+    https://scryfall.com/search?q=%21%22Hatred%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

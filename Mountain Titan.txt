@@ -1,0 +1,102 @@
+MOUNTAIN TITAN
+==============
+
+CARD DETAILS
+------------
+Name:        Mountain Titan
+Mana Cost:   {2}{B}{R}
+Type:        Creature — Giant
+Oracle Text: {1}{R}{R}: Until end of turn, whenever you cast a black spell, put a +1/+1 counter on this creature.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mountain Titan is a four-mana Rakdos-colored ({2}{B}{R}) Giant whose
+activated ability is unusual and conditional. For {1}{R}{R} (three mana,
+including two red), the Titan is "armed" until end of turn -- meaning
+that, until end of turn, every black spell you subsequently cast puts a
++1/+1 counter ON the Titan. The counters are permanent (they are not
+removed at end of turn), but the trigger window is. You must (a) activate
+during a turn in which you intend to cast black spells, and (b) cast
+those black spells AFTER activation for them to trigger the counter.
+
+Unlike the original Ice Age version (which had a different pump/sacrifice
+ability), the modern Oracle text makes Mountain Titan a "snowball" in
+black-spell-heavy Rakdos shells. A four-spell black turn -- say, casting
+two cantrips, a removal spell, and a discard spell -- adds four +1/+1
+counters to a base 2/2, turning it into a 6/6 for the price of {1}{R}{R}
+plus the four black spells you were going to cast anyway. The counters
+remain across turns, so subsequent activations stack: another {1}{R}{R}
+on a future turn and another three black spells leaves you with a 9/9.
+
+For four mana of investment, the body itself is small (2/2 base), and
+the activation requires both red AND black to be available in your
+manabase. Note the activation does NOT scale beyond your black-spell
+casting rate -- if you cast no black spells after activating, the
+activation does nothing.
+
+Key strengths:
+  * Repeatable +1/+1 counter snowball in Rakdos, scaling with black-spell
+    density.
+  * Counters are permanent; only the trigger window is "until end of
+    turn."
+  * Activation is mana sink for stalled games.
+  * Rakdos color identity opens many Commander shells (Korvold, Lord of
+    the Crow; Anje Falkenrath; Yawgmoth, Thran Physician).
+
+Mechanical drawbacks:
+  * 2/2 base body for four mana is below curve.
+  * Activation requires {1}{R}{R} -- red-mana-heavy in a card that also
+    demands black mana to cast.
+  * Trigger only fires for black spells cast AFTER activation -- pre-
+    activation spells do not count.
+  * Vulnerable to removal at any point; if killed mid-turn, all the
+    accumulated counters are lost.
+  * Activation is mostly wasted in turns where you don't plan to cast
+    black spells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mountain Titan is heavily outclassed in modern Rakdos Commander. Four-
+mana Rakdos creatures include Olivia Voldaren (lifelink/control),
+Kalitas, Traitor of Ghet (lifegain + tokens), Sheoldred, Whispering One
+of past sets, and many other premium options that provide more impact
+for four mana.
+
+The Titan's natural home is a black-spell-heavy Rakdos shell where its
+activated ability snowballs reliably. In Yawgmoth, Thran Physician;
+Anje Falkenrath; or Olivia Voldaren decks, the high density of black
+instants and sorceries fuels the counter accumulation. With Doubling
+Season or similar counter-doubling effects, the snowball spikes
+dramatically.
+
+Otherwise it is outclassed by more efficient Rakdos threats
+(Sheoldred, the Apocalypse; Murderous Rider; Kroxa, Titan of Death's
+Hunger). The "Titan" in the name is unrelated to the modern Titan
+cycle (Primeval Titan etc.) -- this is a 1995 Ice Age artifact of
+naming, not a tribal payoff.
+
+CONCLUSION
+----------
+Mountain Titan is a 1995 Rakdos counter-snowballer that scales with
+black-spell density. Niche in dedicated Rakdos spellslinger Commander
+shells but otherwise a flavor pick. Reserved List collector piece with
+a unique conditional activation worth building around in the right
+shell.
+
+Sources
+-------
+  * Scryfall, Mountain Titan:
+    https://scryfall.com/search?q=%21%22Mountain+Titan%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

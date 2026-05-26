@@ -1,0 +1,114 @@
+UNDERGROUND SEA
+===============
+
+CARD DETAILS
+------------
+Name:        Underground Sea
+Mana Cost:   --
+Type:        Land — Island Swamp
+Oracle Text: ({T}: Add {U} or {B}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Underground Sea is one of the ten original "dual lands" from Alpha. Because
+it carries the basic land types Island and Swamp, it inherits the intrinsic
+mana abilities of those basic types -- it can be tapped for {U} or {B} --
+without itself being a basic land. Critically, it has no other text: it
+enters the battlefield untapped, it does not deal damage to its controller,
+it does not require a condition to produce colored mana, and it has no
+activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic.
+Because Underground Sea has the subtypes Island and Swamp, it is a legal
+target for every "search your library for an Island" effect and every
+"search your library for a Swamp" effect. That makes Underground Sea
+fetchable by every Dimir-pair fetch land (Polluted Delta primarily, plus
+Flooded Strand, Bloodstained Mire, Marsh Flats, Misty Rainforest), as well
+as by tutors and ramp pieces like Cultivate, Farseek, and other "basic
+type" finders.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Dimir fetch lands grab it at instant speed, enable landfall,
+    and dodge shuffle effects.
+  * Multiple basic land subtypes interact positively with Island-matters
+    cards (High Tide; Quicken; blue tutors) and Swamp-matters cards
+    (Urborg, Tomb of Yawgmoth; Cabal Coffers; Nirkana Revenant; Bubbling
+    Muck).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon (turns it into a Mountain, removing both
+    colors) and Magus of the Moon. Also vulnerable to Back to Basics
+    (nonbasic lands don't untap).
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Underground Sea is one of the single best Dimir (blue/black) mana fixers
+ever printed, and it is the gold standard for two-color manabases in
+Commander. Compared to the legal alternatives, the trade-offs look like
+this:
+
+  * Watery Grave (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Drowned Catacomb (check land): enters tapped unless you control an
+    Island or Swamp. Fine on turn 2+, awkward on turn 1.
+  * Darkslick Shores (fast land): comes in untapped on turns 1-2 only.
+  * Underground River (pain land): untapped, but {U} or {B} costs 1 life and
+    it only taps for colorless without paying.
+  * Clearwater Pathway (modal dual): enters untapped as Island or Swamp;
+    flexible but commits you to one color choice per game.
+
+Underground Sea is strictly better than every one of those on rate --
+untapped, no life cost, no condition. The reason it isn't an auto-include
+in every Dimir deck is price, not power: Underground Sea is among the most
+expensive of the original duals (alongside Tropical Island) because blue-
+black is one of the most-played Commander color pairs for cEDH control,
+combo, and reanimator strategies. Played copies sit in the multi-hundred-
+dollar range and pristine Alpha copies clear five figures.
+
+In Commander specifically, Underground Sea's Swamp subtype is enormously
+valuable. With Urborg, Tomb of Yawgmoth in play, every land is a Swamp
+already, but Underground Sea naturally contributes to Cabal Coffers'
+mass-mana count, Nirkana Revenant's doubler, and Bubbling Muck's tide. The
+Island subtype is the standard fetch-target for blue tutors and the
+backbone of Legacy/Vintage blue-based manabases.
+
+Verdict: Maximally viable. If price weren't a barrier, every Dimir
+Commander deck would play Underground Sea. Players who cannot source one
+should default to the Revised reprint (also Reserved List, but typically
+cheaper than Alpha/Beta) or fall back to Watery Grave + Drowned Catacomb +
+Darkslick Shores + Underground River.
+
+CONCLUSION
+----------
+Underground Sea is among the most playable Reserved List cards in
+Commander -- legal, unbanned, and a strict upgrade over every Dimir dual
+that has been printed since. It is also one of the two most expensive
+duals (with Tropical Island), reflecting its near-mandatory inclusion in
+every blue-black cEDH and competitive Commander deck. Reserved List status
+guarantees no functional reprint.
+
+Sources
+-------
+  * Scryfall, Underground Sea (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Underground+Sea%22+s%3Alea
+  * Scryfall, Underground Sea (Revised):
+    https://scryfall.com/search?q=%21%22Underground+Sea%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

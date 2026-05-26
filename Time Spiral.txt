@@ -1,0 +1,84 @@
+TIME SPIRAL
+===========
+
+CARD DETAILS
+------------
+Name:        Time Spiral
+Mana Cost:   {4}{U}{U}
+Type:        Sorcery
+Oracle Text: Exile Time Spiral. Each player shuffles their hand and graveyard into their library, then draws seven cards. You untap up to six lands.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Time Spiral is a six-mana sorcery whose "untap up to six lands" clause is the
+key to its brokenness. The card refills both players' hands -- which on its own
+would be a slow, symmetric Wheel of Fortune effect -- but the land-untap rider
+means that in any deck running six basics or duals, the spell effectively
+refunds its own mana cost. A turn-three or turn-four Time Spiral, off mana
+acceleration from Moxen, Mana Crypt, Sol Ring, or Tolarian Academy, often nets
+the caster a full grip of seven new cards AND keeps mana floating to cast
+several of them immediately.
+
+It is also a key piece of "draw your deck" combo lines: chain a Time Spiral
+into a second draw spell into another Time Spiral, and you've essentially
+shuffled and re-drawn your library twice while still having mana up. In Vintage
+storm lines, this is one of the cleanest paths to a lethal turn.
+
+Key strengths:
+  * Effectively free at the table that built around it (six lands untapped
+    refunds the cost).
+  * Refills hand to seven AND clears your own graveyard for shenanigans.
+  * Combo-piece for Storm, Doomsday, and other "one big turn" archetypes.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents also draw seven, which can be ruinous in fair games.
+  * Sorcery speed.
+  * Worse from behind: drawing seven helps less when you've already lost your
+    board.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Time Spiral is banned in Commander, and has been for a long time. The reasons
+are essentially the same ones that earned it a restricted slot in Vintage: in
+any deck with reasonable mana acceleration, it functionally costs zero, and in
+a multiplayer 100-card format it would be a defining blue storm/combo enabler.
+Any blue storm shell (Kess, Dramatic Heist; Jeleva; Inalla) would slot it in
+as a primary draw engine.
+
+The Commander RC's stated reasoning aligns with their broader policy on
+"untap lands and refund cost" effects -- they distort the mana curve of the
+format and lead to non-interactive solitaire wins. Pair Time Spiral with a few
+free-to-cast cantrips and an Aetherflux Reservoir or Tendrils of Agony, and the
+combo is essentially "draw a Time Spiral, win the game."
+
+There are weaker legal substitutes: Time Reversal (a "Vintage Masters"-era
+sorcery that's basically Time Spiral without the land untap), Day's Undoing
+(ends the turn), and Wheel of Fortune (banned in Legacy but legal in
+Commander). None of them have Time Spiral's mana-refund property.
+
+CONCLUSION
+----------
+Time Spiral is the clearest example of Urza's Saga's "free spells" design
+philosophy: a card that, in the right deck, costs literally nothing while
+refilling your hand and clearing your graveyard. Restricted in Vintage, banned
+in Commander, and on the Reserved List, it is a museum-piece card for
+multiplayer players and a cornerstone of Vintage combo for the few who can
+afford it.
+
+Sources
+-------
+  * Scryfall, Time Spiral:
+    https://scryfall.com/search?q=%21%22Time+Spiral%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

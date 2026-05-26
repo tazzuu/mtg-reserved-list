@@ -1,0 +1,116 @@
+DEMONIC HORDES
+==============
+
+CARD DETAILS
+------------
+Name:        Demonic Hordes
+Mana Cost:   {3}{B}{B}{B}
+Type:        Creature — Demon
+Oracle Text: {T}: Destroy target land.
+             At the beginning of your upkeep, unless you pay {B}{B}{B}, tap this creature and sacrifice a land of an opponent's choice.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Demonic Hordes is a 5/5 Demon for six mana ({3}{B}{B}{B}) with two tightly
+linked abilities. The first is a tap-to-destroy-target-land activated
+ability: each turn you can untap the Hordes, tap it, and destroy a single
+target land. The second is a punishing upkeep clause: at the beginning of
+each of your upkeeps, you either pay {B}{B}{B} or the Hordes is tapped and
+an opponent picks one of your lands to sacrifice.
+
+The interplay between these two abilities is the design's whole story. The
+Hordes is a repeatable Sinkhole on legs: each of your turns you can blow up
+an opposing land. But sustaining this is expensive -- {B}{B}{B} every
+upkeep, or the Hordes is tapped (preventing its activation that turn) and
+an opponent chooses one of your own lands to sacrifice. The "opponent's
+choice" wording is brutal: your strongest utility lands and duals are the
+ones an opponent will target.
+
+The classic pattern is: cast the Hordes on turn six, attack with it (or
+tap it to destroy a key opposing land), then on your next upkeep pay the
+{B}{B}{B} to keep it operational. As long as you have triple-black to
+spare, the Hordes serves as a Smokestack-like ongoing land-destruction
+engine. If you ever can't pay, you lose tempo on the Hordes AND your best
+land.
+
+Key strengths:
+  * 5/5 Demon body for six mana is a respectable beater for the era.
+  * Repeatable land destruction -- a major asymmetric advantage against
+    decks that rely on specific utility lands or duals.
+  * Strong synergy with sacrifice-your-own-lands payoffs (Crucible of
+    Worlds, Ramunap Excavator, The Gitrog Monster, Lord Windgrace) -- the
+    "opponent picks your land" downside becomes mitigated if you recur
+    lands from the graveyard.
+  * Demon tribal typing for Liesa, Ob Nixilis, and similar Demon-themed
+    commanders.
+
+Mechanical drawbacks:
+  * Triple-black mana cost ({3}{B}{B}{B}) is restrictive even in mono-black.
+  * Upkeep tax of {B}{B}{B} every turn is severe; failing to pay both taps
+    the Hordes (preventing land destruction that turn) AND sacrifices one
+    of your lands to opponent choice.
+  * Opponent picks which land you sacrifice -- they will target your best
+    utility lands.
+  * Sorcery-speed land destruction; opponents can rebuild between turns.
+  * Six-mana creature dies to any standard removal (Murder, Doom Blade,
+    Path to Exile, board wipes), losing the entire investment.
+  * Six mana for a 5/5 Demon with land destruction is outclassed by modern
+    designs with cheaper activations or built-in protection.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Demonic Hordes is legal in Commander but extremely niche. As a land
+destruction piece, it competes with sorcery-speed alternatives like
+Sinkhole (single-shot), Strip Mine and Wasteland (cheaper but one-shot),
+and repeating engines like Tectonic Edge, Field of Ruin, or Avenger of
+Zendikar's combo wins. As a six-mana Demon, it competes with Sheoldred,
+the Apocalypse; Massacre Wurm; Grave Titan; Liliana, Dreadhorde General;
+and Demon-tribal options like Lord of the Pit, Razaketh, the Foulblooded,
+and Reaper from the Abyss -- all of which offer more game-ending power
+without the upkeep tax.
+
+The card's strongest home is in a "lands matter" / land destruction
+Commander deck. Builds led by Lord Windgrace, The Gitrog Monster, or Yarok,
+the Desecrated can leverage Crucible of Worlds + fetch lands to recur the
+sacrificed lands; combined with Demonic Hordes's repeatable land-destroy
+ability, the result is a heavy MLD engine that warps the game in mono-black
+or BG shells.
+
+Demon-tribal lists (Liesa, Forgotten Archangel; Ob Nixilis, Captive
+Kingpin; Rakdos, Lord of Riots) might run it as a tribal filler, accepting
+the upkeep tax as a flavor cost. In casual MLD decks where everyone is
+already losing lands, the asymmetric "opponent picks YOUR land" downside
+is genuinely painful and usually pushes the Hordes off the list.
+
+In cEDH the card sees zero play -- six mana is far too slow, and dedicated
+land-disruption pieces (Strip Mine, Wasteland, Back to Basics) are cheaper
+and more efficient.
+
+Verdict: Niche tribal/land-destruction piece, mostly outclassed.
+
+CONCLUSION
+----------
+Demonic Hordes is a legal, flavorful, mid-tier Demon with a repeatable
+single-land-destruction ability and a punishing triple-black upkeep tax. In
+the right "lands matter" or Demon-tribal shell it can be a real engine, but
+the six-mana cost, the harsh upkeep, and the "opponent picks your land"
+downside push it out of most serious Commander builds. Treat it as a
+flavor/collectible Alpha rarity rather than a competitive choice.
+
+Sources
+-------
+  * Scryfall, Demonic Hordes:
+    https://scryfall.com/search?q=%21%22Demonic+Hordes%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

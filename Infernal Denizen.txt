@@ -1,0 +1,94 @@
+INFERNAL DENIZEN
+================
+
+CARD DETAILS
+------------
+Name:        Infernal Denizen
+Mana Cost:   {7}{B}
+Type:        Creature — Demon
+Oracle Text: At the beginning of your upkeep, sacrifice two Swamps. If you can't, tap this creature, and an opponent may gain control of a creature you control of their choice for as long as this creature remains on the battlefield.
+             {T}: Gain control of target creature for as long as this creature remains on the battlefield.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Infernal Denizen is an eight-mana ({7}{B}) 6/6 black Demon (in original
+printing) with an upkeep penalty and a tap activation. At the beginning of
+your upkeep, you must sacrifice two Swamps. If you can't, the Denizen taps
+and an opponent of your choosing -- in the rules sense, "an opponent" --
+picks one creature you control to steal for as long as the Denizen remains
+on the battlefield. Separately, you can {T} the Denizen to gain control of
+any target creature (no color, no controller restriction) for as long as
+the Denizen remains on the battlefield.
+
+The card is a hefty mana sink with a real ongoing cost: two Swamps per turn
+is essentially land destruction on yourself, paid as the price of keeping a
+6/6 that turns one creature per cycle into a permanent loan. The {T}
+activation only steals one creature at a time -- the Denizen has to be
+untapped to use it, and using it then leaves it tapped for the upkeep
+check. With careful pacing, you can steal one creature per turn cycle while
+paying two Swamps for the privilege.
+
+Key strengths:
+  * The {T} activation is a repeatable, no-mana-cost steal of any creature
+    on the battlefield -- yours, an opponent's, or a token.
+  * 6/6 body in black for the era.
+  * Multiple steals stack -- all stolen creatures stay with you for as long
+    as the Denizen is on the battlefield.
+
+Mechanical drawbacks:
+  * Eight mana to cast (though only single-black, easier to splash than the
+    historical triple-black version).
+  * Sacrificing two Swamps per turn drains your mana base by 2 each turn.
+  * If you ever can't or won't sacrifice the Swamps, an opponent gets to
+    pick one of your creatures (potentially the highest-value creature you
+    just stole) for the duration -- they choose, so they will pick the
+    most painful target.
+  * The tap activation and the upkeep cost together create a tempo
+    problem: spending the activation leaves the Denizen tapped, and a
+    missed Swamp cost is then far more punishing because your prize is
+    sitting under it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Infernal Denizen is a flashy, archaic version of a repeatable Control
+Magic effect, but its land-eating upkeep and tap-to-activate restriction
+make it impractical in 2026 Commander. Modern alternatives -- Conquering
+Manticore, Captivating Crew, Roil Elemental, Kheru Spellsnatcher, and any
+number of repeatable steal effects -- are cleaner: no land sacrifice, no
+"if you miss, the opponent picks the prize back" downside.
+
+The land-sacrifice cost has one potential upside: in a Crucible of Worlds
+/ Ramunap Excavator / The Mending of Dominaria shell that recurs Swamps
+from graveyard or library, the cost becomes much more sustainable. Pair
+with Urborg, Tomb of Yawgmoth (Swamp = all lands) and you can sacrifice
+non-Swamp lands you'd rather not have. But these are deep build-arounds.
+
+For a Demon tribal deck (Liliana, Heretical Healer flip; Rakdos, Lord of
+Riots; Sheoldred, the Apocalypse) Infernal Denizen is a flavor pick. It's
+also a candidate for a Sneak Attack / Through the Breach cheat-in deck
+where the upkeep is irrelevant because it dies at end of turn.
+
+CONCLUSION
+----------
+Infernal Denizen is a memorable 1995 Demon with a powerful but
+self-punishing effect. Outclassed by modern steal effects, but has flavor
+charm and works in dedicated Swamp-recursion or cheat-into-play shells.
+Reserved List ensures it stays expensive and rare. Niche.
+
+Sources
+-------
+  * Scryfall, Infernal Denizen:
+    https://scryfall.com/search?q=%21%22Infernal+Denizen%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

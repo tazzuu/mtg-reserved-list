@@ -1,0 +1,85 @@
+TEFERI'S ISLE
+=============
+
+CARD DETAILS
+------------
+Name:        Teferi's Isle
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             Teferi's Isle enters tapped.
+             {T}: Add {U}{U}.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Teferi's Isle is a legendary land that taps for two blue mana, with two
+significant drawbacks: it enters tapped, and it has phasing. The
+phasing keyword causes it to phase in or out before each of your untap
+steps. Combined with entering tapped, the practical play pattern is:
+the turn you play it, it sits tapped (so you can't tap it). At your
+next untap step it phases out (because it was phased in, the phasing
+keyword switches its state), and it doesn't exist for that turn. The
+following untap step it phases in and untaps, allowing you to tap it
+for {U}{U} that turn.
+
+After that, the land cycles: phased in (available), then phased out
+(unavailable) on alternating turns. The mana production is excellent
+(two blue mana from one land) but the phasing makes it slow and
+unreliable -- it is available roughly every other turn for tapping.
+
+Key strengths:
+  * Produces {U}{U} from a single land slot.
+  * Legendary land, unique slot for blue mana doubling.
+  * Phasing protects it from land destruction during phased-out turns
+    -- it cannot be targeted, destroyed, or interacted with at all
+    while phased out.
+
+Mechanical drawbacks:
+  * Enters tapped, so unusable on the turn played.
+  * Phases out every other untap step, so only available every other
+    turn after.
+  * Legendary, so cannot run multiples.
+  * Vulnerable to land destruction during phase-in turns.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Teferi's Isle is a niche mana-doubling land for blue Commander decks. The
+phasing makes it inconsistent -- you only get {U}{U} every other turn -- but
+when paired with Crucible of Worlds or Vodalian Illusionist (to control
+phasing), it becomes more reliable. In a phasing-tribal deck it is a strong
+flavor piece.
+
+For dedicated mono-blue ramp, Cabal Coffers (mono-black) and Nykthos, Shrine
+to Nyx (devotion-based) are stronger mana-doubling lands in their colors;
+blue has Tolarian Academy (banned in Commander), Faerie Conclave (just a
+manland), and few "tap for two" options. Teferi's Isle is one of the few
+blue mana-doubling lands available, making it a real consideration even
+with the phasing drawback.
+
+The Reserved List status caps reprintability. Worth running in mono-blue
+decks that can stomach the inconsistency.
+
+CONCLUSION
+----------
+Teferi's Isle is a unique Reserved List blue mana-doubling land hampered by
+phasing. It earns slots in mono-blue Commander decks willing to plan around
+its every-other-turn availability, and shines in phasing-tribal builds. A
+genuine niche piece with real applications.
+
+Sources
+-------
+  * Scryfall, Teferi's Isle:
+    https://scryfall.com/search?q=%21%22Teferi%27s+Isle%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

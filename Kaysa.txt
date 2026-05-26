@@ -1,0 +1,78 @@
+KAYSA
+=====
+
+CARD DETAILS
+------------
+Name:        Kaysa
+Mana Cost:   {3}{G}{G}
+Type:        Legendary Creature — Elf Druid
+Oracle Text: Green creatures you control get +1/+1.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kaysa is a five-mana 2/3 legendary green human druid that gives all other
+green creatures you control +1/+1. The effect is a simple anthem, identical to
+Crusade for green but on a creature body and at five mana. Compared to Glorious
+Anthem (three mana), Bygone Bishop's anthem siblings (two-three mana), or
+modern green lords like Beastmaster Ascension (two mana, scaled payoff), Kaysa
+is significantly overcosted.
+
+Historically Kaysa exists more as a flavor card and as a Legend in the era
+when legendary mattered for Karakas-style tuck effects than as a serious
+beater. Today, in the era of Captain Sisay, Karametra, God of Harvests, Selvala,
+Heart of the Wilds, and dozens of stronger green lords, Kaysa's anthem
+function is largely superseded.
+
+Key strengths:
+  * Provides a flat +1/+1 to all other green creatures, no conditions.
+  * Legendary type can be tutored by Captain Sisay and similar legend-tutor
+    effects.
+  * Stacks with other anthems multiplicatively in terms of board impact.
+
+Mechanical drawbacks:
+  * Five mana for a 2/3 with a global +1/+1 is well below modern rate.
+  * Does not buff itself.
+  * Strictly worse than many alternative green anthems and lord effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kaysa is, frankly, a hard sell in modern Commander. The five-mana cost for a
++1/+1 anthem and a 2/3 body is dramatically below replacement rate. In any
+mono-green token or stompy Commander deck, Beastmaster Ascension, Craterhoof
+Behemoth, Overwhelming Stampede, or End-Raze Forerunners do the same job (or
+much more) at comparable or better mana.
+
+The card has a single real home: tribal Druid decks. As an old-frame Human
+Druid legend, Kaysa shows up in Druid-tribal builds led by Seton, Krosan
+Protector, or in Hamza, Guardian of Arashin / Hazezon-style "humans matter"
+shells. Even there, she is replaceable, but the legendary type means she
+slots in cleanly as a tutor target.
+
+Outside tribal flavor, no realistic Commander build benefits from Kaysa over
+its many alternatives. She is best treated as a Reserved List collector piece
+rather than a deck-building staple.
+
+CONCLUSION
+----------
+Kaysa is an overcosted, simple anthem creature that has been left behind by
+the modern Commander card pool. A five-mana 2/3 with a +1/+1 lord effect is
+not a competitive rate today. She remains legal and flavorful but only finds a
+home in tribal Druid or Human shells, and even there as a replaceable filler.
+
+Sources
+-------
+  * Scryfall, Kaysa:
+    https://scryfall.com/search?q=%21%22Kaysa%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

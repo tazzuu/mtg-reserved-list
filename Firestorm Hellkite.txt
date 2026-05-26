@@ -1,0 +1,99 @@
+FIRESTORM HELLKITE
+==================
+
+CARD DETAILS
+------------
+Name:        Firestorm Hellkite
+Mana Cost:   {4}{U}{R}
+Type:        Creature — Dragon
+Oracle Text: Flying, trample
+             Cumulative upkeep {U}{R} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Firestorm Hellkite is a six-mana Izzet-colored Dragon with flying and trample,
+gated by a brutally expensive cumulative upkeep of {U}{R}. The first upkeep
+after it enters costs {U}{R}; the second costs {U}{R}{U}{R} (two age
+counters); the third {U}{R}{U}{R}{U}{R}, and so on. The total cumulative cost
+to keep it alive for N upkeeps after the first is N(N+1)/2 copies of {U}{R}
+-- by turn three of play, you're paying six mana in {U}{R}s just to keep the
+Dragon, in addition to whatever else you want to cast.
+
+The card is a classic Visions-era cumulative upkeep "you get a strong stat-
+line but only for a short window" design. The Hellkite hits hard in the air
+with both flying AND trample -- a rare keyword pair on an old Dragon -- but
+the upkeep tax means it is functionally a one- or two-turn threat unless the
+controller is dramatically ahead on mana.
+
+The {U}{R} upkeep also locks the card into Izzet (or rainbow) decks; it
+cannot meaningfully be paid in mono-red or mono-blue without rainbow lands.
+
+Key strengths:
+  * Flying AND trample on a heavy Dragon body is genuinely rare and lethal
+    when the Dragon connects.
+  * Six mana for the up-front cost is reasonable for an evasive trampler.
+  * Cumulative upkeep can be sidestepped by sacrifice/blink effects that
+    reset age counters (Erratic Portal, blink shells, Sundial of the Infinite
+    style upkeep skips).
+
+Mechanical drawbacks:
+  * Cumulative upkeep {U}{R} escalates quadratically; by the third or fourth
+    upkeep the cost is unsustainable and the Dragon will be sacrificed.
+  * Six mana with the {U}{R} color demand restricts it to Izzet or rainbow
+    shells; cannot live in mono-red Dragon decks.
+  * The first upkeep trigger happens on the very next turn after it enters,
+    so the player is paying for it before ever attacking.
+  * No protection or evasion-besides-flying/trample; dies to instant-speed
+    removal as easily as any other six-mana creature.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Firestorm Hellkite has a home, if anywhere, in Izzet Dragon tribal -- The
+Ur-Dragon, Tiamat, Niv-Mizzet Reborn, or Miirym, Sentinel Wyrm decks. As a
+Dragon it benefits from cost reduction (The Ur-Dragon's eminence) and from
+token doubling (Miirym), but it stands out in those shells primarily for the
+"flying + trample" combination rather than for its raw rate.
+
+The cumulative upkeep is the central problem in Commander. Without specific
+support -- Sundial of the Infinite to end the turn before upkeep resolves,
+blink/flicker effects to reset age counters, or sacrifice/recursion outlets
+to "reload" the Hellkite -- it is essentially a single-attack threat. The
+Ur-Dragon's free-cast eminence ability partially mitigates the cost since
+you only pay {U}{R} per upkeep rather than recasting, but you still bleed
+mana every turn it stays out.
+
+Outside Dragon tribal it competes with vastly more efficient flying threats.
+Bogardan Hellkite (no upkeep, ETB burn), Stormbreath Dragon (faster, no
+upkeep), and Glorybringer (cheaper, repeatable damage) all dominate the
+"big red flier" slot at comparable mana. Inferno Titan and Balefire Dragon
+provide much more reliable sweeping effects without the upkeep tax.
+
+In cEDH the card has no place; the mana investment, color demand, and
+upkeep trap are all disqualifying.
+
+CONCLUSION
+----------
+Firestorm Hellkite is a flavorful Visions-era Dragon whose rare flying +
+trample keyword combination is undermined by a cumulative upkeep {U}{R}
+that escalates quadratically and makes it functionally a one-attack threat.
+It is a tribal-flavor pick for The Ur-Dragon, Tiamat, or Miirym decks, but
+is otherwise outclassed by virtually every modern six-mana Dragon. A
+Reserved List curiosity rather than a serious build-around.
+
+Sources
+-------
+  * Scryfall, Firestorm Hellkite:
+    https://scryfall.com/search?q=%21%22Firestorm%20Hellkite%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

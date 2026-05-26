@@ -1,0 +1,102 @@
+PSYCHIC ALLERGY
+===============
+
+CARD DETAILS
+------------
+Name:        Psychic Allergy
+Mana Cost:   {3}{U}{U}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose a color.
+             At the beginning of each opponent's upkeep, this enchantment deals X damage to that player, where X is the number of nontoken permanents of the chosen color they control.
+             At the beginning of your upkeep, destroy this enchantment unless you sacrifice two Islands.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Psychic Allergy is one of The Dark's color-hate enchantments, in the same
+family as Karma (vs. Swamps). Unlike Karma, the new Oracle wording makes
+Psychic Allergy a flexible "choose a color as it enters" hoser that pings
+EACH opponent at the beginning of THEIR upkeep for damage equal to the
+number of nontoken permanents of the chosen color they control. Each of
+your own upkeeps you must sacrifice two Islands or the enchantment is
+destroyed.
+
+The damage now scales off nontoken permanents -- creatures, artifacts,
+enchantments, planeswalkers, and nonbasic lands of the chosen color -- so
+in heavy mono-colored decks the pings hit far harder than a basic-Plains
+count alone. Against a green-creature deck choosing green can ping for
+6-10 per opponent upkeep cycle; against a colorless or token deck, the
+chosen color matters less and the card may simply do nothing.
+
+Upkeep cost is the bigger trade. Sacrificing two Islands every upkeep is
+catastrophic land destruction over more than a couple of turns -- after
+three cycles you have lost six Islands, gutting your mana base. The card
+is built to be a short-fuse burn punisher: cast, ping for two or three
+upkeeps, and let it die.
+
+Key strengths:
+  * Color is chosen as the enchantment enters -- you adapt to the table
+    instead of being locked into a single color hose at deckbuilding.
+  * Damage hits every opponent simultaneously each of their upkeeps, so
+    in a four-player pod the damage output triples relative to a
+    single-target hate card.
+  * Scales with nontoken permanents of the color, including lands,
+    artifacts, and enchantments -- not just creatures.
+
+Mechanical drawbacks:
+  * Sacrificing two Islands each of your upkeeps is enormous self-LD; the
+    enchantment effectively eats your mana base if you keep it around.
+  * Five mana ({3}{U}{U}) is a steep deploy cost for a hate card.
+  * Dead against opponents who don't play the chosen color and irreplaceable
+    after color choice -- you can't re-aim it mid-game without recasting.
+  * No protection: any enchantment removal cleanly answers it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Psychic Allergy is a flavor pick from the 1990s color-hate family. The
+updated Oracle gives it more flexibility than its original Plains-only
+text (you can pick any color, and damage now triggers on each opponent's
+upkeep against their nontoken permanents of that color), but the
+sacrifice-two-Islands upkeep keeps it firmly in the "self-punishing hoser"
+category. In a four-player pod a well-targeted Psychic Allergy can deal
+substantial damage across the table for two or three turns before the
+mana base buckles.
+
+Better legal alternatives for blue control players who want hate:
+
+  * Back to Basics ({2}{U}): non-basic lands don't untap -- punishes
+    multi-color decks generally rather than a single color.
+  * Boil ({3}{R}): destroys all Islands -- the inverse hate spell.
+  * Mana Drain / Force of Will: counterspells that handle threats
+    universally.
+
+Psychic Allergy is best understood as a thematic kamikaze-style color hate
+piece: cast it against an opponent flooded with a single color, take a
+few quick chunks of damage out of them across the pod, and let the Island
+sacrifice rip the enchantment off.
+
+CONCLUSION
+----------
+Psychic Allergy is a relic color-hate enchantment with brutal Island-
+sacrifice upkeep and color-dependent payoff. It has Reserved List flavor
+value but no real competitive role in modern Commander outside of meme or
+flavor builds that want to ping multiple mono-color opponents in a single
+turn cycle.
+
+Sources
+-------
+  * Scryfall, Psychic Allergy (The Dark):
+    https://scryfall.com/search?q=%21%22Psychic+Allergy%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,99 @@
+TEFERI'S REALM
+==============
+
+CARD DETAILS
+------------
+Name:        Teferi's Realm
+Mana Cost:   {1}{U}{U}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, that player chooses artifact, creature, land, or non-Aura enchantment. All nontoken permanents of that type phase out. (While they're phased out, they're treated as though they don't exist. Each one phases in before its controller untaps during their next untap step.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Teferi's Realm is a three-mana World enchantment that triggers on EACH
+player's upkeep -- and importantly, that player (not the Realm's
+controller) chooses the type. The choices are artifact, creature, land,
+or non-Aura enchantment. All NONTOKEN permanents of the chosen type
+that player controls phase out (the modern oracle is per-player, not
+globally, despite the older wording's symmetry). They return on that
+player's next untap step (the standard phasing rule).
+
+This makes the card a punishing global tempo disruptor where each
+player must give up a permanent type each turn. In practice opponents
+will choose whichever type hurts them least -- often artifact or
+enchantment when they have few of those, sometimes land if they're flush
+with mana, sometimes creature if their board is empty or all tokens
+(tokens are exempt). The controller can plan around the effect by
+running few permanents of one type, while still benefiting from
+opponents being forced to bleed permanents each turn.
+
+The token exemption is a major modern wrinkle. Token strategies are
+largely immune; nontoken creature decks are hit hardest.
+
+Key strengths:
+  * Each player must bleed a permanent type each upkeep -- a perpetual
+    global tempo tax.
+  * Phasing dodges hexproof, indestructible, ward, etc.
+  * Repeating effect each upkeep, on each player's turn.
+  * Land choice on an opponent's upkeep is essentially a soft Time
+    Walk against them.
+
+Mechanical drawbacks:
+  * Each player chooses for themselves -- opponents will pick the type
+    that hurts them least.
+  * The controller must also bleed a permanent type each of their own
+    upkeeps.
+  * Tokens are exempt, so token-heavy decks dodge the effect.
+  * World enchantment -- only one in play at a time.
+  * Three-mana enchantment is reasonable but the trigger is delayed
+    until the next upkeep.
+  * Phased-out permanents return, so the effect is temporary.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Teferi's Realm has a niche home in mono-blue or Bant control decks
+willing to play around the universal tax. Decks like Teferi, Temporal
+Archmage; Estrid, the Masked (enchantment-themed); or Patron of the
+Moon land builds can structure their boards to make the cheapest
+"choice" each upkeep -- for example, by running token-heavy creature
+strategies (tokens exempt) or by minimizing artifacts/enchantments.
+
+Because each player chooses their own type, the Realm is best in a deck
+that controls its own state cleanly while opponents have lopsided
+boards. A control deck with no artifacts and few enchantments forces
+opponents to bleed their lands or creatures while the controller picks
+a near-empty type and pays nothing.
+
+Importantly, Equipoise (also from Visions) and Teferi's Realm are
+complementary -- one is a catch-up phaser, the other a per-player tempo
+tax. Together they form a Phasing-control package.
+
+The card is not strong enough for cEDH but is a real and interesting
+card in casual-to-mid blue control. The "Teferi" flavor and Reserved
+List collector premium are major selling points.
+
+CONCLUSION
+----------
+Teferi's Realm is a flexible Reserved List phasing control engine that
+shines in blue-based control decks willing to manage their own
+permanent footprint. Each player chooses their own bled type each
+upkeep, making the card a global tempo tax rather than a unilateral
+controller's tool. Niche but powerful in the right shell.
+
+Sources
+-------
+  * Scryfall, Teferi's Realm:
+    https://scryfall.com/search?q=%21%22Teferi%27s%20Realm%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

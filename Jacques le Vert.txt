@@ -1,0 +1,87 @@
+JACQUES LE VERT
+===============
+
+CARD DETAILS
+------------
+Name:        Jacques le Vert
+Mana Cost:   {1}{R}{G}{W}
+Type:        Legendary Creature — Human Warrior
+Oracle Text: Green creatures you control get +0/+2.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Jacques le Vert is a four-mana ({1}{R}{G}{W}) Naya (red-green-white)
+legendary that gives green creatures you control +0/+2. The pump is
+toughness only -- no power boost -- so it is a defensive anthem rather
+than an offensive one. He himself is a green creature, so he buffs his
+own toughness as well as the rest of the team. Compared to Glorious
+Anthem ({1}{W}, +1/+1 to your creatures), Jacques is significantly more
+expensive and only gives toughness, but he is also a legendary creature
+body in three colors.
+
+The Naya color identity opens up a wide swath of midrange commanders for
+him to live alongside, and his role is squarely as a 99-card defensive
+buff in a green-heavy Naya deck rather than as a commander himself. The
++0/+2 keeps your green team alive through damage-based removal and
+combat trades, but does not increase their offensive ceiling.
+
+Key strengths:
+  * Defensive anthem on green creatures, including himself.
+  * Legendary, technically eligible as commander.
+  * Naya color identity (R/G/W) plays well with token, dragon, and
+    big-creature midrange shells.
+  * Four mana is much more reasonable than older multicolor legends
+    from the Legends set.
+
+Mechanical drawbacks:
+  * Toughness-only buff -- doesn't accelerate damage output.
+  * Buff applies only to green creatures, not the full team.
+  * Three different-colored pips on a four-mana cost still demands a
+    fixed mana base.
+  * Better Naya commanders and better anthem effects exist at every
+    cost point.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Jacques le Vert is a flavor-only Commander pick. As a Naya commander, he
+competes with Marath, Will of the Wild; Gahiji, Honored One; Rith, the
+Awakener; Mayael the Anima; Atla Palani, Nest Tender; Adun Oakenshield-
+style Naya brews; and many other Naya legends. All offer broader and
+more game-defining effects than a +0/+2 toughness anthem.
+
+The +0/+2 to green creatures is real but minor. Glorious Anthem (any
+team, +1/+1), Crusade (white creatures, +1/+1), Coat of Arms (creature
+type stacking), and Beastmaster Ascension (+5/+5 once active) all do
+similar or better offensive work. As a defensive anthem he stacks well
+with damage-based sweepers (Pyroclasm, Anger of the Gods), keeping a
+green team alive through a sweep.
+
+For old-school 93/94 Naya decks, Jacques is a flavorful inclusion in
+the 99. His Reserved-List status maintains his scarcity, but he sees
+little play beyond flavor and nostalgia.
+
+CONCLUSION
+----------
+Jacques le Vert is one of the weaker Legends multi-color legendary
+creatures. His +0/+2 toughness anthem on green creatures is functional
+but unimpactful, and his four-mana three-color cost is awkward. Use him
+for flavor in old-school Naya brews; reach for any modern Naya commander
+for serious play.
+
+Sources
+-------
+  * Scryfall, Jacques le Vert:
+    https://scryfall.com/search?q=%21%22Jacques+le+Vert%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

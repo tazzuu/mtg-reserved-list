@@ -1,0 +1,109 @@
+HEART OF BOGARDAN
+=================
+
+CARD DETAILS
+------------
+Name:        Heart of Bogardan
+Mana Cost:   {2}{R}{R}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             When a player doesn't pay this enchantment's cumulative upkeep, this enchantment deals X damage to target player or planeswalker and each creature that player or that planeswalker's controller controls, where X is twice the number of age counters on this enchantment minus 2.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Heart of Bogardan is a four-mana red enchantment with cumulative upkeep {2}
+(generic, not red) that detonates when its controller stops paying. The
+trigger fires "when a player doesn't pay this enchantment's cumulative
+upkeep" -- in other words, the moment the upkeep tax is skipped, the
+enchantment fires off X damage to a chosen target player or planeswalker
+AND each creature that player (or that planeswalker's controller) controls,
+where X equals (2 * age counters) - 2.
+
+The detonation is targeted, not table-wide. You pick one opponent or
+planeswalker, and the damage hits that player along with their creature
+board (or the planeswalker plus its controller's creatures). This is
+fundamentally different from a Pyroclasm-style universal wipe: it's a
+focused "Pyroclasm plus face damage" aimed at one player.
+
+The damage math is steep. Holding it for one upkeep (1 counter): 0 damage
+(2*1 - 2 = 0). Two upkeeps (2 counters): 2 damage. Three upkeeps (3
+counters): 4 damage. Four upkeeps (4 counters): 6 damage. Five upkeeps (5
+counters): 8 damage. The trigger fires on the upkeep where you stop paying,
+so the optimal play is to skip upkeep on a high-counter turn -- e.g., after
+four paid upkeeps (4 counters), skipping the fifth fires off 6 damage to a
+chosen opponent and all their creatures.
+
+The cumulative upkeep cost is colorless ({2}), which is unusual for red --
+it means non-red decks could technically cast and maintain Heart of
+Bogardan, though the {R}{R} on the casting cost keeps it in red-heavy
+shells.
+
+Key strengths:
+  * Targeted board wipe + face damage scaled by how long you hold the
+    enchantment.
+  * Hits a planeswalker AND the creatures of its controller -- effective
+    planeswalker removal that also takes out support creatures.
+  * Cumulative upkeep is colorless, so non-red mana sources can keep it
+    going.
+  * Doesn't damage you or your board on the detonation -- the trigger is
+    targeted, not symmetric.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {2} adds up fast: {2}, {4}, {6}, {8} ...
+  * Requires holding 2-3 upkeeps before damage is meaningful (1 counter is
+    zero damage, 2 counters is only 2 damage).
+  * Four-mana initial cost plus upkeep escalation is heavy.
+  * Detonation requires actively skipping upkeep, telegraphing the trigger
+    to the table.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Heart of Bogardan's best home is a mono-red burn / control deck that wants
+a delayed-fuse "kill a player or planeswalker" effect. In Torbran, Thane
+of Red Fell, the damage doubles down -- a 4-counter detonation would deal
+8 damage instead of 6 to the targeted player and their creatures, making
+it a real player-killer. In Neheb, the Eternal it functions as a slow burn
+ramp into a big mana turn that funds the detonation and the rest of the
+hand.
+
+The detonation's "target player or planeswalker plus their creatures"
+clause is uniquely valuable as planeswalker removal -- red doesn't have
+much planeswalker-killing tech, and Heart of Bogardan offers a way to
+wipe a planeswalker AND its controller's creature board at the same time.
+Few cards do both.
+
+Pyroclasm, Anger of the Gods, Sweltering Suns, and Blasphemous Act all do
+the "kill small creatures" job more cheaply and reliably for table-wide
+effects. Heart of Bogardan's specific niche is the multi-turn "telegraph"
+plus the face / planeswalker damage rider -- everyone at the table sees the
+counter ticking up and has to play around it. As a political / table-
+pressure tool in casual to mid-power red Commander, it's flavorful.
+
+In cEDH and Modern competitive contexts, Heart of Bogardan is too slow.
+
+CONCLUSION
+----------
+Heart of Bogardan is a flavorful, telegraphed burn package that detonates
+on a targeted player or planeswalker plus their creature board. The
+cumulative upkeep makes it a deliberate, multi-turn investment, and the
+"target player or planeswalker" clause makes it unique as red planeswalker
+removal. A respectable niche pick for casual / mid-power mono-red
+Commander.
+
+Sources
+-------
+  * Scryfall, Heart of Bogardan:
+    https://scryfall.com/search?q=%21%22Heart+of+Bogardan%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

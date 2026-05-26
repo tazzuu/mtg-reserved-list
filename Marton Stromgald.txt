@@ -1,0 +1,103 @@
+MARTON STROMGALD
+================
+
+CARD DETAILS
+------------
+Name:        Marton Stromgald
+Mana Cost:   {2}{R}{R}
+Type:        Legendary Creature — Human Knight
+Oracle Text: Whenever Márton Stromgald attacks, other attacking creatures get +1/+1 until end of turn for each attacking creature other than Márton Stromgald.
+             Whenever Márton Stromgald blocks, other blocking creatures get +1/+1 until end of turn for each blocking creature other than Márton Stromgald.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Márton Stromgald is a four-mana Legendary Human Knight whose triggered
+abilities scale QUADRATICALLY with the number of creatures involved in
+combat. Whenever Márton attacks, every OTHER attacking creature gets
++1/+1 until end of turn for each attacking creature other than Márton --
+so if you swing with Márton and three other attackers, those three other
+creatures each get +3/+3. With Márton plus five other attackers, each of
+the five gets +5/+5. The same trigger fires symmetrically on blocking,
+turning a wide blocking team into a brutal combat trick.
+
+This quadratic scaling makes Márton dramatically stronger than the older
+"flat +1/+1 to others" templating he used to have. Three other attackers
+under the old rules added 3 total damage to the team. Under the modern
+quadratic rules, three other attackers add NINE total damage (3 creatures
+x +3/+3 each). The card scales so well with wide go-wide aggro boards
+that it goes from "anthem" to "finisher."
+
+The block-side trigger is the other major addition. Defensive Márton
+turns a swarm of small blockers into a wall of pumped creatures,
+trading up dramatically against a single big attacker (or even a wide
+attacking team, since each Márton-and-friends blocker gets pumped per
+other blocker).
+
+Márton himself does not benefit from either anthem, which matters when
+he is a small body. The four-mana cost is real, but the scaling effect
+is so strong in a go-wide deck that it is a top-tier inclusion.
+
+Key strengths:
+  * Quadratic +1/+1 scaling for both attacking AND blocking -- one of
+    the most powerful Anthems-style triggers in the game when you have
+    a wide board.
+  * The block trigger means he is not just an aggro piece; he is also a
+    defensive lord.
+  * Legendary status enables Commander leadership.
+  * Pairs powerfully with token producers (Goblin Rabblemaster, Krenko,
+    Adriana, Hellrider) for explosive lethal turns.
+
+Mechanical drawbacks:
+  * Only triggers when Márton attacks or blocks -- forces him into
+    combat where his small body dies easily.
+  * Legendary, so multiples don't stack.
+  * The buff is only until end of turn, so it's combat-specific.
+  * Small body is fragile -- vulnerable to any removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Márton Stromgald is a legitimately strong Commander, particularly as a
+mono-red Knight tribal or token aggro general. As the 99 in a Boros aggro
+/ Krenko / Adriana / Aurelia deck, his quadratic ability is a real
+finishing buff -- attacking with Márton plus five Goblin tokens means
+each of those tokens swings as a 6/6 for that turn, dealing 30+ damage
+in a single swing. The block-side trigger makes him a defensive
+heavyweight as well, turning a chump-block wall into a lethal counter-
+strike.
+
+The competition includes Adriana, Captain of the Guard (myriad on every
+attack creates an extra copy of every attacker for each opponent);
+Krenko, Mob Boss (token engine); Coat of Arms / Door of Destinies as
+anthem alternatives. Each does something different; Márton's quadratic
+scaling is unique.
+
+In the 99, Márton is a strong curve-four threat in mono-red or Boros
+go-wide. Equip him with Whispersilk Cloak, Lightning Greaves, or Sword
+of Feast and Famine to make him a more reliable attack trigger.
+
+CONCLUSION
+----------
+Márton Stromgald is one of the most genuinely playable cards on the Ice
+Age Reserved List. As a commander or 99 in a go-wide aggro shell, his
+quadratic Attack and Block triggers provide real impact -- a single
+combat step can turn a token board into lethal damage. Reserved List,
+with a real Commander home and competitive ceiling for casual to mid-
+power token aggro decks.
+
+Sources
+-------
+  * Scryfall, Marton Stromgald:
+    https://scryfall.com/search?q=%21%22Marton+Stromgald%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

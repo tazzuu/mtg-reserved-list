@@ -1,0 +1,94 @@
+TAWNOS'S COFFIN
+===============
+
+CARD DETAILS
+------------
+Name:        Tawnos's Coffin
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: You may choose not to untap this artifact during your untap step.
+             {3}, {T}: Exile target creature and all Auras attached to it. Note the number and kind of counters that were on that creature. When this artifact leaves the battlefield or becomes untapped, return that exiled card to the battlefield under its owner's control tapped with the noted number and kind of counters on it. If you do, return the other exiled cards to the battlefield under their owner's control attached to that permanent.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tawnos's Coffin is one of the most mechanically complex cards from
+Antiquities -- a four-mana artifact that exiles a creature plus all
+attached Auras, tracks any counters on the creature, and returns the
+package to the battlefield when the Coffin either leaves play or becomes
+untapped.
+
+The mechanic is sometimes called "flickering" or "blinking" before those
+terms were standardized in Magic. It functions as a temporary removal
+piece for one of your own creatures (to dodge a removal spell) or as a
+"reset" mechanism for opponents' creatures (exile to remove counters or
+to interrupt a combat phase).
+
+Key edge cases:
+- Exiling your own creature with Tawnos's Coffin, then untapping the
+  Coffin, returns the creature with its counters intact -- useful for
+  reanimating a key threat.
+- Exiling an opponent's creature works as soft removal but returns it
+  next time the Coffin untaps -- a temporary effect.
+- Auras attached come back attached, so Aura-package recursion (Sword
+  of the Animist, Battle Mastery) survives the Coffin's exile.
+- "Becomes untapped" includes the untap step, so the Coffin's effect is
+  reset every turn unless tapped for re-activation.
+
+Key strengths:
+  * Multi-purpose -- protect your own creatures or temporarily remove
+    opponents'.
+  * Tracks counters and Auras, preserving the creature's full state.
+  * Pairs with ETB-trigger creatures for repeated value.
+  * Pairs with sacrifice synergies.
+
+Mechanical drawbacks:
+  * 4-mana cast + 3-mana activation is expensive for the effect.
+  * Tap-locked -- single creature per turn.
+  * Vulnerable to artifact removal during the exile window.
+  * Returns the creature to the original owner -- you can't permanently
+    steal an opponent's creature with this.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tawnos's Coffin is a flavorful and mechanically interesting Reserved
+List Commander card. In decks built around ETB triggers (Brago, King
+Eternal; Roon of the Hidden Realm; Soulherder), the Coffin functions as
+a repeatable blink engine for creatures. In decks with key Aura-package
+creatures (Bruna, Light of Alabaster; Uril, the Miststalker), the Coffin
+preserves the full Aura suite during the blink.
+
+Compared to alternatives: Conjurer's Closet (5 mana, blinks one of your
+creatures at end of turn) provides automatic blink without an activation
+cost. Soulherder (3 mana for {1}{W}{U}, ETB exile, untap to bring back)
+is a more efficient blink engine. Tawnos's Coffin's specific edge is
+that it tracks counters and Auras -- few blink effects do this fully.
+
+Price: Reserved List Antiquities uncommon, typically low-three-figure
+dollars for played copies.
+
+CONCLUSION
+----------
+Tawnos's Coffin is a niche but mechanically interesting Reserved List
+Commander card for ETB-trigger and Aura-package decks. Its specific
+ability to track counters and Auras through blink is unique among the
+"flicker" effects in Magic. Modern alternatives (Soulherder, Conjurer's
+Closet) provide better rates for most blink purposes, but the Coffin
+remains a flavorful and functional piece for dedicated builds.
+
+Sources
+-------
+  * Scryfall, Tawnos's Coffin:
+    https://scryfall.com/search?q=%21%22Tawnos%27s+Coffin%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

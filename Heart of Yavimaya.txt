@@ -1,0 +1,106 @@
+HEART OF YAVIMAYA
+=================
+
+CARD DETAILS
+------------
+Name:        Heart of Yavimaya
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice a Forest instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {G}.
+             {T}: Target creature gets +1/+1 until end of turn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Heart of Yavimaya is one of the five Alliances "sacrifice a basic" lands,
+specifically the green one. It demands a Forest sacrifice on entry, taps
+for {G}, and has a second tap ability that gives a target creature +1/+1
+until end of turn. Crucially, under modern oracle the pump ability is
+REPEATABLE -- it does not sacrifice Heart of Yavimaya and is not capped
+once per turn. Each turn you can choose: tap for {G}, or tap for +1/+1 on
+a creature.
+
+The economics: sacrificing a Forest to play another Forest-equivalent is
+on paper a wash (you trade one mana source for another), except (a) Heart
+of Yavimaya provides an ongoing repeatable +1/+1 pump on demand, and (b)
+it is no longer legendary under modern oracle, so multiples can stack in
+the same deck if you find them. The pump is a Giant Growth-lite tied to
+your mana base -- you give up a green source for the turn to apply it,
+but you can do this turn after turn.
+
+The land's modal split between "mana" and "pump" is its real strength.
+Most turns you tap for green and play normally; on combat turns you tap
+for +1/+1 to push damage or save a creature. In multiples (where they
+exist), the effects stack: two Hearts can pump two creatures per turn, or
+pump a single creature twice for +2/+2.
+
+Key strengths:
+  * Repeatable, non-sacrificial combat pump on a land slot.
+  * Provides a green mana source as a baseline -- the pump is upside.
+  * Synergizes with Crucible of Worlds and Ramunap Excavator (replay
+    sacrificed Forests, then sacrifice them again to play another Heart).
+  * Pairs with land-recursion or sacrifice-trigger commanders (Lord
+    Windgrace, Titania) where sacrificing a Forest is a trigger, not a
+    cost.
+
+Mechanical drawbacks:
+  * Sacrificing a Forest to play it is real card disadvantage on entry.
+  * If you don't control a Forest to sacrifice, it goes straight to the
+    graveyard from the stack.
+  * The pump activation is a tap, so you must choose between mana and pump
+    each turn.
+  * Counterspells and bounce effects on the entering land still answer it
+    cleanly.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Heart of Yavimaya is a small but real upgrade in green Commander decks
+that already plan to sacrifice or recur lands. In a Lord Windgrace,
+Titania, Protector of Argoth, or Azusa, Lost but Seeking shell,
+sacrificing a Forest is not a cost -- it is a trigger. Titania makes a
+5/3 Elemental, Lord Windgrace gets a loyalty boost, and the Heart slots
+in as both a Forest and an on-demand pump source.
+
+In a generic mono-green Commander deck without those triggers, the card
+is narrow. The +1/+1 pump on a land slot is a real combat trick when you
+need one (saving a creature in combat, pushing one more damage), but the
+opportunity cost is the green mana that turn. In a green deck with plenty
+of mana, that opportunity cost is low; in a deck that's color-screwed,
+it's significant.
+
+The card slots particularly well into lands-matter shells: Crucible of
+Worlds + Strip Mine or Ghost Quarter loops give you reusable Forests to
+sacrifice as new Heart of Yavimaya copies enter (in multiples) or to feed
+land-trigger commanders. Ramunap Excavator does the same.
+
+The land is no longer legendary under modern oracle, which removes the
+old "one at a time" restriction and opens up some marginal multi-copy
+plays in formats where Heart of Yavimaya is legal (Legacy, Vintage,
+Commander -- though Commander's singleton rule applies anyway).
+
+CONCLUSION
+----------
+Heart of Yavimaya is a niche, flavorful land that earns its slot in green
+decks that already want to sacrifice or recur Forests, OR in any green
+deck that values a built-in combat trick on a land. The modern oracle's
+repeatable, non-sacrificial pump is a meaningful improvement over the
+older templating. Good in lands and Forest-sacrifice decks, defensible
+anywhere green needs an extra land-slot combat trick.
+
+Sources
+-------
+  * Scryfall, Heart of Yavimaya:
+    https://scryfall.com/search?q=%21%22Heart+of+Yavimaya%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

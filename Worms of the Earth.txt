@@ -1,0 +1,128 @@
+WORMS OF THE EARTH
+==================
+
+CARD DETAILS
+------------
+Name:        Worms of the Earth
+Mana Cost:   {2}{B}{B}{B}
+Type:        Enchantment
+Oracle Text: Players can't play lands.
+             Lands can't enter the battlefield.
+             At the beginning of each upkeep, any player may sacrifice two lands of their choice or have this enchantment deal 5 damage to that player. If a player does either, destroy this enchantment.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Worms of the Earth is one of the most distinctive land-denial enchantments
+of the early Magic era. For five mana including triple black, it stops
+all lands from entering the battlefield -- including via fetch lands,
+ramp spells, and natural land drops -- and also forbids players from
+playing lands. The interaction creates a hard floor on every player's
+land count from the moment Worms resolves.
+
+Crucially, the upkeep clause is a self-destruct mechanism, not a per-
+turn tax: at the beginning of each upkeep, ANY player may choose to
+sacrifice two of their lands or have Worms deal 5 damage to that
+player, and if a player does either, Worms of the Earth is destroyed.
+That means the lock only holds until any player is willing to pay the
+escape cost once -- two lands they no longer need, or 5 life in
+Commander (where players start at 40). After that, the enchantment is
+gone.
+
+In a stax shell, then, Worms of the Earth is best understood as a
+heavy mana-base disruption spell with a one-time escape clause rather
+than a permanent ongoing lock. The five-mana, BBB-pip cost limits
+which decks can support it.
+
+Key strengths:
+  * Total stop on land entry while in play: fetch lands fail to find,
+    ramp spells fail to put lands into play, Crucible-style recursion
+    is shut down.
+  * Combined with mass land destruction (Armageddon, Ravages of War,
+    Jokulhaups), Worms prevents replacement, locking the floor in.
+  * Hits all opponents at once, including the controller, but a stax
+    deck with mana rocks (Sol Ring, Mana Vault, Mana Crypt, Mox
+    Diamond) can operate post-land-lock while opponents cannot.
+  * Forces opponents to pay a real resource to remove it -- two lands
+    or 5 life -- which is a tempo cost on top of just casting
+    enchantment removal.
+
+Mechanical drawbacks:
+  * Five-mana cost with three black pips is heavy and slow; this is
+    no longer a three-mana lock.
+  * Self-destruct clause: the FIRST player to sacrifice two lands or
+    take 5 damage destroys the enchantment for everyone. Any
+    opponent who values getting out of the lock more than two lands
+    or 5 life will simply end it.
+  * In 40-life Commander, 5 damage on upkeep is a cheap price for an
+    opponent to free everyone, making the lock genuinely temporary.
+  * Symmetrical lands clauses also apply to the controller -- your
+    mana base must be set before Worms resolves.
+  * Vulnerable to enchantment removal (Disenchant, Naturalize, Krosan
+    Grip, Force of Vigor).
+  * Mass land destruction and land-denial effects are socially
+    contentious in casual Commander.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+               Stax variants).
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Niche; the self-destruct clause limits stax ceiling.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Worms of the Earth is a flavorful and powerful but no longer top-tier
+Reserved List piece for mono-black or Rakdos stax decks (Yawgmoth,
+Thran Physician; Sheoldred, Whispering One; Tergrid, God of Fright;
+Tinybones, Trinket Thief). At five mana it competes with serious
+black finishers and combo enablers, and the fact that opponents can
+voluntarily destroy it for a manageable cost means it functions as a
+"big tempo swing now" rather than as a permanent lock.
+
+Its best home is alongside one-shot mass land destruction. Resolve
+Armageddon, Ravages of War, or Jokulhaups while Worms is on the
+battlefield and opponents have no way to rebuild -- they can either
+sacrifice lands they already lost (impossible) or take 5 damage,
+which they may simply not be able to afford on top of an empty
+board. In that configuration Worms transforms a one-shot wipe into a
+multi-turn lock.
+
+Comparable legal alternatives:
+
+  * Contamination ({B}{B}{B} enchantment): sacrifice a creature each
+    upkeep or all lands produce only B. More fragile but cheaper and
+    not self-destructing.
+  * Tergrid, God of Fright: punishes sacrifice/discard, not land
+    entry.
+  * Smokestack: scales up sacrifice but doesn't specifically prevent
+    land drops.
+  * Armageddon / Ravages of War: one-shot mass land destruction --
+    pair with Worms for the lock.
+
+Pod-friendliness: Worms of the Earth is a hard sell in casual
+Commander. In stax-aware or high-power pods, it is a meaningful but
+not invincible piece.
+
+CONCLUSION
+----------
+Worms of the Earth is a famous Reserved List enchantment from The
+Dark whose modern Oracle templating reveals it as more of a single-
+turn-tempo lock than a perpetual mana-denial engine: the first
+opponent willing to pay two lands or 5 life destroys it outright. At
+five mana including BBB, it earns slots only in dedicated mono-black
+or Rakdos stax decks that can chain it with mass land destruction.
+Powerful, legal, and socially weighty -- include only with table
+awareness of stax dynamics.
+
+Sources
+-------
+  * Scryfall, Worms of the Earth (The Dark):
+    https://scryfall.com/search?q=%21%22Worms+of+the+Earth%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

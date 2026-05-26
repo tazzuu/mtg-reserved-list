@@ -1,0 +1,85 @@
+TOLARIAN ACADEMY
+================
+
+CARD DETAILS
+------------
+Name:        Tolarian Academy
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: {T}: Add {U} for each artifact you control.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tolarian Academy is one of the most broken lands ever printed, full stop. It
+enters untapped, costs nothing, and produces an unbounded amount of blue mana
+keyed to artifacts -- and Magic has far more zero- and one-mana artifacts
+(Moxen, Sol Ring, Mana Crypt, Lotus Petal, Mishra's Bauble, etc.) than it has
+free creatures or enchantments. As a result Academy often produces three or
+four blue mana on turn one in any deck designed around it.
+
+The card was so dominant in Standard Urza-block constructed that it was banned
+in Standard, Extended, and eventually restricted in Vintage. In Vintage, it
+remains restricted to this day. In Commander it was banned on the very first
+banned list and has stayed banned ever since, joining other "free turn-one mana"
+lands like Library of Alexandria.
+
+Key strengths:
+  * Produces explosive blue mana extremely early.
+  * Synergizes with every Mox, Sol Ring, Mana Crypt, and bauble already in the
+    deck.
+  * Fuels every blue artifact combo (Time Spiral, Mind's Desire, Tinker, etc.)
+    ever assembled.
+
+Mechanical drawbacks:
+  * Dead with no artifacts on the battlefield.
+  * Legendary.
+  * Banned in Commander; restricted in Vintage. Mostly used as a paperweight in
+    the format where most players want to use it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+"Is it viable?" splits cleanly:
+
+1) Is the card powerful enough to see play if it were legal?
+   Yes -- it would be format-warping in cEDH. Any artifact-leaning blue
+   commander (Urza, Lord High Artificer; Emry, Lurker of the Loch; Jhoira,
+   Weatherlight Captain; Teferi, Temporal Archmage) would have it as an
+   auto-include, and it would arguably be the single best non-creature card a
+   blue artifact deck could play.
+
+2) Is it legal / available?
+   No. It is banned in Commander. The Commander Rules Committee has made clear
+   that the format does not want turn-one free blue mana doublers/triplers, and
+   Academy has been on the banned list since the format's inception. It is also
+   on the Reserved List, so there will be no functional reprint.
+
+Practically, Academy sits in the same bucket as Library of Alexandria, Mana
+Drain (un-banned at this point but historically restricted in feel), and the
+Power Nine: it would dominate if legal, it is not legal, and it likely never
+will be.
+
+CONCLUSION
+----------
+Tolarian Academy is a top-five Reserved List land in terms of raw power, and a
+top-five "banned in Commander" land in terms of why-it's-banned. It is legal
+only in Vintage (restricted) and arguably defines the ceiling of artifact mana
+in that format. For Commander players, it is a museum piece: powerful, iconic,
+and unplayable.
+
+Sources
+-------
+  * Scryfall, Tolarian Academy:
+    https://scryfall.com/search?q=%21%22Tolarian+Academy%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

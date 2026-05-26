@@ -1,0 +1,94 @@
+BALDUVIAN HYDRA
+===============
+
+CARD DETAILS
+------------
+Name:        Balduvian Hydra
+Mana Cost:   {X}{R}{R}
+Type:        Creature — Hydra
+Oracle Text: This creature enters with X +1/+0 counters on it.
+             Remove a +1/+0 counter from this creature: Prevent the next 1 damage that would be dealt to it this turn.
+             {R}{R}{R}: Put a +1/+0 counter on this creature. Activate only during your upkeep.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Balduvian Hydra is an X-cost red Hydra ({X}{R}{R}) that enters with X +1/+0
+counters. The counters are +1/+0, not +1/+1 -- they buff power only, and
+toughness stays at the printed base (1). Two activated abilities interact
+with those counters: removing a counter prevents 1 damage that would be
+dealt to the Hydra this turn (a built-in shield), and {R}{R}{R} during
+your upkeep adds one new counter back. The card has no built-in decay; you
+choose when to spend counters defensively.
+
+For its era this was an unusual design: the Hydra is a self-regenerating
+fragile attacker, where size and survival are traded against each other.
+A typical X=3 build enters as a 4/1 (3 counters of +1/+0 on a 1/1 base),
+which threatens four damage but dies to any pinprick of damage if you don't
+spend a counter to prevent it. Triple-red activation makes the rebuild
+ability expensive and color-restrictive.
+
+Key strengths:
+  * Scales with mana invested -- X-cost flexibility lets it match
+    available resources.
+  * Built-in damage prevention via removing counters; effectively gives
+    each counter a "use as a shield" mode in addition to attack power.
+  * Plays well with counter-doubling effects (Hardened Scales, Doubling
+    Season, Pir, Imaginative Rascal) and proliferate, which can refill
+    counters outside the upkeep window.
+  * Removable-counter shield is great against pingers and small chip
+    damage.
+
+Mechanical drawbacks:
+  * Triple-red on the regrowth ability is harsh on consistency in any
+    multicolor deck.
+  * +1/+0 counters mean toughness stays at 1, so the Hydra is fragile to
+    any source of damage if you can't spare a counter.
+  * Regrowth ability is upkeep-only -- you cannot sandbag mana to rebuild
+    after combat damage at instant speed.
+  * No evasion, no trample, no protection -- a vanilla beater whose
+    counters double as a shield.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Balduvian Hydra is heavily outclassed in modern Commander. The Hydra category
+is now packed with vastly better options: Hydra Broodmaster, Hydroid Krasis,
+Hydra Omnivore, Apocalypse Hydra, Genesis Hydra, Khalni Hydra, Polukranos,
+and Vorinclex-style proliferate engines. All of those cards either come with
+keywords (trample, flying, hexproof), generate value as they enter, or play
+into +1/+1 counter themes without the fragility of a 1-toughness body.
+
+The only home where Balduvian Hydra has a defensible slot is a Doubling
+Season / Hardened Scales / Pir, Imaginative Rascal deck where the counters
+are doubled on entry, turning an X=3 cast into a 7/1 (or 4/4 with Hardened
+Scales-style modifications) with built-in damage prevention. Even then it
+competes for slots with stronger counter payoffs that play to +1/+1 themes
+more cleanly. As a flavor pick in a mono-red hydra-themed list (Gargos,
+Vicious Watcher splashing red, or any red-tribal "big creature" build) it's
+fine but not exciting.
+
+CONCLUSION
+----------
+Balduvian Hydra is an honest "first generation" Hydra with an unusual
+defensive twist: its +1/+0 counters double as damage-prevention charges.
+By modern standards it has been comprehensively eclipsed by later Hydra
+designs that pair size with keywords and value triggers. Legal in
+Commander but rarely worth the slot; sentimental and Reserved List value
+far exceed its in-game value today.
+
+Sources
+-------
+  * Scryfall, Balduvian Hydra:
+    https://scryfall.com/search?q=%21%22Balduvian+Hydra%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

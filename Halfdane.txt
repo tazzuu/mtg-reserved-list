@@ -1,0 +1,91 @@
+HALFDANE
+========
+
+CARD DETAILS
+------------
+Name:        Halfdane
+Mana Cost:   {1}{W}{U}{B}
+Type:        Legendary Creature — Shapeshifter
+Oracle Text: At the beginning of your upkeep, change Halfdane's base power and toughness to the power and toughness of target creature other than Halfdane until the end of your next upkeep.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Halfdane is a four-mana 3/3 Esper (white/blue/black) legendary Shapeshifter
+whose upkeep ability changes his base power and toughness to match a target
+creature other than himself until the end of his next upkeep. This is the
+original "copy stats" effect, a precursor to Vesuvan Doppelganger, Phyrexian
+Metamorph, and modern Clone-style creatures.
+
+The choice of target is yours. If you target a 7/7 Eldrazi, Halfdane becomes
+a 7/7 for a full turn cycle. If you target a 1/1 token, Halfdane becomes a
+1/1 for that same window. The ability triggers each of your upkeeps and is
+mandatory under the current templating, but it requires a legal target --
+if no other creature is on the battlefield, the trigger simply does nothing.
+The new value is set as BASE power and toughness, so +1/+1 counters, anthem
+effects, and Equipment buffs still stack on top.
+
+Key strengths:
+  * Adapts to any threat on the board -- becomes the biggest creature each
+    turn while a fat target is available.
+  * Reasonable at four mana for a potentially massive body.
+  * Legendary, eligible as a Commander.
+
+Mechanical drawbacks:
+  * Three-color WUB cost is restrictive -- only fits Esper or four/five-color
+    shells.
+  * Only triggers on YOUR upkeep, so the size can lag the board state by a
+    turn, and the boost lasts only until your next upkeep.
+  * Targets a creature, so hexproof/protection/shroud creatures can't be
+    copied.
+  * Base power and toughness only -- doesn't copy abilities (no flying,
+    trample, etc.).
+  * Vulnerable to removal at toughness 3 when no large target is available.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Halfdane is a flavorful Shapeshifter legend with a niche but functioning
+ability. His Esper color identity (WUB) opens up Shapeshifter and clone-
+tribal builds that lean on white removal and black recursion alongside
+blue's traditional Clone effects. Lazav, the Multifarious (UB) and Brago,
+King Eternal (WU) live in adjacent color spaces; Halfdane is one of the
+only legendary Shapeshifters with access to all three Esper colors.
+
+In a clone-tribal or Shapeshifter-themed deck, Halfdane provides recurring
+stat-copy, which can be valuable when the table has a Worldspine Wurm or a
+big commander you want to mimic. The biggest weakness is that he doesn't
+gain abilities -- a 7/7 Halfdane is still just a 7/7 without trample,
+flying, or other relevant keywords. Compared to actual clones (Phyrexian
+Metamorph, Clone, Vesuvan Doppelganger, Phantasmal Image), Halfdane's stat-
+copy is much weaker.
+
+Where Halfdane has unique value is in being a single, recurring stat-copy
+on a legendary body. He's not a one-shot Clone, he's a continuously
+adaptable threat. In a deck with anthem effects (Coat of Arms, Mirror
+Entity), he can become a giant.
+
+CONCLUSION
+----------
+Halfdane is a flavorful Shapeshifter with a unique, recurring stat-copy
+mechanic that's appreciably weaker than full Clone effects. He's a fine
+include in old-school flavor decks or Shapeshifter-tribal builds; outclassed
+by Vesuvan Doppelganger and modern clones for serious play. Reserved-List
+status keeps physical copies firm in price; modern alternatives are more
+efficient.
+
+Sources
+-------
+  * Scryfall, Halfdane:
+    https://scryfall.com/search?q=%21%22Halfdane%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

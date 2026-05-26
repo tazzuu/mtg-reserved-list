@@ -1,0 +1,102 @@
+SEDGE TROLL
+===========
+
+CARD DETAILS
+------------
+Name:        Sedge Troll
+Mana Cost:   {2}{R}
+Type:        Creature — Troll
+Oracle Text: This creature gets +1/+1 as long as you control a Swamp.
+             {B}: Regenerate this creature.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sedge Troll is a three-mana mono-red creature ({2}{R}) whose only
+non-red color reference lives in its activated ability -- which still
+puts its color identity in Rakdos territory for Commander purposes. Its
+base stats are 2/2, but it grows to 3/3 as long as you control a Swamp,
+and it can regenerate for {B}. The casting cost is fully red, so any red
+deck can deploy the Troll on curve, but you need a black mana source
+(and ideally a Swamp) to access its full toolkit.
+
+In Alpha-era terms, Sedge Troll was a top-shelf aggressive creature. A
+3/3 for three with regeneration was an excellent combat creature for
+1993, and the off-color regeneration / Swamp pump was a flavorful nod to
+its "swamp-dwelling" theme. The card was a defining piece of the early
+Rakdos aggro archetype.
+
+By 2026 standards, Sedge Troll is mid-tier at best. Modern three-mana
+creatures in red and Rakdos offer dramatically more: Bonecrusher Giant
+(adventure 2/2 for {1}{R}, attaches a 4/3 body and a Shock); Goblin
+Cratermaker (utility removal); Falkenrath Pit Fighter (1-mana 1/1 with
+sacrifice synergy); and dozens of other red and Rakdos three-drops
+outclass it on raw rate. The regeneration ability is also less impactful
+in a meta where most removal exiles or hits at instant speed in response
+to regeneration shields.
+
+Key strengths:
+  * 3/3 with regeneration for three mana is still a respectable combat
+    creature.
+  * Mono-red casting cost ({2}{R}) makes it deployable in any red deck,
+    even ones that only splash black for regeneration.
+  * Troll typing is rare enough to occasionally matter in tribal contexts.
+  * Pairs well with Urborg, Tomb of Yawgmoth (which makes every land a
+    Swamp, guaranteeing the +1/+1 anywhere -- including in mono-red
+    builds that run Urborg as a utility land).
+
+Mechanical drawbacks:
+  * Dies to exile-based removal (Path to Exile, Swords to Plowshares,
+    Anguished Unmaking) which bypasses regeneration.
+  * No evasion (no flying, no menace, no trample), so it doesn't pressure
+    well against multiple blockers.
+  * Without a Swamp it is only a 2/2 vanilla regenerator -- the +1/+1
+    rider is conditional on Swamp control.
+  * Color identity includes black (because of the {B} regeneration), so
+    it cannot be played in mono-red Commander decks despite its red-only
+    casting cost.
+  * Outclassed by modern Rakdos and red three-drops.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sedge Troll is legal in Commander but rarely played in serious builds. The
+format's three-mana slot in Rakdos is dominated by far more impactful
+creatures: Sheoldred (5-drop, too high); Kalitas, Traitor of Ghet (4-drop);
+Anje Falkenrath (commander); Judith, the Scourge Diva (sac payoff); Falkenrath
+Aristocrat (sac engine); Olivia Voldaren (vampire commander). For pure stats
+and regeneration, Sedge Troll competes with Welcoming Vampire and other
+modern 3-drops.
+
+The only real homes for Sedge Troll in 2026 are: Troll tribal builds
+(Grothama, All-Devouring or a Troll-focused Anje commander -- though Troll
+tribal is essentially unsupported by modern card design); Reserved List
+flex shells; and Old School / Premodern formats where the card pool is
+constrained.
+
+Reserved List pricing puts Sedge Troll in the tens-to-low-hundreds-of-
+dollars range. Reasonable as a flavor pickup but not a competitive include.
+
+CONCLUSION
+----------
+Sedge Troll is a flavorful, historically significant Rakdos creature that
+modern Commander has comfortably outpaced. Legal, unbanned, but not viable
+in serious builds outside of niche tribal or nostalgia shells. A flavor
+pick, a Reserved List collectible, and a respectable Old School / Premodern
+inclusion -- not a competitive Commander choice.
+
+Sources
+-------
+  * Scryfall, Sedge Troll:
+    https://scryfall.com/search?q=%21%22Sedge+Troll%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

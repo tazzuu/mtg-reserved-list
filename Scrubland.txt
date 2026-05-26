@@ -1,0 +1,107 @@
+SCRUBLAND
+=========
+
+CARD DETAILS
+------------
+Name:        Scrubland
+Mana Cost:   --
+Type:        Land — Plains Swamp
+Oracle Text: ({T}: Add {W} or {B}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Scrubland is one of the ten original "dual lands" from Alpha. Because it
+carries the basic land types Plains and Swamp, it inherits the intrinsic
+mana abilities of those basic types -- it can be tapped for {W} or {B} --
+without itself being a basic land. Critically, it has no other text: it
+enters the battlefield untapped, it does not deal damage to its controller,
+it does not require a condition to produce colored mana, and it has no
+activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic. Because
+Scrubland has the subtypes Plains and Swamp, it is a legal target for every
+"search your library for a Plains" effect and every "search your library for
+a Swamp" effect. That makes Scrubland fetchable by every Orzhov-pair fetch
+land (Marsh Flats primarily, plus Flooded Strand, Bloodstained Mire,
+Polluted Delta, Arid Mesa), as well as by tutors like Land Tax (white) and
+ramp pieces like Cultivate that look for basic types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Orzhov fetch lands grab it at instant speed, enable landfall,
+    and dodge shuffle effects.
+  * Multiple basic land subtypes interact positively with effects that care
+    about Plains (Land Tax, Emeria, the Sky Ruin) and Swamps (Urborg, Tomb
+    of Yawgmoth; Cabal Coffers; Nirkana Revenant).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon (turns it into a Mountain, removing both
+    colors) and Magus of the Moon. Also vulnerable to Back to Basics,
+    nonbasic-land hate.
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Scrubland is one of the single best Orzhov (white/black) mana fixers ever
+printed, and it is the gold standard for two-color manabases in Commander.
+Compared to the legal alternatives, the trade-offs look like this:
+
+  * Godless Shrine (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $10-15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Isolated Chapel (check land): enters tapped unless you control a Plains
+    or Swamp. Fine on turn 2+, awkward on turn 1.
+  * Concealed Courtyard (fast land): comes in untapped on turns 1-2 only.
+  * Caves of Koilos (pain land): untapped, but {W} or {B} costs 1 life and
+    it only taps for colorless without paying.
+  * Brightclimb Pathway (modal dual): enters untapped as Plains or Swamp;
+    flexible but commits you to one color choice per game.
+
+Scrubland is strictly better than every one of those on rate -- untapped,
+no life cost, no condition. The reason it isn't an auto-include in every
+Orzhov deck is price, not power: even moderately-played copies are several
+hundred dollars and pristine Alpha copies run into five figures.
+
+In Commander specifically, Scrubland's two basic land types matter even
+more than in Legacy. With Urborg, Tomb of Yawgmoth in play every land is a
+Swamp, so the Swamp subtype on Scrubland matters less than the Plains
+subtype does for Land Tax. Conversely, with Cabal Coffers + Urborg, every
+Scrubland on the battlefield contributes one to the Coffers count, making
+the Coffers cheaper to mass-mana.
+
+Verdict: Maximally viable. If price weren't a barrier, every Orzhov
+Commander deck would play Scrubland. Players who cannot source one should
+default to the Revised reprint (also Reserved List, but typically cheaper
+than Alpha/Beta) or fall back to Godless Shrine + Isolated Chapel +
+Concealed Courtyard + Caves of Koilos.
+
+CONCLUSION
+----------
+Scrubland is among the most playable Reserved List cards in Commander --
+legal, unbanned, and a strict upgrade over every Orzhov dual that has been
+printed since. Its only "drawback" is its market price, which exists
+precisely because the Reserved List guarantees it will never receive a
+functional reprint.
+
+Sources
+-------
+  * Scryfall, Scrubland (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Scrubland%22+s%3Alea
+  * Scryfall, Scrubland (Revised):
+    https://scryfall.com/search?q=%21%22Scrubland%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

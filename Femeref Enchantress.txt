@@ -1,0 +1,84 @@
+FEMEREF ENCHANTRESS
+===================
+
+CARD DETAILS
+------------
+Name:        Femeref Enchantress
+Mana Cost:   {G}{W}
+Type:        Creature — Human Druid
+Oracle Text: Whenever an enchantment is put into a graveyard from the battlefield, draw a card.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Femeref Enchantress is a member of the famous "Enchantress" cycle. Unlike its
+sisters Verduran Enchantress and Argothian Enchantress (and the newer Eidolon
+of Blossoms), Femeref Enchantress draws when enchantments leave the
+battlefield rather than when they enter. The trigger is mandatory ("draw a
+card", not "you may"), which means a controller hit by an enchantment-heavy
+wipe must draw the cards even if it risks decking.
+
+This makes her the "Enchantress wipe payoff." Where a normal Enchantress deck
+draws cards while building the board, Femeref draws cards when the board
+collapses. Against a Wrath effect, a Tranquility, or a sacrificed-aura cycle,
+Femeref can refill an empty hand by pure card count.
+
+Key strengths:
+  * Refills hand after board wipes, Tranquilities, Cleansing Novas.
+  * Pairs perfectly with the other Enchantresses for redundant draw triggers
+    in different game states.
+  * Synergizes with aura-sacrifice strategies (Auratog, sacrifice-aura
+    outlets, and similar enchantment-recycling shells).
+  * 0/2 body can chump-block early.
+  * Two-color cost {G}{W} fits cleanly into Selesnya enchantress shells with
+    no awkward color demands.
+
+Mechanical drawbacks:
+  * Triggers on enchantments leaving, which is usually a bad thing -- you are
+    drawing as a consolation for losing board.
+  * 0/2 with no evasion or utility is fragile.
+  * The mandatory draw can be a liability against very large enchantment
+    wipes if your library is low; you cannot decline to draw.
+  * Does not draw on etb, so it does not snowball like Verduran Enchantress.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Femeref Enchantress is a dedicated enchantress-deck inclusion. Decks led by
+Tuvasa the Sunlit, Sythis Harvest's Hand, Sigarda's Aid + Estrid Eidolon,
+Tameshi Reality Architect, or Anikthea, Hand of Erebos enchantment recursion
+have a clear role for her. She is rarely the strongest enchantress in the
+deck -- the etb-triggering Enchantresses (Verduran, Eidolon of Blossoms,
+Sythis) usually outpace her -- but redundancy is the point.
+
+Her unique payoff is the board-wipe insurance. An enchantress deck with
+Femeref online weathers a Cyclonic Rift, Farewell, or Tranquility by drawing
+cards equal to the enchantments wiped (assuming Femeref herself survives,
+which against most wipes she does not). When she does survive a partial wipe
+or an opposing Disenchant chain, she can refill hands fast.
+
+Outside enchantress shells she is unplayable. In cEDH she does not appear.
+
+CONCLUSION
+----------
+Femeref Enchantress is the third or fourth Enchantress in an enchantment
+tribal deck, valuable for redundancy and for the unique payoff of drawing on
+enchantments leaving play. Reserved List status keeps her more expensive than
+her power level suggests, but in true enchantress builds she is a serviceable
+include.
+
+Sources
+-------
+  * Scryfall, Femeref Enchantress:
+    https://scryfall.com/search?q=%21%22Femeref%20Enchantress%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

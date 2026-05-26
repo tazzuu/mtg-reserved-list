@@ -1,0 +1,84 @@
+AEGIS OF THE MEEK
+=================
+
+CARD DETAILS
+------------
+Name:        Aegis of the Meek
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {1}, {T}: Target 1/1 creature gets +1/+2 until end of turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aegis of the Meek is a repeatable combat trick attached to a colorless artifact.
+For one mana and a tap per activation it gives a target 1/1 creature a +1/+2
+boost until end of turn, leaving it a 2/3. The pump-plus-toughness pattern is
+unusual for the era; the extra toughness lets a 1/1 trade up into a 2/2 or
+survive a Lightning Bolt when boosted, and the activation can be repeated
+each turn from a colorless source. Because the targeting clause checks base
+P/T of exactly 1/1, anthems or counters that have already boosted a creature
+move it out of legal-target range, and creatures with non-1 toughness (Birds
+of Paradise, Stoneforge Mystic, Soldier of the Pantheon at 2/1) are simply
+ineligible.
+
+Key strengths:
+  * Repeatable, color-free combat trick that only costs the artifact's tap
+    and one mana per activation.
+  * The +1/+2 split is excellent for 1/1 token creatures, blocking, or pushing
+    small evasive attackers like Mother of Runes, Suntail Hawk, or Squirrel
+    tokens past first-strike blockers.
+  * Synergizes with go-wide 1/1 token strategies -- Soldier, Squirrel,
+    Faerie, and Bird tokens that come in at 1/1.
+
+Mechanical drawbacks:
+  * Three mana up front for an artifact that does nothing until you spend more
+    mana on it is extremely slow by modern standards.
+  * The "1/1 creature" target restriction is exact -- creatures that aren't
+    base 1/1 (most utility dorks like Birds of Paradise or Stoneforge Mystic)
+    are not legal targets at all.
+  * +1/+2 until end of turn is small relative to what modern equipment, anthem
+    effects, or one-shot pump spells provide.
+  * Tap-to-activate means only one boost per turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a vacuum the effect is fine -- a repeatable mana-sink combat trick is a
+genuinely useful template -- but the "target 1/1 creature" restriction is
+severe in 2026 Commander. Most relevant creatures (commanders, value
+engines, finishers) are not base 1/1, and the cards that DO match (utility
+dorks like Llanowar Elves and Mother of Runes, plus most 1/1 tokens)
+generally would rather have a true anthem like Intangible Virtue, Glorious
+Anthem, or Honor of the Pure -- effects that buff the whole board passively
+and don't cost mana per turn.
+
+There is a narrow build-around in a Squirrel, Soldier, or Faerie token deck
+running on a very tight budget. In that shell Aegis can stabilize a board
+against single-target removal each turn and let a 1/1 trade with a 2/2. Even
+there, Intangible Virtue, Anointed Procession, and Skullclamp will usually
+displace it.
+
+CONCLUSION
+----------
+Aegis of the Meek is a curio. It's legal in Commander and cheap to acquire
+in damaged copies, but the effect is too small and too restrictive to make a
+serious deck today. Anthems and equipment have outclassed it. If you want the
+flavor of "the weakest are the most dangerous," try Intangible Virtue,
+Skullclamp, or Coat of Arms instead.
+
+Sources
+-------
+  * Scryfall, Aegis of the Meek:
+    https://scryfall.com/search?q=%21%22Aegis+of+the+Meek%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

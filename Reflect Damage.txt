@@ -1,0 +1,77 @@
+REFLECT DAMAGE
+==============
+
+CARD DETAILS
+------------
+Name:        Reflect Damage
+Mana Cost:   {3}{R}{W}
+Type:        Instant
+Oracle Text: The next time a source of your choice would deal damage this turn, that damage is dealt to that source's controller instead.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Reflect Damage is a five-mana Boros (red/white) instant that redirects the
+next instance of damage from a chosen source to that source's controller.
+It is a one-shot "deal it back to them" trick, sized to redirect a single
+damage event of any size.
+
+This means: an opposing Fireball for 20 to your face becomes 20 to their face.
+A 12/12 attacker dealing combat damage to you instead deals 12 to its
+controller. A burn spell, a creature ping, an X-spell, anything works once.
+
+Key strengths:
+  * Can redirect arbitrarily large damage from a single source.
+  * Instant speed, used reactively.
+  * Counters fatal burn or combat damage from a single source.
+  * Boros color identity gives it a home in any red/white deck.
+
+Mechanical drawbacks:
+  * Five mana is expensive for a one-shot redirect.
+  * Only the next single damage instance from one source -- multi-source
+    kill spells (like multiple bolts) only mitigate one.
+  * Useless against milling, life-loss-without-damage (Vito), or
+    commander damage routed through other vectors. (Reflected commander
+    damage becomes ordinary damage from Reflect Damage's source, not
+    commander damage to the original commander's controller.)
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Reflect Damage is a flavor-rich political tool in Commander. Reflecting an
+Insurrection's worth of damage or a Comet Storm aimed at you back at the
+caster can be a game-winning play. The card slots naturally into Boros
+or Boros-containing political decks that telegraph "do not target me."
+
+Compared to similar effects -- Deflecting Palm ({R}{W} for two mana,
+Modern legal), Mirrorweave shenanigans, or Reverberate copies -- Reflect
+Damage's mana cost is the major drawback. Deflecting Palm shares the
+exact same Boros color identity at less than half the mana cost,
+preventing the damage rather than reflecting only one instance, making
+it the obvious upgrade for anyone with deck-building flexibility.
+
+Sweet flavor play, weak rate; mid-power Commander territory.
+
+CONCLUSION
+----------
+Reflect Damage is a flavorful but mana-expensive Boros redirect instant.
+Modern alternatives like Deflecting Palm fill the same role at a fraction
+of the mana in the same colors. It is a charming inclusion for Boros
+Commander decks looking to punish lethal damage plays but rarely a
+first-pick.
+
+Sources
+-------
+  * Scryfall, Reflect Damage:
+    https://scryfall.com/search?q=%21%22Reflect+Damage%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

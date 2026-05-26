@@ -1,0 +1,88 @@
+CLEANSE
+=======
+
+CARD DETAILS
+------------
+Name:        Cleanse
+Mana Cost:   {2}{W}{W}
+Type:        Sorcery
+Oracle Text: Destroy all black creatures.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cleanse is a four-mana white sorcery that destroys every black creature on
+the battlefield. It is the white analogue of black-color-hate cards like
+Perish (destroy all green creatures), Anarchy (destroy all white creatures),
+Tsunami (destroy all islands), and Boil (destroy all islands).
+
+Functionally one-sided in any non-mirror matchup where the caster doesn't
+play black, Cleanse is a hoser aimed squarely at mono-black aggro and at any
+deck that uses many black creatures (Nightmare, Hypnotic Specter, Sengir
+Vampire, modern equivalents Bloodghast, Dauthi Voidwalker, Sheoldred). In an
+era when mono-color was common and hosers had real metagame value, Cleanse
+was a serviceable sideboard card.
+
+Key strengths:
+  * Four-mana one-sided sweeper against a black deck.
+  * Black creatures cannot regenerate around it (Cleanse doesn't allow
+    regeneration -- "destroy all black creatures" allows regeneration unless
+    "can't be regenerated" is added, so technically yes regeneration applies,
+    but most modern black creatures don't have regeneration).
+  * Reasonable rate for a sweeper at four mana, though slower than modern
+    options like Wrath of God or Damnation.
+
+Mechanical drawbacks:
+  * Extremely narrow -- does nothing against any non-black deck.
+  * Symmetric within mirror matches (although Reserved-List Cleanse decks are
+    not a common thing).
+  * Sorcery speed.
+  * Doesn't hit black artifacts, planeswalkers, or enchantments -- ONLY
+    creatures.
+  * In a multiplayer Commander pod, hitting only black creatures often hits
+    only one or two players' boards, not the table.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Cleanse is essentially unplayable except as a flavor or
+hate-bear sideboard inclusion. Mono-color decks are rarer in a typical
+Commander pod -- most decks splash multiple colors -- so "destroy all black
+creatures" tends to hit a mix of one or two opponents' creatures and leaves
+the rest of the board intact. Wrath of God, Toxic Deluge, Damnation, Farewell,
+and Akroma's Vengeance are all strictly better mass-removal options at
+similar or comparable mana costs.
+
+The one scenario where Cleanse shines is in a meta heavy with mono-black or
+Dimir-style decks running many black creatures (e.g., a meta full of Yawgmoth,
+Sheoldred, K'rrik, or zombie tribal). Even there, Virtue's Ruin (destroy all
+black creatures for {2}{W}) is functionally identical and not on the Reserved
+List, making it the obvious substitute.
+
+Other color-hate cards from the same Legends cycle (Cleanse, Karma, Tsunami,
+Flashfires, Perish, Hellfire) similarly suffer in modern Commander: the
+metagame is too diverse for one-color hate to consistently produce value.
+
+CONCLUSION
+----------
+Cleanse is a Legends-era hoser that has not aged well. It is functionally
+identical to the unreserved Virtue's Ruin in nearly every Commander
+scenario, and the Reserved-List version is preserved mostly for nostalgia
+and old-school deck-building. Use Virtue's Ruin if you need the effect; keep
+Cleanse on the shelf for 93/94 brews and flavor lists.
+
+Sources
+-------
+  * Scryfall, Cleanse:
+    https://scryfall.com/search?q=%21%22Cleanse%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

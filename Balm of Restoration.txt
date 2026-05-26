@@ -1,0 +1,82 @@
+BALM OF RESTORATION
+===================
+
+CARD DETAILS
+------------
+Name:        Balm of Restoration
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: Choose one —
+             • You gain 2 life.
+             • Prevent the next 2 damage that would be dealt to any target this turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Balm of Restoration is a two-mana artifact with a {1}, {T}, sacrifice
+activation that delivers one of two modes: gain 2 life, or prevent the
+next 2 damage to any target this turn. Total resource cost to use is
+three mana (two to play, one to activate) plus the tap and the artifact
+itself -- a steep price for a small effect. It is a tiny utility piece
+in the flavor space of Bone Flute and Spirit Shield.
+
+The two modes are individually weak but flexible. Two life is a
+negligible amount in Commander where players start at 40. Two damage
+prevention is a one-shot Healing Salve effect -- usable to save a
+creature from a Bolt or to push an opponent off a lethal combat trade.
+The artifact's main appeal is type -- it counts as an artifact for
+artifact-matters synergies (Urza, Lord High Artificer; Inspiring Statuary).
+
+Key strengths:
+  * Two-mana artifact for artifact-tribal counts.
+  * Two modes give marginal flexibility, and the damage-prevention mode
+    can target any creature or player.
+  * Colorless, fits any deck.
+
+Mechanical drawbacks:
+  * One-shot use; sacrifices on activation.
+  * Three total mana ({2} + {1} activation) for 2 life or 2 prevention is
+    a terrible rate.
+  * 2 life or 2 damage is negligibly small in modern Commander.
+  * No value rider beyond the basic mode.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Balm of Restoration is functionally useless in modern Commander. The
+2-life/2-damage-prevention modes are too small to matter in a 40-life
+format with sweepers dealing 5+ damage, and the two-mana entry plus
+{1} activation makes it strictly worse than free cantrip artifacts and
+real removal. Even as an artifact-count enabler for Urza or Affinity-
+style shells, cheaper artifacts provide more upside.
+
+Compared to legal alternatives:
+  * Welding Jar (zero-mana, regenerates an artifact).
+  * Spellbook (1-mana, removes hand-size limit).
+  * Mox Diamond / Lotus Petal (real ramp).
+  * Pyrite Spellbomb (better removal-on-artifact and a cantrip).
+
+The card has zero competitive home in Commander. Even in budget Reserved
+List flavor builds, it is at the bottom of the playability tier.
+
+CONCLUSION
+----------
+Balm of Restoration is a flavor-only Fallen Empires artifact with no
+modern Commander relevance. Effects are too small to matter; one-shot
+sacrifice cost is too steep for what you get. A pure collector's piece.
+
+Sources
+-------
+  * Scryfall, Balm of Restoration:
+    https://scryfall.com/search?q=%21%22Balm+of+Restoration%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

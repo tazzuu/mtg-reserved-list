@@ -1,0 +1,89 @@
+VELDT
+=====
+
+CARD DETAILS
+------------
+Name:        Veldt
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land doesn't untap during your untap step if it has a depletion counter on it.
+             At the beginning of your upkeep, remove a depletion counter from this land.
+             {T}: Add {G} or {W}. Put a depletion counter on this land.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Veldt is the Selesnya (GW) entry in the Ice Age "slow dual" cycle.
+Under its updated Oracle text it enters untapped and has no built-in
+sacrifice clause. Each time you tap it for {G} or {W}, a depletion
+counter goes on it. As long as a depletion counter is on Veldt, it
+doesn't untap during your untap step; at the beginning of each of
+your upkeeps, you remove one counter. Effectively this means Veldt
+taps for one mana, then sits dormant for a turn while the counter
+ticks off, then untaps and can be used again.
+
+In practice Veldt is a GW dual that produces one mana every other
+turn, indefinitely -- never self-destructing, but never accelerating
+your mana the way a true dual or shock land does. In 2026 Commander,
+GW fixing has Savannah (original dual), Temple Garden (shock),
+Brushland (pain), Razorverge Thicket (fast), Sunpetal Grove (check),
+Canopy Vista (Battle), Fortified Village, Windswept Heath (fetch),
+Tranquil Thicket (cycle), Krosan Verge, Selesnya Sanctuary (bounce),
+and dozens more -- all of which tap for mana every turn.
+
+Key strengths:
+  * Two-color GW fixing in a single land slot.
+  * Enters untapped, providing immediate access to GW mana on the turn
+    it is played.
+  * Permanent -- doesn't self-destruct after a fixed number of uses.
+  * Reserved List collectible.
+
+Mechanical drawbacks:
+  * Only effectively produces mana every other turn due to the
+    depletion-counter untap restriction.
+  * No basic land types, so no synergy with fetch lands or basic-land
+    tutors.
+  * Comprehensively outclassed on rate by every modern GW dual that
+    taps every turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Veldt is unplayable in serious modern Commander. A Selesnya deck has
+its pick of Savannah, Temple Garden, Brushland, Razorverge Thicket,
+Sunpetal Grove, Canopy Vista, Windswept Heath (fetch), Misty Rainforest
+(fetch via Brain), Krosan Verge, Selesnya Sanctuary, Sungrass Prairie,
+Tainted Field (with a Swamp), and dozens of utility GW lands.
+
+The depletion-counter mechanic effectively halves Veldt's mana output
+relative to a tap-every-turn land, which is a strict downgrade from
+nearly every modern GW option. Reserved List status preserves
+collector value but offers little practical play value.
+
+For Old School 93/94 formats where Savannah is the only better GW dual,
+Veldt is a budget alternative. Even there, competitive lists run Savannah
+where possible.
+
+CONCLUSION
+----------
+Veldt is a Reserved List collector's piece. Under its current Oracle
+text it's a permanent GW dual that produces mana every other turn
+rather than self-destructing, but the once-per-two-turns rate is still
+thoroughly outclassed by modern GW duals. Binder material; not a
+deck card.
+
+Sources
+-------
+  * Scryfall, Veldt:
+    https://scryfall.com/search?q=%21%22Veldt%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

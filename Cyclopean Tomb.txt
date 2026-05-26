@@ -1,0 +1,128 @@
+CYCLOPEAN TOMB
+==============
+
+CARD DETAILS
+------------
+Name:        Cyclopean Tomb
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {2}, {T}: Put a mire counter on target non-Swamp land. That land is a Swamp for as long as it has a mire counter on it. Activate only during your upkeep.
+             When this artifact is put into a graveyard from the battlefield, at the beginning of each of your upkeeps for the rest of the game, remove all mire counters from a land that a mire counter was put onto with this artifact but that a mire counter has not been removed from with this artifact.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cyclopean Tomb is an Alpha-era artifact that converts target lands into
+Swamps one at a time, with a delayed "give it all back" clause if the
+Tomb leaves the battlefield. The mechanic has two distinct halves:
+
+  Activation: Once per upkeep, pay {2} and tap the Tomb to put a mire
+  counter on a target non-Swamp land. That land becomes a Swamp for as long
+  as the mire counter persists. The activation is restricted to your own
+  upkeep, so the Tomb effectively converts at most one land per turn cycle.
+
+  Death clause: When the Tomb is put into a graveyard from the battlefield,
+  for the rest of the game, at each of your upkeeps, you remove all mire
+  counters from one of the lands you previously cursed with the Tomb. This
+  slowly undoes the Tomb's work over many turns -- if you converted seven
+  lands and the Tomb then dies, it takes seven of your future upkeeps to
+  return those lands to their original types.
+
+The activation grants a Swamp type, which means the targeted land
+*loses* its other land types and basic types and is *only* a Swamp while
+the mire counter remains. (Per modern rules templating, this kind of
+"that land is a Swamp" effect overwrites the land's existing land types.)
+For a basic Plains, this means the land stops producing white mana and
+starts producing black mana; for a dual or shock land like Tundra or
+Hallowed Fountain, it loses Plains/Island and becomes only a Swamp,
+producing only black mana.
+
+The famous interaction is with Urborg, Tomb of Yawgmoth. Urborg makes
+every land an additional Swamp without removing other land types --
+Cyclopean Tomb's effect, by contrast, OVERWRITES the land's type. The
+two interact in subtle ways: layer-7 type-changing effects apply by
+timestamp, so whichever effect was applied later takes precedence on the
+"loses other types" question.
+
+Key strengths:
+  * Slowly corrupts opposing lands one per turn, denying their colored
+    mana production while leaving you full access to your own mana base.
+  * Enables Cabal Coffers, Magus of the Coffers, Crypt Ghast, Liliana of
+    the Dark Realms, and other Swamp-count payoffs by turning your own
+    non-Swamps into Swamps.
+  * Colorless, so any deck can run it.
+  * The activation can be pointed at any non-Swamp land, including your
+    own -- useful for ramp / Coffers shells.
+
+Mechanical drawbacks:
+  * Slow: one land per upkeep means it takes many turns to meaningfully
+    disrupt a mana base.
+  * Activation costs {2} on top of a {4} casting cost -- six mana minimum
+    before the first counter even lands.
+  * Restricted to your upkeep, so the activation cannot be used reactively.
+  * Death clause undoes your work permanently if the Tomb dies, and
+    artifact removal is plentiful.
+  * Each subsequent upkeep after death is a forced trigger you cannot
+    skip -- you slowly lose your gains whether you want to or not.
+  * Cannot target lands that are already Swamps, limiting it as a
+    "punish dual-land players" tool in pods running basics.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Cyclopean Tomb is a flavor pick in mono-black "Swamps matter" Commander
+decks, but it has never been a competitive staple. Direct comparisons:
+
+  * Urborg, Tomb of Yawgmoth: Land, no cost, immediately makes every
+    land a Swamp (in addition to other types). Strictly more efficient as
+    a one-card "Swamps matter" enabler.
+  * Magus of the Coffers, Cabal Coffers, Crypt Ghast: all benefit from a
+    high Swamp count, but only Coffers itself converts the Swamp count
+    into ramp at scale.
+  * Liliana of the Dark Realms: tutors basic Swamps and pumps black
+    creatures -- more efficient enabler.
+
+Where Cyclopean Tomb has a real niche:
+  * Land-hate / land-conversion decks. Pointed at an opponent's Plains
+    or Mountain every upkeep, the Tomb systematically removes their
+    color access over several turns.
+  * "Sea of Swamps" mono-black ramp decks that want to push their own
+    Cabal Coffers output as high as possible by converting their own
+    non-Swamps.
+  * Politics / chaos decks where altering the board's land types
+    amusingly is part of the value.
+
+In Commander, the slow one-per-upkeep cadence is more acceptable because
+games last many turns. However, the death-clause downside is severe: if
+the Tomb is destroyed, every future one of your upkeeps undoes one
+counter for the rest of the game, which is a permanent passive drag.
+
+Verdict: Niche but playable in dedicated Swamp-themed mono-black builds
+that can protect the Tomb. Outclassed by Urborg as the "make everything a
+Swamp" enabler and weakened by the perpetual death-clause downside.
+
+CONCLUSION
+----------
+Cyclopean Tomb is a charming Alpha-era artifact whose mire-counter
+mechanic converts lands into Swamps one at a time during your upkeep, with
+a punishing rest-of-game trigger if it dies. In Commander it sees
+occasional play in mono-black "Swamps matter" lists or as a casual
+land-corruption piece, but Urborg, Tomb of Yawgmoth dominates the
+"make all lands Swamps" role with far less effort. Cyclopean Tomb's
+primary appeal today is nostalgia and Reserved List collectibility.
+
+Sources
+-------
+  * Scryfall, Cyclopean Tomb (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Cyclopean+Tomb%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,106 @@
+ENERGY STORM
+============
+
+CARD DETAILS
+------------
+Name:        Energy Storm
+Mana Cost:   {1}{W}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Prevent all damage that would be dealt by instant and sorcery spells.
+             Creatures with flying don't untap during their controllers' untap steps.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Energy Storm is a two-mana mono-white enchantment with cumulative upkeep
+{1} that produces two complementary defensive effects: it prevents all
+damage dealt by instant and sorcery spells (a global burn-shield), and it
+locks down flying creatures (they don't untap during their controllers'
+untap steps).
+
+Cumulative upkeep {1} ramps the maintenance cost each turn: 1, then 2,
+then 3, then 4, and so on. Without intervention, the enchantment is
+typically sacrificed after four to five upkeeps because paying 5+ mana
+per turn just to keep an enchantment alive is rarely affordable. For
+those four or five turns, however, it functions as a hard counter to
+all burn-based damage AND a hard lock on opposing fliers.
+
+The damage prevention is unusually broad: ANY instant or sorcery that
+deals damage -- Lightning Bolt, Fireball, Comet Storm, Cyclonic Rift's
+damage-clause cousins, anything -- has its damage prevented entirely. This
+applies to all players, so it is genuinely symmetric: instants and
+sorceries you cast also fail to deal damage. The flier lock similarly
+applies to all flying creatures at the table, including the controller's
+own.
+
+Key strengths:
+  * Two-mana cost is excellent rate for a multi-axis hate piece.
+  * Prevents all damage from instants and sorceries -- shuts down burn
+    decks, Storm decks, Comet Storm finishers, and direct-damage X-spells.
+  * Locks down flying creatures across the board -- they tap to attack
+    or block and then never untap.
+  * Easily one-sided in a non-burn, non-flier deck.
+
+Mechanical drawbacks:
+  * Cumulative upkeep ramps the cost: 1, 2, 3, 4... mana per turn, so
+    the enchantment self-destructs after four or five upkeeps without
+    intervention.
+  * Symmetric: your own instants and sorceries cannot deal damage, and
+    your own fliers also fail to untap.
+  * Doesn't stop non-damage spells (counterspells, removal, draw spells)
+    or creature-source damage.
+  * Mono-white pip placement makes it splashable, but the cumulative
+    upkeep cost limits long-term staying power.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Energy Storm has a real role as a cheap, multi-axis hate piece in
+white-based Commander decks. For two mana, it shuts off two major
+strategic axes: burn-based finishers (Fireball, Banefire, Comet Storm)
+and flier-based aggression (Dragons, Angels, Faeries). Its symmetric
+nature is mostly upside in a creature-based ground-focused white or
+Selesnya/Bant deck that doesn't rely on burn spells or fliers itself.
+
+The cumulative upkeep is a real cost, but the Solemnity combo is the
+defining interaction: Solemnity ({1}{W}, prevents counters from being
+placed on permanents) stops age counters from accumulating, which means
+Energy Storm's cumulative upkeep simply never triggers. With Solemnity
+in play, Energy Storm becomes a permanent two-mana lock piece for both
+non-creature damage and flying. The Solemnity + Energy Storm pair is a
+strong inclusion in Stax-style white control decks (Brago, King Eternal;
+Grand Arbiter Augustin IV; Heliod, Sun-Crowned).
+
+Alone, Energy Storm is a 3-4 turn lock that buys time against burn decks
+and flier decks. Compared to other anti-burn options -- Leyline of
+Sanctity, Witchbane Orb, Mark of Asylum, Story Circle -- Energy Storm is
+broader (covers all instants and sorceries, not just spells targeting
+the controller) and adds the flier lock as a free rider. It is best
+viewed as a sideboard or pod-specific hate card rather than a default
+inclusion.
+
+CONCLUSION
+----------
+Energy Storm is an underrated two-mana white hate enchantment that shuts
+off both instant/sorcery damage and flier untapping for as long as you
+can pay the cumulative upkeep cost. Paired with Solemnity it becomes a
+permanent lock; alone it is a powerful but time-limited disruption tool.
+Excellent in dedicated anti-burn or anti-flier metas, and a flavorful
+Reserved List inclusion for any white control or stax shell.
+
+Sources
+-------
+  * Scryfall, Energy Storm:
+    https://scryfall.com/search?q=%21%22Energy+Storm%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

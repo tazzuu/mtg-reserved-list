@@ -1,0 +1,111 @@
+WEATHERSEED TREEFOLK
+====================
+
+CARD DETAILS
+------------
+Name:        Weatherseed Treefolk
+Mana Cost:   {2}{G}{G}{G}
+Type:        Creature — Treefolk
+Oracle Text: Trample
+             When this creature dies, return it to its owner's hand.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Weatherseed Treefolk is a five-mana 5/3 Treefolk with trample and a
+built-in recursion clause: when it dies, it returns to its owner's
+hand. The trigger is on it being put into a graveyard from the
+battlefield, so it covers combat death, lethal damage, destroy-target-
+creature effects, and sacrifice. It does NOT come back from being
+exiled, milled, discarded, or bounced (those don't go through the
+graveyard from the battlefield).
+
+The body is an aggressive green ground threat -- a 5-power trampler
+for five mana hits hard, and trample plus the hand-recursion makes
+it genuinely difficult to remove permanently. Stack chump-blockers
+all you want; the trample pushes damage through, and any removal
+spell just hands the card back to you to cast again. The 3-toughness
+is the real fragility -- common burn and combat math can put the
+Treefolk down without much trouble -- but every such death just
+returns it to your hand. The triple-green cost is the other real
+limiter -- {G}{G}{G} is a meaningful color commitment, but in a
+mono-green or G-heavy deck it's easy.
+
+Key strengths:
+  * Effectively immune to single-target destruction and to combat death --
+    you trade up and re-cast.
+  * Trample makes the 5-power body matter even into a board of chump
+    blockers.
+  * Treefolk-typed, so it benefits from tribal payoffs (Doran, the Siege
+    Tower; Bosk Banneret; Treefolk Harbinger).
+  * Plays well with sacrifice outlets (Greater Good, Skullclamp, Phyrexian
+    Altar) -- you keep getting the card back to fuel the engine.
+
+Mechanical drawbacks:
+  * Five mana for a 5/3 with no evasion beyond trample is fair, not
+    great, rate by 2026 standards.
+  * 3 toughness dies to most burn (Lightning Bolt, Lightning Strike,
+    Galvanic Blast, Bonecrusher Giant) and to combat with X/3+
+    creatures.
+  * Triple-green pip is restrictive in multi-color decks.
+  * Exile-based removal (Swords to Plowshares, Path to Exile, Anguished
+    Unmaking) cleanly answers it -- the recursion only triggers on
+    going to the graveyard.
+  * The recursion is a "replacement-style" mandatory return; you can't
+    choose to leave it in the yard for graveyard-based payoffs (Splendid
+    Reclamation, reanimator shells).
+  * No haste; you have to re-cast each time, which costs a card-play and
+    five mana.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Weatherseed Treefolk is a fine, on-theme inclusion in any
+Treefolk tribal deck -- typically a Doran, the Siege Tower or a Sapling
+of Colfenor build, or a Lathril, Blade of the Elves splash for green
+recursion. It is not a tier-1 build-around, but it slots cleanly into the
+99 of decks that already want Treefolk bodies and recursive value engines.
+
+It pairs particularly well with sacrifice outlets in green or Abzan
+colors. Greater Good lets you sacrifice the Treefolk to draw 5 (its
+power) and then re-cast it; Skullclamp is a clean fit since the
+Treefolk's 3 toughness comes down within range easily (a -1/-1
+counter, Cursed Rack, or even a single -2 effect drops it to 1).
+A Pattern of Rebirth or Birthing Pod chain treats it as a recurring
+5-drop sacrifice target. With Phyrexian Altar or Ashnod's Altar you get a recurring mana
+engine, and with any "whenever a creature dies" trigger (Grave Pact, Dictate
+of Erebos, Mayhem Devil) you have an inexhaustible sacrifice fodder.
+
+The card is, however, mechanically eclipsed by newer designs. Bristly Bill,
+Spine Sower, Cankerous Thirst-era Treefolk, and the steady stream of new
+green 5-drops with built-in card advantage (Verdurous Gearhulk, Generous
+Ent) generally provide more raw value per cast than re-casting Weatherseed
+Treefolk does. Its Reserved-List status keeps it from being functionally
+reprinted, but the card has never been a chase rare; copies are typically
+affordable for casual builds.
+
+CONCLUSION
+----------
+Weatherseed Treefolk is a flavorful, durable green beater whose hand-return
+recursion makes it nearly impossible to permanently remove via combat or
+destroy effects. It is best deployed in Treefolk-tribal Commander decks
+or in green sacrifice-engine shells where re-casting it repeatedly is a
+feature rather than a tempo cost. It is not a format-defining card, but
+it is a clean, legal, and mechanically sound option that has aged into a
+reliable budget role-player.
+
+Sources
+-------
+  * Scryfall, Weatherseed Treefolk:
+    https://scryfall.com/search?q=%21%22Weatherseed%20Treefolk%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,93 @@
+CITY OF SHADOWS
+===============
+
+CARD DETAILS
+------------
+Name:        City of Shadows
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}, Exile a creature you control: Put a storage counter on this land.
+             {T}: Add {C} for each storage counter on this land.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+City of Shadows is a "storage land" that converts creatures into a permanent mana
+reservoir. Each activation exiles one of your creatures and banks a storage
+counter; the second ability taps the land to release all of that stored value
+at once as colorless mana. There is no upper limit on counters and no upkeep
+cost to maintain them, which makes the land a slow but uncapped mana battery.
+
+The fundamental tension is the exile cost. Unlike Mishra's Workshop, Ancient
+Tomb, or Lotus Vale, City of Shadows asks you to give up board presence to fuel
+itself. In a deck that produces a steady stream of disposable creatures --
+tokens, recursive 1/1s, or chump blockers that have already done their job --
+this is essentially free. In a "real" creature deck it is a brutal exchange.
+
+Key strengths:
+  * Uncapped colorless mana production. With enough counters the land becomes
+    a one-card "X spell" engine for cards like Walking Ballista, Hangarback
+    Walker, or Comet Storm.
+  * Pays itself off quickly when paired with token producers (Bitterblossom,
+    Awakening Zone, Pawn of Ulamog) or recursive creatures (Reassembling
+    Skeleton, Bloodghast, Squee, Goblin Nabob).
+  * Combo potential with Patron Wizard, Tolarian Academy variants (when paired
+    with mana doublers), Cloudstone Curio loops, and any "exile from play"
+    payoff such as Eldrazi Displacer-style flicker chains.
+  * Non-legendary, so multiple copies can be played in formats that allow
+    them, though Commander is singleton.
+
+Mechanical drawbacks:
+  * Produces only colorless mana, so it cannot fix multicolor decks.
+  * Exile (not sacrifice) means recursion-based "death" payoffs (Blood Artist,
+    Grave Pact) do not trigger.
+  * Slow: it produces no mana on the turn you start charging it, and the cost
+    of a creature each charge is steep against efficient interaction.
+  * Vulnerable to standard land removal (Strip Mine, Wasteland) which wipes
+    all stored counters at once.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+City of Shadows is a niche but genuinely interesting Commander card. In token
+or aristocrat-style decks that can spare a 1/1 every turn, it can store five or
+six mana within a few turn cycles and effectively becomes a one-land Sol Ring
+on demand. Decks led by commanders like Krenko, Mob Boss, Ghave, Guru of
+Spores, or Prossh, Skyraider of Kher can feed it indefinitely while losing
+nothing meaningful in tempo.
+
+Compared to legal alternatives, the closest analogs are the original storage
+lands (Hollow Trees, Sand Silos, Saltcrusted Steppe -- also from Tempest), Crypt
+of the Eternals, and the more general "X mana storage" piece Mage-Ring Network.
+City of Shadows has the highest ceiling of any of them in a token deck but the
+lowest floor in a non-creature deck, so it is a build-around inclusion rather
+than a generic ramp slot.
+
+Price-wise it is moderately expensive due to Reserved List status, and there
+is no functional reprint coming. For most Commander players a copy of Cabal
+Coffers, Crypt of the Eternals, or simply Ashnod's Altar (which converts
+creatures to mana at instant speed without a land slot) accomplishes more.
+
+CONCLUSION
+----------
+City of Shadows is a flavorful, build-around Reserved List land with a real
+home in token-heavy Commander decks. It is not a generic staple and it is
+strictly worse than dedicated mana rocks in most lists, but in the right shell
+it is a slow, uncapped mana engine that scales into the late game.
+
+Sources
+-------
+  * Scryfall, City of Shadows (The Dark):
+    https://scryfall.com/search?q=%21%22City+of+Shadows%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

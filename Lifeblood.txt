@@ -1,0 +1,85 @@
+LIFEBLOOD
+=========
+
+CARD DETAILS
+------------
+Name:        Lifeblood
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: Whenever a Mountain an opponent controls becomes tapped, you gain 1 life.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lifeblood is a classic Legends-era hoser: a four-mana white enchantment
+that gains you one life every time a Mountain an opponent controls
+becomes tapped (for any reason -- mana, an activated ability, an effect
+that taps the land). The card was designed for white players to punish
+red opponents in a 1v1 metagame, but in practice it is one of the
+weakest hosers ever printed because the lifegain is incidental and
+incremental.
+
+The trigger fires on the Mountain becoming tapped -- not on damage and
+not on spell casts. So a red opponent burning you out with Lightning
+Bolts pays one or two mana per Bolt, giving you only one or two life
+per turn cycle, which is negligible compared to the 3 damage per Bolt
+going the other way. Against a true mono-red aggro deck the math does
+not save you.
+
+Key strengths:
+  * Lifegain trigger that scales with how much Mountain-based mana
+    opponents are deploying.
+  * In a multiplayer pod with multiple red opponents, the triggers can
+    stack up across turns.
+  * Enchantment, so harder to remove than most artifacts in mono-red.
+
+Mechanical drawbacks:
+  * Four mana for a card that doesn't actually stop anything.
+  * Useless against any non-Mountain deck.
+  * Lifegain rate is tied to opposing tempo, which is the wrong
+    direction -- you gain life only because the opponent is doing more
+    damage.
+  * Triggers only on opponents' Mountains, so your own Mountains (in a
+    Boros build, for example) do not pay you back.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lifeblood is essentially unplayable in modern Commander. As a hoser it is
+narrow (only works against red Mountain-based decks), the rate of lifegain is
+poor, and the format already has dozens of better lifegain-matters and
+red-hate options.
+
+For lifegain payoff decks (Karlov of the Ghost Council, Trelasarra, Heliod
+Sun-Crowned), Soul Warden, Soul's Attendant, Suture Priest, Daxos the Returned,
+or Trostani, Selesnya's Voice all generate triggers far more reliably and on
+a wider range of opposing play patterns. For anti-red hate, Story Circle and
+Circle of Protection: Red shut down red damage entirely for one or two mana.
+
+The only conceivable home is a janky red-hate deck in a heavily mono-red pod,
+and even there the card is mostly a curiosity. Its value comes almost entirely
+from Reserved List status.
+
+CONCLUSION
+----------
+Lifeblood is one of the weakest cards on the Legends Reserved List in pure
+gameplay terms. The trigger is too narrow, the rate is too low, and the
+format has long since printed strictly better hate cards and lifegain enablers.
+Legal in Commander but essentially never played outside collection-display or
+deeply nostalgic builds.
+
+Sources
+-------
+  * Scryfall, Lifeblood:
+    https://scryfall.com/search?q=%21%22Lifeblood%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

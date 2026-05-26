@@ -1,0 +1,84 @@
+POLAR KRAKEN
+============
+
+CARD DETAILS
+------------
+Name:        Polar Kraken
+Mana Cost:   {8}{U}{U}{U}
+Type:        Creature — Kraken
+Oracle Text: Trample
+             This creature enters tapped.
+             Cumulative upkeep—Sacrifice a land. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Polar Kraken is an eleven-mana 11/11 blue Kraken with trample. It enters
+tapped, has cumulative upkeep "sacrifice a land," and is one of the largest
+creatures in 1995 Magic. The body is enormous -- 11/11 trample one-shots
+most Commander life totals (40 starting, 21 to a commander hit). The cost
+is sky-high: eleven mana including a triple-blue requirement ({8}{U}{U}{U}),
+plus you lose a land per upkeep, scaling.
+
+Cumulative upkeep "sacrifice a land" hurts massively in a deck that's
+already invested eleven mana to cast this thing. After three turns you've
+sacrificed 1 + 2 + 3 = 6 lands, which is catastrophic for the rest of your
+game plan.
+
+Key strengths:
+  * 11/11 trample is a game-ending body.
+  * Strong commander-damage threat -- two unblocked swings is 22 damage,
+    which is over the 21 commander threshold.
+  * Reanimation / cheat-into-play targets: huge stats for a "cheat in" turn.
+
+Mechanical drawbacks:
+  * Eleven mana with {U}{U}{U} hard-cast is impractical in most Commander games.
+  * Enters tapped, so it can't attack the turn it comes down.
+  * Cumulative upkeep sacrifice-a-land is one of the most painful upkeep
+    costs in Magic.
+  * No keywords beyond trample -- no protection, hexproof, or shroud.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Polar Kraken is a classic Reanimator / Cheat-In target. In a deck running
+Reanimate, Animate Dead, Necromancy, Sneak Attack, Through the Breach,
+Show and Tell, or Natural Order-style cheat effects, Polar Kraken provides
+an 11/11 trample body for one card and a small mana investment.
+
+The cumulative upkeep is mitigated in cheat-in scenarios because the card
+often dies (Sneak Attack) at end of turn before the upkeep matters.
+Reanimator builds care more about the upkeep -- pair with Solemnity to
+remove it entirely, and Polar Kraken becomes a permanent 11/11 trampler.
+
+In a Thrasios / Tymna / Kruphix / Locust God-style big-mana blue deck,
+hard-casting Polar Kraken is possible but rare. Better cheat-in targets
+exist (Inkwell Leviathan, Bonehoard, Tidespout Tyrant, Stormtide Leviathan)
+that don't have the land-sacrificing drawback.
+
+The Solemnity combo is the most interesting application. Without it,
+Polar Kraken is a flavor pick in Kraken / Sea Monster tribal decks
+(Whelming Wave, Lord of the Unreal-style though not strictly Kraken).
+
+CONCLUSION
+----------
+Polar Kraken is an iconic 11/11 trample blue Kraken with a punishing
+cumulative upkeep. Genuine reanimator / cheat-in target, especially with
+Solemnity. A flashy pet card with real Commander applications in the
+right shell. Reserved List, beloved by Kraken fans.
+
+Sources
+-------
+  * Scryfall, Polar Kraken:
+    https://scryfall.com/search?q=%21%22Polar+Kraken%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

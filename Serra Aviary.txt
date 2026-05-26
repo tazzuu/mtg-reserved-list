@@ -1,0 +1,79 @@
+SERRA AVIARY
+============
+
+CARD DETAILS
+------------
+Name:        Serra Aviary
+Mana Cost:   {3}{W}
+Type:        World Enchantment
+Oracle Text: Creatures with flying get +1/+1.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Serra Aviary is a four-mana white enchantment that gives every flying
+creature on the battlefield +1/+1. The effect is symmetric -- every player's
+flyers get the bonus -- but in a deck built around flying creatures, the
+asymmetry quickly tilts in the controller's favor.
+
+This is one of the simplest, cleanest anthems-for-flyers ever printed. There
+is no upkeep cost, no activation, no condition. It just sits on the
+battlefield and pumps every flying creature in the game by one power and
+one toughness. Stacked with other flying-tribal anthems (Favorable Winds,
+Empyrean Eagle, Coat of Arms, Vanquisher's Banner), it forms part of a
+genuine flying-tribal payoff stack.
+
+Key strengths:
+  * Permanent, no-cost anthem.
+  * Affects all flyers, including planeswalker emblems and creature tokens
+    with flying.
+  * Trivially cheap mana cost relative to the effect.
+  * White enchantment with no removal vulnerability beyond standard
+    enchantment removal.
+
+Mechanical drawbacks:
+  * Symmetric -- buffs opposing flyers too.
+  * Doesn't grant flying itself.
+  * No tribal restriction means it does nothing against ground-only
+    boards.
+  * Four mana is okay but not great.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Serra Aviary is one of the genuinely playable Reserved List Homelands cards
+in modern Commander. In any flying tribal deck -- Kangee, Aerie Keeper;
+Derevi, Empyrial Tactician; Brago, King Eternal; Kaalia of the Vast;
+Sephara, Sky's Blade -- it functions as a permanent +1/+1 anthem for the
+whole team. The symmetric nature is mitigated by the fact that flying-
+tribal decks usually run more flyers than their opponents do.
+
+Compared to its modern peers: Empyrean Eagle (Bird/Spirit only,
+slightly more restrictive but +1/+1 with flying), Favorable Winds (mono-
+blue, +1/+1, slightly cheaper), Vanquisher's Banner (more universal). Serra
+Aviary is in white, where flying anthems are slightly less abundant. The
+card is generally cheap on the secondary market despite Reserved List status
+since it has been functionally reprinted often.
+
+CONCLUSION
+----------
+Serra Aviary is one of the strongest cards in Homelands and one of a
+small number of Reserved List Homelands cards that has a real, recurring
+place in modern Commander decks -- specifically, in flying tribal builds.
+A reliable budget anthem for flyer-focused strategies.
+
+Sources
+-------
+  * Scryfall, Serra Aviary:
+    https://scryfall.com/search?q=%21%22Serra%20Aviary%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

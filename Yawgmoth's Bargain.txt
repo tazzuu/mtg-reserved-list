@@ -1,0 +1,96 @@
+YAWGMOTH'S BARGAIN
+==================
+
+CARD DETAILS
+------------
+Name:        Yawgmoth's Bargain
+Mana Cost:   {4}{B}{B}
+Type:        Enchantment
+Oracle Text: Skip your draw step.
+             Pay 1 life: Draw a card.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Yawgmoth's Bargain is Necropotence's bigger, faster, scarier cousin -- and
+Necropotence was already format-warping. For six mana you trade your draw
+step for an unconditional "pay 1 life, draw a card" activated ability that
+can be used any number of times at any time. Critically, unlike Necropotence,
+Bargain (1) doesn't require waiting until end of turn for the cards, (2)
+doesn't exile from removed/discarded interactions, and (3) doesn't have a
+"discard a card at end of turn if your hand is over seven" clause. It just
+straight-up converts life into cards at instant speed, at a 1:1 rate.
+
+In an era where Necropotence was already considered the most broken card-draw
+engine ever printed, Bargain went further. Combined with Skirge Familiar,
+Yawgmoth's Will, lifegain effects like Greater Realm of Preservation or the
+Bargain-era staples Drain Life and Soul Feast, it produced infinite or
+near-infinite draw-loops that quickly killed Standard. The card was banned in
+Standard, Extended, and Block before its print run was even out the door.
+
+Key strengths:
+  * Instant-speed, unlimited card draw at 1 life per card.
+  * No "exile from draw" downside (cards drawn are kept normally).
+  * Triggers no "you drew a card" punishment effects against you that
+    matter, but DOES trigger your own draw-payoffs (Underworld Dreams for
+    opponents, Sphinx's Tutelage style mill, etc.).
+  * Stacks with lifegain to functionally turn lifegain into card draw.
+
+Mechanical drawbacks:
+  * Six mana, double black -- a real cost to set up.
+  * Skips your draw step, so it has to net at least one card beyond replacing
+    itself to be worth it (in practice, you'll always draw more).
+  * Dies to enchantment removal or any board wipe.
+  * The life cost is real; aggressive opponents can punish you for digging
+    too hard.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+The two-question framework applies cleanly here:
+
+1) Would it be powerful enough to see play if legal?
+   Absolutely. Commander's 40-life starting total turns Bargain's "1 life
+   per card" rate into "up to ~30 cards once you've stabilized," and the
+   format's enormous mana ceiling makes the six-mana cost trivial. Pair it
+   with any meaningful lifegain (Aetherflux Reservoir, Soul Sisters, Sanguine
+   Bond/Exquisite Blood), with payoffs that care about drawing cards
+   (Niv-Mizzet, Notion Thief, Underworld Dreams), or with a black tutor suite,
+   and Bargain ends games on the spot. It is in the same broad power tier as
+   Necropotence and Sylvan Library, and arguably stronger than both.
+
+2) Is it legal / accessible?
+   No. Bargain is one of the cards banned by the Commander Rules Committee,
+   sitting alongside Necropotence's older companions on the format's no-fly
+   list. It is also Reserved List, so a functional reprint is not coming.
+   Vintage restricts it to one copy. Legacy allows full playsets, where it
+   shows up in Storm and Necro-style strategies.
+
+CONCLUSION
+----------
+Yawgmoth's Bargain is, in raw power, one of the most broken card-draw engines
+in Magic's history -- an instant-speed, unlimited "pay 1, draw 1" enchantment
+that ended Standard formats and triggered emergency bans on multiple
+occasions. In Commander it is banned and will remain banned; in Vintage it's
+restricted; in Legacy it's a real but high-investment win-condition piece.
+For Commander players who love the effect, the closest legal substitutes are
+Necropotence (also banned -- so look further down), Greed, Erebos, God of the
+Dead's activated ability, Phyrexian Arena, and Sylvan Library. None are
+remotely as powerful as Bargain, which is exactly why Bargain isn't allowed
+to play.
+
+Sources
+-------
+  * Scryfall, Yawgmoth's Bargain:
+    https://scryfall.com/search?q=%21%22Yawgmoth%27s+Bargain%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,82 @@
+FAERIE NOBLE
+============
+
+CARD DETAILS
+------------
+Name:        Faerie Noble
+Mana Cost:   {2}{G}
+Type:        Creature — Faerie Noble
+Oracle Text: Flying
+             Other Faerie creatures you control get +0/+1.
+             {T}: Other Faerie creatures you control get +1/+0 until end of turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Faerie Noble is a 1/1 flying Faerie for three mana with a static +0/+1 anthem
+for other Faeries you control and a tap-activated +1/+0 buff for them. The
+combined effect on a turn-three Faerie Noble that taps in combat: other
+Faeries become +1/+1 for that turn, which is essentially a free lord
+activation. Because it flies, the Noble itself is also an evasive attacker
+and can crew the air alongside the Faeries it pumps.
+
+The color identity is the immediate problem. Faerie Noble is mono-green,
+while Faerie tribal in Magic is overwhelmingly mono-blue or blue-black
+(Bitterblossom, Spellstutter Sprite, Mistbind Clique, Scion of Oona). There
+are virtually no green Faeries. Faerie Noble is in essence a green tribal
+lord for a tribe that does not naturally exist in green.
+
+Modern Faerie tribal commanders Alela, Artful Provocateur (Esper colors,
+white-blue-black) and Oona, Queen of the Fae (blue-black) cannot run Faerie
+Noble because their color identity excludes green. This makes the card
+nearly home-less.
+
+Key strengths:
+  * Two stacking buffs on a small body.
+  * Cheap mana cost relative to other lords of its era.
+  * Static anthem applies the turn it enters (toughness portion).
+  * Has flying itself, so it joins the air force it buffs.
+
+Mechanical drawbacks:
+  * Wrong color for actual Faerie tribal.
+  * No commander supports both green AND Faerie tribal.
+  * 1/1 body is fragile.
+  * Tap-activated buff requires it to survive a turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Faerie Noble's only realistic Commander home is a four- or five-color
+Faerie deck (none exist as a popular face commander) or as a one-of in a
+five-color "all the lords" build. Since the dominant Faerie commanders
+(Alela; Oona; Glen Elendra, the Pyrist; Yuriko, the Tiger's Shadow) cannot
+run green, the Noble's color identity locks it out of the actual archetype
+it wants to be in.
+
+The card therefore exists mostly as a flavor and collector piece. If
+WotC ever printed a green-inclusive Faerie commander (a Bant, Bug, or
+four-color piece), Faerie Noble would suddenly have a home. Until then,
+it is essentially unplayable in optimized lists. Reserved List status
+preserves the curiosity.
+
+CONCLUSION
+----------
+Faerie Noble is a tribal lord whose color identity excludes it from every
+Faerie tribal deck people actually play. It is a flavor curiosity rather
+than a deckbuilding piece. Reserved List status keeps it unique.
+
+Sources
+-------
+  * Scryfall, Faerie Noble:
+    https://scryfall.com/search?q=%21%22Faerie%20Noble%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

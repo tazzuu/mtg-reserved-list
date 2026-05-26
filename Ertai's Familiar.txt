@@ -1,0 +1,114 @@
+ERTAI'S FAMILIAR
+================
+
+CARD DETAILS
+------------
+Name:        Ertai's Familiar
+Mana Cost:   {1}{U}
+Type:        Creature — Illusion
+Oracle Text: Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             When this creature phases out or leaves the battlefield, mill three cards.
+             {U}: Until your next upkeep, this creature can't phase out.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ertai's Familiar is a two-mana blue 2/2 Illusion that combines Phasing
+with a self-mill payoff. The default behavior is unusual: the Familiar
+phases out at the start of every other untap step, meaning it spends
+every other turn unable to attack, block, or contribute to the board.
+Every time it phases out (or otherwise leaves the battlefield), the
+controller mills three cards from the top of their library into the
+graveyard.
+
+The optional {U} ability prevents the next phase-out: by paying one blue
+mana, the controller keeps the Familiar in play through their next
+upkeep. This creates a tension between two viable game plans:
+
+  1. Let the Familiar phase normally to mill 3 cards every other turn,
+     using it as a graveyard-fueling engine for reanimator, dredge-style,
+     or Tasigur/Gurmag Angler decks.
+  2. Pay {U} each turn to keep it phased in, treating it as a 2/2 beater
+     and a recurring mill source via the "leaves the battlefield"
+     trigger when it dies.
+
+The Phasing-out mill trigger is the more valuable mode in most graveyard
+shells: 3 cards per cycle is a real graveyard-stocking rate, and it
+costs the controller nothing in mana (since the phasing happens
+automatically). Over six turns of letting the Familiar phase freely,
+that's nine cards milled.
+
+Key strengths:
+  * 2/2 for two mana is on rate for a blue creature.
+  * Mills 3 cards every other turn for free -- a strong graveyard
+    fueling engine.
+  * The mill trigger also fires on death/exile/bounce, so opposing
+    removal feeds the graveyard.
+  * Optional {U} payment lets the controller convert the Familiar into
+    a stable beater when needed.
+  * Synergizes with reanimator, dredge, delve, and self-mill-payoff
+    strategies (Crab tribal, Bruvac the Grandiloquent, etc.).
+
+Mechanical drawbacks:
+  * Phasing means the Familiar is essentially a "half-time" creature --
+    it cannot block during the turns it is phased out.
+  * Self-mill is a liability in decks that do not want to mill themselves
+    (combo or library-protection decks).
+  * Three cards milled per cycle is a real cost if the deck cannot
+    leverage the graveyard.
+  * The {U} prevention ability is limited to "until your next upkeep,"
+    so the controller must pay it repeatedly to keep it in play.
+  * Vulnerable to standard removal at any time, especially during phases
+    when the Familiar is on the battlefield.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ertai's Familiar is a sleeper graveyard-fueling tool for blue-based
+self-mill or reanimator Commander decks. Two-mana 2/2 bodies are common,
+but a free 3-card mill every other turn at the same rate as a two-mana
+creature is genuinely strong. In a Wilhelt, the Rotcleaver self-mill
+Zombie deck, a Sidisi, Brood Tyrant reanimator shell, or a Lazav, Dimir
+Mastermind / Lazav, the Multifarious deck that fills the graveyard with
+varied creature types, the Familiar fits cleanly.
+
+The Phasing creature type also has niche tribal applications -- Tolarian
+Terror and Vodalian Hexcatcher style payoffs for creatures that
+"weren't there last turn." In an Illusion tribal build (Lord of the
+Unreal), the Familiar provides another body in the tribe.
+
+The defensive {U} ability matters in matchups where the Familiar must
+hold a key ground position. Paying one mana per turn to keep a 2/2 on
+the field is fine in a mana-rich blue control deck.
+
+Compared with other blue self-mill enablers -- Hedron Crab (lands
+trigger mill 3), Ruin Crab, Fleet Swallower (one-shot mill half), Glimpse
+the Unthinkable (single 10-card mill) -- Ertai's Familiar is the only
+option that combines a 2/2 body with repeatable, no-mana-cost milling.
+For dedicated mill or graveyard combo decks it is a real inclusion.
+
+CONCLUSION
+----------
+Ertai's Familiar is an underappreciated two-mana blue 2/2 with a
+graveyard-fueling Phasing mill engine. The combination of a free 3-card
+mill every other turn and a defensive {U} stay-in-play ability gives the
+Familiar real flexibility in self-mill, reanimator, and Illusion tribal
+Commander decks. The Phasing schedule is a meaningful drawback in
+combat-focused builds, but in graveyard-leveraging strategies the
+Familiar is a Reserved-List gem.
+
+Sources
+-------
+  * Scryfall, Ertai's Familiar:
+    https://scryfall.com/search?q=%21%22Ertai%27s+Familiar%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

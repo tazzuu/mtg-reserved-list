@@ -1,0 +1,93 @@
+AVENGING ANGEL
+==============
+
+CARD DETAILS
+------------
+Name:        Avenging Angel
+Mana Cost:   {3}{W}{W}
+Type:        Creature — Angel
+Oracle Text: Flying
+             When this creature dies, you may put it on top of its owner's library.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Avenging Angel is a five-mana 3/3 flier with a built-in "top-deck on death"
+trigger: whenever it dies, you may put it on top of its owner's library
+rather than leaving it in the graveyard. The trigger is unconditional --
+it works whether the Angel was attacking, blocking, or sitting back -- and
+puts the Angel safely on top of your deck for an immediate redraw on your
+next draw step.
+
+Statistically, a 3/3 flier for five mana is below the modern rate curve.
+Serra Angel was a 4/4 flying vigilance for the same {3}{W}{W} all the way
+back in Alpha, so Avenging Angel is paying nothing extra in cost but
+losing a point of power, a point of toughness, and vigilance in exchange
+for the recursion clause. The exchange is rarely a good rate by 2026
+standards; most modern white five-drops do far more on entry.
+
+Key strengths:
+  * Removal-resilient against any non-exile destruction -- killing the
+    Angel hands you a guaranteed redraw next turn.
+  * Recovers on board wipes (other than exile sweepers), giving a
+    consistent "second cast" loop.
+  * Flying body for ground stalls.
+  * Trigger has no "not attacking" restriction, so it works equally well
+    on offense and defense.
+
+Mechanical drawbacks:
+  * 3/3 for five mana is poor rate; it doesn't pressure life totals.
+  * Exile effects (Swords to Plowshares, Path to Exile, Anguished Unmaking)
+    bypass the trigger entirely.
+  * Returns to the top of the library rather than to the battlefield, so
+    you must redraw and recast it -- a tempo loss, not a free recursion.
+  * Top-of-library placement locks your next draw, blocking other library-
+    manipulation effects until you draw the Angel back.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Avenging Angel is a fringe Commander card today. In Angel tribal decks led
+by commanders like Lyra Dawnbringer, Kaalia of the Vast, or Giada, Font of
+Hope, it functions as a budget Angel that is unusually hard to clean out
+of your library -- killing it just puts it back where you can draw it
+again. In any non-tribal deck, the rate is too low; modern white five-drops
+do considerably more, and recursion creatures like Adarkar Valkyrie or
+Karmic Guide bring far more upside.
+
+The top-of-library recursion is mild value but real. In a grindy
+attrition Commander game, a 3/3 flier you can re-cast every few turns
+chips at opponents and resists most non-exile removal. The downside is
+that the recursion gates your next draw step on the Angel, which clashes
+with card-advantage shells that want to dig past it.
+
+Avenging Angel is one of the more affordable Reserved List cards because
+it sees so little play; copies can usually be found at a low price. For
+Angel tribal completionists or nostalgia value it's fine, but it should
+be viewed as a flavor inclusion rather than a power pick.
+
+CONCLUSION
+----------
+Avenging Angel is a flavorful, mid-rate Reserved List Angel that lost its
+power-level luster decades ago. The current oracle is slightly more
+forgiving than the old "if not attacking" version -- the Angel always
+top-decks itself on death -- but the 3/3 body for five mana is still
+outclassed by virtually every modern white five-drop flier. Include it in
+Angel tribal builds for flavor; otherwise it has little to offer in a
+competitive Commander shell.
+
+Sources
+-------
+  * Scryfall, Avenging Angel:
+    https://scryfall.com/search?q=%21%22Avenging+Angel%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

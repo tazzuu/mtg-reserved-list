@@ -1,0 +1,105 @@
+FORETHOUGHT AMULET
+==================
+
+CARD DETAILS
+------------
+Name:        Forethought Amulet
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: At the beginning of your upkeep, sacrifice this artifact unless you pay {3}.
+             If an instant or sorcery source would deal 3 or more damage to you, it deals 2 damage to you instead.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Forethought Amulet is a five-mana colorless artifact with two interlocking
+clauses. The first is a cumulative-style sacrifice trigger: at the beginning
+of each of your upkeeps, you must pay {3} or sacrifice the Amulet. The
+second is a damage replacement that ONLY applies to instant and sorcery
+sources: if such a source would deal 3 or more damage to you, it deals 2
+instead.
+
+The new oracle text is dramatically narrower than its older "halve all
+damage" reputation. Forethought Amulet does NOT prevent any damage from
+creature combat, from triggered or activated abilities (Sheoldred,
+Whispering One's life loss is not damage; but neither is a Dreadhorde
+Arcanist trigger that deals damage from an instant in the graveyard --
+actually that IS instant damage and would be reduced). It also does not
+help against damage of less than 3 (a Shock for 2 still hits for 2; only
+3+ damage instants/sorceries are reduced to 2). Lightning Bolt becomes a
+Shock; Lava Axe becomes a Shock; a 7-damage Banefire becomes 2 damage; but
+a 5-power creature still hits you for 5.
+
+The upkeep tax is the real cost. Paying {3} every turn just to keep the
+Amulet around is a serious mana commitment -- five turns of upkeep is {15}
+of mana on top of the {5} to cast, all to mitigate instant/sorcery damage.
+Most Commander decks cannot or will not pay that consistently.
+
+Key strengths:
+  * Substantially reduces incoming damage from large burn spells (Banefire,
+    Crackle with Power, Comet Storm, Fall of the Titans) to a flat 2 each.
+  * Colorless, fits any deck.
+  * Provides some hard counter to burn-finish strategies and dedicated burn
+    decks (Heartless Hidetsugu, Torbran).
+
+Mechanical drawbacks:
+  * Five mana to cast plus {3} every upkeep is an expensive ongoing tax.
+  * Does NOTHING against creature combat damage, planeswalker damage, or
+    most triggered/activated ability damage.
+  * Does not affect instants/sorceries dealing 2 or less damage -- a
+    Lightning Bolt for 3 becomes 2, but a Shock for 2 is unchanged.
+  * Vulnerable to artifact removal (Naturalize, Disenchant, Vandalblast).
+  * Only protects YOU; doesn't help your creatures, planeswalkers, or
+    teammates.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Forethought Amulet is a very narrow defensive artifact in Commander. Its
+specific use is hedging against single-spell burn-out kills -- big X-spells
+like Banefire, Comet Storm, Crackle with Power, or Devil's Play that aim to
+end the game in one cast. Against those it is genuinely strong: a 30-damage
+Banefire becomes 2 damage, surviving what would otherwise be a kill. Against
+infinite-damage combos (Heartless Hidetsugu plus doubler effects, or
+infinite-mana-into-Banefire) it can hard-stop the win as long as every
+trigger is from an instant or sorcery, although infinite-damage combos that
+loop separate copies still deal 2 each iteration, which can quickly add up.
+
+The {3} upkeep tax is the real reason it sees little play. Five mana plus
+{3} per turn for protection against only instant/sorcery damage is a tough
+sell in any deck not specifically trying to survive a burn finisher. In a
+typical Commander game most lethal damage comes from creatures, commander
+damage, or life-loss effects, none of which the Amulet interacts with.
+
+In modern Commander, the better answers to high incoming damage are: True
+Conviction (lifelink for everything you control, offensive), Solitary
+Confinement (you take no damage and skip your draw step), Ivory Mask
+(Hexproof for yourself), Sphere of Safety (tax for attacking you), Maze of
+Ith (untap one attacker, prevent damage from that attacker), Glacial Chasm
+(skip combat damage entirely). All are stronger or more focused than the
+Amulet, and none demand a recurring {3} upkeep.
+
+CONCLUSION
+----------
+Forethought Amulet is a five-mana Reserved-List artifact whose updated
+oracle text restricts its damage prevention to instants and sorceries
+dealing 3 or more, and tacks on a {3}-per-upkeep maintenance cost. Against
+big-burn finishers it is a real hedge; in any other context it is dead.
+Almost universally outclassed in modern Commander by focused defensive
+options. A flavor or anti-meta pick at best.
+
+Sources
+-------
+  * Scryfall, Forethought Amulet:
+    https://scryfall.com/search?q=%21%22Forethought+Amulet%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

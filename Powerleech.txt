@@ -1,0 +1,92 @@
+POWERLEECH
+==========
+
+CARD DETAILS
+------------
+Name:        Powerleech
+Mana Cost:   {G}{G}
+Type:        Enchantment
+Oracle Text: Whenever an artifact an opponent controls becomes tapped or an opponent activates an artifact's ability without {T} in its activation cost, you gain 1 life.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Powerleech is a two-mana green enchantment that grants 1 life whenever
+an opposing artifact becomes tapped, or when an opponent activates an
+artifact ability that doesn't include {T} in its activation cost. The
+{T}-clause is important: it prevents double-counting on a Sol Ring or
+Signet activation (which is one "becomes tapped" trigger, not two), while
+still firing on non-tap activations such as Equipment equip costs,
+sacrifice-based abilities, or modal artifacts that only require mana.
+Powerleech is non-symmetric -- only opponents' artifact activities feed
+the trigger.
+
+In modern Commander, where Sol Ring, Arcane Signet, mana rocks, and
+equipment are ubiquitous, Powerleech accumulates significant lifegain.
+A typical pod with three opponents each tapping a Sol Ring, two Signets,
+and a couple of equipment activations per turn easily generates 5-10
+life per turn cycle. Over a 12-turn Commander game, this is 60-120
+incidental life.
+
+The lifegain is "whenever," so it stacks with lifegain payoffs (Karlov
+of the Ghost Council, Trostani, Selesnya's Voice, Soul Sister effects,
+Heliod, Sun-Crowned for poison/+1/+1 counter combos). Each artifact tap
+becomes a 1-life trigger that feeds the broader lifegain shell.
+
+Key strengths:
+  * Cheap two-mana enchantment.
+  * Asymmetric -- only opponents feed the trigger.
+  * Scales with the format's universal artifact ramp suite.
+  * Pairs with lifegain payoffs for compounded value.
+
+Mechanical drawbacks:
+  * 1 life per trigger is small; relies on volume for impact.
+  * Useless against non-artifact decks.
+  * Vulnerable to enchantment removal.
+  * Lifegain alone rarely wins games; needs payoffs.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Powerleech is a solid niche pick in modern Commander, particularly in
+green lifegain decks (Trostani, Selesnya's Voice; Karador, Ghost
+Chieftain; Heliod-Karlov combo shells) that benefit from incidental
+lifegain triggers. In a Heliod, Sun-Crowned deck, every Powerleech
+trigger contributes to potential +1/+1 counter generation, and in a
+Trostani build, every life trigger generates 1/1 Saproling token
+generation through some interactions (via Trostani's Discordant Triad,
+etc.).
+
+Compared to alternatives: Soul Sisters (Soul Warden, Soul's Attendant)
+gain 1 life per creature ETB -- a different trigger pool. Pristine
+Talisman gives 1 life on tap (one specific source). Powerleech's
+specific artifact-activation trigger is unique and scales with the
+universal Commander artifact suite.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+to low-three-figure dollars for played copies. Accessible compared to
+most Reserved List Commander pieces.
+
+CONCLUSION
+----------
+Powerleech is a quietly excellent Reserved List Commander card for
+green lifegain shells. The trigger scales with the format's universal
+artifact-mana suite, generating consistent lifegain throughout the game.
+Pairs naturally with lifegain payoffs (Heliod, Karlov, Soul Sisters
+synergies). A solid mid-tier pick for the right green-color builds.
+
+Sources
+-------
+  * Scryfall, Powerleech:
+    https://scryfall.com/search?q=%21%22Powerleech%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

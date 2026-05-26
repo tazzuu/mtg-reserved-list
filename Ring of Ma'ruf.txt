@@ -1,0 +1,90 @@
+RING OF MA'RUF
+==============
+
+CARD DETAILS
+------------
+Name:        Ring of Ma'ruf
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: {5}, {T}, Exile this artifact: The next time you would draw a card this turn, instead put a card you own from outside the game into your hand.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ring of Ma'ruf is a five-mana artifact whose only ability costs five more
+mana plus a tap plus exiling itself, and replaces a future draw with a
+"choose a card from outside the game" effect. The total cost is therefore
+10 mana plus the card itself, in exchange for a single tutored card from
+your wishboard / sideboard.
+
+The "outside the game" mechanic is what makes this card uniquely awkward
+in modern Magic. In 60-card formats with sideboards, "outside the game"
+means your sideboard, so Ring of Ma'ruf functions as a Wish effect --
+similar to Burning Wish, Cunning Wish, Living Wish from Judgment. In
+Commander, there is no sideboard (the singleton 100-card deck is the
+entire deck, no companion of 15 cards). Houseruled "wishboard" agreements
+exist in some playgroups but are not part of standard Commander rules.
+
+Mechanically, even in a format where "outside the game" worked cleanly,
+10 mana for a single tutored card is one of the worst rates in the game.
+Demonic Tutor is 2 mana, Vampiric Tutor is 1, Mystical Tutor is 1, Diabolic
+Intent is 2, Idyllic Tutor is 3. Ring of Ma'ruf is 10 mana AND requires
+exiling itself.
+
+Key strengths:
+  * Tutors any card you own (in formats where wishboards work).
+  * Flavorful (the Aladdin's-lamp / wishing-ring trope).
+
+Mechanical drawbacks:
+  * 10 mana total cost (5 to cast + 5 to activate).
+  * Exiles itself on activation (one-shot).
+  * "Outside the game" doesn't work in Commander (no sideboard).
+  * Replaces a draw, not adds a card -- so it doesn't generate raw card
+    advantage.
+  * Vulnerable to artifact removal during the build-up window.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+               sideboard to draw from, making the card functionally a dead
+               draw under standard Commander rules.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ring of Ma'ruf is functionally unplayable in standard-rules Commander.
+The card's effect requires a sideboard / "outside the game" pool that
+the format does not provide. Even in a playgroup that house-rules a
+"wishboard" alongside Commander -- e.g., 10 sideboard cards available
+for wishes -- the 10-mana cost is prohibitive compared to legal alternatives
+like Spark of Creation (not real, illustrative), Burning Wish (red, exiles
+to grab from outside the game, 1{R}), and Demonic Tutor (2 mana, grabs
+from the deck which is more useful anyway).
+
+In Vintage and Legacy 60-card play, where sideboards exist, Ring of Ma'ruf
+is still essentially a meme card. Burning Wish, Cunning Wish, and Living
+Wish all cost a fraction of the mana and offer better wishboard targeting.
+
+Price: Reserved List Arabian Nights uncommon, low- to mid-three-figure
+dollars for played copies. Collector premium dominates the mechanical
+value.
+
+CONCLUSION
+----------
+Ring of Ma'ruf is one of the least mechanically viable cards in Commander.
+The "outside the game" mechanic does not function under standard Commander
+rules, and even if a playgroup adopts a houseruled wishboard, the 10-mana
+total cost is prohibitive. The card has flavor and collector value but
+should not be played in any serious Commander deck.
+
+Sources
+-------
+  * Scryfall, Ring of Ma'ruf:
+    https://scryfall.com/search?q=%21%22Ring+of+Ma%27ruf%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,105 @@
+GOBLIN WIZARD
+=============
+
+CARD DETAILS
+------------
+Name:        Goblin Wizard
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Goblin Wizard
+Oracle Text: {T}: You may put a Goblin permanent card from your hand onto the battlefield.
+             {R}: Target Goblin gains protection from white until end of turn.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Goblin Wizard is a four-mana Goblin with two abilities that together
+form a tribal-cheating engine. The {T} ability is the headline: tap the
+Wizard and put any Goblin permanent card from your hand directly onto
+the battlefield. Importantly, this is a "permanent" cheat, not just
+creatures -- it also drops Goblin artifacts (Goblin Charbelcher reads
+"Goblin" in some references, though most "Goblin" permanents are
+creatures or tribal instants/sorceries that don't qualify as
+permanents). In practice, the cheat is almost always a Goblin creature.
+
+The second ability, {R}: target Goblin gains protection from WHITE
+until end of turn, is a defensive trick: pay one red, save a Goblin
+from Swords to Plowshares, Path to Exile, Wrath of God, or a white
+combat blocker. The protection is narrow but cheap and repeatable
+each turn.
+
+Key strengths:
+  * Mana-cheats Goblin creatures into play with only a tap, bypassing
+    their full mana cost (a free Krenko, Mob Boss; Muxus, Goblin
+    Grandee; or Siege-Gang Commander is enormous value).
+  * Protection from white is a real defensive tool against the
+    color of mass removal and the most efficient targeted creature
+    answers (Swords, Path, Council's Judgment).
+  * Repeatable, no mana cost on the cheat-into-play activation.
+
+Mechanical drawbacks:
+  * Four-mana cost is steep -- by the time Goblin Wizard hits the
+    battlefield, a Goblin deck typically wants to be deploying
+    threats, not enablers.
+  * Cheated-in creature still has summoning sickness, so it can't
+    attack or use tap abilities immediately.
+  * The cheat is one per turn (requires tapping Goblin Wizard).
+  * Protection is from white only -- no help against black removal,
+    blue counters, or red sweepers.
+  * 1/1 (or similarly small) body is fragile.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Goblin tribal in Commander, led by commanders like Krenko, Mob Boss;
+Muxus, Goblin Grandee; or Wort, Boggart Auntie, has a dense,
+well-developed support package. Goblin Wizard competes for a slot in
+that 99 against:
+
+  * Goblin Matron (tutors any Goblin to hand for {2}{R}).
+  * Goblin Recruiter (stacks the top of your deck with any number of
+    Goblins).
+  * Goblin Ringleader (reveals top four, puts all Goblins into hand).
+  * Skirk Prospector (sacrifice a Goblin for {R} -- raw acceleration).
+  * Muxus, Goblin Grandee (the late-game finisher).
+
+Against this lineup, Goblin Wizard's mana-cheat is genuinely powerful
+-- bypassing the {4}{R} cost of Muxus or the {2}{R}{R} of Krenko by
+just tapping a four-mana enabler is real tempo. The constraint is that
+Goblin Wizard itself costs four mana and the cheated creature is
+summoning-sick, so the engine is slow to start: you cast Wizard on
+turn four, cheat a Goblin into play on turn five, and only then start
+attacking. Goblin Recruiter / Ringleader chains are typically faster
+and more explosive.
+
+The protection-from-white clause is a real upside in white-heavy
+metagames, particularly against decks running Swords to Plowshares
+and mass removal.
+
+For a maximally-deep Goblin tribal list it deserves consideration,
+particularly in shells running expensive Goblins worth cheating into
+play.
+
+CONCLUSION
+----------
+Goblin Wizard is a Goblin tribal enabler with a meaningful mana-cheat
+ability and a narrow but real protection clause. Aged better than its
+contemporaries: cheating Muxus or Krenko into play for free is a real
+play. Still outclassed at the top end by Goblin Recruiter / Ringleader
+chains, but a reasonable Reserved List include for dedicated Goblin
+tribal Commander decks.
+
+Sources
+-------
+  * Scryfall, Goblin Wizard (The Dark):
+    https://scryfall.com/search?q=%21%22Goblin+Wizard%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

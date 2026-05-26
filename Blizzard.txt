@@ -1,0 +1,99 @@
+BLIZZARD
+========
+
+CARD DETAILS
+------------
+Name:        Blizzard
+Mana Cost:   {G}{G}
+Type:        Enchantment
+Oracle Text: Cast this spell only if you control a snow land.
+             Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Creatures with flying don't untap during their controllers' untap steps.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Blizzard is a two-mana ({G}{G}) green enchantment with two strict gates:
+you can only cast it if you control a snow land, and it has cumulative
+upkeep {2}. Each upkeep an age counter is added and you must pay {2} for
+EACH counter or sacrifice the enchantment -- the cost grows quadratically
+(2, 4, 6, 8...) per turn. While Blizzard is on the battlefield, creatures
+with flying don't untap during their controllers' untap steps.
+
+The card does NOT destroy fliers on entry; it is purely a no-untap lockout.
+Any flying creature tapped (from attacking, blocking, or paying a tap cost)
+stays tapped indefinitely while Blizzard sits in play. The first turn it
+hits the battlefield it does little, but once opponents attack with fliers
+or tap them for any reason, those fliers are stuck until Blizzard leaves.
+
+Practically, this functions as a soft anti-air prison. If opponents commit
+to attacking with their fliers, Blizzard immobilizes the entire air force
+for the rest of its lifespan. The snow-land requirement is non-trivial: you
+need Snow-Covered Forest, Boreal Druid lines, or other snow-permanent
+support in the deck.
+
+Key strengths:
+  * Asymmetric prison: in mono-green decks, you usually don't have fliers
+    of your own to lock out.
+  * Once opponents tap their fliers (to attack, block, or activate),
+    those fliers are locked down for the rest of Blizzard's lifespan.
+  * Two-mana casting cost makes it cheap to deploy as a tempo tool.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {2} ramps quadratically (2, 4, 6, 8...) -- this is
+    one of the costliest cumulative upkeep effects to sustain.
+  * Does NOT wipe fliers on entry; it only locks tapped ones.
+  * Snow-land requirement is restrictive: you must run snow lands or
+    Coldsteel Heart-style permanents in your deck.
+  * Does nothing against ground threats.
+  * A flier that hasn't yet tapped (a Drogskol Reaver sitting back, for
+    example) can still attack on its first activation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Blizzard has a narrow niche in Commander as an asymmetric anti-flier
+prison for snow-themed mono-green or Simic decks. In a Marit Lage /
+Dark Depths Legacy-style snow shell or a Kaldheim-themed Snow Commander
+build (Reidane, God of the Worthy splash; Kjeldoran heritage builds),
+the snow-land restriction is automatically satisfied and Blizzard
+becomes a real tempo lock against any flier-heavy opponent.
+
+It is, however, overshadowed by stronger green options for the same job.
+Hurricane and Squall Line are X-cost burn spells that wipe fliers
+unconditionally. Whirlwind kills all fliers for {2}{G}. Plummet and
+Crushing Canopy are cheap kill spells. None require snow lands or
+cumulative upkeep. Blizzard only outperforms when you actively WANT a
+sustained lock rather than a one-shot wipe, and when you can stomach
+the quadratic cumulative cost.
+
+If your meta is heavy on Kaalia of the Vast, Brago, Inniaz, the Gale
+Force, or Niv-Mizzet flier-based commanders, Blizzard becomes a
+legitimate sideboard / tech piece in a green-heavy snow build. In any
+non-snow build it is essentially uncastable.
+
+CONCLUSION
+----------
+Blizzard is a niche, snow-gated anti-flier lock for green Commander
+decks. The cumulative upkeep {2} gives it a hard quadratic expiration
+date, and the lockout (no-untap rather than destroy) is softer than its
+1995 flavor text suggests. In dedicated snow shells against a flier-heavy
+meta it can be a real tempo tool, but most decks have better, more
+flexible anti-flier answers. Reserved List status keeps it from reprint,
+but the card is rarely seen in serious play.
+
+Sources
+-------
+  * Scryfall, Blizzard:
+    https://scryfall.com/search?q=%21%22Blizzard%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,91 @@
+OPALESCENCE
+===========
+
+CARD DETAILS
+------------
+Name:        Opalescence
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: Each other non-Aura enchantment is a creature in addition to its other types and has base power and base toughness each equal to its mana value.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Opalescence turns every other non-Aura enchantment you and your opponents
+control into a creature whose stats equal its mana value (formerly converted
+mana cost). It is a global "enchantments are creatures" effect, similar to (and
+inspired by) Mirari's Wake-style anthems and the earlier "lands are creatures"
+cards like Living Lands. The card's mana value is four, so under its own effect
+it is a 4/4 -- it does not animate itself per the wording "each OTHER non-Aura
+enchantment," but other enchantments under your control follow suit.
+
+The card's notoriety comes from its interaction with Replenish, an Urza's
+Destiny sorcery that returns all enchantment cards from your graveyard to play.
+A turn-four or turn-five Replenish into a battlefield containing Opalescence
+plus a stack of enchantments (Parallax Wave, Parallax Tide, Frantic Search-fueled
+draw enchantments) deployed a swarm of evasive creatures and often ended the
+game. The deck, "Replenish," dominated Urza-block Standard until the Masques-era
+rotation.
+
+Key strengths:
+  * Converts a deep enchantment subtheme into an army at zero additional cost.
+  * Functions as an anthem for high-cost enchantments -- a {6} Sigil enchantment
+    becomes a 6/6.
+  * Strong combo piece with reanimation/recursion (Replenish, Open the Vaults).
+
+Mechanical drawbacks:
+  * Symmetrical -- opponents' enchantments also become creatures, which can
+    backfire against enchantment-heavy decks (other enchantress players, gods).
+  * Makes your enchantments vulnerable to creature removal -- a Wrath wipes
+    your "real" board.
+  * Auras are excluded, so Aura-based enchantress decks gain nothing from it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Opalescence is the centerpiece of two distinct archetypes.
+
+First, enchantress / enchantment-tribal decks led by commanders like Sythis,
+Harvest's Hand; Tuvasa the Sunlit; Estrid, the Masked (despite the Aura focus);
+and Daxos the Returned. In these decks Opalescence converts your durable, low-
+maintenance enchantment army into actual damage. Because Sythis-style decks
+typically run heavy enchantment ramp (Wild Growth, Utopia Sprawl, Fertile
+Ground), a single Opalescence can produce a board of 1/1 mana-rock-creatures
+and 4/4 enchantresses overnight.
+
+Second, the Heliod, Sun-Crowned + Walking Ballista combo decks sometimes pair
+Opalescence with Starfield of Nyx for redundancy on "enchantments are
+creatures" effects, enabling Aetherflux Reservoir lock lines and similar
+finishes. The card also appears in Estrid pillowfort and Zur the Enchanter
+toolbox shells.
+
+Its main competitor is Starfield of Nyx, which functions similarly but uses
+power-equal-to-mana-value and requires five-or-more enchantments to animate. The
+two are often run together for redundancy. Opalescence's Reserved List status
+means no direct functional reprint, but Starfield is close enough that the
+effect itself is not bottlenecked.
+
+CONCLUSION
+----------
+Opalescence is a defining Urza's Destiny card and the engine of one of
+Standard's most infamous combo decks. In Commander it is a top-tier enchantress
+payoff and a real win condition for any deck that can flood the board with
+enchantments. Reserved List status keeps it iconic and expensive, but its near-
+functional reprint Starfield of Nyx ensures the effect is available to any
+budget-conscious player. Fully legal in Commander.
+
+Sources
+-------
+  * Scryfall, Opalescence:
+    https://scryfall.com/search?q=%21%22Opalescence%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

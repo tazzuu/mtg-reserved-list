@@ -1,0 +1,90 @@
+STONE CALENDAR
+==============
+
+CARD DETAILS
+------------
+Name:        Stone Calendar
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: Spells you cast cost {1} less to cast.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Stone Calendar is a five-mana artifact that reduces every spell you
+cast by {1}. It is a classic "cost-reducer" -- the same family as
+Foundry Inspector, Goblin Electromancer, Etherium Sculptor, and most
+famously Urza's Incubator and the chain of "spells cost less"
+creatures from Mirrodin and Shards blocks. Because lands are not
+cast as spells, the "no nonland qualifier" wording doesn't actually
+add a new card type to the reduction in practice -- it covers every
+spell you cast.
+
+The effect is meaningful in any deck that casts multiple spells per
+turn. Recouping {1} per spell pays for the Calendar itself after
+five spells cast post-deployment. In a deck with high spell density
+(storm, "spells-matter" Izzet, Cube combo builds) the engine provides
+serious savings.
+
+Key strengths:
+  * Generic cost reduction applies to every spell you cast.
+  * Colorless, splashable in any deck.
+  * Indestructibility/protection on artifacts is widely available.
+  * Excellent in storm-like Commander shells where multi-spell turns
+    matter most.
+
+Mechanical drawbacks:
+  * Five-mana cost is steep; you only start saving mana from turn
+    six, and the breakeven point is five spells cast after deploy.
+  * Outclassed by Foundry Inspector ({3}, applies to artifact spells only
+    but has a 3/2 body), Goblin Electromancer ({U}{R}, applies to
+    instants/sorceries with a body), and similar cheaper alternatives in
+    most archetypes.
+  * Doesn't help with the casting of itself (the first spell is full cost).
+  * Vulnerable to artifact removal (Disenchant, Naturalize, Vandalblast).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Niche; sometimes considered in storm shells.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Stone Calendar is a solid but outclassed cost-reducer. The main legal
+alternatives in Commander are:
+
+  * Helm of Awakening ({2}): nonland spells cost {1} less for EVERYONE.
+    Cheaper but symmetric -- usually fine in storm shells but bad in slower
+    decks.
+  * Cloud Key / Semblance Anvil: cost reduction for chosen card types.
+  * Foundry Inspector / Goblin Electromancer / Baral, Chief of Compliance:
+    cheaper, on a body, type-restricted but more efficient.
+  * Urza, Lord High Artificer: makes mana and cost-reduces artifacts.
+  * Jhoira, Weatherlight Captain / Vadrok: card-draw payoffs on spell casting.
+
+Stone Calendar is genuinely playable in Storm or "spells matter" Commander
+decks (Mizzix of the Izmagnus, Krark, the Thumbless, Kalamax, the Stormsire,
+Veyran, Voice of Duality) but the five-mana cost is a meaningful upfront
+tempo loss compared to a two- or three-mana alternative. Use it only when
+the deck already runs cost-reducers and wants another.
+
+CONCLUSION
+----------
+Stone Calendar is a solid generic cost-reducer artifact with the universal
+"all nonland spells" clause and the cost-of-deployment as its primary
+weakness. Reserved List status keeps its price elevated, but legal
+alternatives like Helm of Awakening and Foundry Inspector outclass it in
+most builds. Playable but outclassed.
+
+Sources
+-------
+  * Scryfall, Stone Calendar (The Dark):
+    https://scryfall.com/search?q=%21%22Stone+Calendar%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

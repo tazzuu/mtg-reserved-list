@@ -1,0 +1,100 @@
+DIVINE RETRIBUTION
+==================
+
+CARD DETAILS
+------------
+Name:        Divine Retribution
+Mana Cost:   {1}{W}
+Type:        Instant
+Oracle Text: Divine Retribution deals damage to target attacking creature equal to the number of attacking creatures.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Divine Retribution is a two-mana white instant that deals damage to a
+single target attacking creature equal to the total number of attacking
+creatures. The target must be currently attacking, and the damage scales
+with the size of the attack: a single-attacker swing deals only 1 damage,
+while a wide alpha strike from a token deck can deal devastating amounts
+of damage to whichever attacker you target.
+
+The card is designed as an anti-aggro / anti-go-wide combat trick. Against
+a token swarm, this is potentially a one-sided board-affecting punch: a
+ten-attacker swing means 10 damage to any one attacker, easily killing
+even a large creature. Against a single big attacker, it's a 1-damage
+"shock" -- nearly useless.
+
+Crucially, Divine Retribution is an instant, so it is cast in response to
+the declare-attackers step (or later), after attackers are visible. This
+lets the controller wait to see the size of the swing before deciding
+whether the spell is worthwhile.
+
+Key strengths:
+  * Two mana at instant speed is a great rate when the effect lines up.
+  * Scales with the opposing board -- the wider the attack, the bigger
+    the damage.
+  * Punishes go-wide token decks hard; one well-placed Divine Retribution
+    can pick off a key attacker (a flier or a Commander) during a swarm.
+  * Damage-based, so it can finish off creatures already in red zone.
+
+Mechanical drawbacks:
+  * Single target only -- it does not sweep the board, just hits one
+    creature. A token swarm survives in almost all cases.
+  * Target must be attacking, so it cannot remove defenders, untapped
+    threats, or non-combatants.
+  * Damage-based -- indestructible creatures and "prevent damage" effects
+    blunt it.
+  * Against a single big attacker, the damage is only 1 -- effectively
+    a dead card.
+  * Requires the opponent to actually attack; useless against control
+    or non-combat strategies.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Divine Retribution is a narrow but cheap combat trick. In Commander, where
+multi-attacker swings from token decks (Krenko, Mob Boss; Adeline,
+Resplendent Cathar; Rhys the Redeemed) are routine, the card can pick off
+a critical creature during the attack -- often a Commander accompanying a
+horde of tokens. At two mana, instant speed, the rate is reasonable for
+that single function.
+
+That said, white has far more flexible removal in the format. Swords to
+Plowshares ({W}, instant, exile any creature) is a strict upgrade for
+single-target removal. Path to Exile is similar. For board-wide answers
+to token swarms, Wrath of God, Austere Command, or Settle the Wreckage
+all handle the problem more completely. Divine Retribution's narrow
+attacker-only restriction and single-target scope make it a sideboard-tier
+card at best.
+
+Where it does have a niche: a "punish aggressive opponents" tempo build
+that wants cheap, attacker-only answers (Reprisal, Excommunicate, Path
+to Exile) and is willing to lean on the scaling damage clause against
+go-wide decks. In such a deck, Divine Retribution is a defensible 99th
+card. In nearly any other build, it's outclassed.
+
+CONCLUSION
+----------
+Divine Retribution is a flavorful, narrow, anti-go-wide combat trick. At
+two mana instant speed, the rate is fine, but the requirement that the
+target be attacking AND the single-target restriction limit its
+applications. Outclassed by modern white single-target removal in most
+Commander builds, but a reasonable inclusion in a dedicated anti-aggro
+sideboard or old-school flavor list. Reserved List status keeps it a
+collector curiosity more than a tournament tool.
+
+Sources
+-------
+  * Scryfall, Divine Retribution:
+    https://scryfall.com/search?q=%21%22Divine+Retribution%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

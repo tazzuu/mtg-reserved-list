@@ -1,0 +1,84 @@
+BAKI'S CURSE
+============
+
+CARD DETAILS
+------------
+Name:        Baki's Curse
+Mana Cost:   {2}{U}{U}
+Type:        Sorcery
+Oracle Text: Baki's Curse deals 2 damage to each creature for each Aura attached to that creature.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Baki's Curse is a four-mana blue sorcery that deals 2 damage to every creature
+for each Aura attached to it. In Aura-light environments it does nothing; in
+Aura-heavy environments it is a one-sided board wipe against the Aura player.
+
+The damage scales with stacked Auras: a creature with three Auras takes 6
+damage, killing anything short of a substantial threat. It also kills the
+Auras themselves as state-based actions when the host dies, generating
+massive two-for-one or N-for-one card advantage.
+
+Importantly the card is damage, not a -2/-2 effect, so it kills any
+creature it lethals regardless of toughness-pumping concerns -- though
+the creature can still be regenerated if it has the ability. The damage is
+"to each creature," which makes it symmetrical: your own Aura'd creatures
+take the damage too.
+
+Key strengths:
+  * Hard counter to Voltron / Aura-based strategies (Bogles, Uril, Bruna,
+    Sram, Light-Paws decks).
+  * Two-for-N: kills the creature and all its Auras.
+  * Damage scales with the opponent's investment, so the more they
+    over-commit to a single creature, the harder it hits.
+
+Mechanical drawbacks:
+  * Sorcery speed -- the Aura player can see it coming and play around
+    it with countermagic or by holding back an Aura.
+  * Symmetric -- hits your own creatures.
+  * Completely blank against decks running zero Auras.
+  * Four mana is a steep investment for a conditional sweeper.
+  * Blue does not naturally pack Auras, so finding a self-synergy is rare.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Baki's Curse is one of the most situational blue cards ever printed. In an
+average Commander pod, it does nothing -- most decks pack one or two Auras
+at most. But against a Bogles / Voltron / Auras Matter / Light-Paws of the
+Emperor's Voice build, it is potentially a single-card sweeper: cast on
+your turn to detonate the whole stacked-Aura threat.
+
+Because it is sorcery-speed, opponents with countermagic, Heroic Intervention-
+style protection, or instant-speed Aura recursion can play around it; you
+have to find a clean window on your own turn to land it. For a metagamed
+slot in a "blue control" Commander deck expecting Aura strategies, this is
+a legitimate include. For most lists it is not worth the four mana,
+especially when Cyclonic Rift, Engulf the Shore, and Devastation Tide
+handle the same problem with vastly more reach. The Curse is best thought
+of as a flavorful, "I built specifically for this matchup" include rather
+than a generalist sweeper.
+
+CONCLUSION
+----------
+Baki's Curse is a high-variance hate piece against Aura-stacking decks. When
+it lines up, it is devastating; otherwise it is dead. Legal everywhere it
+could plausibly be played, but only worth running in pods where Auras are a
+known recurring threat.
+
+Sources
+-------
+  * Scryfall, Baki's Curse:
+    https://scryfall.com/search?q=%21%22Baki%27s%20Curse%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

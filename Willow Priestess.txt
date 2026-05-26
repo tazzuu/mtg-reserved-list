@@ -1,0 +1,77 @@
+WILLOW PRIESTESS
+================
+
+CARD DETAILS
+------------
+Name:        Willow Priestess
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Faerie Druid
+Oracle Text: {T}: You may put a Faerie permanent card from your hand onto the battlefield.
+             {2}{G}: Target green creature gains protection from black until end of turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Willow Priestess is a 2/3 Faerie Druid for four mana with two abilities: a
+tap ability to cheat a Faerie permanent from hand onto the battlefield (no
+mana cost), and a tap ability to grant a Faerie protection from black for
+{G}. The cheat-into-play ability is the headline -- it dodges the mana
+cost AND the cast event itself (so it bypasses counterspells).
+
+As with Faerie Noble, the color identity is the issue. Willow Priestess is
+mono-green, and Faerie tribal in Magic is almost entirely blue, blue-black,
+or Esper-colored. There are vanishingly few green Faeries. The Priestess's
+cheat-into-play ability can put any Faerie permanent (including
+non-creature Faeries -- there are Faerie enchantments and artifacts) on
+the battlefield, but the deck-building constraint is tight.
+
+Key strengths:
+  * Cheats any Faerie permanent into play for free.
+  * Repeatable each turn (after a tap).
+  * Two abilities on a 2/3 body.
+  * Counterspell-proof cheating.
+
+Mechanical drawbacks:
+  * Mono-green identity locks out blue/black Faerie commanders.
+  * Sorcery-speed-feel (instant since activated abilities are instants).
+  * Summoning-sick the turn she enters.
+  * Faerie tribal is overwhelmingly not green.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Willow Priestess's only realistic home is in a four- or five-color Faerie
+tribal Commander deck with a commander allowing green identity. No major
+Faerie commander includes green, so Willow Priestess is mostly excluded
+from the actual Faerie archetype. In a five-color "Faerie super-tribal"
+build (using a five-color commander like Sliver Overlord-style or a
+generic Atraxa-frame), she finds a slot.
+
+The cheat-into-play ability is genuinely strong -- counterspell-proof
+permanent acceleration. If WotC ever prints a green-inclusive Faerie
+commander, Willow Priestess immediately becomes an auto-include. Until
+then, her color identity blocks her from the decks that would most want
+her. Reserved List preservation only.
+
+CONCLUSION
+----------
+Willow Priestess has a strong ability but a color identity that locks her
+out of the archetype she supports. A flavor inclusion for five-color Faerie
+builds; otherwise non-functional. Reserved List status preserves her as a
+unique cheat-into-play piece.
+
+Sources
+-------
+  * Scryfall, Willow Priestess:
+    https://scryfall.com/search?q=%21%22Willow%20Priestess%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

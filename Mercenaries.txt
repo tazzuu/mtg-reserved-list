@@ -1,0 +1,100 @@
+MERCENARIES
+===========
+
+CARD DETAILS
+------------
+Name:        Mercenaries
+Mana Cost:   {3}{W}
+Type:        Creature — Human Mercenary
+Oracle Text: {3}: The next time this creature would deal damage to you this turn, prevent that damage. Any player may activate this ability.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mercenaries is a four-mana ({3}{W}) white Human Mercenary whose defining
+feature is an activated ability that ANY player may activate: "{3}: The
+next time this creature would deal damage to you this turn, prevent that
+damage." In effect, opposing players can pay 3 mana to bribe the
+Mercenaries into not damaging them on a single point of damage, and the
+Mercenaries' controller can do the same to protect themselves from their
+own creature (if it has been turned against them by a steal or control-
+magic effect).
+
+The flavor is mechanically embedded: a band of mercenaries who refuse to
+hurt whichever player pays them. Practically, this turns Mercenaries into
+a very awkward attacker. Any opponent with three open mana can cancel the
+next damage step's hit, so the four-mana body cannot reliably get through
+to even a single defender. It also blocks the standard Voltron / commander-
+damage strategy of just swinging in.
+
+The bribe ability only prevents the NEXT instance of damage from this
+creature to that player this turn, and only that player -- so against
+multiple opponents, each opponent must pay {3} individually to dodge their
+share of the damage. In a multiplayer Commander game with three opponents
+each holding open mana, that's {9} total to fully shut down a Mercenaries
+swing.
+
+Key strengths:
+  * 4-power body (in the original printing) is a respectable raw stat
+    line for four mana.
+  * The bribe ability creates unusual political dynamics: opponents must
+    decide whether to pay to avoid damage, generating real table tension.
+  * Mercenary creature type for tribal builds.
+
+Mechanical drawbacks:
+  * Any opponent can neutralize a damage hit for just {3} -- trivially
+    cheap relative to the value of avoiding the damage.
+  * No evasion, vigilance, protection, or first strike.
+  * No enter-the-battlefield trigger -- just a beater with a bribe valve.
+  * The bribe ability is symmetric: you cannot use it to attack reliably
+    and you cannot stop opponents from paying.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mercenaries is essentially unplayable in modern Commander. The four-mana
+white creature slot is fiercely competitive: Mirran Crusader (double
+strike, protection), Knight of Autumn (modal value), Selfless Spirit
+(protection trigger), Thalia, Heretic Cathar (taxing), and dozens of
+others provide more impact for four mana. A vanilla beater that opponents
+can shut off for {3} per damage hit doesn't make any cut.
+
+For mono-white Human or Mercenary tribal builds, Mercenaries competes with
+Champion of the Parish, Thalia's Lieutenant, Lord of Atlantis-style tribal
+lords, and Sigarda, Heron's Grace. It loses every comparison: the bribe
+ability is a net negative on offense, and the body alone is below curve
+for four mana.
+
+The only conceivable use is a political "everyone-can-pay-me" themed deck
+where the bribe interaction is the flavor pitch. As a casual chaos or
+politics inclusion in Marchesa, the Black Rose; Queen Marchesa; or other
+political commanders, Mercenaries can be a flavor curiosity that generates
+table conversation. Even there, better political pieces exist.
+
+Reserved List status preserves Mercenaries as a collector's item rather
+than a playable card. Foil and pristine condition copies have collector
+value; mint copies are tradeable for other Reserved List staples.
+
+CONCLUSION
+----------
+Mercenaries is a Reserved List collector's piece with no real Commander
+play. The bribe-to-prevent-damage ability is mechanically interesting and
+flavor-rich, but practically it lets opponents shut off the creature for a
+trivial mana cost. Reasonable as an Ice Age curiosity, weak as a card to
+play. Leave it in the binder.
+
+Sources
+-------
+  * Scryfall, Mercenaries:
+    https://scryfall.com/search?q=%21%22Mercenaries%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

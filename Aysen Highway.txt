@@ -1,0 +1,87 @@
+AYSEN HIGHWAY
+=============
+
+CARD DETAILS
+------------
+Name:        Aysen Highway
+Mana Cost:   {3}{W}{W}{W}
+Type:        Enchantment
+Oracle Text: White creatures have plainswalk. (They can't be blocked as long as defending player controls a Plains.)
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Aysen Highway is a six-mana ({3}{W}{W}{W}) white enchantment that gives
+WHITE creatures plainswalk -- the landwalk ability that makes a creature
+unblockable as long as the defending player controls at least one Plains.
+Because the buff is color-restricted, the asymmetry favors mono-white or
+white-heavy decks: only white creatures benefit, so opponents running
+non-white tribes get no upside even if they have Plains.
+
+The card only works when defending players control Plains. Against
+mono-red, mono-green, mono-black, mono-blue, or 4/5-color decks that skip
+basics, the Highway does nothing. Against white opponents in a Commander
+pod, the Highway is symmetric in that direction: any white creatures the
+white opponent controls also gain plainswalk, but most opponents will not
+share your tribe to the same depth.
+
+Key strengths:
+  * Color-restricted (white-only) buff -- in a mono-white or white-heavy
+    deck, the asymmetry favors you in most pods.
+  * In a wide white token strategy, gives every Soldier, Spirit, or
+    Angel token a one-Plains-on-the-other-side unblockable clause.
+  * Hard for opponents to interact with -- it is an enchantment, and many
+    decks lack enchantment removal in their main deck.
+
+Mechanical drawbacks:
+  * Six mana ({3}{W}{W}{W}) is slow and triple-white is restrictive.
+  * Does nothing against opponents with no Plains in play.
+  * Still partially symmetric against white-running opponents -- their
+    white creatures also get plainswalk against you if you keep a Plains.
+  * Plainswalk in a multiplayer pod is checked per-opponent: a creature is
+    unblockable only by defending players who control a Plains.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+There is a real -- if narrow -- combo line for Aysen Highway in Commander.
+Pair it with effects that turn opponents' lands into Plains (Spreading
+Seas-style auras that make any land a Plains, or cards like Magus of the
+Moon's white cousin Blood Moon-style Plains-makers). The Highway then
+becomes a "your white creatures are unblockable" enchantment. Mono-white
+aggressive decks with lots of small white bodies (Heliod, Sun-Crowned
+tokens; Darien, King of Kjeldor Soldiers; Adeline, Resplendent Cathar
+tokens) benefit most.
+
+In practice, easier and more reliable evasion exists. In white,
+Cathars' Crusade, Akroma's Memorial, and Mirror Entity are stronger
+maindeck choices; even Eldrazi Monument and True Conviction outperform
+plainswalk in most metas. The triple-white in the casting cost also locks
+the Highway to mono-white or near-mono-white shells. It is a flavor-and-
+cute-combo include rather than a serious upgrade.
+
+CONCLUSION
+----------
+Aysen Highway is a charming, color-restricted plainswalk enchantment for
+mono-white go-wide decks. The current oracle (white-only) is more
+favorable than a fully symmetric global buff, but the six-mana cost and
+the Plains requirement keep it as a niche flavor pick. Reserved List
+status prevents direct reprint but the card is cheap to acquire and only
+rarely earns a slot outside of dedicated mono-white tribal or
+land-type-manipulation builds.
+
+Sources
+-------
+  * Scryfall, Aysen Highway:
+    https://scryfall.com/search?q=%21%22Aysen%20Highway%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

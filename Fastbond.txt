@@ -1,0 +1,110 @@
+FASTBOND
+========
+
+CARD DETAILS
+------------
+Name:        Fastbond
+Mana Cost:   {G}
+Type:        Enchantment
+Oracle Text: You may play any number of lands on each of your turns.
+             Whenever you play a land, if it wasn't the first land you played this turn, this enchantment deals 1 damage to you.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Fastbond is a one-mana green enchantment that removes the once-per-turn limit
+on playing lands and costs you 1 life per extra land. It is one of the most
+important pieces of mana acceleration ever printed, because it converts every
+spare card-in-hand land into a free mana source, with no upper bound on how
+many lands you can drop per turn.
+
+The card is the engine piece for an entire family of strategies. With Crucible
+of Worlds (or Ramunap Excavator, or Lord Windgrace, or The Gitrog Monster) plus
+a fetch land in hand, Fastbond lets you play the fetch from your hand for {G}
+of damage, sacrifice it to grab a basic, then play the fetch again from your
+graveyard (Crucible/Excavator), sacrifice it again, and repeat. With landfall
+payoffs (Lotus Cobra, Tatyova, Benthic Druid, Avenger of Zendikar, Risen
+Reef-style triggers, Felidar Retreat, Roil Elemental), each extra land turns
+into a card, a token, or a mana spike. With Storm Cauldron the symmetric
+"return all lands" effect becomes asymmetric in Fastbond's controller's favor.
+And with Zuran Orb, the 1-damage downside flips into 2-life-per-land net gain
+because each sac to the Orb refunds 2 life against Fastbond's 1.
+
+Key strengths:
+  * Costs only {G}, so it slots into every green Commander deck's curve at
+    turn 1.
+  * Combo backbone in landfall decks (Lord Windgrace, Omnath Locus of Creation,
+    Tatyova) -- effectively converts every fetch land into a 2-card landfall
+    engine when paired with Crucible-style recursion.
+  * The "damage to you" downside is symmetric only with yourself and can be
+    negated with Platinum Angel, Worship, or simply by being above 1 life.
+  * Plays well with mass-reanimator / Doomsday / Show and Tell ramp shells in
+    cEDH-adjacent green builds.
+
+Mechanical drawbacks:
+  * The 1-damage trigger is per extra land, so a Crucible loop will burn you
+    out if you do not have a sac outlet (Zuran Orb) or life-gain buffer.
+  * It is an enchantment, so it dies to mass enchantment removal
+    (Back to Nature, Farewell, Wrath effects that catch enchantments).
+  * Vintage-restricted, which constrains where it can be used as a 4-of, but
+    Commander is singleton so this is irrelevant.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fastbond is BANNED in Commander, so it has no legal home in the format
+despite being one of the most powerful Reserved List enchantments ever
+printed. The Commander rules committee bans Fastbond because, in singleton
+multiplayer, the card still trivially enables infinite-mana, infinite-
+landfall, and infinite-damage loops with Crucible of Worlds, Ramunap
+Excavator, Zuran Orb, and a fetch land -- a combo so cheap and so widely
+available that no amount of card-count or color restriction tames it.
+
+The cards that DO sit in the Lord Windgrace, The Gitrog Monster, Omnath Locus
+of Creation, Aesi Tyrant of Gyre Strait, Tatyova Benthic Druid, and Yarok
+the Desecrated lands packages -- Crucible of Worlds, Ramunap Excavator,
+Azusa Lost but Seeking, Exploration, and Oracle of Mul Daya -- exist
+precisely because Fastbond is unavailable. Fastbond is unique in being
+uncapped -- Azusa adds 2 lands per turn, Exploration adds 1, but Fastbond
+is "as many as you like, at 1 life each."
+
+The legal alternatives are real but each has trade-offs. Exploration ({G},
+one extra land per turn, no damage) is the cleanest legal substitute; Azusa,
+Lost but Seeking offers two extra lands as a creature; Oracle of Mul Daya
+plays lands off the top of your library; Wayward Swordtooth caps at two-or-
+more lands. None of them allow the infinite-land-drop engines that Fastbond
+underwrites -- which is exactly why Fastbond is banned and they are not.
+
+Where Fastbond IS legal is Vintage (restricted to one copy), and it remains
+playable there in lands-matter and ramp shells. Legacy and Commander both
+ban it; Modern, Pioneer, and Standard never had access.
+
+Price/Reserved-List context: copies of Fastbond run in the low-to-mid hundreds
+of dollars depending on condition, which is real money but not Power Nine
+territory. For Vintage players or for casual / unsanctioned playgroups that
+choose to ignore the Commander ban, it remains a marquee Reserved List card.
+
+CONCLUSION
+----------
+Fastbond is a uniquely powerful one-mana ramp enchantment, and that power is
+precisely why it is banned in Commander and Legacy. In sanctioned Commander
+play it cannot be used at all; in Vintage it is restricted. Outside of those
+formats it has no home. Reserved List status combined with Vintage demand
+keeps its price well above bulk, but for the most popular casual format --
+Commander -- Fastbond is, by rule, off the table.
+
+Sources
+-------
+  * Scryfall, Fastbond:
+    https://scryfall.com/search?q=%21%22Fastbond%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,90 @@
+PURRAJ OF URBORG
+================
+
+CARD DETAILS
+------------
+Name:        Purraj of Urborg
+Mana Cost:   {3}{B}{B}
+Type:        Legendary Creature — Cat Warrior
+Oracle Text: Purraj has first strike as long as it's attacking.
+             Whenever a player casts a black spell, you may pay {B}. If you do, put a +1/+1 counter on Purraj.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Purraj of Urborg is a five-mana 2/2 legendary Cat Warrior with two
+abilities: first strike whenever it's attacking (a free combat upgrade
+during your attacks but no defensive value), and a triggered ability that
+fires when any player casts a black spell -- you may pay {B} to put a
++1/+1 counter on Purraj. The trigger includes your own spells AND your
+opponents' black spells, so in a multi-black pod Purraj scales fast.
+
+The trigger has no cap, so over a long game Purraj grows steadily into a
+respectable threat. In a mono-black or Rakdos / Orzhov pod where multiple
+opponents cast black spells, you can pay {B} per trigger and accumulate
+multiple counters per turn cycle. The first-strike-while-attacking clause
+means each new counter improves Purraj's combat math both on offense (it
+swings as an N/N first striker) and in race situations.
+
+Key strengths:
+  * Open-ended +1/+1 counter growth fueled by both your spells and your
+    opponents'.
+  * First strike when attacking turns each new counter into combat reach.
+  * Cat AND Warrior typing for tribal builds (Arahbo, Roar of the World;
+    Najeela, the Blade-Blossom).
+  * Legendary, so eligible to lead a Commander deck in mono-black.
+
+Mechanical drawbacks:
+  * Five mana for a 2/2 baseline body is well below modern rate -- you are
+    paying upfront for the trigger, not the stats.
+  * Trigger is opt-in but costs mana you may need for your own plays.
+  * First strike only when ATTACKING -- no defensive value, no help when
+    blocking.
+  * No evasion, no protection -- dies to any creature removal before the
+    counters add up.
+  * Triggers are dependent on black-spell density at the table; in a
+    blackless pod the growth ability does nothing.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Cat tribal in Commander is a known archetype, headed by Arahbo, Roar of
+the World, but Purraj is a poor fit. Even in a tribal context, modern
+cats like Leonin Warleader, Pride Sovereign, and Regal Caracal vastly
+outperform a {3}{B}{B} 2/2 that needs both time and a black-spell-heavy
+table to scale. The only meaningful niche is mono-black or Rakdos
+Cat-tribal as a flavor pick.
+
+Purraj's most realistic home is as a curio in a mono-black or black-heavy
+multiplayer pod where the +1/+1 counter trigger fires regularly off other
+players' Demonic Tutors, Toxic Deluges, and Damnations. Even there, the
+slow growth and fragile 2/2 starting body keep it from competing with the
+many five-mana black creatures (Massacre Wurm, Sheoldred, the Apocalypse,
+Sangromancer) that simply arrive impactful.
+
+The Reserved List status keeps Purraj of Urborg from any reprints, so the
+card remains a Mirage rarity. Most cat decks ignore it entirely.
+
+CONCLUSION
+----------
+Purraj of Urborg is a flavorful but mechanically dated legendary Cat
+Warrior whose 2/2 baseline body and pay-to-grow trigger make it unappealing
+in nearly every format. It survives as a nostalgia piece and Reserved List
+curiosity rather than a competitive option, with at most a flavor slot in
+mono-black Cat tribal builds.
+
+Sources
+-------
+  * Scryfall, Purraj of Urborg:
+    https://scryfall.com/search?q=%21%22Purraj+of+Urborg%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

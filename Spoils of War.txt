@@ -1,0 +1,98 @@
+SPOILS OF WAR
+=============
+
+CARD DETAILS
+------------
+Name:        Spoils of War
+Mana Cost:   {X}{B}
+Type:        Sorcery
+Oracle Text: X is the number of artifact and/or creature cards in an opponent's graveyard as you cast this spell.
+             Distribute X +1/+1 counters among any number of target creatures.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spoils of War is an X-cost black sorcery that distributes X +1/+1
+counters among any number of target creatures. Crucially, X is fixed
+by the board state as you cast the spell: it is the number of
+artifact and/or creature cards currently in a target opponent's
+graveyard. You pay {X}{B} for the spell and X is also the number of
+counters distributed -- so the cost and the output scale together,
+constrained by how many qualifying cards sit in that opponent's
+graveyard at cast time.
+
+The card is most powerful against opponents who have built up a
+deep graveyard of creatures and artifacts -- a Reanimator player
+with twenty creatures in the yard, a Muldrotha pilot with a mix of
+permanents in the bin, or anyone who has been on the wrong end of
+multiple board wipes. After a Damnation or Toxic Deluge that kills
+8 creatures on an opponent's side, the next turn's Spoils of War
+for X=8 (or higher, if more cards have piled in) distributes 8+
++1/+1 counters across your team -- a massive board-state swing for
+one card.
+
+Key strengths:
+  * Massive +1/+1 counter generation against opponents with deep
+    creature / artifact graveyards.
+  * Can be aimed at any number of your creatures, or split among
+    multiple creatures however you like.
+  * Counts the full graveyard at cast time, not just "this turn's"
+    deaths -- so the longer the game runs, the larger X can grow.
+  * Counters are permanent -- not "until end of turn."
+  * Pairs with proliferate, Doubling Season (doubles counters
+    placed), and Hardened Scales for massive multipliers.
+
+Mechanical drawbacks:
+  * X mana paid up front -- an X=8 Spoils of War costs 9 mana total.
+  * Targets only one opponent's graveyard, so the player you pick
+    has to be the one with the loaded yard.
+  * Useless against a graveyard-light or spell-heavy-graveyard
+    opponent (instants, sorceries, enchantments, lands, and
+    planeswalkers don't count).
+  * Sorcery speed, so can't react to opponents' board wipes
+    mid-turn.
+  * Doesn't kill anything -- only generates counters on your own
+    creatures.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spoils of War is a genuine sleeper card in counter-themed black Commander
+decks. After a Damnation, Toxic Deluge, or Pernicious Deed, you can
+Spoils of War for the total death count and turn your remaining team into
+a game-ending threat. In Marchesa, the Black Rose (where +1/+1 counters
+trigger her steal ability); Atraxa, Praetors' Voice (proliferate);
+Hapatra, Vizier of Poisons; or Skullbriar, the Walking Grave, Spoils of
+War is a real finisher.
+
+The Doubling Season interaction doubles the counters generated -- a
+post-wipe Spoils of War with Doubling Season can put 16+ counters on
+your team. Pair with Hardened Scales for an extra counter, with proliferate
+for ongoing growth, and you have a devastating combo.
+
+For a competitive cEDH or high-power Commander build, Spoils of War is a
+flex slot for counter-themed decks. Reserved List status keeps it
+expensive but it's genuinely worth playing.
+
+CONCLUSION
+----------
+Spoils of War is one of the genuinely strong cards on the Ice Age Reserved
+List. In a +1/+1 counter Commander shell with mass removal support, it's
+a board-state-defining card. Reserved List, expensive, but worth the slot
+in the right deck.
+
+Sources
+-------
+  * Scryfall, Spoils of War:
+    https://scryfall.com/search?q=%21%22Spoils+of+War%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

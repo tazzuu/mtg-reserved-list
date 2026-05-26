@@ -1,0 +1,99 @@
+SANDALS OF ABDALLAH
+===================
+
+CARD DETAILS
+------------
+Name:        Sandals of Abdallah
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {2}, {T}: Target creature gains islandwalk until end of turn. When that creature dies this turn, destroy this artifact. (A creature with islandwalk can't be blocked as long as defending player controls an Island.)
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sandals of Abdallah is a four-mana artifact with an activated ability:
+{2}, {T} grants islandwalk to a target creature until end of turn. Critically,
+if that creature dies the same turn the Sandals were activated on it, the
+Sandals are destroyed. The Sandals are NOT an Equipment -- they tap to
+grant the ability to any creature on the battlefield (yours or, technically,
+any target creature), with no attachment required.
+
+Islandwalk is conditional evasion: the targeted creature is unblockable as
+long as the defending player controls an Island -- essentially any blue
+deck. In a multiplayer Commander pod, the probability of at least one
+opponent running Islands is high -- but the islandwalk granted here is
+only until end of turn, and the Sandals' tap requirement means just one
+creature per turn (absent untap effects).
+
+The self-destruct clause is unusual: blocking, removal, or any death event
+involving the targeted creature on the turn it received islandwalk also
+takes out the Sandals. Effectively the Sandals tie their own life to that
+of the creature they aid -- a "noble suicide" clause that punishes the
+controller for slamming a fragile creature into combat.
+
+Key strengths:
+  * Repeatable, color-free unblockable effect against any Island-running
+    opponent.
+  * Can target your largest creature each turn -- not locked to one body.
+  * One of the very few Arabian Nights artifacts that grants evasion.
+
+Mechanical drawbacks:
+  * Four mana to cast plus {2} and a tap to activate -- a steep total of
+    six mana for one turn of one creature being islandwalk.
+  * Conditional on the defending player controlling Islands; useless
+    against non-Island decks.
+  * If the chosen creature dies that turn, the Sandals die with it.
+  * Tapping limits use to once per turn cycle.
+  * Vastly outclassed by modern unblockable-grant effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sandals of Abdallah is a flavor / collector card in modern Commander. The
+artifact is not an Equipment, so it does not benefit from Equipment-tribal
+payoffs (Sram, Akiri, Puresteel Paladin) and cannot be tutored by Steelshaper's
+Gift or Stoneforge Mystic. It is a colorless artifact whose activated
+ability competes directly with much cheaper, more flexible alternatives.
+
+Niche use cases:
+- Anti-blue / meta-call decks where you know an opponent runs heavy
+  Islands.
+- Arabian Nights tribute / flavor builds.
+- Decks looking to repeatedly funnel islandwalk to a rotating set of
+  creatures rather than buckling it to one body.
+
+Compared to direct alternatives, Whispersilk Cloak (3 to cast, equip 2,
+grants shroud + unblockable) is strictly better as a "single-creature
+unblockable" tool, Rogue's Passage (a land that taps with {4} to make any
+creature unblockable that turn against everyone) does similar work without
+a card slot, and Trailblazer's Boots covers a much wider target pool with
+nonbasic-walk. The Sandals' self-destruct clause is also a unique drawback
+none of those modern options share.
+
+Price: Reserved List Arabian Nights uncommon, low-three-figure dollars
+for played copies. Collector premium with little mechanical justification.
+
+CONCLUSION
+----------
+Sandals of Abdallah is a historical curiosity whose tap-activated
+islandwalk effect has been completely outclassed by 30 years of better
+evasion options. The artifact is not an Equipment despite the name, costs
+four mana to cast and two more to activate, and self-destructs if the
+target creature dies that turn. Recommended only for Arabian Nights
+tribute decks or hyper-niche anti-blue lists.
+
+Sources
+-------
+  * Scryfall, Sandals of Abdallah:
+    https://scryfall.com/search?q=%21%22Sandals+of+Abdallah%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,81 @@
+ELKIN LAIR
+==========
+
+CARD DETAILS
+------------
+Name:        Elkin Lair
+Mana Cost:   {3}{R}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, that player exiles a card at random from their hand. The player may play that card this turn. At the beginning of the next end step, if the player hasn't played the card, they put it into their graveyard.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Elkin Lair is a symmetric impulse-draw / discard hybrid. Each upkeep every
+player exiles a random card from hand. They can play it that turn; if not, it
+goes to the graveyard at end step. The effect is a kind of forced "play the top
+card or discard it" but operating off the hand instead of the library.
+
+Because it is a World enchantment, only one Elkin Lair (or other World
+enchantment) can be in play at a time -- a now-obscure rules artifact from
+early Magic.
+
+The effect cuts both ways. Decks with cheap spells and lots of mana can usually
+cast the exiled card. Decks with expensive cards in hand will tend to discard.
+The randomness makes it volatile -- you can lose your one combo piece off the
+trigger.
+
+Key strengths:
+  * Free additional card "draw" each turn if you can cast it.
+  * Triggers on every player's upkeep -- you get four uses per turn cycle in a
+    four-player game (of which one is yours).
+  * Hoses opponents who hold up answers in hand.
+  * Combos with graveyard recursion (Yawgmoth's Will, Bone Miser, Anje Falkenrath
+    discard payoffs) since unplayed cards hit the yard.
+
+Mechanical drawbacks:
+  * Random selection -- you might exile your win condition with no way to cast
+    it that turn.
+  * Symmetric, so opponents also get the effect.
+  * World enchantment, so you can only run one and it self-replaces older copies.
+  * Four-mana cost is awkward for a value engine.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Elkin Lair has a small home in red impulse-draw and discard-matters builds.
+Decks like Anje Falkenrath, Asmoranomardicadaistinaculdacar, or Greven, Predator
+Captain can leverage the random discard into graveyard value (flashback,
+unearth, reanimator targets). Combine with Bone Miser or Waste Not for compound
+asymmetric value.
+
+The card's main flaw is the randomness -- you cannot count on it for combo
+assembly. It is best as a "background grinding" engine rather than a focused
+piece.
+
+In group hug or chaos pods it is a flavorful inclusion; everyone gets a random
+exile/play each turn. Outside red discard/graveyard archetypes there is little
+reason to run it. cEDH does not use it.
+
+CONCLUSION
+----------
+Elkin Lair is a niche, flavorful red Reserved List enchantment with a small
+home in discard/graveyard synergy and chaos builds. The random element and
+symmetric trigger keep it out of competitive play, but in the right casual
+shell it produces interesting and asymmetric value.
+
+Sources
+-------
+  * Scryfall, Elkin Lair:
+    https://scryfall.com/search?q=%21%22Elkin%20Lair%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,112 @@
+NAMELESS RACE
+=============
+
+CARD DETAILS
+------------
+Name:        Nameless Race
+Mana Cost:   {3}{B}
+Type:        Creature
+Oracle Text: Trample
+             As this creature enters, pay any amount of life. The amount you pay can't be more than the total number of white nontoken permanents your opponents control plus the total number of white cards in their graveyards.
+             Nameless Race's power and toughness are each equal to the life paid as it entered.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Nameless Race is a four-mana ({3}{B}) black creature with trample whose
+size depends on two things: how much life you choose to pay as it enters,
+and how many WHITE nontoken permanents your opponents control plus how
+many WHITE cards are in their graveyards. The "white-hate" cap is the
+defining feature -- against opponents with no white pieces (no white
+creatures, enchantments, planeswalkers, or graveyards), the life cap is
+zero and Nameless Race enters as a 0/0 that dies immediately.
+
+In other words, this is a "color-hate" creature dressed up as a flexible
+beater: it scales directly with the white-permanent and white-graveyard
+count of your opponents. Against a mono-white opponent (say, a Kaalia of
+the Vast deck with a board of angels, white planeswalkers, and a stocked
+graveyard) Nameless Race can easily enter as a 15/15+ trampler for {3}{B}
+plus the corresponding life payment. Against a non-white opponent or a
+mono-color enemy of any other color, the card is essentially blank.
+
+The trample keyword is critical -- with trample, a 15/15 Nameless Race
+swung at a white opponent reliably kills, because they cannot chump-block
+all the damage. Without trample (as in the older printing), opposing
+small bodies could neutralize it. The modern Oracle text gives Nameless
+Race trample, dramatically improving its kill power.
+
+Key strengths:
+  * Hard-counter to mono-white and white-heavy strategies in multiplayer
+    Commander -- can routinely enter as a 10/10+ trampler against the
+    right opponent.
+  * Trample ensures large bodies translate into damage even against chump
+    blockers.
+  * Black color identity unlocks reanimation and tutor support (Entomb,
+    Reanimate, Animate Dead, Demonic Tutor, Vampiric Tutor).
+  * Synergizes with lifegain shells that can refund the up-front life cost
+    (Vito, Thorn of the Dusk Rose; Sanguine Bond; K'rrik discount lines).
+
+Mechanical drawbacks:
+  * Useless against non-white opponents -- the life cap is zero against a
+    table with no white permanents or graveyards.
+  * The life cost is paid up-front and not refunded if Nameless Race is
+    removed.
+  * No protection or evasion beyond trample -- dies to standard removal.
+  * Four mana for a creature whose size depends entirely on opponents'
+    builds is a deckbuilding gamble in non-targeted metas.
+  * "As it enters" cap means you cannot meaningfully increase size after
+    casting via proliferate or counter-doubling -- the power/toughness is
+    fixed at "the life paid as it entered."
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Nameless Race is a hyper-niche meta-call card in black Commander decks
+facing white-heavy opponents. In a pod with Kaalia of the Vast; Heliod,
+Sun-Crowned; Sephara, Sky's Blade; or any white-anchored angel/cleric/
+soldier tribal commander, it can be an enormous on-curve threat -- a
+{3}{B} 15/15 trampler is a real one-card win condition against that
+specific player.
+
+In any pod where no opponent is on a white-heavy build, the card is
+dead text. This is the central problem: Commander pods rotate metas
+frequently, and a card that does nothing against three out of four
+typical opponents is a poor inclusion in most 99s.
+
+The black color identity opens reanimation tricks. Reanimating Nameless
+Race re-triggers the "as it enters" life payment, so a recursion engine
+that pulls it back can pay life multiple times against a stocked white
+opposing graveyard. In a Meren of Clan Nel Toth or Karador, Ghost
+Chieftain shell, this is a legitimate value line against the right
+opponent.
+
+The strongest legitimate home is a "Stax / hate-bear" black deck that
+specifically meta-calls against white. The card was originally printed
+in 1994 to punish "Plainswalkers" (mono-white decks) and that flavor
+remains the central use case.
+
+CONCLUSION
+----------
+Nameless Race is a black trampler whose size scales with opposing white
+permanents and white graveyards. A potent meta-call against white decks
+in Commander -- routinely entering as a double-digit trampler against
+the right opponent -- but completely blank against non-white tables.
+Reserved List status keeps it as a flavor and color-hate curiosity with
+genuine but narrow play value.
+
+Sources
+-------
+  * Scryfall, Nameless Race (The Dark):
+    https://scryfall.com/search?q=%21%22Nameless+Race%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,106 @@
+CHROMATIC ARMOR
+===============
+
+CARD DETAILS
+------------
+Name:        Chromatic Armor
+Mana Cost:   {1}{W}{U}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             As this Aura enters, choose a color.
+             This Aura enters with a sleight counter on it.
+             Prevent all damage that would be dealt to enchanted creature by sources of the last chosen color.
+             {X}: Put a sleight counter on this Aura and choose a color. X is the number of sleight counters on this Aura.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chromatic Armor is a three-mana Azorius ({1}{W}{U}) Aura that turns the
+enchanted creature into a color-shifting damage sponge. As the Aura enters,
+you choose a color. The Aura also enters with a sleight counter on it. All
+damage from sources of the LAST CHOSEN color is prevented to the enchanted
+creature -- a soft protection-from-color effect that ignores the usual
+caveats (it only prevents damage, not other "protection" effects).
+
+The unique twist is the {X} activation, where X equals the number of
+sleight counters on the Aura. Activating puts another sleight counter on
+the Aura and lets you choose a new color, switching which color of damage
+is prevented. The first switch costs {1} (one sleight counter already
+present), the second costs {2}, the third {3}, and so on -- a steeply
+escalating cost as you adjust to the table's colors of damage.
+
+Functionally, Chromatic Armor lets the enchanted creature stand in front
+of the most dangerous damage source on the board, then pivot to block a
+different threat next combat. Against a single dominant attacker color
+(mono-red burn, mono-green stompy), the Aura is essentially a permanent
+soft-indestructible shield. Against a multicolored board, the escalating
+activation cost makes it harder to keep up.
+
+Key strengths:
+  * Repeatable color-shifting damage prevention on a single creature.
+  * First color choice is free (chosen as the Aura enters); subsequent
+    switches cost mana but never require recasting the Aura.
+  * Prevents ALL damage from sources of the chosen color -- effectively
+    immune to that color's burn, blocking damage, and combat damage.
+  * Combines toughness preservation with color hate in a single permanent.
+
+Mechanical drawbacks:
+  * Auras suffer from card disadvantage if the creature is removed.
+  * Escalating switch cost: each color change adds a sleight counter,
+    making future switches more expensive.
+  * Only prevents damage from the chosen color -- vulnerable to direct
+    sacrifice effects, -X/-X effects, exile-based removal, and damage
+    from sources of other colors.
+  * Three-mana sunk cost on top of the creature it enchants is a real
+    tempo hit, and the dual color requirement ({1}{W}{U}) restricts it
+    to Azorius or wider decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chromatic Armor sits in an awkward middle ground in Commander. The
+color-shifting damage prevention has real utility against deterministic
+threats -- a Voltron Bruna, Light of Alabaster pilot could use it to make
+their commander effectively immune to a specific colored opponent each
+turn. However, white and Azorius now have cheaper and stronger protection
+effects: Indestructibility, Shielded by Faith, Mother of Runes, Giver of
+Runes, Selfless Spirit, and Faith's Reward all do the protection job more
+efficiently. Sword of Light and Shadow / Sword of Fire and Ice grants
+protection-from-color built in, plus other benefits.
+
+The Aura-on-creature framework is generally weak in Commander because of
+the two-for-one risk. Cards like Eldrazi Conscription, Daybreak Coronet,
+Ethereal Armor, and Battle Mastery only see play in dedicated Aura shells.
+Chromatic Armor doesn't have the raw size of Conscription or the cheap rate
+of Daybreak Coronet, and the escalating sleight-counter cost makes it
+unsuitable as a long-game flexible defender against shifting threats.
+
+Where Chromatic Armor shines is in a Bruna-style enchantress voltron deck
+or in Estrid, the Masked builds that copy/refresh Aura effects. With
+Estrid, you can refresh and re-pick the color choice, treating Chromatic
+Armor as a renewable single-color shield each turn.
+
+CONCLUSION
+----------
+Chromatic Armor is a clever 1995 design with a unique color-shifting
+damage prevention ability, but it has been crowded out by better
+protection effects and better Auras. Legal in Commander but rarely good
+enough; the escalating activation cost limits its long-term flexibility.
+A reasonable pet card for an Azorius Aura-themed Voltron deck where the
+escalating cost can be sidestepped by refresh effects.
+
+Sources
+-------
+  * Scryfall, Chromatic Armor:
+    https://scryfall.com/search?q=%21%22Chromatic+Armor%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

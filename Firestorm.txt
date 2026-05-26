@@ -1,0 +1,91 @@
+FIRESTORM
+=========
+
+CARD DETAILS
+------------
+Name:        Firestorm
+Mana Cost:   {R}
+Type:        Instant
+Oracle Text: As an additional cost to cast this spell, discard X cards.
+             Firestorm deals X damage to each of X targets.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Firestorm is a deceptively powerful one-mana burn spell that scales with
+how many cards you can discard. The math: for one red mana plus X cards
+discarded, deal X damage to X separate targets. Targets can be creatures
+OR players, and the X damage is dealt to EACH of X different targets --
+not split. So at X=3 you've discarded three cards and dealt 3 damage to
+each of three different things: a 3/3 board sweeper, a 3-damage burn to
+a player, or some split.
+
+The combo applications are where Firestorm shines. As a discard outlet,
+it enables madness, dredge, reanimator (discard your fatty + Vengevine /
+Anger / Genesis), and Worldgorger Dragon hand-discard. As a "kill three
+creatures for one mana plus three cards" effect, it can be a brutal stax
+ascender or finisher when paired with infinite-mana / infinite-discard
+loops.
+
+In cEDH, Firestorm has been used in Anje Falkenrath madness shells and
+in Najeela combo lines where chained discards translate to lethal damage
+to all opponents simultaneously.
+
+Key strengths:
+  * One mana base cost is absurd for a flexible X-damage burn / removal /
+    burn-to-the-face Swiss-Army instant.
+  * Can target up to X different things, including a mix of creatures
+    and players -- great for closing out a multiplayer game by hitting
+    each opponent for X simultaneously.
+  * Discard cost is a feature, not a bug, in madness / dredge /
+    reanimator decks.
+
+Mechanical drawbacks:
+  * The discard cost is real -- in non-graveyard decks, you're paying
+    the equivalent of X-1 extra cards.
+  * X targets is "different" targets -- you can't pile all damage on one
+    creature.
+  * Targets must be legal when cast (can't change later).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Firestorm is genuinely strong in red-based Commander, especially in
+madness, hellbent, and discard-matters builds. Anje Falkenrath is the
+canonical home -- discard cards for value, then Firestorm to kill three
+opponents at once for the win. In a deck that has infinite-discard loops
+(Tergrid, God of Fright commanders, Anje + Mind Over Matter, Krark-clan
+Ironworks shells), Firestorm becomes a one-card win condition: X = 21
+discards = lethal to each opponent.
+
+It also plays beautifully in Worldgorger Dragon combo decks (discard
+Worldgorger from hand to fuel the combo) and as a flexible removal slot
+in Niv-Mizzet, Parun or Krenko, Mob Boss lists with discard outlets.
+
+The card has cEDH credentials: in Anje shells it's a known finisher. In
+casual to mid-power Commander it's a fun, scalable removal spell that
+doubles as a wincon when the right pieces line up.
+
+CONCLUSION
+----------
+Firestorm is one of the genuinely powerful Reserved List cards from
+Weatherlight. Its one-mana base cost, X-targets-at-X-damage flexibility,
+and natural synergy with madness/discard mechanics make it a real cEDH
+and high-power Commander tool, not just a casual curio. A standout from
+the set.
+
+Sources
+-------
+  * Scryfall, Firestorm:
+    https://scryfall.com/search?q=%21%22Firestorm%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

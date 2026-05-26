@@ -1,0 +1,108 @@
+NIALL SILVAIN
+=============
+
+CARD DETAILS
+------------
+Name:        Niall Silvain
+Mana Cost:   {G}{G}{G}
+Type:        Creature — Ouphe
+Oracle Text: {G}{G}{G}{G}, {T}: Regenerate target creature.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Niall Silvain is a three-mana ({G}{G}{G}) mono-green Ouphe whose only
+ability is a single regeneration: pay four green mana ({G}{G}{G}{G}) and
+tap him to regenerate any creature on the battlefield. Both the cast
+cost and the activation cost demand triple- or quadruple-green mana,
+locking Niall firmly into mono-green or near-mono-green builds.
+
+Regeneration in modern Magic is a deeply weakened mechanic. It does not
+save creatures from exile (Path to Exile, Swords to Plowshares), from
+sacrifice (Diabolic Edict, Fleshbag Marauder), from -X/-X (Toxic Deluge,
+Damnation), or from bounce (Cyclonic Rift). It does save creatures from
+destruction-based removal like Wrath of God, Lightning Bolt, and Doom
+Blade-style spells -- but the modern format relies far more heavily on
+exile and sacrifice than on straight destruction.
+
+The activation cost of four green mana on top of the tap is brutal:
+that is more than the cost of casting Niall in the first place, and it
+limits the ability to at most once per turn on a small body. In a mono-
+green deck with mana doublers (Mana Reflection, Vorinclex, Voice of
+Hunger), the cost becomes affordable, but in any deck without dedicated
+green-mana acceleration the ability is rarely activated more than once
+or twice per game.
+
+Key strengths:
+  * Repeatable regeneration on any creature, friendly or hostile.
+  * Three-mana entry cost (triple green) is on rate for the era and lands
+    by turn three in a mono-green ramp deck.
+  * Works on any creature on the battlefield, opening political plays.
+  * Saves creatures from destruction-based removal (Wrath of God,
+    Lightning Bolt, Murder).
+  * Synergizes with green ramp / mana doublers (Mana Reflection, Vorinclex)
+    that make the four-mana activation trivial.
+
+Mechanical drawbacks:
+  * Activation cost of {G}{G}{G}{G} is enormous -- more than the cost of
+    casting Niall himself.
+  * Regeneration is bypassed by exile, sacrifice, -X/-X, bounce, and
+    "destroy that can't be regenerated."
+  * The body is small (1/1 in original printing) and dies to any removal
+    aimed at Niall directly -- and Niall cannot regenerate himself
+    while tapped, so any response to the activation kills him.
+  * Triple-green casting cost and quadruple-green activation cost lock
+    the card into mono-green manabases.
+  * Sorcery-speed-feeling -- you must hold up four green mana to use
+    the ability defensively.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Niall Silvain is largely outclassed by both modern regeneration
+alternatives and by the broader shift to indestructibility / hexproof
+as the dominant protection mechanic. Better legal alternatives include:
+
+  * Asceticism: hexproof for all your creatures + regenerate for {1}{G}.
+  * Heroic Intervention: blanket indestructible + hexproof for {1}{G}.
+  * Selfless Spirit: sacrifice for one-shot indestructibility.
+  * Tajuru Preserver: prevents sacrifice-as-cost on your stuff.
+  * Boros Charm / Akroma's Will: blanket indestructibility for one turn.
+
+The {G}{G}{G}{G} activation cost is the deal-breaker. Even in a Mana
+Reflection / Vorinclex / Nyxbloom Ancient mono-green ramp shell, four
+green mana per regeneration is poor rate compared to Asceticism's
+{1}{G} blanket coverage. As a non-legendary creature Niall can be
+copied or tokenized (Rite of Replication, Helm of the Host), but the
+copies all need the same {G}{G}{G}{G} activation cost.
+
+A flavor home is a mono-green Ouphe tribal deck (Gaddock Teeg leads
+GW, but Niall is mono-green so doesn't fit GW's color identity; mono-
+green Ouphe tribal is a very small archetype). As a curiosity in The
+Dark draft cubes or 1994-era theme decks, Niall has flavor value but
+little mechanical justification.
+
+CONCLUSION
+----------
+Niall Silvain is a relic of an era when regeneration was a premium
+mechanic. The {G}{G}{G}{G} activation cost is prohibitive, and the
+prevalence of exile, sacrifice, and bounce reduces the regenerate
+mechanic to a niche answer at best. Reserved List status preserves his
+price but not his playability. A flavor and collector pick.
+
+Sources
+-------
+  * Scryfall, Niall Silvain (The Dark):
+    https://scryfall.com/search?q=%21%22Niall+Silvain%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

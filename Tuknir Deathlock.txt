@@ -1,0 +1,98 @@
+TUKNIR DEATHLOCK
+================
+
+CARD DETAILS
+------------
+Name:        Tuknir Deathlock
+Mana Cost:   {R}{R}{G}{G}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: Flying
+             {R}{G}, {T}: Target creature gets +2/+2 until end of turn.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tuknir Deathlock is a four-mana Gruul (red/green) legendary Human Wizard
+with flying and a repeatable pump ability: for {R}{G} plus a tap, give a
+target creature +2/+2 until end of turn. The mana cost is intensive in
+pips ({R}{R}{G}{G}) but compact in total -- four mana for a flying body
+plus a Gruul-colored anytime pump engine is genuinely efficient.
+
+Flying on a Gruul-color creature is unusual -- the two colors that have
+the worst flying access in modern Magic combine here to put a flying body
+on the battlefield without any other color support. That makes Tuknir a
+real evasive threat for a Gruul deck that otherwise lacks fliers.
+
+The {R}{G}, tap pump is repeatable, so over multiple turns Tuknir can
+funnel many +2/+2 boosts into the same target (your commander, a Voltron
+piece, or a recurring attacker). The activation requires Tuknir to be
+untapped, so summoning sickness on turn four means the first pump comes
+turn five.
+
+Key strengths:
+  * Four mana for a flying legendary creature with a built-in pump engine.
+  * Repeatable +2/+2 buff -- can pump a chosen attacker every turn.
+  * Cheap activation cost ({R}{G}) in colors that often have mana to spare.
+  * No upkeep tax, no sacrifice clause, no escalating cost.
+  * Pumps any target creature -- enables political "buff your blocker"
+    plays as well as offensive pumps on your own attackers.
+
+Mechanical drawbacks:
+  * Double-red AND double-green pips ({R}{R}{G}{G}) demand a tight Gruul
+    manabase.
+  * Buff is conditional on tapping Tuknir -- summoning sickness or removal
+    disables it.
+  * +2/+2 is a relatively modest pump in modern Commander where buffs
+    often scale arbitrarily.
+  * No protection (hexproof, indestructibility) on Tuknir himself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tuknir Deathlock is a flavorful but mid-tier Gruul legendary creature in
+modern Commander. As a four-mana flier with a repeatable pump, he occupies
+a slot somewhere between a combat-trick piece and a "Voltron support"
+creature. The biggest selling point is the combination of flying (rare in
+Gruul) and a recurring buff on the same body.
+
+In a Gruul Voltron deck (Ruric Thar, the Unbowed; Xenagos, God of
+Revels; Surrak Dragonclaw if including blue), Tuknir gives a turn-by-turn
+"+2/+2 to my commander" effect that stacks across many turns. Pair with
+double-strike grants (Berserkers' Onslaught, Fireshrieker, Tenza, Godo's
+Maul) and the pump translates to substantial damage swings.
+
+Compared to legal alternatives for "repeatable pump on a body": Bramble
+Sovereign (creates token copies, six mana), Pathbreaker Ibex (combat-step
+anthem on its own power), and equipment like Strata Scythe / Sword cycle
+pieces. Tuknir's edge is the cheap four-mana deploy cost and the flying.
+
+As a commander himself, Tuknir is unusual: a four-mana Gruul flier with
+a built-in pump is a reasonable Voltron general for budget-conscious
+players, though Ruric Thar and Xenagos offer more game-shaping abilities.
+
+In cEDH, no role -- the format does not lean on incremental pump effects.
+
+CONCLUSION
+----------
+Tuknir Deathlock is a Reserved List Gruul Legends-era legendary creature
+with a useful combination of flying and a repeatable +2/+2 pump for {R}{G}
+and a tap. At four mana with intense pip requirements, he's a flavorful
+include in dedicated Gruul Voltron decks and a plausible budget Voltron
+commander in his own right. Outside that niche, modern Gruul threats
+provide more game-shaping abilities.
+
+Sources
+-------
+  * Scryfall, Tuknir Deathlock:
+    https://scryfall.com/search?q=%21%22Tuknir%20Deathlock%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

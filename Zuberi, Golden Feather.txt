@@ -1,0 +1,91 @@
+ZUBERI, GOLDEN FEATHER
+======================
+
+CARD DETAILS
+------------
+Name:        Zuberi, Golden Feather
+Mana Cost:   {4}{W}
+Type:        Legendary Creature — Griffin
+Oracle Text: Flying
+             Other Griffin creatures get +1/+1.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Zuberi, Golden Feather is a five-mana ({4}{W}) legendary Griffin with
+flying and a static anthem for other Griffins. As a Griffin-tribal lord
+and a legend, he is one of the few options to lead a Griffin tribal deck
+as commander, with the anthem stacking on every non-Zuberi Griffin in
+play.
+
+The body itself is a flying creature with no other keyword evasion or
+protective abilities; its statline is moderate and the cost is heavy for
+what amounts to a tribal anthem on legs. As a commander he is restricted
+to mono-white identity, which sharply limits the splashable tribal pool
+to white-only Griffins.
+
+Key strengths:
+  * Flying body with built-in tribal anthem.
+  * Legendary, eligible as commander for Griffin tribal.
+  * Mono-white tribal anchor for a small but flavorful creature type.
+
+Mechanical drawbacks:
+  * Mono-white color identity restricts the Griffin pool sharply --
+    Griffins exist almost exclusively in white, but multi-color
+    splashes for ramp, draw, and removal aren't available.
+  * Five-mana commander is a turn slower than four-mana tribal lords
+    like Stromgald Crusader-style aggression.
+  * Static-only ability, no card advantage or board impact beyond
+    stats.
+  * The Griffin tribe is small and lacks deep tribal support
+    compared to Birds, Knights, or Soldiers.
+  * Outclassed in mono-white tribal slots by more general lords with
+    relevant types (e.g., Soltari Champion-style protection lords)
+    where the deck can substitute creature types.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Zuberi, Golden Feather is the canonical Griffin tribal commander in
+mono-white. Griffins are a small, flavorful creature type with no
+multi-color tribal lord supporting them at the same scale, so Zuberi
+is essentially the default choice if a player wants to lead a Griffin
+tribal deck.
+
+The mono-white restriction is real: no blue card draw, no green ramp,
+no black tutoring. Griffin tribal decks therefore lean on classic
+mono-white tools -- Land Tax, Smothering Tithe, Mangara, the
+Diplomat, Esper Sentinel, Mentor of the Meek -- for resources, and on
+anthems and Equipment for finishing power. Notable Griffins include
+Sunblast Angel-adjacent fliers (not Griffins themselves), Sky Spirit,
+Razorfoot Griffin, and modern reprint Griffins from Core sets.
+
+For a Griffin-tribal nostalgia or budget mono-white tribal commander,
+Zuberi fills a unique role: he is one of the only legendary Griffins
+ever printed, and the anthem makes the tribe modestly functional.
+Outside the dedicated tribe he has very little appeal as a 99.
+
+CONCLUSION
+----------
+Zuberi, Golden Feather is a five-mana mono-white legendary Griffin
+with flying and a +1/+1 anthem for other Griffins. He earns his place
+as one of the only commander options for the small Griffin tribe, and
+is a flavor and nostalgia pick rather than a power-level inclusion in
+any broader white deck. Reserved List status keeps original Mirage
+copies scarce.
+
+Sources
+-------
+  * Scryfall, Zuberi, Golden Feather:
+    https://scryfall.com/search?q=%21%22Zuberi%2C+Golden+Feather%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,100 @@
+IFH-BIFF EFREET
+===============
+
+CARD DETAILS
+------------
+Name:        Ifh-Biff Efreet
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Efreet
+Oracle Text: Flying
+             {G}: This creature deals 1 damage to each creature with flying and each player. Any player may activate this ability.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ifh-Biff Efreet is a 3/1 flying creature for {2}{G}{G} with one of Magic's
+most unusual abilities: an activated ability that costs {G} and deals 1
+damage to each creature with flying AND each player, where ANY player may
+activate the ability. The activation cost is small but non-zero -- {G} per
+firing -- and any player at the table can pay it, not just the
+controller.
+
+The "any player may activate" wording is rare -- it means the ability is a
+table-wide political tool. Any player with a green source can pay {G} to
+wipe out small fliers AND ping every player at the table for 1 damage,
+including themselves. Since the Efreet itself is a 3/1 flier, it dies to a
+single activation from its own ability (1 damage to a 1-toughness flier =
+dead). This makes the card extremely fragile -- one {G} from any player
+kills it.
+
+The card is functionally a green-color anti-flying sweeper + 1-damage-to-
+all-players ping attached to a fragile flying body. In the old-school/
+93-94 metagame it was a hoser against Serra Angel and Sengir Vampire
+builds; today it is largely a historical curiosity.
+
+Key strengths:
+  * Repeatable anti-flying sweep AND a 1-damage-to-each-player ping
+    bundled into the same ability.
+  * Flying body in green, rare for the color.
+  * Political tool -- "any player may activate" creates table dynamics
+    where opponents can clear small fliers or finish low-life players for
+    you.
+
+Mechanical drawbacks:
+  * Self-destructing -- dies to a single activation of its own ability
+    (3/1 takes 1 damage and dies).
+  * Any player can fire it, including opponents at unwanted times.
+  * Costs {G} per activation, so any player needs a green source available.
+  * Useless against ground-based decks with no fliers and high life
+    totals.
+  * 3/1 stat line is extremely fragile -- 1 toughness means it dies to
+    its own ping or any other 1-damage effect.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Ifh-Biff Efreet is a fringe inclusion. Mono-green
+flying creatures are still rare enough that it has flavor value, but the
+self-destruction (a single {G} from any player kills it via its own ping)
+and symmetric "any player may activate" nature make it unreliable as a
+board-wipe piece. Decks that already lean into anti-flying have better
+options: Hurricane (instant, X-cost, scales), Squall Line (same),
+Whiptongue Hydra (repeatable flying sweep with a 7/7 body), Plummet,
+Hornet Sting + Cauldron Familiar loops, etc.
+
+In Efreet tribal (a meme tribe with limited support), the Ifh-Biff is a
+flavor inclusion alongside Erhnam Djinn's Efreet siblings. The card pairs
+moderately well with indestructible-grant effects or toughness boosts -- a
++0/+2 anthem like Spidersilk Armor makes the Efreet a 3/3 that survives a
+single ping, and an indestructible-grant via Avacyn or Heroic Intervention
+turns the self-damage into a non-issue, making the repeatable 1-damage-to-
+all-fliers-and-players activation a genuine pressure source.
+
+Price: Reserved List Arabian Nights uncommon (Arabian Nights had a
+non-standard rarity structure; this card is one of the more available
+ones). Typically low- to mid-double-digit dollars for played copies.
+
+CONCLUSION
+----------
+Ifh-Biff Efreet is a quirky historical card whose effect is interesting
+in theory but poor in practice. The self-destruction problem and symmetric
+"any player" clause limit its competitive use, and modern alternatives like
+Hurricane and Whiptongue Hydra outclass it for the anti-flying role. Best
+treated as a flavor inclusion for Efreet/Djinn tribal or Arabian Nights
+tribute decks.
+
+Sources
+-------
+  * Scryfall, Ifh-Biff Efreet:
+    https://scryfall.com/search?q=%21%22Ifh-Biff+Efreet%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

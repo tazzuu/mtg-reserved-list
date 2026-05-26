@@ -1,0 +1,103 @@
+CATACOMB DRAGON
+===============
+
+CARD DETAILS
+------------
+Name:        Catacomb Dragon
+Mana Cost:   {4}{B}{B}
+Type:        Creature — Dragon
+Oracle Text: Flying
+             Whenever this creature becomes blocked by a nonartifact, non-Dragon creature, that creature gets -X/-0 until end of turn, where X is half the creature's power, rounded down.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Catacomb Dragon is a six-mana flying Dragon with a defensive combat
+trigger. Whenever it becomes blocked by a nonartifact, non-Dragon
+creature, that blocker gets -X/-0 until end of turn, where X is half
+that blocker's power (rounded down). The effect is automatic -- no
+opponent choice involved -- and the Dragon itself takes no penalty.
+
+The math: a blocker with power 2 or 3 loses 1 power (round down: 2/2 = 1,
+3/2 = 1). A power-4 or power-5 blocker loses 2 power. A power-6 or
+power-7 blocker loses 3 power. A power-8 or 9 blocker loses 4 power.
+The penalty scales linearly with the blocker's size, so big creatures
+take a big hit -- enough to flip many combat calculations in Catacomb
+Dragon's favor.
+
+Crucially, the trigger only fires when the Dragon BECOMES BLOCKED, not
+when it blocks. This is a one-way effect that punishes opponents who
+try to stop it in the air with a large flier. Artifact creatures and
+other Dragons are immune to the debuff, so the trigger goes off only
+against the "ordinary" blockers Catacomb Dragon is most likely to face.
+
+The -X/-0 is a power debuff only -- it does not affect toughness. Big
+creatures with high toughness can still soak the Dragon's 4 damage,
+but the Dragon takes less damage in return. Combined with flying, the
+Dragon is hard to interact with on the ground.
+
+Key strengths:
+  * Solid flying body for combat.
+  * Automatic power debuff on blockers reshapes combat math.
+  * No opponent choice -- the trigger is straightforwardly your
+    advantage.
+  * Dragon subtype for tribal builds, and Dragons themselves are
+    immune to the debuff (no friendly fire in dragon-mirror combat).
+  * Artifact creatures are also exempt, preserving a sensible carve-out.
+
+Mechanical drawbacks:
+  * Six mana ({4}{B}{B}) is a steep cost.
+  * Trigger only fires when BLOCKED, not when blocking -- so the
+    Dragon must attack into a blocker to benefit.
+  * -X/-0 hits power only, not toughness, so blockers with high
+    toughness still trade reasonably well.
+  * Damage from blockers can still kill the Dragon if they have enough
+    leftover power after the debuff.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Catacomb Dragon is a reasonable inclusion in mono-black Dragon tribal
+or black midrange Commander decks. The flying body is functional, and
+the automatic power-debuff trigger reliably softens blockers each time
+the Dragon swings in.
+
+Compared to modern black dragons, the rate is mid-tier. Bone Dragon,
+Souldrinker, and Drana, Liberator of Malakir all offer more aggressive
+options. But Catacomb Dragon has a unique combat-debuff trigger that
+nothing else exactly replicates.
+
+The exclusions are interesting: artifact creatures and Dragons are
+immune to the -X/-0 effect. This means Catacomb Dragon plays especially
+well in matchups against go-wide creature decks (token swarms, midrange
+creatures), while artifact-heavy decks (Karn, the Great Creator boards)
+and dragon mirrors blunt its impact.
+
+For Dragon tribal under The Ur-Dragon or O-Kagachi, Vengeful Kami,
+Catacomb Dragon is a defensible flex slot. Reserved List status keeps
+it cheap and unprinted, but it remains a flavorful and functional
+Mirage-era dragon.
+
+CONCLUSION
+----------
+Catacomb Dragon is a respectable mono-black flying threat whose combat
+trigger reliably weakens non-artifact, non-Dragon blockers by half
+their power. Niche but viable in Dragon tribal Commander, particularly
+against creature-heavy opposing boards. One of the more playable
+Mirage Reserved List dragons.
+
+Sources
+-------
+  * Scryfall, Catacomb Dragon:
+    https://scryfall.com/search?q=%21%22Catacomb+Dragon%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

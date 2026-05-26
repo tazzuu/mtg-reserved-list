@@ -1,0 +1,103 @@
+BAZAAR OF WONDERS
+=================
+
+CARD DETAILS
+------------
+Name:        Bazaar of Wonders
+Mana Cost:   {3}{U}{U}
+Type:        World Enchantment
+Oracle Text: When this enchantment enters, exile all graveyards.
+             Whenever a player casts a spell, counter it if a card with the same name is in a graveyard or a nontoken permanent with the same name is on the battlefield.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bazaar of Wonders is a five-mana World Enchantment that combines a one-
+shot graveyard reset with an ongoing "no duplicates" rule. On entry it
+exiles every graveyard. After that, whenever any player casts a spell,
+it is countered if either (a) a card with the same name is in a graveyard
+OR (b) a nontoken permanent with the same name is on the battlefield.
+Both clauses matter -- the on-battlefield half makes the lock active
+even before any graveyards have content, since any existing permanent
+locks out a second copy of the same spell.
+
+The card has two distinct functions. First, it is graveyard hate -- a
+one-shot exile of every graveyard simultaneously, including your own.
+Second, it is a Pithing Needle-style name-lock against the entire table:
+any nontoken permanent on the battlefield protects against duplicate
+casts, and any spell that resolves into the graveyard then locks itself
+out of being re-cast. In Commander where each table has ~15 mana rocks,
+4-6 Sol Rings, Counterspells, Swords to Plowshares, and Cyclonic Rifts,
+this rapidly devolves into a stax piece that prevents most common
+spells from being repeated.
+
+As a World Enchantment, only one Bazaar of Wonders can be on the
+battlefield at a time -- if a second one enters, the first is sacrificed.
+This is rarely relevant in singleton Commander but is part of the card's
+oracle text.
+
+Key strengths:
+  * One-shot mass graveyard exile on entry.
+  * Permanent counter-on-cast against any card already in a graveyard
+    or already represented by a nontoken permanent on the battlefield.
+  * "Nontoken permanent" clause means the lock starts working immediately
+    against staples like Sol Ring, Arcane Signet, and any commanders or
+    legendary creatures already in play.
+  * Five-mana cost is reasonable for a stax-style enchantment.
+
+Mechanical drawbacks:
+  * Symmetric -- locks you out of casting duplicates too, and exiles your
+    own graveyard on entry.
+  * Vulnerable to enchantment removal (Naturalize, Disenchant, Cyclonic
+    Rift, Krosan Grip).
+  * World Enchantment supertype means a second Bazaar would replace the
+    first, though this is rarely relevant in singleton formats.
+  * Doesn't stop tokens or unique-name spells from resolving.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bazaar of Wonders is a deeply interesting toolbox card for blue stax and
+control Commander decks. In an Esper, Grixis, or mono-blue pillowfort
+build, it doubles as graveyard hate and as a sweeping Counterbalance-
+style lock. The on-battlefield clause means it starts working immediately
+after resolution: any existing nontoken permanent locks out duplicate
+casts. After a few turns of normal play, the graveyard half kicks in
+hard against the common Commander cast list -- mana rocks, Counterspells,
+Swords to Plowshares, Cyclonic Rifts.
+
+The card pairs beautifully with self-mill enablers. Run a Hedron Crab,
+play out the early game grinding cards into your own graveyard, then
+slam Bazaar on turn five to exile everything and lock the table out of
+recasting any of those exiled names. With four players' graveyards
+included, the lock is comprehensive.
+
+It is a meta-call, not an auto-include. Against graveyard-heavy decks
+(Meren, Muldrotha, Karador) it is a sledgehammer. Against pure aggro or
+mono-color combo it is dead weight. Best slotted into 75% control shells
+in Commander pods where attrition matters.
+
+CONCLUSION
+----------
+Bazaar of Wonders is a unique five-mana World Enchantment stax piece
+that combines mass graveyard exile with a name-based counterspell lock
+checking both graveyards and the battlefield. Niche but strong in
+dedicated control or graveyard-hate Commander decks, especially those
+with self-mill enablers. Reserved List status keeps it from being widely
+adopted, but it remains a genuinely powerful, underexplored card.
+
+Sources
+-------
+  * Scryfall, Bazaar of Wonders:
+    https://scryfall.com/search?q=%21%22Bazaar+of+Wonders%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

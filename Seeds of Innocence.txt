@@ -1,0 +1,76 @@
+SEEDS OF INNOCENCE
+==================
+
+CARD DETAILS
+------------
+Name:        Seeds of Innocence
+Mana Cost:   {1}{G}{G}
+Type:        Sorcery
+Oracle Text: Destroy all artifacts. They can't be regenerated. The controller of each of those artifacts gains life equal to its mana value.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Seeds of Innocence is a three-mana green sorcery that destroys every artifact
+on the battlefield, with the catch that each controller gains life equal to
+the destroyed artifact's mana value. In an artifact-heavy meta the life gain
+is significant -- destroying a Sol Ring nets one life, a Mana Vault one,
+Gilded Lotus three -- but on big-mana artifacts the gain compounds quickly.
+
+The card is essentially Shatterstorm in green, a color that historically did
+not get sweeping artifact destruction. The life gain is the cost of
+expanding green's color pie.
+
+Key strengths:
+  * Three-mana mass artifact wipe in green.
+  * Hits all artifacts: mana rocks, equipment, artifact creatures.
+  * No regeneration clause -- old-school but still relevant against rare
+    regenerating artifact creatures.
+
+Mechanical drawbacks:
+  * Each controller, including opponents, gains life per artifact destroyed.
+  * Sorcery speed.
+  * Three mana, two green, modest color commitment.
+  * Sometimes the life gained is decisive (e.g., wiping a Darksteel Forge
+    deck's artifacts pays the opponent a lot of life).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Seeds of Innocence has real applications. Artifact ramp is
+universal, so wiping all artifacts is a high-impact effect. Green decks like
+Selvala, Heart of the Wilds, Gitrog Monster, or any mono-green stax shell
+appreciate having access to mass artifact removal. Compared to Bane of
+Progress (which hits enchantments too) and Creeping Corrosion (cheaper,
+mono-green at four), Seeds is competitive but loses to Bane of Progress in
+most slots.
+
+The life gain on each controller can actually backfire by extending the game
+for opponents running Sol Ring, Mana Crypt, and full ramp suites. In meta
+with heavy artifact decks (Urza, Lord High Artificer; Sydri; cEDH artifact
+shells) the life gained is a real cost.
+
+Still, the card has reprintable legacy and stays a flavorful pick.
+
+CONCLUSION
+----------
+Seeds of Innocence is one of green's earlier mass artifact removal spells, at
+the cost of granting life to artifact owners. It is a fair pick in green
+Commander decks expecting heavy artifact metas, though Bane of Progress and
+Creeping Corrosion are usually better. A solid Reserved List niche tool.
+
+Sources
+-------
+  * Scryfall, Seeds of Innocence:
+    https://scryfall.com/search?q=%21%22Seeds+of+Innocence%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

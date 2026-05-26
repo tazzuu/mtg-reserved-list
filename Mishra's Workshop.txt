@@ -1,0 +1,97 @@
+MISHRA'S WORKSHOP
+=================
+
+CARD DETAILS
+------------
+Name:        Mishra's Workshop
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add {C}{C}{C}. Spend this mana only to cast artifact spells.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mishra's Workshop is one of the most powerful lands ever printed. It is
+a legendary land that taps for {C}{C}{C} -- three colorless mana -- with
+the restriction that the mana can only be spent on artifact spells. The
+restriction is severe but irrelevant in any artifact-focused deck, where
+essentially every spell is an artifact.
+
+For context: most lands produce one mana. Sol Ring produces two. The
+Workshop produces three, on a permanent type that opponents have difficulty
+removing. In Vintage Workshop decks, the Workshop is the engine of
+"Shops" -- a tempo-based prison deck that ramps into Lodestone Golem,
+Wurmcoil Engine, and Sphere of Resistance effects far ahead of any fair
+deck's mana curve.
+
+Mechanically: one Workshop on turn 1 (off a Mox or with no other land)
+casts a 3-mana artifact on turn 1. This is comparable to Black Lotus
+in tempo terms, but Lotus is one-shot while the Workshop is permanent.
+Repeated activations across turns yield 3 artifact-restricted mana per
+turn for the entire game.
+
+Key strengths:
+  * 3 mana per tap from a land -- highest-yield land in Magic (tied
+    with Tolarian Academy's variable yield).
+  * Permanent (not one-shot like Black Lotus).
+  * Enables turn-1 artifact deployment that would otherwise require
+    turn 3.
+  * Foundational engine for Vintage Workshop / Shops decks.
+
+Mechanical drawbacks:
+  * Mana is restricted to artifact spells only.
+  * Vulnerable to land destruction (Wasteland, Strip Mine, Field of
+    Ruin).
+  * Legendary, so multiple copies are dead until the first is removed.
+  * Useless in non-artifact decks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+               decks.
+  * Legacy:    Banned.
+               Shops-style brews.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mishra's Workshop is one of the top Reserved List Commander cards for
+artifact-themed decks. In Urza, Lord High Artificer; Breya, Etherium
+Shaper; Sydri, Galvanic Genius; Daretti, Scrap Savant; or any artifact-
+combo / artifact-storm deck, the Workshop is essentially the closest
+thing to Black Lotus that the format allows.
+
+The 3-mana restriction is irrelevant in decks where the entire game plan
+is artifact spells. A typical Urza Commander deck running 30+ artifacts
+treats Workshop as a 3-mana ramp piece every turn, enabling explosive
+artifact deployment, Mox-style chains, and combo lines like Isochron
+Scepter + Dramatic Reversal + mana rocks.
+
+Compared to alternatives: there is no functional reprint of Mishra's
+Workshop. Ancient Tomb (2 colorless, 2 damage to controller) is the
+closest analog and is legal/affordable. Crystal Vein, Lotus Field, and
+City of Traitors provide bursts of mana but with significant drawbacks.
+Workshop's permanent 3-mana tap is unique.
+
+Price: Reserved List Antiquities rare, mid-four to high-four-figure
+dollars for played copies, low-five-figures for clean copies. Among the
+most expensive Reserved List cards behind the Power Nine and dual lands.
+
+CONCLUSION
+----------
+Mishra's Workshop is one of the strongest cards in Commander that is
+both legal and not banned. It is the defining mana piece for any
+artifact-themed deck, enabling explosive starts and consistent ramp into
+artifact combos. Price is the only barrier; for those who can afford it,
+Workshop is an auto-include in any serious artifact Commander build.
+
+Sources
+-------
+  * Scryfall, Mishra's Workshop:
+    https://scryfall.com/search?q=%21%22Mishra%27s+Workshop%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,120 @@
+PALINCHRON
+==========
+
+CARD DETAILS
+------------
+Name:        Palinchron
+Mana Cost:   {5}{U}{U}
+Type:        Creature — Illusion
+Oracle Text: Flying
+             When this creature enters, untap up to seven lands.
+             {2}{U}{U}: Return this creature to its owner's hand.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Palinchron is a seven-mana ({5}{U}{U}) 4/5 flier with two abilities that, in
+isolation, look modest and, in combination with the right lands, generate
+infinite mana.
+
+The enter-the-battlefield trigger untaps up to seven of your lands. If those
+seven lands produce seven or more mana, you have netted positive mana on the
+turn you cast Palinchron. Seven basic lands produce exactly seven mana, so
+casting Palinchron off seven basics breaks exactly even -- not impressive on
+its own. The trick is when those lands produce more than one mana each. With
+even one land that taps for two (Cabal Coffers, Gaea's Cradle, Nykthos,
+Ancient Tomb, an enchanted land with Wild Growth, etc.) you start netting
+real mana on entry.
+
+The second ability lets you bounce Palinchron to your hand for {2}{U}{U} --
+four mana. So the infinite loop requires that seven of your lands can
+produce at least eleven mana ({5}{U}{U} to recast plus {2}{U}{U} to bounce)
+of the right colors. You cast Palinchron, untap seven lands, float the
+surplus, bounce Palinchron, and repeat. Net result: infinite mana of
+whatever colors your lands produce.
+
+The classic enabler is High Tide, which doubles the mana your Islands
+produce; seven Islands under High Tide produce 14 mana, just enough to cover
+the {5}{U}{U} recast and the {2}{U}{U} bounce, netting nothing on the loop
+itself but enabling further pump with multiple High Tides or fewer Islands
+plus a doubler. Other infinite-mana lines: Palinchron + Phantasmal Image
+(or any clone) loops via legend-rule sacrifice triggers in Mnemonic Wall
+shells; Palinchron + Deadeye Navigator goes infinite by blinking Palinchron
+with the seven-land trigger, paying {1}{U} per blink to net six mana per
+cycle if your lands produce at least 7 mana of any type (very easy).
+
+Key strengths:
+  * Infinite mana with very modest land setups (High Tide, Cabal Coffers,
+    Gaea's Cradle, even Nykthos in mono-color).
+  * Trivially infinite with blink/flicker partners (Deadeye Navigator,
+    Brago, King Eternal; the latter does not target, sidestepping concerns).
+  * 4/5 flying is a real combat threat on top of being a combo piece.
+  * Self-bounces, so it dodges removal in response to entry (let entry
+    resolve, untap seven, then bounce).
+
+Mechanical drawbacks:
+  * Seven mana ({5}{U}{U}) is a real cost without acceleration.
+  * The self-loop now requires producing 11+ mana from seven lands, so
+    plain basics no longer suffice -- you genuinely need a doubler (High
+    Tide) or above-rate lands (Cabal Coffers, Gaea's Cradle, Nykthos,
+    Ancient Tomb).
+  * Blue-intensive: {5}{U}{U} to cast and {2}{U}{U} to bounce; mono-blue or
+    blue-heavy decks only for the self-loop, though splashes work for the
+    blink lines.
+  * Vulnerable to counterspells on the cast.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Palinchron is one of the most iconic infinite-mana engines in Commander
+history. It sees play across a wide spectrum of blue decks at high power
+tables. The two dominant archetypes:
+
+1) Mono-blue / blue-heavy big-mana shells (e.g., Urza, Lord High Artificer;
+   Talrand; Azami; Teferi, Temporal Archmage). High Tide plus Palinchron
+   is the engine that has won countless cEDH games since the format
+   stabilized. Wash a Cabal Coffers or Nykthos into a mono-blue deck via
+   Pact of the Mind or the like, and you do not even need High Tide.
+
+2) Blink commanders (Brago, King Eternal; Aminatou, the Fateshifter;
+   Roon of the Hidden Realm; Yarok, the Desecrator). Deadeye Navigator
+   "soulbonded" to Palinchron is the textbook two-card infinite-mana
+   combo in blue/green and blue/white shells.
+
+Palinchron also has the advantage of being a real card on its own: a
+seven-mana 4/5 flier that untaps your lands is essentially a "free spell"
+when you cast it off seven lands in a Bant ramp deck. Even in lower-power
+pods that ban infinite combos socially, Palinchron is a fine ramp payoff
+in any big-mana blue deck.
+
+The main practical obstacles are price (Reserved List, never functionally
+reprinted) and table calibration -- in many casual pods Palinchron is a
+signal that you intend to win on the spot, and tables may want to discuss
+it before the game.
+
+CONCLUSION
+----------
+Palinchron is one of the defining combo creatures of Commander. Between
+the High Tide line and the Deadeye Navigator blink line, it produces
+infinite mana with embarrassing ease and serves as a cornerstone of cEDH
+blue shells. Even outside combo, it is a strong ramp payoff and a 4/5
+evasive body. The only real barriers are the Reserved List price tag and
+the social weight of bringing infinite mana to the table. For any
+Commander player building a serious blue deck, Palinchron is a benchmark
+card -- powerful, iconic, and entirely legal.
+
+Sources
+-------
+  * Scryfall, Palinchron:
+    https://scryfall.com/search?q=%21%22Palinchron%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

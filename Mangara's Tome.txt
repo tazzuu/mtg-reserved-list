@@ -1,0 +1,106 @@
+MANGARA'S TOME
+==============
+
+CARD DETAILS
+------------
+Name:        Mangara's Tome
+Mana Cost:   {5}
+Type:        Artifact — Book
+Oracle Text: When this artifact enters, search your library for five cards, exile them in a face-down pile, and shuffle that pile. Then shuffle your library.
+             {2}: The next time you would draw a card this turn, instead put the top card of the exiled pile into its owner's hand.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mangara's Tome is a five-mana artifact that, on entering the battlefield,
+exiles five cards from your library into a face-down pile (which is itself
+shuffled, so the order is randomized at exile). Activating the Tome for {2}
+replaces your next would-be card draw this turn with putting the TOP card
+of the exiled pile -- a random card from your initial five -- into your
+hand.
+
+The card is a deferred mini-library. You pre-select five cards on the
+entering turn, but you do not get to choose which one comes back when you
+activate -- the pile is shuffled, so each activation pulls the top card
+of a randomized stack. Total cost: five mana to play, two mana per
+retrieval, and the retrieval consumes a draw that turn rather than adding
+one on top.
+
+The advantage is targeted POOL selection -- you pick the five cards when
+the Tome enters, so you can curate your toolbox in advance. The downside
+is that the pile is randomized after selection, so you cannot guarantee
+order. Compared to Sensei's Divining Top or Mystical Tutor, Mangara's Tome
+does not provide instant-speed top-of-deck access; it does give a curated
+five-card "second library" that you can draw from a piece at a time.
+
+The major disadvantage is the draw-replacement clause. The Tome does not
+add a card on top of your normal draw -- it REPLACES it. So in any turn
+you activate the Tome, you give up your natural draw step's card in
+exchange for a (random) one from the exile pile. Over five activations
+you have effectively converted five future draws into five randomized
+toolbox cards.
+
+Key strengths:
+  * Curated five-card pool selected at deck-builder's discretion.
+  * Five-mana cost is real but supportable in slow control or toolbox
+    decks.
+  * Repeatable {2}-to-retrieve activation.
+  * Five future toolbox cards are essentially "pre-tutored," even if their
+    order is randomized.
+
+Mechanical drawbacks:
+  * Slow -- one card per turn after a turn 5+ cast.
+  * Draw-replacement, not draw-on-top, so each activation costs you your
+    normal draw.
+  * The pile is shuffled at exile, so you don't choose the retrieval order.
+  * {2} per activation makes it mana-hungry to drain the pile.
+  * Vulnerable to artifact removal between cast and activations -- losing
+    it strands the entire exile pile out of the game.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mangara's Tome is a charming but slow Commander artifact in toolbox or
+slow-control decks. The five-card exile pile is essentially a curated
+"second library" -- you choose the five answers your deck most often
+needs, and over the next several turns you can pull them one at a time
+for {2} each.
+
+In a deck with broad situational answers (board wipes, counterspells,
+removal, combo pieces) the Tome lets you pre-select the right five tools
+for a long game, even if the random retrieval order is a real limitation.
+
+The competition is real. Sensei's Divining Top ({1}, tap-to-reorder
+top three) is faster, more flexible, and cheaper to cast. Mystic Remora
+taxes opponents and draws. Sylvan Library lets you draw three and keep
+one. All of those are stronger card-selection engines.
+
+Mangara's Tome's niche is the targeted-toolbox aspect plus its existence
+in colorless. It can slot into any deck, regardless of color identity,
+when the deckbuilder wants a curated five-card secondary library. Reserved
+List status keeps it niche, but the gameplay value is real for the right
+shell.
+
+CONCLUSION
+----------
+Mangara's Tome is a niche but legitimate card-selection artifact for slow
+Commander control or toolbox decks. The five-mana cost and {2}-per-retrieval
+random pool make it a real flex slot, with the draw-replacement clause as
+its main internal cost. Reserved List status preserves it as a specialty
+pick.
+
+Sources
+-------
+  * Scryfall, Mangara's Tome:
+    https://scryfall.com/search?q=%21%22Mangara%27s+Tome%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

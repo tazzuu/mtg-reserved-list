@@ -1,0 +1,88 @@
+HAND OF JUSTICE
+===============
+
+CARD DETAILS
+------------
+Name:        Hand of Justice
+Mana Cost:   {5}{W}
+Type:        Creature — Avatar
+Oracle Text: {T}, Tap three untapped white creatures you control: Destroy target creature.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hand of Justice is a five-mana 2/2 white Human Cleric with a powerful but
+expensive activated ability: tap three other white creatures plus itself
+to destroy any creature. The card is a "tribal sacrifice removal" piece
+-- it leverages white's natural creature density to convert four tapped
+creatures into removal on demand.
+
+In a white-weenie or token swarm context, the activation cost is
+trivial. A board with Soldier tokens, Citizens, or Spirit tokens can pay
+the four-tap cost and destroy a creature every turn the controller has
+the resources. Hand of Justice combines well with Glorious Anthem effects
+that boost the small creatures it relies on, since the Anthems compensate
+for the temporary loss of attackers.
+
+Key strengths:
+  * Repeatable creature removal on a permanent.
+  * Scales with white creature count.
+  * Synergizes with token-swarm white strategies.
+  * Doesn't target color-specific (any creature is destroyed).
+
+Mechanical drawbacks:
+  * Requires four total tapped creatures per activation.
+  * Sorcery-speed activation (summoning sick on cast).
+  * 2/2 body for five mana is a poor rate.
+  * Loses creatures' attack potential when activated.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a white-token Commander deck (Adeline, Resplendent Cathar; Heliod,
+Sun-Crowned; Sigarda, Heron's Grace; Brimaz, King of Oreskos), Hand of
+Justice is a real piece of repeatable creature removal. The four-creature
+tap cost is easily met by a board of Soldier or Spirit tokens.
+
+Compared to legal alternatives:
+  * Swords to Plowshares ({W}, instant, exile any creature -- THE white
+    removal staple).
+  * Path to Exile ({W}, similar with land for opponent).
+  * Skullbriar's Path (sorcery removal).
+  * Sun Titan / Reveillark (ETB-trigger value).
+  * Cathar's Crusade (counter-engine for token decks).
+
+Swords and Path are simply better one-shot removal. Hand of Justice's
+argument is REPEATABLE removal on a permanent -- one creature destroyed
+per turn, every turn, for the lifespan of the Hand and the token board.
+Over 5-6 turns, that's potentially 5-6 destroyed creatures -- significant
+value.
+
+In a slow control-token shell (Heliod / Soul Sisters lifegain;
+Mardu/Selesnya token swarm), Hand of Justice fits as a repeatable
+removal engine. In a fast aggressive shell, the tap cost slows down
+attacks and the card underperforms.
+
+CONCLUSION
+----------
+Hand of Justice is a legitimately useful repeatable creature-removal
+piece for white-token Commander decks. Has a real home in dedicated
+token-swarm shells where the four-creature tap cost is trivial.
+Outclassed by efficient single-shot white removal, but uniquely
+repeatable in its niche.
+
+Sources
+-------
+  * Scryfall, Hand of Justice:
+    https://scryfall.com/search?q=%21%22Hand+of+Justice%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

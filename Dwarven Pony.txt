@@ -1,0 +1,75 @@
+DWARVEN PONY
+============
+
+CARD DETAILS
+------------
+Name:        Dwarven Pony
+Mana Cost:   {R}
+Type:        Creature — Horse
+Oracle Text: {1}{R}, {T}: Target Dwarf creature gains mountainwalk until end of turn. (It can't be blocked as long as defending player controls a Mountain.)
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dwarven Pony is a 1/1 Horse for {R} with a Dwarf-tribal landwalk granter.
+For {1}{R} and a tap it grants mountainwalk to a target Dwarf for the
+turn, making that Dwarf unblockable as long as the defending player controls
+at least one Mountain.
+
+The card is exactly as narrow as it sounds: it requires (1) a Dwarf in your
+deck, (2) an opponent with a Mountain in play. In a mono-red mirror, the
+Pony enables aggressive damage. Against any non-Mountain-playing opponent it
+is blank for its activation. The 1/1 body itself is laughably small.
+
+Key strengths:
+  * One-mana cost makes it a turn-one play.
+  * Repeatable each turn.
+  * Dwarf-tribe flavor (rare in red).
+
+Mechanical drawbacks:
+  * Requires a Dwarf creature to target.
+  * Requires opponent Mountain to function.
+  * 1/1 body falls to anything.
+  * Two-mana activation cost is steep for a single-turn evasion grant.
+  * Mountainwalk is conditional and uncommon to encounter in most multi-
+    player Commander pods.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Modern Dwarf tribal is a viable Commander archetype thanks to Depala, Pilot
+Exemplar (Boros), Magda, Brazen Outlaw (mono-red Treasure-Dwarf combo), and
+the Lord of Shatterskull Pass / Pia Nalaar payoff line. In a Magda or Depala
+deck, Dwarven Pony is a defensible flavor inclusion: cheap to cast, recurs
+mountainwalk for tribe members, and feeds Magda's tap-Dwarves-for-Treasure
+trigger.
+
+That said, mountainwalk is generally a weak evasion ability in Commander
+because not every opponent runs Mountains. Effects like Spreading Seas or
+Geomancer's Gambit can fix opposing land types, but spending support slots
+just to enable the Pony is rarely correct. Better Dwarf payoffs exist:
+Magda herself, Embereth Shieldbreaker, Seasoned Pyromancer (with Dwarf
+synergies as a Human Shaman, though not strictly Dwarf), and so on.
+
+CONCLUSION
+----------
+Dwarven Pony is a flavorful, narrow Dwarf tribal helper. It is a fine
+inclusion in casual Dwarf Commander lists and a flavor pick in any
+mono-red tribal build, but it does not earn a slot in optimized play. A
+collectible-tier card whose only value is its tribal synergy.
+
+Sources
+-------
+  * Scryfall, Dwarven Pony:
+    https://scryfall.com/search?q=%21%22Dwarven%20Pony%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

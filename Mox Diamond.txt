@@ -1,0 +1,97 @@
+MOX DIAMOND
+===========
+
+CARD DETAILS
+------------
+Name:        Mox Diamond
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add one mana of any color.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mox Diamond is a zero-mana artifact that taps for one mana of any color, with
+the catch that it demands a land card be discarded as it enters or it goes
+straight to the graveyard (the modern Oracle uses a replacement effect on
+entry rather than a sacrifice trigger, but the practical result is the
+same: no land discarded means no Mox).
+In practice that means you trade a future land drop for an immediate, repeatable
+colored mana source on turn one. Because most decks naturally draw more lands
+than they need over the course of a game, exchanging a late-game topdeck for a
+turn-one colored rock is overwhelmingly profitable in fast formats.
+
+It belongs to the small family of "free Moxen" that have shaped Magic since Alpha
+-- Mox Pearl/Sapphire/Jet/Ruby/Emerald (the original five), Mox Diamond, Chrome
+Mox, Mox Opal, and Lotus Petal. Of these, Diamond is unique in that its cost is
+paid in cards-in-hand of a specific type (a land), which makes it brutally
+efficient in decks that play extra lands per turn (Life from the Loam, Crucible
+of Worlds, Exploration, Azusa, Lost but Seeking) or in decks that win before the
+"missing" land drop matters.
+
+Key strengths:
+  * Zero mana for a colored mana source -- enables turn-one plays that the
+    five-color manabase otherwise could not support.
+  * Any color, so it slots into any deck regardless of color identity.
+  * Synergizes with land-recursion engines that effectively refund the cost.
+  * Fixes color for greedy mana bases on turn one when fetchlands alone cannot.
+
+Mechanical drawbacks:
+  * Costs a card -- specifically a land card -- on entry; if you have none, you
+    lose the Mox entirely (the replacement effect sends it directly to your
+    graveyard).
+  * Bad in topdeck mode and in long games where every land matters.
+  * Vulnerable to artifact removal like any other rock.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Mox Diamond is one of the best non-Sol-Ring mana rocks available.
+It is a cEDH staple, appearing in essentially every blue, black, or multicolor
+combo deck where the goal is to win before turn five. Trading a land for a
+zero-mana colored source is a near-strict gain when the alternative is missing
+the third or fourth turn that ends the game. In Lands-based or Loam-style
+strategies the "cost" is fully refunded by Crucible of Worlds, Life from the
+Loam, Ramunap Excavator, or simply by playing the discarded land later from the
+graveyard via The Gitrog Monster, Titania, or similar engines.
+
+For casual Commander tables, Mox Diamond is a power-level signal. It accelerates
+the curve by a full turn and enables Sol-Ring-style explosive openers, so casual
+or "battlecruiser" pods often house-rule it out alongside Mana Crypt and the
+original Moxen. The card is also expensive in real dollars -- routinely
+$400-$700 at retail depending on printing -- because the Reserved List
+guarantees no functional paper reprint will ever exist. The recent Secret Lair
+Universes Beyond and From the Vault printings of the original five Moxen do not
+extend to Diamond.
+
+The closest legal substitutes a budget or casual Commander deck can run are
+Chrome Mox (Modern legal, exiles a colored card for an indelible cost), Mox
+Opal (Modern legal until it was banned; requires metalcraft), Mox Amber (Modern
+legal; only taps with a legendary out), and Lotus Petal (one-shot mana).
+
+CONCLUSION
+----------
+Mox Diamond is a top-tier Commander accelerator and a defining cEDH card. It is
+legal in Commander, Legacy, and Vintage, and unavailable to Modern or Pioneer
+because of its age and Reserved List status. Power-wise it is a
+strict upgrade over most fast mana for any deck willing to discard a land, and
+in land-recursion shells it pays for itself outright. The only real barriers to
+play are price and pod power level; the card itself is as strong as fast mana
+gets outside the Power Nine.
+
+Sources
+-------
+  * Scryfall, Mox Diamond:
+    https://scryfall.com/search?q=%21%22Mox%20Diamond%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

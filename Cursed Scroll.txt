@@ -1,0 +1,86 @@
+CURSED SCROLL
+=============
+
+CARD DETAILS
+------------
+Name:        Cursed Scroll
+Mana Cost:   {1}
+Type:        Artifact
+Oracle Text: {3}, {T}: Choose a card name, then reveal a card at random from your hand. If that card has the chosen name, this artifact deals 2 damage to any target.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cursed Scroll is one of the most iconic artifacts of the late 1990s. For one
+mana down and four mana per activation, it functions as a colorless,
+repeatable Shock -- 2 damage to any target -- conditioned on revealing the
+named card from your hand at random. In monochromatic decks, particularly
+those with a low curve and heavy redundancy (think 1990s mono-red Sligh or
+mono-white weenie decks), the "random card from hand" effectively becomes
+"name your most common card and hit it almost every time."
+
+Cursed Scroll dominated Standard during its legality and was a top constructed
+playable card for years. It rewards a focused, low-curve, narrow-card-pool
+deck and is essentially free reach against creatures and players. The fact
+that the damage is "to any target" means it can finish off opponents, kill
+planeswalkers, and pick off small creatures all from the same card.
+
+Key strengths:
+  * Colorless -- slots into any deck.
+  * Repeatable removal / reach.
+  * Damage to any target (creatures, planeswalkers, players).
+  * Cheap to cast at one mana; activation is the real cost.
+
+Mechanical drawbacks:
+  * The "reveal at random" clause is a real probabilistic cost in any deck
+    that isn't heavily redundant.
+  * Costs four mana per activation -- not cheap in tempo terms.
+  * 2 damage is meaningful but small in formats with 20+ life.
+  * Easy to disrupt with hand-attack or artifact removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Cursed Scroll is largely a nostalgia card. The
+fundamental issue is the random-reveal clause in a 100-card singleton format.
+By construction, Commander decks have nearly no card redundancy -- you can't
+run four copies of anything -- so the probability of revealing a named card
+at random from your hand is generally near zero unless you're running
+heavy tutoring or your hand has shrunk to a single card.
+
+There are narrow build-arounds: if you're playing a hyper-low-curve deck and
+get to one or two cards in hand, Cursed Scroll's hit rate becomes nontrivial.
+Empty-hand strategies (madness, hellbent payoffs) can also configure
+themselves to leverage the activation when their hand is fully spent on one
+card. But these are corner cases, and most modern Commander pingers
+(Walking Ballista, Hangarback Walker, Pestilence) are more efficient and
+reliable.
+
+Cursed Scroll has historical and nostalgic appeal, but Commander is structurally
+the wrong format for its activation cost. It works far better in 60-card,
+high-redundancy constructed environments -- where, of course, it isn't legal.
+
+CONCLUSION
+----------
+Cursed Scroll is one of the most iconic Reserved List artifacts and a
+legendary card in Magic's competitive history. In modern Commander, however,
+the random-reveal clause makes it inconsistent -- a singleton format is
+basically the worst possible environment for the card. Include it for
+nostalgia or in a deck specifically built to shrink the hand; otherwise,
+better options exist.
+
+Sources
+-------
+  * Scryfall, Cursed Scroll:
+    https://scryfall.com/search?q=%21%22Cursed+Scroll%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

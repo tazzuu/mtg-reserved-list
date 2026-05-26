@@ -1,0 +1,105 @@
+IMPRISON
+========
+
+CARD DETAILS
+------------
+Name:        Imprison
+Mana Cost:   {B}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             Whenever a player activates an ability of enchanted creature with {T} in its activation cost that isn't a mana ability, you may pay {1}. If you do, counter that ability. If you don't, destroy this Aura.
+             Whenever enchanted creature attacks or blocks, you may pay {1}. If you do, tap the creature, remove it from combat, and creatures it was blocking that had become blocked by only that creature this combat become unblocked. If you don't, destroy this Aura.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Imprison is a one-mana ({B}) black Aura that pressures an enemy creature in
+two narrow ways. First, whenever a player activates a non-mana activated
+ability of the enchanted creature that has {T} in its cost, you may pay {1}
+to counter it; if you don't, destroy this Aura. Second, whenever the
+enchanted creature attacks or blocks, you may pay {1} to tap it and remove
+it from combat (also unblocking any creatures it was singly blocking); if
+you don't, destroy this Aura.
+
+The card is not a true general lock -- it specifically polices tap-based
+activated abilities and combat. It does nothing against spells targeting
+the creature, untap-cost abilities, mana abilities, static abilities, or
+triggered abilities. Every relevant trigger forces a "pay {1} or destroy
+this Aura" choice, so if you ever can't or won't pay, the lock self-removes
+rather than persisting.
+
+Key strengths:
+  * Cheap entry cost ({B}) for a recurring soft-lock on a single key
+    creature.
+  * Counters tap-activated abilities -- shuts off creatures like Royal
+    Assassin, Maze of Ith targets, Bottle Gnomes-style sac engines, etc.
+  * Removing the creature from combat after declaring it attacks or blocks
+    can blow out an opponent's combat math, especially when it unblocks
+    creatures it was solo-blocking.
+  * Black is normally short on combat-prevention tools, so this is unusual
+    color-pie space.
+
+Mechanical drawbacks:
+  * Recurring mana cost of {1} per trigger drains your mana over time, and
+    failing to pay (or not wanting to) immediately destroys the Aura.
+  * Doesn't counter spells -- only activated abilities with {T} in their
+    cost.
+  * Doesn't stop static abilities, untap-cost abilities, or mana abilities.
+  * Aura is fragile -- enchantment removal kills it, and opponents can
+    destroy their own creature with a Doom Blade or similar to take it
+    with them.
+  * On attack/block, the creature is only removed from that combat -- it
+    untaps normally and can repeat the cycle next turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Imprison is banned in Commander, Legacy, and Vintage (Reserved List
+ante-related lineage banlist holdover), so the card is unplayable in any
+sanctioned format. The discussion below is purely academic.
+
+In any casual or unsanctioned setting that allowed it, Imprison would still
+be a narrow soft-lock Aura. The recurring {1} cost is comparatively cheap,
+but the trigger set is very specific: only tap-cost non-mana activated
+abilities and combat attempts. It does not interact with spells, ETB
+triggers, or untap-cost abilities, and any time you decline to pay or
+cannot pay, the Aura self-destructs.
+
+Cheaper-to-maintain or more comprehensive enchantment-based answers include
+Pacifism (1W, can't attack or block, no mana cost ongoing), Arrest (2W,
+adds activated abilities), Faceless Butcher / Banisher Priest effects
+(exile the creature entirely), and Lignify (1G, becomes a 0/4 Treefolk
+with no abilities). All of these are stronger and require no recurring
+mana, and Pacifism, Arrest, and Lignify in particular don't fall off as
+soon as the controller stops paying.
+
+Imprison's unique selling point is the combat removal-from-combat clause,
+which can break a combat step in a way Pacifism cannot replicate (Pacifism
+prevents attacks entirely; Imprison waits until the attack is declared and
+then yanks the creature back). That subtle distinction has narrow value in
+edge-case combat tricks but is overshadowed in nearly all play patterns.
+
+CONCLUSION
+----------
+Imprison is a flavorful, complex, narrow black Aura that polices tap-cost
+activated abilities and combat declarations through a pay-{1}-or-die-back
+mechanism. It is banned in Commander, Legacy, and Vintage, which removes
+it from any competitive consideration. Even if legal it would be outclassed
+by Pacifism, Arrest, Lignify, and Faceless Butcher for ongoing creature
+neutralization. Reserved-List collector's piece with no playable home.
+
+Sources
+-------
+  * Scryfall, Imprison:
+    https://scryfall.com/search?q=%21%22Imprison%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

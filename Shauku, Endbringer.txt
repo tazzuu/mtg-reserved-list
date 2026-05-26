@@ -1,0 +1,113 @@
+SHAUKU, ENDBRINGER
+==================
+
+CARD DETAILS
+------------
+Name:        Shauku, Endbringer
+Mana Cost:   {5}{B}{B}
+Type:        Legendary Creature — Vampire
+Oracle Text: Flying
+             Shauku can't attack if there's another creature on the battlefield.
+             At the beginning of your upkeep, you lose 3 life.
+             {T}: Exile target creature and put a +1/+1 counter on Shauku.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Shauku, Endbringer is a seven-mana ({5}{B}{B}) 5/5 mono-black legendary
+Vampire with flying, a self-limiting can't-attack clause, a 3-life-per-
+upkeep drain on its controller, and a tap ability that EXILES a target
+creature and grows Shauku with a +1/+1 counter. The body is acceptable
+for the cost, the tap ability is one of the cleanest pieces of
+recurring exile-based removal in mono-black, and Shauku grows every
+time she fires it.
+
+The mechanical centerpiece is the tap ability: exile any creature, with
+no restriction on power, toughness, or controller, and Shauku gets
++1/+1 in the bargain. Over five activations she's a 10/10 flier with
+five permanent answers behind her. Unlike a -2/-2 ping or destruction,
+the exile bypasses indestructibility, regeneration, and death triggers
+-- a strict upgrade on quality.
+
+The downside clauses are severe. "Shauku can't attack if there's
+another creature on the battlefield" means she cannot push damage in
+any normal multiplayer board state -- attack is effectively only
+available after a one-sided board wipe or in a heads-up scenario with
+no other creatures in play. The 3-life-per-upkeep drain compounds
+across long games: ten turns of upkeep cost 30 life, which in
+Commander is most of a 40-life total.
+
+Key strengths:
+  * Recurring exile-based creature removal that bypasses
+    indestructibility and death triggers.
+  * Grows with each use ({T} adds +1/+1 to Shauku).
+  * Flying body for 5/5 base.
+  * Legendary, so eligible as a commander; Vampire tribal-compatible.
+  * Mono-black color identity ({B} only) -- plays in any black-inclusive
+    Commander deck.
+
+Mechanical drawbacks:
+  * Seven mana is slow -- you reach Shauku late, often turn 6-7
+    earliest.
+  * Cannot attack while any other creature exists on the battlefield --
+    a brutal restriction that essentially turns her into a tap-removal
+    machine only.
+  * 3 life per upkeep is a fixed ongoing drain.
+  * Tap activation means one removal per turn cycle absent untap effects.
+  * No protection beyond flying; spot removal ends her.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a commander, Shauku is profoundly under-supported by modern design.
+Edgar Markov, Olivia Voldaren, Strefan, and similar vampire commanders
+all provide better tribal upside without the seven-mana cost, can't-
+attack restriction, and ongoing 3-life upkeep. As a 99 in a vampire,
+control, or removal-heavy mono-black deck, Shauku is a niche but
+unusually powerful piece of recurring exile removal -- comparable to
+Cavalier of Night or Massacre Wurm in role but with repeatable exile
+attached.
+
+The 3-life-per-upkeep drain pairs well with lifegain support (Whip of
+Erebos, Vito, Thorn of the Dusk Rose) and with effects that turn life
+loss into resource (K'rrik, Son of Yawgmoth -- pay life instead of
+black mana; Bolas's Citadel). The can't-attack restriction is the
+hardest drawback to mitigate: you'd need an effect that removes Shauku's
+own restrictive text, or you accept Shauku as a purely defensive utility
+piece rather than a beatdown threat.
+
+Tap-doubling effects (Thousand-Year Elixir, Magewright's Stone,
+Intruder Alarm) let Shauku exile multiple creatures per turn, snowballing
+both her +1/+1 counters and her removal output. Vehicle / animation
+tricks that "grow" her further (Cathars' Crusade, Ozolith) compound the
+counter accumulation.
+
+Still, the card is a relic of an era when seven-mana legends with stacked
+downside clauses were normal. Modern Commander has better mono-black
+legends in every slot for a primary commander, but Shauku has a real
+role as a 99 in dedicated mono-black removal/control shells.
+
+CONCLUSION
+----------
+Shauku, Endbringer is a flavorful, niche-but-real mono-black legend.
+Her tap-to-exile-and-grow ability is genuinely strong recurring removal;
+the seven-mana cost, can't-attack restriction, and 3-life-per-upkeep
+drain mean she shines as a control-style piece in the 99 rather than as
+a commander or beatdown threat. A flavorful Reserved List pick for
+mono-black control or vampire flavor builds.
+
+Sources
+-------
+  * Scryfall, Shauku, Endbringer:
+    https://scryfall.com/search?q=%21%22Shauku%2C+Endbringer%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,116 @@
+HEAT STROKE
+===========
+
+CARD DETAILS
+------------
+Name:        Heat Stroke
+Mana Cost:   {2}{R}
+Type:        Enchantment
+Oracle Text: At end of combat, destroy each creature that blocked or was blocked this turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Heat Stroke is a three-mana red enchantment whose end-of-combat trigger
+destroys every creature that participated in a block this turn -- both the
+blocker AND the attacker that was blocked. Crucially, the modern oracle
+hits BOTH sides of the fight, not just the blocker. Any combat that
+involves a block ends with everyone in the fight in the graveyard, with
+the sole exception of indestructible or otherwise protected creatures.
+
+This is enormously punishing in both directions. Attackers think twice
+about swinging into open boards, since any blocker triggers a mutual wipe
+of attackers and blockers. Defenders think twice about blocking, since
+their blocker dies along with whatever it tried to stop. The most stable
+play pattern in a Heat Stroke environment is for everyone to NOT block at
+all -- accept the damage and skip the mutual sacrifice.
+
+Note: the destruction happens at end of combat (the step after combat
+damage resolves), so combat damage still happens normally first. Heat
+Stroke doesn't prevent combat damage; it just wipes everyone who fought.
+A blocker that destroys an attacker through combat damage still dies to
+Heat Stroke; an attacker that survived being blocked because its blocker
+was undersized also dies. Damage triggers, deathtouch, and lifelink all
+resolve before the destruction.
+
+Unblocked attackers are SAFE from Heat Stroke -- the trigger only hits
+creatures that "blocked or were blocked." Creatures that attacked but
+weren't blocked, and creatures that sat back as non-blockers, are
+untouched.
+
+Key strengths:
+  * Punishes blocking on both sides: blockers AND attackers die.
+  * Makes unblocked attacks the only safe form of combat -- favors
+    evasive aggressive decks (flyers, unblockable creatures).
+  * Pairs beautifully with go-wide aggressive red decks that can flood
+    the board and force opponents into bad blocking choices.
+  * Stacks with sweepers like Stensia Masquerade and other punishment
+    enchantments for a "no creatures allowed in combat" lock.
+
+Mechanical drawbacks:
+  * Symmetrical and brutal -- if you ever need to block, you lose your
+    blocker and the attacker (which may be a wash, but it's still mutual
+    destruction).
+  * Three mana on an enchantment that does nothing on the turn it
+    enters is a tempo hit.
+  * If opponents have indestructible creatures, the asymmetry flips
+    against you.
+  * Destroys YOUR attackers if any of them are blocked -- aggressive
+    swings need to be carefully sized to expect chump-blocks.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Heat Stroke's natural home is a red aggressive Commander deck with
+heavy evasion, where your attackers are flying / unblockable / menacing
+and rarely get blocked, while opponents' attackers must commit to
+blocks (which now kill the attackers too). In a flying-tribal deck
+(Niv-Mizzet, Parun; Ojer Pakpatiq; the Locust God in flying mode), Heat
+Stroke turns the air war into a one-sided slaughter.
+
+It also pairs powerfully with indestructible creatures or creatures with
+protection. If your team can survive the end-of-combat destruction (via
+Avacyn, Angel of Hope; Heroic Intervention; Boros Charm; Selfless
+Spirit), then attacking into blockers becomes a one-sided sweeper --
+your attackers walk away, theirs don't.
+
+Compared to Goblin War Drums, Falter, and other "can't block" effects,
+Heat Stroke is more punishing but less reliable -- opponents can simply
+not block, which negates the entire effect. The card works best when
+opponents are FORCED to block (Lure-style effects, big incoming damage
+they can't take, or commander damage threats that have to be stopped).
+
+In a Krenko, Mob Boss or Purphoros, God of the Forge token swarm, Heat
+Stroke creates a brutal combat math: opponents either eat lethal damage
+from the swarm or block and lose creatures AND watch your swarm die too.
+Often the result is heavy face damage either way.
+
+Bear in mind the symmetric attacker-destruction. Your own attacking
+creatures die if blocked, so the trick is to attack with more creatures
+than your opponents can block, ensuring some get through unblocked
+(which also benefits your aggro plan).
+
+CONCLUSION
+----------
+Heat Stroke under modern oracle is a brutal, double-sided combat
+punishment enchantment that destroys both blockers and attackers in any
+blocked fight. It rewards evasive aggression and indestructible / protect
+shells; it punishes ground-stall and creature trading. A flavorful and
+genuinely powerful piece for red aggro Commander, with the caveat that
+its symmetry is steep. Reserved List, on-theme, and underrated.
+
+Sources
+-------
+  * Scryfall, Heat Stroke:
+    https://scryfall.com/search?q=%21%22Heat+Stroke%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

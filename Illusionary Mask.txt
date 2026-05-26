@@ -1,0 +1,98 @@
+ILLUSIONARY MASK
+================
+
+CARD DETAILS
+------------
+Name:        Illusionary Mask
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {X}: You may choose a creature card in your hand whose mana cost could be paid by some amount of, or all of, the mana you spent on {X}. If you do, you may cast that card face down as a 2/2 creature spell without paying its mana cost. If the creature that spell becomes as it resolves has not been turned face up and would assign or deal damage, be dealt damage, or become tapped, instead it's turned face up and assigns or deals damage, is dealt damage, or becomes tapped. Activate only as a sorcery.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Illusionary Mask is one of the most notoriously rules-tangled cards in Magic
+history. The Alpha-era version had templating so opaque that the card
+effectively functioned differently in different rules eras, and even the
+modern oracle wording continues to generate confusion. The current functional
+read is: as a sorcery, pay any amount of mana into the {X} cost, then choose a
+creature card in your hand whose mana cost could be paid by some portion (or
+all) of that {X} mana. You may then cast that card face down -- without
+paying its mana cost -- as a 2/2 creature spell. If the resulting face-down
+creature would deal or be dealt damage, or become tapped, it is turned face
+up first and then does so as the original card.
+
+The combo potential historically lived in pairing Illusionary Mask with very
+expensive creatures that you sneak in face-down for a fraction of their cost,
+then flip face up via damage or tapping. A face-down Phyrexian Dreadnought
+(12/12 trample for {1}, with a "sacrifice creatures totaling 12 power" entry
+trigger) is the canonical Vintage interaction -- by casting Dreadnought face
+down via the Mask, you skip the ETB sacrifice trigger because the face-down
+spell is being cast as a generic 2/2 without its original abilities, and a
+later flip from combat damage gives you the 12/12 without the cost.
+
+Key strengths:
+  * Cheats on mana cost dramatically: the chosen creature is cast without
+    paying its mana cost. The mana you spend on {X} only has to be a payment
+    that could theoretically have paid for the card's cost, which is a much
+    weaker constraint than actually paying it.
+  * Hides creature identity from opponents -- face-down creatures are not
+    publicly known, so opponents must guess whether to spend removal.
+  * Bypasses ETB triggers on the creature, which is the famous Dreadnought
+    interaction, because the face-down spell has no abilities while face down.
+
+Mechanical drawbacks:
+  * Mechanically obscure rules; modern judges and players need to consult the
+    Comprehensive Rules to adjudicate corner cases.
+  * Requires a specific deck-building shell to exploit (Dreadnought / large
+    creatures with downside ETBs).
+  * The activation is sorcery-speed, so you cannot ambush at instant speed.
+  * Face-down creatures are vanilla 2/2s while down, so any combat with a
+    3-power blocker forces an unfavorable flip-and-die for many targets.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Illusionary Mask is legal in Commander but largely a curiosity. The strongest
+legal combo home -- Phyrexian Dreadnought ETB-bypass -- is technically legal,
+and Dreadnought decks with Illusionary Mask and other ETB-skipping enablers
+exist in Legacy. In Commander, the density of removal and the multiplayer
+politics dilute the combo significantly: the sorcery-speed activation telegraphs
+the play, a face-down 2/2 still trades down to common removal, and unmasking a
+Dreadnought into a table where two opponents have removal up is risky.
+
+Compared to legal cheat-into-play effects -- Sneak Attack, Through the Breach,
+Show and Tell, Quicksilver Amulet, Elvish Piper, Aether Vial -- Illusionary
+Mask is mechanically the least efficient. Aether Vial is the closest
+spiritual cousin (cheating creatures onto the battlefield by mana value),
+and it is dramatically more played in Commander.
+
+The card's home in 2026 is in dedicated Phyrexian Dreadnought brews, in
+flavor-driven "Alpha artifact tribal" decks, and in Reserved List collectors'
+shelves. Prices remain elevated (multiple hundreds of dollars for played
+copies) because of historical and rules-curiosity demand more than competitive
+demand.
+
+CONCLUSION
+----------
+Illusionary Mask is a legal, mechanically obscure Alpha artifact whose only
+real competitive niche -- the Dreadnought ETB-bypass combo -- is a fragile,
+deck-defining build that does not translate well into the multiplayer
+environment of Commander. A flavor pick and a Reserved List collectible, not a
+serious Commander inclusion outside of dedicated Dreadnought tribal.
+
+Sources
+-------
+  * Scryfall, Illusionary Mask:
+    https://scryfall.com/search?q=%21%22Illusionary+Mask%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

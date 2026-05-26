@@ -1,0 +1,80 @@
+GRAVE ROBBERS
+=============
+
+CARD DETAILS
+------------
+Name:        Grave Robbers
+Mana Cost:   --
+Type:        Card
+Oracle Text: (Theme color: {B}.)
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+The Scryfall entry for "Grave Robbers" returned by current data shows
+no mana cost, no game type line, and only a "(Theme color: {B}.)"
+annotation -- indicating that the printing being referenced here is an
+art-only / non-game variant or that no playable face matches the
+original Grave Robbers identifier. As shown, this entry does not
+represent a castable Magic card and has no game-relevant text to
+analyze.
+
+The original Grave Robbers from The Dark (1994) was a black creature
+with a repeatable artifact-reanimation ability. That printing remains
+on the Reserved List. The card data displayed above does not, however,
+match that printing in mana cost, type line, or oracle text, so
+analysis of effects, viability, and competitive context cannot be
+performed against the entry as listed.
+
+Key strengths:
+  * The Dark printing is a Reserved List card -- collector value is
+    preserved.
+  * Theme color black, indicating the historical card's color
+    identity.
+
+Mechanical drawbacks:
+  * The entry as listed contains no game-relevant rules text.
+  * No mana cost listed, so it cannot be cast as shown.
+  * No creature, artifact, or other permanent type to interact with.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Not legal.
+  * Legacy:    Not legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Not legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+With the entry as listed (no mana cost, no game type, no oracle text
+beyond a theme-color annotation), Grave Robbers cannot be evaluated as
+a Commander inclusion. The card cannot legally be cast or played as a
+game piece based on the data shown.
+
+The original The Dark printing of Grave Robbers, if treated as a
+historical Reserved List collectible, has flavor and collector value
+but no current competitive standing -- it is not legal in any
+sanctioned format per the legality block above.
+
+For collectors, Grave Robbers remains a Reserved List Dark-set card
+with the typical price floor of unreprintable old-frame rares. For
+players seeking actual game effects, this listing provides no
+information to act on.
+
+CONCLUSION
+----------
+The current Scryfall data for Grave Robbers reflects a non-game or
+art-only entry rather than a playable card face. Reserved List
+collector value is intact for the historical The Dark printing.
+Without castable mana cost or game text, the listing as shown is not
+playable in any format.
+
+Sources
+-------
+  * Scryfall, Grave Robbers (The Dark):
+    https://scryfall.com/search?q=%21%22Grave+Robbers%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,81 @@
+SERRA'S SANCTUM
+===============
+
+CARD DETAILS
+------------
+Name:        Serra's Sanctum
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: {T}: Add {W} for each enchantment you control.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Serra's Sanctum is the white "cycle partner" of Gaea's Cradle and Tolarian
+Academy: a legendary land that taps for an unbounded amount of mana keyed to a
+permanent type you control. Where Cradle counts creatures and Academy counts
+artifacts, Sanctum counts enchantments. In a dedicated enchantress deck, the
+land routinely produces five, six, or more white mana off a single tap, fueling
+huge enchantment-based turns.
+
+The card is intimately tied to the Enchantress archetype that exists in nearly
+every constructed format. Argothian Enchantress, Mesa Enchantress, Verduran
+Enchantress, Eidolon of Blossoms, Setessan Champion, and Sythis, Harvest's Hand
+all draw cards off enchantment casts, so Sanctum's white mana powers the very
+engine that adds more enchantments and thereby grows Sanctum further.
+
+Key strengths:
+  * Scaling white mana on a free, untapped legendary land.
+  * Pairs naturally with Enchantress card-draw engines.
+  * Enables explosive turns with Replenish, Open the Vaults, and Sigil of the
+    Empty Throne.
+  * Strong with Solemnity / Starfield of Nyx-style enchantment combo lines.
+
+Mechanical drawbacks:
+  * Dead in any deck not built around enchantments.
+  * Legendary.
+  * Vulnerable to land destruction and Wasteland.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Serra's Sanctum is a staple of Commander enchantment decks. Sythis, Harvest's
+Hand; Tuvasa the Sunlit; Estrid, the Masked; Daxos the Returned; Zur the
+Enchanter; and countless casual enchantment-tribal builds all want this land.
+It functions exactly like Cradle does for creature decks -- a single land that
+turns the deck's own engine into a mana engine.
+
+In cEDH, Sanctum sees less play than Cradle simply because dedicated enchantment
+combos are less common at the top tables, but in mid-power and high-power
+casual Commander it is a defining card. The biggest constraint is its price tag
+-- it is a Reserved List rare from a 1998 set with a single mainstream printing,
+so legitimate copies cost several hundred dollars at minimum.
+
+There is no functional reprint and no paper substitute that comes close. Sanctum
+Weaver (Modern Horizons 2) is an aura-on-creature analog that taps for green
+mana per enchantment, but it dies to creature removal and lacks the unmatched
+durability of a land.
+
+CONCLUSION
+----------
+Serra's Sanctum is a powerful, legal, and singular card. In any Commander deck
+where the average enchantment count climbs above six or seven, Sanctum is among
+the strongest mana sources available. Its Reserved List status keeps it scarce
+and expensive, but the card is fully Commander-legal and remains the gold
+standard for enchantment-deck ramp.
+
+Sources
+-------
+  * Scryfall, Serra's Sanctum:
+    https://scryfall.com/search?q=%21%22Serra%27s+Sanctum%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

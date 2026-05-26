@@ -1,0 +1,83 @@
+KAERVEK'S SPITE
+===============
+
+CARD DETAILS
+------------
+Name:        Kaervek's Spite
+Mana Cost:   {B}{B}{B}
+Type:        Instant
+Oracle Text: As an additional cost to cast this spell, sacrifice all permanents you control and discard your hand.
+             Target player loses 5 life.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Kaervek's Spite is one of the most extreme cards in Magic. For three black mana
+plus the controller's entire board, entire hand, and five life, a target player
+loses five life. The card is essentially a "scorched earth" finisher: in
+exchange for losing everything, deal five damage to one opponent.
+
+This is a Reserved List icon for its melodrama: a card where the controller
+willingly destroys their own position to take an opponent down with them.
+
+Key strengths:
+  * Targets any player, so it can be aimed at a teammate or used politically.
+  * Instant speed -- can be held up.
+  * Uncounterable in effect (the additional costs are paid before targets
+    resolve, but the spell itself is a normal instant -- can still be
+    counterspelled).
+  * Combines with graveyard payoffs (Yawgmoth's Will replay; dredge fuel;
+    self-mill triggers; Underworld Breach later) so the cost can be turned
+    into value with the right shell.
+
+Mechanical drawbacks:
+  * Sacrifices ALL permanents (lands included) and discards the entire hand
+    -- catastrophic resource loss.
+  * Five life on top of the resource loss.
+  * Only five damage in return -- in Commander, that's 5/40 of one opponent's
+    life total, often not enough to finish them.
+  * Three colored mana sources required.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Kaervek's Spite is a flavor pick more than a competitive choice. In a typical
+Commander game, blowing up your board, hand, and life to deal five damage is
+a bad trade -- opponents start at 40 life, and you have multiple opponents.
+
+Where it can shine: as a "spite" finisher in mono-black decks that have a
+single opponent left at five or fewer life. As a one-shot grief tool in
+political/chaos pods. As a graveyard-loading spell in self-mill / dredge
+decks (Muldrotha, the Gravetide; Karador, Ghost Chieftain; Anje Falkenrath
+discard) where dumping the entire hand and board into the graveyard is
+actually a benefit -- but in those decks there are much better mass-self-mill
+options.
+
+It also has a small home in Yawgmoth's Will style "burn the board, then bring
+it all back" plays, but Yawgmoth's Will is itself banned in Commander.
+
+cEDH does not use this card.
+
+CONCLUSION
+----------
+Kaervek's Spite is an iconic Reserved List flavor piece, beloved for its
+"go down swinging" theme but mechanically inefficient. It can serve as a
+spite finisher or as graveyard-loading fuel in dedicated builds, but almost
+no deck wants this effect at the cost. A collector's card more than a play
+piece.
+
+Sources
+-------
+  * Scryfall, Kaervek's Spite:
+    https://scryfall.com/search?q=%21%22Kaervek%27s%20Spite%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

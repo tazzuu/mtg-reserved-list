@@ -1,0 +1,102 @@
+REVERBERATION
+=============
+
+CARD DETAILS
+------------
+Name:        Reverberation
+Mana Cost:   {2}{U}{U}
+Type:        Instant
+Oracle Text: All damage that would be dealt this turn by target sorcery spell is dealt to that spell's controller instead.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Reverberation is a four-mana blue instant that redirects all damage from
+a target sorcery spell back at that spell's controller. It is a one-shot
+"deal it back to them" reactive spell, but unlike most damage-redirect
+effects which target a single source one time, Reverberation captures
+EVERY damage event from the chosen sorcery for the entire turn.
+
+The premier application is against burn-style X-sorceries. A
+Fireball-style spell, Earthquake, Crater Hellion, Comet Storm, or any
+mass-damage sorcery cast by an opponent simply backfires onto the
+caster. Importantly, the redirect captures damage dealt to multiple
+players or creatures -- so a Fireball aimed at all opponents is redirected
+to deal its full damage to its caster (a single source's damage hits
+multiple targets, all redirected back).
+
+The spell's awkward aspects are real. It only redirects damage from
+sorcery spells, not instants and not creature abilities. Many of the
+most efficient burn spells in Magic are instants (Lightning Bolt,
+Searing Blaze, Earthquake variations), which Reverberation cannot
+touch. In a Commander format dominated by Cyclonic Rift, Toxic Deluge,
+and creature-based mass damage, the windows where Reverberation
+actually fires are narrow.
+
+Key strengths:
+  * Redirects ALL damage from a target sorcery this turn -- not just
+    the first instance, not just one source.
+  * Instant speed, used reactively.
+  * Blue color identity opens it to UB, UW, UG, UR, and beyond.
+  * Particularly punishing against X-sorcery burn finishers.
+
+Mechanical drawbacks:
+  * Four mana ({2}{U}{U}) is steep for a reactive, conditional spell.
+  * Only redirects damage from a target SORCERY -- instants, creature
+    activated abilities, and triggered abilities are unaffected.
+  * If no opponent casts a damage-dealing sorcery, Reverberation is a
+    dead card.
+  * Blue traditionally has stronger answers to sorcery threats
+    (Counterspell, Force of Will) at less mana and broader application.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Reverberation is a niche reactive piece for blue or blue-containing
+Commander decks expecting opposing damage-dealing sorceries. In a
+metagame featuring burn-style finishers (Banefire, Comet Storm, Crater
+Hellion, Earthquake-variants), Reverberation can win games outright by
+redirecting a lethal X-sorcery onto its caster.
+
+The card competes for slots with several stronger alternatives. Hard
+counters like Counterspell, Negate, or Force of Negation prevent the
+spell entirely for less mana. Damage-redirect specialists like
+Deflecting Palm cover instants AND sorceries for less mana but only
+capture one damage instance. Reverberation's specific niche -- redirect
+ALL damage from a single sorcery for the rest of the turn -- shows up
+mostly in matchups expecting big multi-target sorceries.
+
+The card is also flavorful in "punish the caster" political shells: in
+decks led by commanders like Zedruu the Greathearted, Edric, Spymaster
+of Trest, or political Esper builds, holding Reverberation up as a
+deterrent against an opposing Crackle with Power or Insurrection
+("don't try it") has table-presence value.
+
+Compared to broader alternatives (Counterspell, Deflecting Palm), it is
+strictly more situational. In a tuned deck it rarely makes the cut. In
+a flavor or theme deck it earns its inclusion.
+
+CONCLUSION
+----------
+Reverberation is a niche blue instant that redirects all damage from a
+target sorcery back at its caster. Four mana is steep, and the
+sorcery-only restriction limits the windows where it fires, but when it
+does land against an opposing X-sorcery, it can turn a near-loss into a
+table wipeout in the caster's direction. Legal in Commander but rarely
+a competitive pick over counters and broader redirect effects.
+
+Sources
+-------
+  * Scryfall, Reverberation:
+    https://scryfall.com/search?q=%21%22Reverberation%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

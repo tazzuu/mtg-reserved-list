@@ -1,0 +1,96 @@
+MANA VORTEX
+===========
+
+CARD DETAILS
+------------
+Name:        Mana Vortex
+Mana Cost:   {1}{U}{U}
+Type:        Enchantment
+Oracle Text: When you cast this spell, counter it unless you sacrifice a land.
+             At the beginning of each player's upkeep, that player sacrifices a land of their choice.
+             When there are no lands on the battlefield, sacrifice this enchantment.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mana Vortex is a symmetrical, escalating land-destruction engine. On cast, it
+costs you a land just to resolve. Each upkeep thereafter, every player at the
+table sacrifices a land -- including you -- until the battlefield is entirely
+land-free, at which point the Vortex sacrifices itself.
+
+The mechanic is a near-perfect "world destruction" piece for stax and land-
+denial archetypes. Against three opponents in a Commander pod, each cycle of
+upkeeps strips a total of four lands from the table, and the Vortex will
+have ground every player to zero lands within a handful of turns.
+
+Key strengths:
+  * Unconditional, repeating mass land destruction at three mana -- a rate
+    that is genuinely difficult to beat.
+  * Symmetric, but easy to break through Crucible of Worlds (replay sacrificed
+    lands from your graveyard), Life from the Loam (recur multiple lands),
+    or Crop Rotation (turn a land into a Wasteland on the way out).
+  * Stax synergies with Smokestack, The Tabernacle at Pendrell Vale, Cursed
+    Totem, etc.
+  * In a Bant or Esper stax deck, mana rocks (Mox Diamond, Chrome Mox, Sol
+    Ring) keep you afloat while opponents lose lands.
+
+Mechanical drawbacks:
+  * Symmetrical: hits you too. The Vortex player has to outpace the table
+    on mana via rocks/recursion.
+  * Three-mana sorcery-speed land-loss enchantment, so you start the Vortex
+    cycle on the back foot already.
+  * Once all lands are gone, the Vortex auto-sacrifices, ending the lock.
+    Permanent land lock requires pairing with separate land-disruption
+    pieces.
+  * Mass land destruction is socially contentious in casual Commander.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Niche; sometimes considered in dedicated land-denial stax shells.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mana Vortex is one of the most genuinely powerful Reserved List cards from
+The Dark for Commander. In a stax deck built around Crucible of Worlds,
+Strip Mine/Wasteland recursion, and mana rocks (Sol Ring, Mana Crypt, Mox
+Diamond), the Vortex becomes a one-sided weapon: you replay your sacrificed
+lands while the rest of the pod cannot.
+
+Comparable legal cards:
+
+  * Armageddon ({3}{W}): one-shot mass land destruction.
+  * Ravages of War / Catastrophe: one-shot variants.
+  * Sunder ({2}{U}{U}): bounces all lands to hand.
+  * Wildfire / Burning of Xinye: mass land destruction + creature damage.
+  * Boil / Choke / Boiling Seas: color-targeted land sweeps.
+
+Mana Vortex's edge over those is repeatability. Where Armageddon resets the
+table once, Vortex grinds it down over multiple turns while letting the
+controller set up a recursion engine to break parity. It is also notably
+cheap -- three mana for a multi-turn lock.
+
+Socially: mass land destruction is widely disliked at casual Commander tables,
+so even a "powerful and legal" piece like Mana Vortex is a hard sell unless
+the pod has agreed to a stax-vs-stax environment.
+
+CONCLUSION
+----------
+Mana Vortex is a uniquely powerful Reserved List enchantment with a real
+home in Commander stax decks. Its symmetrical land destruction is asymmetric
+in the right shell -- a Crucible of Worlds plus mana-rock build runs the
+table while opponents bleed lands. Powerful, legal, and pod-warping; treat
+its inclusion as a serious deckbuilding decision rather than a casual pick.
+
+Sources
+-------
+  * Scryfall, Mana Vortex (The Dark):
+    https://scryfall.com/search?q=%21%22Mana+Vortex%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

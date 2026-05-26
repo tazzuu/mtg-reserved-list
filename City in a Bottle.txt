@@ -1,0 +1,97 @@
+CITY IN A BOTTLE
+================
+
+CARD DETAILS
+------------
+Name:        City in a Bottle
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: Whenever one or more other nontoken permanents with a name originally printed in the Arabian Nights expansion are on the battlefield, their controllers sacrifice them.
+             Players can't cast spells or play lands with a name originally printed in the Arabian Nights expansion.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+City in a Bottle is the prototype of the "set hate" cards (along with its
+sibling Golgothian Sylex from Antiquities). For two mana, it does two
+things: continuously, whenever any nontoken permanents with a name
+originally printed in the Arabian Nights expansion are on the
+battlefield, their controllers sacrifice them. And statically, no player
+can cast spells or play LANDS with a name originally printed in Arabian
+Nights.
+
+The "originally printed in" language is critical. Cards reprinted later
+still trace their original print to Arabian Nights and are still hit.
+The lands clause is the modern addition that matters: Library of
+Alexandria, Bazaar of Baghdad, the Arabian Nights deserts, and similar
+lands are not only forced off the battlefield, but cannot even be
+PLAYED while City in a Bottle is in play. The trigger is also ongoing
+rather than just ETB -- any Arabian Nights nontoken permanent that
+sneaks onto the battlefield (via reanimation, copies, etc.) is
+immediately sacrificed.
+
+Key strengths:
+  * Cheap (two mana) for a permanent ongoing hate piece.
+  * Asymmetric in mirror-matchup formats where one player runs Arabian
+    Nights cards and the opponent doesn't.
+  * Hard-shuts down Bazaar of Baghdad, Library of Alexandria, Juzam
+    Djinn, Erhnam Djinn, and the rest of the set continuously.
+  * Bans LAND plays as well as spell casts, which catches Library of
+    Alexandria and Bazaar of Baghdad on attempted re-plays from hand.
+  * Continuous trigger means re-entering Arabian Nights permanents
+    (reanimation, blink, copy effects) are also caught.
+
+Mechanical drawbacks:
+  * Hyper-narrow: useless against any opponent not running Arabian
+    Nights cards.
+  * In modern Commander, the relevant Arabian Nights cards are almost
+    all Reserved List, so the percentage of decks affected is small.
+  * Does nothing against the dominant Commander threats (Sol Ring,
+    Cyclonic Rift, fast mana, commanders themselves -- none of which
+    are Arabian Nights cards).
+  * Two mana is a real, if small, cost in a stax slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+City in a Bottle is almost purely a flavor / collector card today. In
+Commander it functions as a metagame call only against tables that play
+Library of Alexandria, Bazaar of Baghdad, or other Arabian Nights staples --
+i.e., high-budget tables with Reserved List manabases. For everyone else,
+it is a two-mana artifact that does nothing.
+
+There is a small niche: in a "stax" or hatebears-style deck that wants to
+punish high-budget opponents, including City in a Bottle alongside Damping
+Field, Null Rod, and other hate pieces can deny a Bazaar or Library player
+a key engine. But this is a sideboard-style effect in a format without
+sideboards. Compared to broader hate (Stony Silence, Collector Ouphe, Null
+Rod), City in a Bottle is too narrow to earn a slot in most lists.
+
+Price-wise, as a Reserved List artifact from Arabian Nights it carries a
+collector premium well above its mechanical value -- typically a few hundred
+dollars for played copies.
+
+CONCLUSION
+----------
+City in a Bottle is a historically important hoser whose modern utility is
+essentially nil outside of pod-specific metagame calls or themed nostalgia
+decks. Its symmetric "Golgothian Sylex for Arabian Nights" status makes it
+a fun collectible, but it earns no slot in a competitive or even casual
+Commander deck unless the table is specifically known to run Arabian Nights
+permanents.
+
+Sources
+-------
+  * Scryfall, City in a Bottle:
+    https://scryfall.com/search?q=%21%22City+in+a+Bottle%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

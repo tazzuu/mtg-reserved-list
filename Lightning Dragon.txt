@@ -1,0 +1,83 @@
+LIGHTNING DRAGON
+================
+
+CARD DETAILS
+------------
+Name:        Lightning Dragon
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Dragon
+Oracle Text: Flying
+             Echo {2}{R}{R} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)
+             {R}: This creature gets +1/+0 until end of turn.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lightning Dragon is a four-mana 4/4 flying Dragon with an Echo cost of
+{2}{R}{R} and a {R}-for-+1/+0 pump ability. In its era, a 4/4 flier for four
+mana was a strong rate, and the pump turns it into a real burst-damage threat
+-- a Lightning Dragon attacking with five floating red mana deals 9 in the air
+on a single swing.
+
+It first appeared as the Pro Tour: Los Angeles 1998 promo, and later was
+included as a rare in the Urza's Saga main set. The card was a Standard-era
+red finisher in mono-red and R/x aggro shells, and was particularly notable as
+one of the very few playable red Dragons before Shivan Dragon-style designs
+became common again in later sets.
+
+Key strengths:
+  * 4/4 flying for four mana is strong rate for its time.
+  * Pump ability provides reach and tempo when finishing the game.
+  * Dragon tribal synergy.
+
+Mechanical drawbacks:
+  * Echo of {2}{R}{R} means a total mana investment of eight across two turns
+    if you want to keep it.
+  * Outclassed by modern red Dragons: Glorybringer, Skarrgan Hellkite, Goldspan
+    Dragon all do more for the same or less mana.
+  * No haste, no trample -- vulnerable to chump-blockers in air-stalls.
+  * No immediate impact on entry.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lightning Dragon in Commander is a tribal completionist's pick. Dragon tribal
+commanders -- The Ur-Dragon; Tiamat; Miirym, Sentinel Wyrm; Lathliss, Dragon
+Queen -- might run Lightning Dragon as one of the cheaper "four-mana 4/4
+flier" slots in the curve, but the card sits below virtually every modern
+Dragon in raw power.
+
+For comparison:
+  * Glorybringer (Amonkhet): {3}{R}{R} for a 4/4 haste flier that exiles a
+    creature on attack.
+  * Goldspan Dragon: {3}{R}{R} for a 4/4 haste flier that makes Treasures.
+  * Skyline Despot: {5}{R}{R} for a 6/6 flier that makes you the monarch.
+Each does more than Lightning Dragon for similar cost.
+
+The Echo cost is the biggest problem in Commander -- paying four extra mana on
+upkeep for a 4/4 flier is bad mana economy in a format where every turn
+matters. The card is best read as a flavor pick or budget Dragon tribal slot.
+
+CONCLUSION
+----------
+Lightning Dragon is an iconic Reserved List Dragon from Urza's Saga with
+limited Commander viability. It is fully legal and finds occasional use in
+Dragon tribal builds, but is comfortably outclassed by modern designs. Its
+value is largely historical and nostalgic; competitive Dragon shells will pick
+better fliers nearly every time.
+
+Sources
+-------
+  * Scryfall, Lightning Dragon:
+    https://scryfall.com/search?q=%21%22Lightning+Dragon%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

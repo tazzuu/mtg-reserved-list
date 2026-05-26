@@ -1,0 +1,100 @@
+TRIANGLE OF WAR
+===============
+
+CARD DETAILS
+------------
+Name:        Triangle of War
+Mana Cost:   {1}
+Type:        Artifact
+Oracle Text: {2}, Sacrifice this artifact: Target creature you control fights target creature an opponent controls. (Each deals damage equal to its power to the other.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Triangle of War is a one-mana artifact that, for {2} and a sacrifice of
+itself, makes a creature you control fight a creature an opponent controls.
+Total mana cost from cast to fight is three (one to play, two to activate),
+which is competitive with modern fight spells like Prey Upon ({G}, one
+mana). The artifact has no tap requirement in the activation cost.
+
+The fight is a standard fight: each creature deals damage equal to its power
+to the other. Unlike older fight cards, this one is not constrained to
+"different players" -- it specifically pits one of YOUR creatures against
+one of an OPPONENT's creatures. There is no political "make two opposing
+creatures fight" angle here; the controller must commit one of their own
+creatures to the exchange.
+
+The card is split between two roles. As a piece of removal it is mediocre:
+the controller's own creature takes damage equal to the target's power, so
+a small attacker fighting a large defender is one-shot trade-up removal, but
+a small attacker fighting a small defender just kills both. As a sacrifice
+outlet it has a niche -- the artifact sacrifices itself, which feeds
+artifact-graveyard payoffs (Daretti, Scrap Savant; Krark-Clan Ironworks),
+and the fighting creature can be one the controller wants to die for death
+triggers.
+
+Key strengths:
+  * Cheap deploy cost ({1}) -- can sit on the battlefield turn one off any
+    mana source.
+  * Three-mana total to fight, no tap required for the activation.
+  * Splashable -- colorless artifact, plays in any deck.
+  * Combos with deathtouch creatures: deathtouch + fight = removal regardless
+    of opponent's creature size.
+  * Self-sacrifice feeds artifact-matters and graveyard-matters payoffs.
+
+Mechanical drawbacks:
+  * One-shot (sacrifices itself).
+  * Sorcery-speed activation (it's not an instant, and the artifact is
+    typically only useful at sorcery timing).
+  * Requires the controller to commit one of their own creatures to the
+    fight -- not a political "two opponents fight" tool.
+  * Modern fight spells (Prey Upon, Ranger's Guile combos, Bow of Nylea
+    granting deathtouch) cover the same role at instant speed.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Triangle of War has a small niche in artifact-matters decks where the
+sacrifice is upside (Daretti, Scrap Savant; Krark-Clan Ironworks; Salvaging
+Station shells). The one-mana deploy cost is cheap enough that the artifact
+can be played as an early-game piece and held until a removal opportunity
+arises.
+
+In a deck with deathtouch creatures (Skullbriar, Vraska, Atraxa) the
+deathtouch on the controller's own attacker makes the Triangle a removal
+tool that kills anything regardless of toughness, since 1 damage from a
+deathtoucher is lethal. Pair with indestructible or hexproof creatures
+(Avacyn, Angel of Hope; Hexproof Voltron pieces) and the controller's
+creature takes the fight damage harmlessly.
+
+Compared to modern alternatives: Prey Upon ({G}, instant) and Setessan
+Tactics (multi-target fight in green) cover the same role at cheaper total
+mana and at instant speed. Triangle of War's edges are colorlessness (any
+deck) and the artifact-sacrifice synergy.
+
+cEDH does not use it -- the format is too fast for sorcery-speed fight
+removal that requires committing a creature.
+
+CONCLUSION
+----------
+Triangle of War is a cheap, splashable Reserved List fight artifact best in
+artifact-graveyard decks that can leverage its self-sacrifice. The fight
+itself is unremarkable next to modern green fight spells, but the one-mana
+deploy and colorless identity give it a tiny niche. A flavorful, mid-tier
+include for the right shell.
+
+Sources
+-------
+  * Scryfall, Triangle of War:
+    https://scryfall.com/search?q=%21%22Triangle%20of%20War%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

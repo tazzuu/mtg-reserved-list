@@ -1,0 +1,82 @@
+ELVEN LYRE
+==========
+
+CARD DETAILS
+------------
+Name:        Elven Lyre
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: Target creature gets +2/+2 until end of turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Elven Lyre is a two-mana artifact that taps and sacrifices itself for a
+one-shot +2/+2 buff to a target creature. The total mana investment is
+three mana plus the card itself for a +2/+2 effect that is still
+strictly worse than Giant Growth ({G}, +3/+3). The card is one of the
+weakest combat tricks in Magic by raw rate -- Giant Growth is a single
+green mana and produces +3/+3.
+
+The artifact-on-permanent angle is the only feature distinguishing Elven
+Lyre from a colored combat trick. It can be cast in any deck (colorless),
+it stays on the battlefield until activated (giving opponents threat-of-
+activation pressure), and it counts as an artifact for artifact-matters
+synergies.
+
+Key strengths:
+  * Colorless, fits any deck.
+  * Permanent presence on the battlefield (threat-of-activation).
+  * Counts as artifact for tribal counts.
+
+Mechanical drawbacks:
+  * Three mana total for +2/+2 is still a poor rate.
+  * Sorcery-speed activation (requires tap on a non-summoning-sick turn).
+  * Wait, it's an artifact, so summoning sickness doesn't apply -- but
+    standard tap activation timing still does.
+  * One-shot use only.
+  * Giant Growth at one mana is strictly better in any green deck.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Elven Lyre has no competitive home in modern Commander. The rate is too
+poor for combat tricks; the slot is too valuable for an artifact this
+weak. In artifact-tribal decks (Urza, Lord High Artificer; Bosh, Iron
+Golem), better one-mana artifacts (Welding Jar, Mishra's Bauble, Pyrite
+Spellbomb) provide more upside.
+
+Compared to legal alternatives:
+  * Giant Growth ({G} for +3/+3).
+  * Brute Force ({R} for +3/+3).
+  * Berserk ({G} for +X/+0 and double damage).
+  * Strength of the Tajuru / Inspiring Call (counter-based pumps).
+
+There is zero scenario where Elven Lyre outperforms a colored combat
+trick in any color combination. Even in a colorless commander deck
+(Karn, Silver Golem; Kozilek, the Great Distortion), better artifacts
+exist.
+
+Pure flavor pick from Fallen Empires.
+
+CONCLUSION
+----------
+Elven Lyre is an obsolete colorless combat trick on a one-shot artifact.
+Strictly outclassed by every colored combat trick and every modern
+artifact in its slot. A collector's piece, not a playable card.
+
+Sources
+-------
+  * Scryfall, Elven Lyre:
+    https://scryfall.com/search?q=%21%22Elven+Lyre%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

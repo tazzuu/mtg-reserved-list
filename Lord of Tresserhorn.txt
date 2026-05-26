@@ -1,0 +1,98 @@
+LORD OF TRESSERHORN
+===================
+
+CARD DETAILS
+------------
+Name:        Lord of Tresserhorn
+Mana Cost:   {1}{U}{B}{R}
+Type:        Legendary Creature — Zombie
+Oracle Text: When Lord of Tresserhorn enters, you lose 2 life, you sacrifice two creatures, and target opponent draws two cards.
+             {B}: Regenerate Lord of Tresserhorn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lord of Tresserhorn is a four-mana 10/4 Grixis-colored (U/B/R) legendary
+Zombie with a regenerate ability. The body is enormous -- 10 power for four
+mana is one of the highest power-to-mana ratios in the game -- but it comes
+with a punishing ETB drawback: you lose 2 life, you sacrifice two creatures,
+and a target opponent draws two cards.
+
+The card is best understood historically as a reanimator or cheat target.
+Although four mana is not a prohibitive cost for cEDH-style ramp, the
+triple-color cost {U}{B}{R} is awkward, and the ETB drawback means you
+generally want a sacrifice plan in place. Putting him directly onto the
+battlefield with Reanimate, Animate Dead, Necromancy, or Sneak Attack still
+triggers the enter ability under modern rules, so the drawback fires
+regardless of how he enters.
+
+Combined with sacrifice payoffs, the ETB drawback becomes much more palatable:
+sacrificing two creatures triggers aristocrat effects, and the opponent
+drawing two cards is the smallest bite of the deal compared to the older
+"return two creatures from their graveyard to their hand" wording.
+
+Key strengths:
+  * 10/4 body for four mana is a tremendous raw rate.
+  * Black regenerate ability makes him hard to remove with damage-based
+    removal.
+  * Legendary -- can be tutored with general legend tutors (e.g., Sisay,
+    Weatherlight Captain in five-color shells).
+  * Sacrificing two creatures on ETB can be turned into value with aristocrat
+    payoffs.
+
+Mechanical drawbacks:
+  * Sacrificing two creatures is brutal card disadvantage without a payoff.
+  * Losing 2 life and giving an opponent two cards is a real political cost.
+  * 4 toughness dies to many sweepers.
+  * Triple-color {U}{B}{R} cost is awkward to support outside Grixis.
+  * No evasion: trample is no longer on the card under modern Oracle, so he
+    can be chump-blocked indefinitely.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lord of Tresserhorn is a flavor-heavy, drawback-heavy Reserved List body that
+sees almost no play in modern Commander. The ETB cost -- sacrifice two
+creatures, lose 2 life, give an opponent two cards -- is a multi-axis hit
+that most decks cannot afford.
+
+There are two niche homes. First, aristocrat decks that want to sacrifice
+creatures already -- Korvold, Fae-Cursed King; Yahenni, Undying Partisan;
+Pitiless Plunderer engines -- can use Tresserhorn's ETB as additional
+sacrifice triggers, getting value out of the two creatures dying while
+treating the 2 life and the opponent's draws as a tolerable price for a 10-
+power body. Second, as a Voltron commander in a goofy "swing for lethal with
+a 10/4" build, supported by trample-granters (Embercleave, Rancor, Berserk)
+and protection (Lightning Greaves, Whispersilk Cloak) for one-shot kills.
+Note that since trample is no longer printed on him, you need an external
+source.
+
+The legendary type does make him eligible as a Commander himself, and he was
+one of the first Grixis legendary creatures in the game, so he has historical
+significance as a flavor commander pick. But he is not competitively viable
+in modern shells. Marchesa, the Black Rose; Inalla, Archmage Ritualist; or
+Wilhelt, the Rotcleaver all do similar Grixis Zombie things much better.
+
+CONCLUSION
+----------
+Lord of Tresserhorn is a Reserved List big-body legendary with a punishing
+ETB. The 10/4 frame is impressive for four mana, but the drawback eats him
+alive in modern Commander, and many cleaner Grixis commanders exist. Treat
+him as a flavor or thematic inclusion, ideally paired with sacrifice payoffs
+to turn the ETB cost into value.
+
+Sources
+-------
+  * Scryfall, Lord of Tresserhorn:
+    https://scryfall.com/search?q=%21%22Lord+of+Tresserhorn%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

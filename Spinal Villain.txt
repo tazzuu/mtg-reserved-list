@@ -1,0 +1,96 @@
+SPINAL VILLAIN
+==============
+
+CARD DETAILS
+------------
+Name:        Spinal Villain
+Mana Cost:   {2}{R}
+Type:        Creature — Beast
+Oracle Text: {T}: Destroy target blue creature.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spinal Villain is a three-mana red Beast (a 2/2 in its original
+Legends printing) with a tap ability that destroys a target blue
+creature outright. It's a Legends-era hoser designed to punish
+blue creature decks (Phantasmal Forces, Phantom Monster, Air
+Elemental, the original Serendib Efreet, etc.) by acting as a
+recurring "destroy a blue creature" engine.
+
+Destroy rather than damage matters: the ability ignores toughness
+entirely, so it kills any blue creature regardless of size, and
+it gets around damage-prevention effects (Glasses of Urza-style
+shields, indestructibility aside). Indestructible blue creatures
+and blue creatures with protection from red or shroud/hexproof
+still avoid it.
+
+In a meta with multiple blue creature decks, Spinal Villain
+functions as a recurring removal piece: drop him, tap him each
+turn to destroy a blue creature. Against blue control decks
+(which often run small blue creatures like Snapcaster Mage,
+Baleful Strix, Notion Thief), he can be effective recurring
+removal. Against non-blue decks he is a 2/2 vanilla beater for
+three mana, which is well below modern rate.
+
+Key strengths:
+  * Repeatable hard removal against blue creatures -- destroys
+    regardless of toughness, including big blue threats like
+    Sphinx of Lost Truths, Consecrated Sphinx, or Tatyova,
+    Benthic Druid.
+  * Cheap activation (just a tap, no mana cost).
+  * Cheap to deploy at {2}{R}.
+
+Mechanical drawbacks:
+  * Restricted entirely to blue creature targets -- in non-blue
+    metas the ability is dead.
+  * Doesn't bypass indestructibility, protection from red, or
+    shroud/hexproof.
+  * 2/2 for three mana is a modest body that dies to most
+    removal.
+  * Sorcery-speed removal only (the ability has no special
+    timing, but tap abilities can be activated at instant speed --
+    the creature must already be in play with summoning sickness
+    cleared, which is the main timing constraint).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spinal Villain is essentially a flavor card in modern Commander. The blue-
+only restriction makes him a sideboard-style card in a format that doesn't
+have sideboards. In any pod without significant blue creature presence,
+Spinal Villain is dead weight.
+
+Modern red removal options dramatically outclass him: Chaos Warp,
+Vandalblast (for artifacts), and burn like Lightning Bolt, Abrade,
+Roast, or Comet Storm answer threats without color restriction. For
+recurring destroy-a-creature engines, Royal Assassin (any tapped
+creature, no color restriction) is the closest direct comparison and
+is broadly better. Vraska, Golgari Queen and Liliana of the Veil
+offer repeatable removal with planeswalker upside.
+
+The only home would be a Legends-flavor or anti-blue-meta deck, where Spinal
+Villain is a nostalgic curiosity. Even there, Pyrostatic Pillar or Price of
+Progress hose blue more effectively.
+
+CONCLUSION
+----------
+Spinal Villain is a Legends-era anti-blue hoser, badly powercrept by modern
+red removal. Legal in Commander but essentially never played outside of
+collection-display or themed Legends builds.
+
+Sources
+-------
+  * Scryfall, Spinal Villain:
+    https://scryfall.com/search?q=%21%22Spinal%20Villain%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

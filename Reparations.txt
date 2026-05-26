@@ -1,0 +1,89 @@
+REPARATIONS
+===========
+
+CARD DETAILS
+------------
+Name:        Reparations
+Mana Cost:   {1}{W}{U}
+Type:        Enchantment
+Oracle Text: Whenever an opponent casts a spell that targets you or a creature you control, you may draw a card.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Reparations is a three-mana Azorius (white/blue) enchantment that draws
+you a card whenever an opponent casts a spell that targets you or a
+creature you control. The card is a political and recoupment tool: if
+opponents try to remove your creatures or attack you with targeted
+effects, you cash in a card.
+
+The targeting clause is narrower than it might first appear. It triggers
+on spells that target the player or specifically a creature -- not any
+permanent. Opposing artifact or enchantment removal spells aimed at your
+non-creature permanents do NOT trigger Reparations. The card also does
+not trigger on board wipes, mass mill, life loss, or activated
+abilities; only on cast spells with targets.
+
+Key strengths:
+  * Persistent card draw on every targeted spell directed at you or
+    your creatures.
+  * Punishes targeted removal, taxing opponents into avoiding your
+    creature board.
+  * Azorius color identity opens it up to many UW commanders and shells.
+
+Mechanical drawbacks:
+  * Three mana ({1}{W}{U}) is a step up from the cheapest white draw
+    enchantments, and the blue requirement closes off mono-white shells.
+  * Triggers only on spells targeting you or a creature you control --
+    targeted removal aimed at your artifacts, enchantments, or
+    planeswalkers does not fire it.
+  * No trigger on board wipes, ramp, or non-targeted effects.
+  * Only counts spells, not abilities; activated abilities of opposing
+    creatures or planeswalkers do not trigger.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Reparations is a moderate card-draw piece for Azorius and white/blue
+Commander decks. Three mana for a "draw-on-being-targeted" trigger
+compares unfavorably to Mystic Remora at one mana or Rhystic Study at
+three mana for a much broader trigger; against those staple Azorius
+draw enchantments it is strictly weaker. It plays in a similar niche to
+Smuggler's Share, Esper Sentinel, or Welcoming Vampire, but its trigger
+window is narrower than any of those.
+
+In a deck that telegraphs creature-based threats (Voltron with Bruna,
+big-creature decks, or pillowfort builds with Ghostly Prison/Propaganda
+that protect a key creature), Reparations functions as a soft deterrent
+against targeted removal. The card retains a flavorful niche in Azorius
+decks looking for redundancy on the "punish removal" axis.
+
+The Reserved List status makes it expensive, but for a dedicated
+Azorius draw slot it can be worth considering as a budget alternative
+to more efficient blue draw engines.
+
+CONCLUSION
+----------
+Reparations is a flavorful Reserved List Azorius card-draw enchantment.
+Three mana, persistent, triggered by opponent spells that target you or
+a creature you control, it rewards decks that field high-value
+creatures. A reasonable consideration in Azorius, Esper, or Bant
+removal-attractant lists, though it is strictly outperformed by staple
+Azorius draw engines and Reserved List pricing is a barrier.
+
+Sources
+-------
+  * Scryfall, Reparations:
+    https://scryfall.com/search?q=%21%22Reparations%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

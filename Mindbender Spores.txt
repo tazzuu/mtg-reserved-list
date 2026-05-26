@@ -1,0 +1,107 @@
+MINDBENDER SPORES
+=================
+
+CARD DETAILS
+------------
+Name:        Mindbender Spores
+Mana Cost:   {2}{G}
+Type:        Creature — Fungus Wall
+Oracle Text: Defender (This creature can't attack.)
+             Flying
+             Whenever this creature blocks a creature, put four fungus counters on that creature. The creature gains "This creature doesn't untap during your untap step if it has a fungus counter on it" and "At the beginning of your upkeep, remove a fungus counter from this creature."
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mindbender Spores is a three-mana 2/4 green Fungus Wall with Defender AND
+flying. Because it has defender it cannot attack, but flying lets it block
+fliers and limit aerial pressure -- a rare role for mono-green, which has
+very few flying defenders.
+
+The signature ability is its block trigger. Whenever Mindbender Spores
+blocks a creature, that creature receives four fungus counters and gains
+two flavor abilities: it doesn't untap during its controller's untap step
+while it has a fungus counter, and at the beginning of its controller's
+upkeep it removes one fungus counter. The net effect: the blocked creature
+is tapped down for approximately four of its controller's turns (one
+counter sheds per upkeep, and untap is skipped until all are gone). That
+is a powerful soft-removal effect on a defensive creature, especially
+against high-value commanders.
+
+Notable nuances: the trigger fires "when this creature blocks a creature"
+-- it does not require damage to be dealt, so deathtouch, indestructible,
+and pump tricks on the attacker do not prevent the lockdown. The counters
+and the gained abilities persist on the blocked creature even if
+Mindbender Spores dies, leaves play, or otherwise stops existing -- the
+counters and the gained text remain on that creature until the counters
+are removed over upkeeps.
+
+Key strengths:
+  * Green flying defender is mechanically unique and answers fliers in a
+    color that historically can't.
+  * Block trigger semi-permanently disables the blocked creature for
+    several of its controller's turns.
+  * Trigger persists after Mindbender Spores dies -- the counters and
+    granted abilities stay on the blocked creature.
+  * Three-mana 2/4 is reasonable defensive stats.
+  * Stacks with proliferate (Inexorable Tide, Tezzeret's Gambit) to extend
+    the lockdown.
+
+Mechanical drawbacks:
+  * Defender prevents offense entirely -- no 2-power chip damage.
+  * Trigger requires blocking, so you must be on the defensive to use it.
+  * Only one creature locked per combat (each block is one creature).
+  * Lockdown duration is finite (counters shed at 1/turn from upkeeps).
+  * Vulnerable to all standard removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mindbender Spores is a niche but interesting inclusion in Commander
+decks that want a flying defender in green. The lockdown-on-block is
+unique among green Walls. In a defender / "wall tribal" deck (Arcades,
+the Strategist; Doran, the Siege Tower), the Spores adds an aerial
+blocker plus repeatable soft-removal, and Arcades in particular lets
+its toughness-4 swing as 4-damage attacks while still gaining all the
+defender-matters value.
+
+In a Fungus tribal deck (Slimefoot, the Stowaway; Sporecrown Thallid),
+the Spores is a flavorful inclusion but its lack of saproling synergy
+limits payoff -- the fungus counters it generates are on opposing
+creatures, not on your side. With proliferate effects in a Simic or
+Atraxa-style shell, every proliferate trigger extends the lockdown by
+one turn per counter.
+
+The competition includes Maze of Ith (tap-down land, repeatable),
+Crawlspace (limits attackers), and dedicated tap-down creatures like
+Icy Manipulator. Mindbender Spores requires being blocked-into, which
+is slower than those alternatives, but it offers multi-turn lockdown
+on a single body without needing repeated mana investment.
+
+Reserved List status keeps it as a specialty card. The flavor value
+(a Spore Wall with flying in green) is real and the defensive utility
+is meaningful in walls / defender shells.
+
+CONCLUSION
+----------
+Mindbender Spores is a niche green flying Fungus Wall with a unique
+multi-turn lockdown trigger on blocks. Best in Arcades / defender
+Commander decks or in proliferate shells that can extend the fungus-
+counter clock. Reserved List status preserves it as a specialty pick
+with genuine, if narrow, mechanical value.
+
+Sources
+-------
+  * Scryfall, Mindbender Spores:
+    https://scryfall.com/search?q=%21%22Mindbender+Spores%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

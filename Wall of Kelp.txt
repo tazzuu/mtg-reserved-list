@@ -1,0 +1,83 @@
+WALL OF KELP
+============
+
+CARD DETAILS
+------------
+Name:        Wall of Kelp
+Mana Cost:   {U}{U}
+Type:        Creature — Plant Wall
+Oracle Text: Defender (This creature can't attack.)
+             {U}{U}, {T}: Create a 0/1 blue Plant Wall creature token with defender named Kelp.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wall of Kelp is a two-mana ({U}{U}) 0/3 blue Plant Wall with defender
+and an activated ability to create more 0/1 blue Plant Wall tokens
+with defender (each named "Kelp") for {U}{U} and a tap. The card is a
+moderately mana-intensive token producer with a defensive body and a
+defensive token output.
+
+The rate is mediocre: two mana per 0/1 token, and the original Wall
+is only 0/3. In a vacuum the tokens do almost nothing offensively.
+The card's saving grace is that it scales -- each new Wall of Kelp
+token, being a Plant Wall, can in turn activate to make more tokens
+(if you have spare mana). Combined with untap effects (Seedborn Muse,
+Murkfiend Liege, Awakening, Pemmin's Aura), the Wall becomes a token
+factory.
+
+Key strengths:
+  * Repeatable token generation.
+  * Tokens are creatures, feeding go-wide and counter-based payoffs.
+  * Cheap to cast (two mana, both blue).
+  * Defender body soaks one or two attackers.
+  * Activation cost ({U}{U}) is reasonable when blue mana is plentiful.
+
+Mechanical drawbacks:
+  * Tokens are 0/1 -- offensively useless without an anthem.
+  * Activation cost is 2 blue mana per token, restricting it to blue-
+    heavy manabases.
+  * Sorcery-speed-feeling activation (technically instant since
+    activated abilities are by default instant-speed).
+  * Tokens have defender too, so they can't attack without granting
+    abilities.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wall of Kelp has a legitimate niche in defender-tribal and token-matters
+Commander decks. Arcades, the Strategist (Bant defender tribal) is the
+obvious home: the Wall and its tokens become 3+ power attackers under
+Arcades, and the repeated activation produces a steady stream of bodies.
+With Doran, the Siege Tower the toughness becomes power and tokens
+function as actual threats. In token-spawn-payoff decks (Adrix and Nev,
+Twincasters doubling token creation; Ghave, Guru of Spores; Heliod-style
+anthem decks), the slow mana-investment is mitigated by token doublers.
+
+In a vanilla deck the Wall is too slow. Its strength comes from synergy
+with token doublers and defender payoffs. Reserved List status preserves
+it as one of the few "token-creating Wall" cards in Magic. Niche but
+genuinely playable.
+
+CONCLUSION
+----------
+Wall of Kelp is one of the more genuinely playable Homelands cards in
+modern Commander, specifically in defender-tribal and token-doubler shells.
+It is slow but scales well with the right support. A defensible budget
+inclusion in Arcades / Doran-style builds.
+
+Sources
+-------
+  * Scryfall, Wall of Kelp:
+    https://scryfall.com/search?q=%21%22Wall%20of%20Kelp%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

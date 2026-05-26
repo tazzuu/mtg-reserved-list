@@ -1,0 +1,94 @@
+UR-DRAGO
+========
+
+CARD DETAILS
+------------
+Name:        Ur-Drago
+Mana Cost:   {3}{U}{U}{B}{B}
+Type:        Legendary Creature — Elemental
+Oracle Text: First strike
+             Creatures with swampwalk can be blocked as though they didn't have swampwalk.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ur-Drago is a seven-mana ({3}{U}{U}{B}{B}) Dimir (blue/black) legendary
+Elemental with first strike and an anti-swampwalk static ability. The body
+itself has first strike, which is genuinely relevant in combat -- a 4/4
+first striker (the printed stat line) trades up against most 4-toughness
+creatures and survives where a vanilla 4/4 would die.
+
+The second ability is the real curiosity: any creature with swampwalk can
+be blocked normally as long as Ur-Drago is on the battlefield. Swampwalk is
+a dated keyword, found primarily on black creatures from the early sets
+(Bog Wraith, Skeletal Vampire's Bat tokens, Frozen Shade -- none of these
+strictly, but the general 1990s black design space). The ability is purely
+defensive and only matters when an opponent has swampwalk creatures
+attacking through your Swamps.
+
+In modern Commander, swampwalk creatures are vanishingly rare, so the
+anti-swampwalk clause is mostly inert. This makes Ur-Drago effectively a
+seven-mana 4/4 first striker in most pods -- a heavy cost for a body that
+modern Magic outclasses many times over.
+
+Key strengths:
+  * First strike on a 4/4 body trades up in combat.
+  * Dimir legendary identity for the commander slot.
+  * Defensive anti-swampwalk static ability shuts down a narrow but
+    flavorful attack vector.
+  * Legendary creature -- enables Captain Sisay (no, blue/black isn't her
+    color identity) -- well, enables specific legendary-matters effects in
+    the right shells.
+
+Mechanical drawbacks:
+  * Seven mana for a 4/4 first striker is severely below modern curve.
+  * Heavy color requirement ({U}{U}{B}{B}) plus three generic.
+  * Anti-swampwalk ability is nearly always dead in modern Commander.
+  * No evasion (only first strike) on a moderately-sized body.
+  * No card advantage, no ramp, no recursion, no protection.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ur-Drago is essentially a flavor card in modern Commander. Modern Dimir
+top-end is dominated by efficient seven-mana finishers (Consecrated
+Sphinx at six mana for 4/6 flier with massive card draw; The Scarab God
+at five mana for a 5/5 with recurring graveyard play and lifegain;
+Nicol Bolas, Dragon-God at eight mana with a stack of abilities). Ur-Drago
+provides none of the value, evasion, or impact those cards do.
+
+As a commander, Ur-Drago could lead a "swampwalk hate" themed deck, but
+the strategy targets a kind of opponent that essentially does not exist
+in modern Magic. The Elemental type does open up some Elemental tribal
+support (Risen Reef, Omnath, Yarok-style ETB engines), but two-color
+Dimir Elemental tribal is a thin pool.
+
+In the 99 of a creature-based Dimir deck, the seven-mana 4/4 first striker
+is a slot that better creatures fill more cheaply.
+
+The card's Reserved List status and legendary tag make it a flavor /
+collection piece. Mechanically, modern Dimir options dominate.
+
+CONCLUSION
+----------
+Ur-Drago is a Reserved List Dimir legendary Elemental with first strike
+and a largely-dead anti-swampwalk static ability. Legal in Commander, but
+its seven-mana cost and lack of impact make it uncompetitive next to
+modern Dimir top-end. A flavor or collection pick, valuable primarily for
+its history and the Reserved List guarantee.
+
+Sources
+-------
+  * Scryfall, Ur-Drago:
+    https://scryfall.com/search?q=%21%22Ur-Drago%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

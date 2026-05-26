@@ -1,0 +1,95 @@
+ARGOTHIAN WURM
+==============
+
+CARD DETAILS
+------------
+Name:        Argothian Wurm
+Mana Cost:   {3}{G}
+Type:        Creature — Wurm
+Oracle Text: Trample
+             When this creature enters, any player may sacrifice a land of their choice. If a player does, put this creature on top of its owner's library.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Argothian Wurm is a four-mana 6/6 with trample -- absurd statline for its era
+-- but with a real drawback: when it enters the battlefield, any player may
+sacrifice a land of their choice, and if any player does, the Wurm is placed
+on top of its owner's library rather than staying in play. Critically, this is
+not a removal effect for the opponent; it's a "bounce-to-top" that costs them a
+land. You keep the Wurm and will redraw it next turn, but you've effectively
+paid four mana and a card to make one opponent trade a land for tempo.
+
+The drawback is what kept Wurm out of competitive play despite its phenomenal
+rate. Compare to Erhnam Djinn (4/5 for {3}{G}, gives a creature forestwalk) or
+Blastoderm (5/5 for {2}{G}{G} with shroud), both contemporaries, both of which
+saw more constructed play because they actually stayed on the battlefield the
+turn they were cast.
+
+Key strengths:
+  * 6/6 trample for four mana is among the best raw rate ever printed.
+  * The "drawback" isn't a sacrifice -- the Wurm goes to the top of your
+    library, so it is not lost and can be redrawn next turn.
+  * Strong with shuffle effects (fetchlands, Brainstorm, tutors) that can move
+    the Wurm off the top of your library if it gets sent back.
+  * Reanimator and "cheat into play" strategies still trigger the ETB, but
+    losing the body to the top of your deck is far less punishing than a true
+    sacrifice would be.
+
+Mechanical drawbacks:
+  * Opponents will routinely sacrifice an excess land to delay a 6/6 trampler
+    for at least a full turn, costing you tempo and a draw step.
+  * Trigger is "any player may" -- in multiplayer Commander, multiple
+    opponents get the option, dramatically increasing the chance someone
+    burns a land to top-deck the Wurm.
+  * Sends itself to the top of the library, meaning the next card draw is
+    locked unless you have a shuffle or scry effect ready.
+  * No evasion beyond trample, and being on top of the library defeats most
+    raw card-advantage engines.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Argothian Wurm is largely a flavor / nostalgia pick in Commander, but the
+drawback is softer than it first appears: opponents who sac a land merely
+delay the Wurm rather than destroying it. Still, in multiplayer, each
+opponent independently gets the option, so the chance someone burns an extra
+land to push the Wurm back to the top of your library is very high in the
+early game and only drops once opponents are mana-tight.
+
+Better synergies live in decks that can shuffle the library on demand
+(Sylvan Library, fetchlands, tutors) or that want to reuse ETB triggers,
+since you may end up casting the Wurm multiple times. Titania, Protector of
+Argoth lists appreciate the implicit "opponent sacrifices a land" upside,
+and self-bounce or flicker shells in Bant/Selesnya colors can reliably
+re-cast the same body. The card is still comfortably outclassed by modern
+green fatties: Carnage Tyrant, Old-Growth Troll, Vorinclex, and even
+Steel Leaf Champion at lower mana costs.
+
+The price is modest because demand is low -- but it is still a Reserved List
+card and will never be reprinted.
+
+CONCLUSION
+----------
+Argothian Wurm is a textbook Urza's Saga design: enormous power undercut by a
+soft tempo drawback. The current oracle (top-of-library, not sacrifice) is
+notably more forgiving than the original printing, but the Wurm is still
+rarely seen outside casual tables. It is fully Commander-legal and slots
+nicely into nostalgia or land-sacrifice tribal builds; in any modern format
+it remains a casual / flavor pick rather than a competitive one.
+
+Sources
+-------
+  * Scryfall, Argothian Wurm:
+    https://scryfall.com/search?q=%21%22Argothian+Wurm%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

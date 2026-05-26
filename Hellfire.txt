@@ -1,0 +1,93 @@
+HELLFIRE
+========
+
+CARD DETAILS
+------------
+Name:        Hellfire
+Mana Cost:   {2}{B}{B}{B}
+Type:        Sorcery
+Oracle Text: Destroy all nonblack creatures. Hellfire deals X plus 3 damage to you, where X is the number of creatures that died this way.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hellfire is a five-mana triple-black sorcery that destroys every nonblack
+creature on the battlefield, then deals damage to its controller equal to
+the number of creatures that died this way PLUS 3. So if Hellfire wipes 5
+nonblack creatures, you take 8 damage. If it wipes 10 creatures, you take
+13 damage -- often lethal. Even on an empty board (zero creatures
+destroyed), Hellfire still deals you 3 damage minimum from the +3 floor.
+
+The cost is heavy, the casting cost (triple-black) is extremely
+restrictive, and the self-damage clause makes Hellfire a desperate, do-or-
+die sweeper. Note that under modern oracle text there is no "can't be
+regenerated" clause -- regeneration shields will still save creatures
+that would otherwise die to Hellfire, which is a real downside compared
+to most modern wraths. The card is one-sided in mono-black or black-heavy
+decks, where the controller's black creatures are spared, but the self-
+damage often neutralizes the swing.
+
+Key strengths:
+  * Destroys all nonblack creatures -- one-sided sweeper for mono-black.
+  * Five mana is on-rate for a sweeper of this magnitude.
+  * Synergy with damage prevention (Pariah, Story Circle) or lifegain
+    sources (Vito, Thorn of the Dusk Rose; Phyrexian Reclamation; Whip of
+    Erebos).
+
+Mechanical drawbacks:
+  * SELF-DAMAGE is the dominant drawback. One damage per nonblack creature
+    plus a base 3 damage can easily kill the controller.
+  * Triple-black mana cost is extremely restrictive.
+  * Minimum 3 damage even when no creatures die -- there is no "safe" cast.
+  * No "can't be regenerated" clause under modern oracle -- regeneration
+    can still save creatures.
+  * Damnation (4 mana, destroy all creatures, no self-damage, can't be
+    regenerated) is strictly better in nearly every metric.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Hellfire is a niche curiosity. The combination of
+five-mana cost, triple-black requirement, missing "can't be regenerated"
+clause, and self-damage makes it strictly worse than its modern peers.
+Damnation (4 mana), Toxic Deluge (3 mana but costs life equal to X),
+Languish (4 mana, -4/-4), Black Sun's Zenith (X+B, -X/-X counters), and
+the venerable Mutilate (4 mana, -X/-X with X equal to swamps) all outpace
+Hellfire in mono-black sweeper roles.
+
+Where Hellfire might shine is in a damage-prevention shell: paired with
+Solitary Confinement (prevent all damage to you), Story Circle, or Worship
+combined with a card-draw engine to keep the discard going. Even there, the
+"prevent damage" stack lets you cast Hellfire for the asymmetric sweep
+without taking the lethal self-damage. This is a real but obscure
+build-around in casual Commander.
+
+For pure power, Damnation and Toxic Deluge are vastly better choices.
+Hellfire's only genuine selling point is the asymmetry (your black
+creatures survive), which doesn't justify the self-damage cost or the
+absence of regeneration suppression in the modern templating.
+
+CONCLUSION
+----------
+Hellfire is a punishing, self-destructive Reserved-List sweeper that has
+been thoroughly outclassed by modern alternatives. The modern oracle's
+removal of the "can't be regenerated" clause makes it even softer than it
+once was. Its only competitive niche is in damage-prevention shells where
+the self-damage is mitigated. Otherwise, Damnation, Toxic Deluge, and other
+peers are strict upgrades. A flavor or 93/94 inclusion only.
+
+Sources
+-------
+  * Scryfall, Hellfire:
+    https://scryfall.com/search?q=%21%22Hellfire%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

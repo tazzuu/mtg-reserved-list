@@ -1,0 +1,86 @@
+FIELD OF DREAMS
+===============
+
+CARD DETAILS
+------------
+Name:        Field of Dreams
+Mana Cost:   {U}
+Type:        World Enchantment
+Oracle Text: Players play with the top card of their libraries revealed.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Field of Dreams is a one-mana blue World Enchantment that makes every
+player's top library card permanently revealed. Information value is
+significant -- knowing what each opponent's next draw is allows you to
+sequence removal, counterspells, and combat decisions optimally. At {U} it
+slots into the curve with effectively no opportunity cost.
+
+The card does NOT enable any direct interaction with the top card. It is
+pure information. Compare with Magus of the Future ({3}{U}{U} 2/2 creature)
+or Future Sight ({2}{U}{U}{U} enchantment), which both let YOU play off the
+top of your library; Field of Dreams gives that information for everyone
+without the play ability. Compare also Lantern of Insight (one mana artifact,
+reveals top cards; combos with Codex Shredder and Pyxis of Pandemonium in
+Lantern Control, a Modern archetype).
+
+Key strengths:
+  * Reveals information about all opponents' top cards.
+  * Extremely cheap at a single {U}, costing essentially nothing to deploy.
+  * Enables top-deck manipulation effects (Sensei's Divining Top, Brainstorm,
+    Scroll Rack, Mystical Tutor).
+  * Synergy with cards that interact with top-deck (Mystical Tutor,
+    Counterbalance).
+
+Mechanical drawbacks:
+  * Information ONLY -- doesn't actually change game state.
+  * Symmetric, so opponents see your top card too.
+  * World Enchantment, so replaceable by another World card.
+  * No direct synergy with most modern decks; the information edge is real
+    but small.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Field of Dreams is a niche enabler. It pairs with
+Counterbalance (counter a spell with the same converted mana cost as the top
+card of your library), Sensei's Divining Top (look at and rearrange your top
+three), Brainstorm (draw three, put two back), and other top-deck
+manipulation tools. In a Counterbalance-Top deck, Field of Dreams adds the
+information dimension that lets you plan around the entire table's top cards.
+
+For most Commander decks, however, the information edge isn't worth a slot.
+You'd rather run Sensei's Divining Top (functional self-only with shuffle
+manipulation), Scroll Rack (swap hand and top of library), or a real card-
+draw engine. Lantern of Insight provides the same information for one mana
+and works with Codex Shredder for top-deck control.
+
+Cult casual builds use Field of Dreams in old-school 93/94 mono-blue control
+or in flavor decks themed around prophecy and divination. It is a
+fundamentally honest card that does what it says, with no hidden upside.
+
+CONCLUSION
+----------
+Field of Dreams is a charming and flavorful enchantment whose primary value
+is information. Modern Commander rarely values pure information enough to
+justify a slot, but in a Counterbalance-Top shell or a prophecy-themed
+flavor deck it has a small niche. Outclassed by Future Sight (which lets you
+PLAY off your top card) for active synergy. Reserved-List status keeps
+physical copies firm in price.
+
+Sources
+-------
+  * Scryfall, Field of Dreams:
+    https://scryfall.com/search?q=%21%22Field+of+Dreams%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

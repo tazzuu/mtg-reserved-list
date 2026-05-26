@@ -1,0 +1,98 @@
+THRAN TOME
+==========
+
+CARD DETAILS
+------------
+Name:        Thran Tome
+Mana Cost:   {4}
+Type:        Artifact — Book
+Oracle Text: {5}, {T}: Reveal the top three cards of your library. Target opponent chooses one of those cards. Put that card into your graveyard, then draw two cards.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thran Tome is a four-mana colorless artifact with a five-mana activation
+that draws two cards at the cost of letting an opponent pick which of
+your top three goes to your graveyard. Each activation: reveal three
+cards, opponent picks one to mill, you draw the remaining two (well,
+two from the top of your library after the chosen one is binned).
+
+Net effect: a slow but reliable card-advantage engine that draws TWO
+cards per activation -- a real card-advantage rate. The opponent's
+choice means they'll bin your best card from the reveal, so you'll
+typically end up with your two weakest from the trio. Against a savvy
+opponent the Tome essentially Lets you "draw your two worst out of
+your top three" each turn.
+
+The graveyard-feeding aspect is meaningful. Cards milled into your
+yard are accessible to recursion (Snapcaster Mage, Sun Titan, Yawgmoth's
+Will, Underworld Breach), reanimation (Animate Dead, Reanimate), and
+graveyard-payoff strategies (delve, dredge, surveil, escape). Thran
+Tome turns "the opponent picks my best card to discard" into "I get
+guaranteed yard fuel of my opponent's choosing" -- a perspective shift
+that's actively beneficial in graveyard decks.
+
+Key strengths:
+  * Two cards drawn per activation -- real, not incremental, card
+    advantage.
+  * Graveyard-feeding for delve, dredge, reanimation, recursion.
+  * Colorless, fits any deck.
+  * Repeatable, no upkeep cost.
+
+Mechanical drawbacks:
+  * Nine mana total to deploy and activate (4 + 5).
+  * Opponent picks the card to mill -- they'll choose your most valuable
+    card from the three.
+  * Sorcery-speed activation (tap = once per turn).
+  * Vulnerable to artifact removal.
+  * In a non-graveyard deck, milling your best card is pure downside.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thran Tome has surprisingly real applications in graveyard-themed
+Commander decks. Decks like The Mimeoplasm, Muldrotha the Gravetide,
+Kess Dissident Mage, Tasigur the Golden Fang, and Underworld Breach
+shells all WANT their best cards in the graveyard. The Tome's
+"opponent picks your best card for the yard" clause becomes "opponent
+helps me fill my graveyard with strong cards" -- the exact opposite of
+what an opponent typically wants to do.
+
+In delve decks (Tasigur, Becher the Loathsome), Thran Tome refills the
+graveyard for delve costs. In reanimator (Chainer, Dread Returns), it
+mills targets. In Yawgmoth's Will / Underworld Breach builds, it
+sets up the win-condition stack.
+
+Outside graveyard themes, the Tome is largely outclassed by Mind's Eye,
+Sensei's Divining Top, Skullclamp, Mystic Forge, The Reality Chip, and
+similar repeatable card advantage artifacts. The five-mana activation
+is also expensive for incremental draw.
+
+In Urza, Lord High Artificer-style decks with abundant artifact mana,
+the five-mana activation is more affordable, and the colorless cost
+fits the deck identity.
+
+CONCLUSION
+----------
+Thran Tome is a slow but genuinely powerful card-draw artifact in
+graveyard-themed Commander shells, where the opponent's choice to
+mill your best card is upside, not downside. Outside graveyard themes,
+the Tome is outclassed by cheaper repeatable card advantage. A real
+Reserved List piece with a niche but legitimate home in reanimator,
+delve, and Underworld Breach decks.
+
+Sources
+-------
+  * Scryfall, Thran Tome:
+    https://scryfall.com/search?q=%21%22Thran+Tome%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

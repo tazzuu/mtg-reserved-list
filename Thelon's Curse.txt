@@ -1,0 +1,105 @@
+THELON'S CURSE
+==============
+
+CARD DETAILS
+------------
+Name:        Thelon's Curse
+Mana Cost:   {G}{G}
+Type:        Enchantment
+Oracle Text: Blue creatures don't untap during their controllers' untap steps.
+             At the beginning of each player's upkeep, that player may choose any number of tapped blue creatures they control and pay {U} for each creature chosen this way. If the player does, untap those creatures.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thelon's Curse is a two-mana green enchantment that locks down all blue
+creatures, preventing them from untapping during their controllers'
+untap steps. The escape valve is asymmetric: each player can choose any
+number of their tapped blue creatures during their own upkeep and pay
+{U} for each one to untap them. The card is a classic Fallen Empires
+color-hoser, sitting in green's traditional anti-blue slot.
+
+In its original metagame Thelon's Curse could shut down a blue Merfolk
+army; an opponent without enough blue mana to ransom all their
+creatures would simply have to choose which threats to wake up each
+turn. The {U} ransom is per creature, so a board of five tapped blue
+creatures costs {U}{U}{U}{U}{U} to fully release.
+
+In modern Commander, blue creatures are common -- many decks run blue
+threats (Murktide Regent, Sphinx of the Final Word, Consecrated
+Sphinx, Drogskol Reaver). The Curse functions as a one-sided lockdown
+on those opponents -- they pay {U} per blue creature each turn, or
+leave their creatures tapped permanently.
+
+Key strengths:
+  * Cheap (two mana) for a global anti-blue lockdown.
+  * Mono-green hate piece for an unusual color slot (green typically
+    fights blue with hard pressure, not lock effects).
+  * The ransom cost is in BLUE mana -- blue-light decks (UB shells with
+    little blue mana, BUG with prioritized green/black) struggle to
+    pay.
+  * Punishes blue-heavy creature decks harshly.
+  * Asymmetric -- doesn't affect non-blue creatures.
+
+Mechanical drawbacks:
+  * Worthless against non-blue creatures.
+  * Each blue creature only needs {U} per turn to untap -- a real but
+    affordable escape valve for committed blue mages.
+  * Tappers and untap-spell effects (Twiddle, Quicken) can still
+    bypass the lockdown.
+  * Susceptible to enchantment removal -- green opponents and Naturalize
+    effects can crack it cheaply.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thelon's Curse has a real niche in green-base Commander metagames with
+multiple blue creature decks. Against a Sphinx-heavy pod or an Edric,
+Spymaster of Trest unblockable beat-down deck, the Curse locks down
+opposing threats turn after turn for just {G}{G}.
+
+Compared to legal alternatives:
+  * Choke (mono-G enchantment: Islands don't untap; harsher anti-blue,
+    no escape valve).
+  * Hibernation (instant: return all blue permanents to hand; a
+    one-shot answer).
+  * Boil / Boiling Seas (red anti-Island).
+  * Carpet of Flowers (passive green ramp against blue).
+  * Karma / Sulfuric Vortex (mono-color punishment).
+
+Choke is the closer comparison and is generally considered stronger --
+it locks down Islands rather than blue creatures, which is a broader
+hate angle with no ransom. Thelon's Curse's escape valve ({U} per
+creature) is a real downside compared to Choke's hard lock, but the
+Curse can be played in mono-green or any green-base deck without
+splashing.
+
+In a Selesnya, Bant, or mono-green stax build (Hokori, Dust Drinker
+splash; Sidar Kondo / Tana of the Ten Toes-style aggro hate), Thelon's
+Curse fits as targeted anti-blue tech if the meta is blue-creature-
+heavy. Outside that meta, generic enchantment hate or land destruction
+is more useful.
+
+CONCLUSION
+----------
+Thelon's Curse is a niche but functional anti-blue-creature lockdown
+enchantment, now repositioned as a green hate piece in modern oracle
+wording. Useful in metagames with multiple blue threats; useless
+otherwise. Has a real home in green Commander hate packages, though
+Choke and broader hate often outperform it.
+
+Sources
+-------
+  * Scryfall, Thelon's Curse:
+    https://scryfall.com/search?q=%21%22Thelon%27s+Curse%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

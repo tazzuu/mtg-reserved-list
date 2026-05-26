@@ -1,0 +1,100 @@
+ALCHOR'S TOMB
+=============
+
+CARD DETAILS
+------------
+Name:        Alchor's Tomb
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {2}, {T}: Target permanent you control becomes the color of your choice. (This effect lasts indefinitely.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Alchor's Tomb is a six-mana investment (four to cast, two and a tap to
+activate) that permanently changes the color of one permanent you control
+to a single color of your choice. The effect "lasts indefinitely," which
+in modern rules means the color change is a continuous static effect
+that persists until something removes the permanent or overrides the
+color with another effect.
+
+Two restrictions are critical to the modern templating: the target must
+be a permanent you control (not an opponent's), and the color choice is
+a single color (not a subset). That rules out the classic old-school
+play of changing an opponent's board into green and casting Tsunami or
+similar -- the Tomb can only ever recolor your own stuff.
+
+What's left is a utility wrench for color-matters effects on your side.
+Permanently mark a creature green so it gets +1/+1 from Gaea's Anthem
+and similar anthems. Change a creature into white to dodge incoming
+black-only removal (Doom Blade-style spells that say "nonblack" or
+"nonwhite") on the stack. Turn an off-color creature into the right
+color to satisfy a Painter's-style combo trigger or color-of-pie
+synergy. Recolor a creature to evade your own pyroclasm-style red
+sweeper. Each of those is narrow but the indefinite duration means the
+investment is at least durable.
+
+Key strengths:
+  * Colorless and goes in any deck.
+  * Repeatable per turn, with no limit to activations besides mana.
+  * The color change is indefinite, so a single activation is a permanent
+    transformation rather than a one-turn pump.
+  * Can target any permanent you control -- lands, artifacts, creatures,
+    planeswalkers -- enabling color-tribal effects across types.
+
+Mechanical drawbacks:
+  * Six mana to set up and use once is a brutal opening investment.
+  * Only your own permanents, so it cannot be used to recolor opposing
+    boards into your color-hate spells' targets.
+  * Only one color per activation, so the broad multi-color or zero-color
+    plays that the older wording allowed are gone.
+  * Sorcery-speed effect by virtue of "{T}" appearing in an ability you'll
+    almost never have priority to activate on opponents' turns.
+  * Niche -- requires a deck built around exploiting color-of-permanent
+    interactions to be worth a slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Alchor's Tomb is an esoteric piece that lives in jank-combo-corner Commander
+brewing rather than competitive play. Because the modern wording limits it
+to permanents you control, the classic plan of "recolor an opponent's board
+into the target of my color-hate sweeper" no longer works. What's left is
+self-color-fixing for niche effects: making a permanent fit a color-of-pie
+synergy, dodging a single-color removal spell on the stack, or feeding a
+Domain or five-color-matters trigger by spreading colors across your own
+permanents over multiple activations.
+
+Painter's Servant is the modern alternative most often compared against:
+it changes ALL cards everywhere to a chosen color, lasts while it remains
+in play, costs two mana, and combos with Grindstone for an infinite mill
+kill. For Commander, Painter's Servant is legal in most pods (it was
+unbanned in 2019), cheaper, and broader. The Tomb's residual advantages
+are that the recolor is "indefinite" (sticking around even if the Tomb
+dies) and that it can recolor lands and planeswalkers as well as
+creatures. Those are corner cases that almost never beat just running
+Painter's Servant.
+
+CONCLUSION
+----------
+Alchor's Tomb is a flavorful, obscure Reserved-List artifact that mostly
+serves as a building block for janky color-hate combos. It is firmly
+outclassed by Painter's Servant for nearly every realistic application, and
+its mana cost makes it unwieldy. Keep it for old-frame brews and flavor decks;
+otherwise reach for Painter's Servant or modern color-changing tools.
+
+Sources
+-------
+  * Scryfall, Alchor's Tomb:
+    https://scryfall.com/search?q=%21%22Alchor%27s+Tomb%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

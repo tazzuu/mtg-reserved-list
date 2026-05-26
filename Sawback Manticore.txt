@@ -1,0 +1,92 @@
+SAWBACK MANTICORE
+=================
+
+CARD DETAILS
+------------
+Name:        Sawback Manticore
+Mana Cost:   {3}{R}{G}
+Type:        Creature — Manticore
+Oracle Text: {4}: This creature gains flying until end of turn.
+             {1}: This creature deals 2 damage to target attacking or blocking creature. Activate only if this creature is attacking or blocking and only once each turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sawback Manticore is a five-mana 2/4 Gruul (red/green) Manticore with two
+activated abilities. For {4} it gains flying until end of turn -- a
+ground-to-air mode that lets it dodge ground blockers or get over them on
+offense. For {1} it can deal 2 damage to a target attacking or blocking
+creature, but only while the Manticore itself is attacking or blocking,
+and only once per turn. The {1} ability is, in effect, a combat-only
+"fight light" that pings combatants without putting the Manticore at risk.
+
+The numbers are unusual: a 2/4 body that gains flying for four mana behaves
+like a 2/4 flier when you need it, and the 1-mana combat ping turns into
+free damage on creatures you're attacking or blocking each turn. Stacking
+the {1} pings across multiple turns essentially gives the Manticore a slow
+"flame-tongue" mode in combat -- it can pick off small attackers without
+trading.
+
+Notably, the {1} ability is restricted to attacking or blocking creatures
+only. The Manticore cannot snipe non-combat creatures and cannot target
+players, planeswalkers, or battles. The "only once each turn" clause means
+this is a one-ping-per-turn limitation regardless of untap effects.
+
+Key strengths:
+  * Built-in evasion via the {4} flying activation -- relevant whenever
+    you need to push damage past ground stalls.
+  * Cheap repeatable combat-damage trigger ({1}) for picking off small
+    attackers/blockers.
+  * 2/4 toughness blocks profitably into most early-game creatures.
+  * Gruul color identity fits ramp / midrange / aggro shells naturally.
+
+Mechanical drawbacks:
+  * 2 power on a five-mana creature is well below modern rate.
+  * Flying costs {4} per turn -- expensive to keep up alongside other
+    plays.
+  * Combat-damage ping requires the Manticore to be attacking or
+    blocking, which puts it at risk every time it fires.
+  * One activation per turn caps the damage output.
+  * Multicolor casting cost ({3}{R}{G}) makes splashing awkward.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Sawback Manticore is outclassed by better fliers and
+better combat-damage creatures. Comparable cards: Goblin Sharpshooter
+(unblockable utility pinger), Stuffy Doll (damage redirection), and modern
+fight-effect creatures like Skarrgan Hellkite or Domri's Ambush all offer
+more for the mana. As a midrange Gruul creature with an activated flying
+mode and a small combat ping, the Manticore reads more like a Mirage-era
+limited finisher than a modern Commander piece.
+
+In a Gruul deck with mana abundance and a need to push damage past
+ground-bound boards (Klothys, God of Destiny; Ruric Thar; Xenagos, God of
+Revels lists), the {4} flying activation can occasionally be relevant.
+The {1} combat ping is too slow and too restricted to be a serious
+removal-on-a-stick. As a nostalgia or thematic pick for Manticore tribal
+flavor builds it has a niche.
+
+CONCLUSION
+----------
+Sawback Manticore is a 2/4 Gruul midrange creature with an on-demand
+flying mode ({4}) and a once-per-turn combat ping ({1}). The numbers are
+modest -- two power for five mana, limited removal utility -- and the
+card is comprehensively outclassed by modern Gruul midrange options. A
+nostalgia pick rather than a real inclusion.
+
+Sources
+-------
+  * Scryfall, Sawback Manticore:
+    https://scryfall.com/search?q=%21%22Sawback+Manticore%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

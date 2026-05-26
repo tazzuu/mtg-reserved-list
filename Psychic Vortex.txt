@@ -1,0 +1,94 @@
+PSYCHIC VORTEX
+==============
+
+CARD DETAILS
+------------
+Name:        Psychic Vortex
+Mana Cost:   {2}{U}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep—Draw a card. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of your end step, sacrifice a land and discard your hand.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Psychic Vortex is a four-mana blue enchantment ({2}{U}{U}) that draws
+cards via cumulative upkeep but punishes you every end step. The upkeep
+cost is "draw a card," which sounds backward (drawing is normally an
+upside) but here it is genuinely a cost -- each turn you must put an age
+counter on the enchantment and then "pay" once per age counter by drawing
+that many cards, or sacrifice it. So on turn one of the enchantment you
+draw one extra card, turn two you draw two extra cards, turn three three,
+and so on, decking yourself at an accelerating rate.
+
+The end-step clause compounds the pain: every end step you sacrifice a
+land AND discard your hand. So even though the cumulative upkeep gives
+you a hand full of cards, you immediately discard them all at end of
+turn, and you lose a land too. The play pattern is essentially "draw a
+big pile of cards, cast as much as you can during your turn, then lose
+the rest of your hand and a land before passing."
+
+Key strengths:
+  * Massive raw card-count bursts on your own turn -- a turn-3 cumulative
+    upkeep already nets two extra cards for the turn.
+  * Card advantage timing-wise is concentrated on YOUR main phase, where
+    you can convert it directly into spells before the discard fires.
+  * Combo enabler: pair with discard-matters payoffs (Waste Not), end-step
+    skipping (Sundial of the Infinite ends the turn before discard
+    resolves), or instant-cast tricks like Leyline of Anticipation.
+
+Mechanical drawbacks:
+  * Self-discard on each end step erases any cards you couldn't cast that
+    turn, so card draw without cast-ability is wasted.
+  * Sacrifices a land every end step -- catastrophic over more than 2-3
+    turns; you will run yourself out of mana to capitalize on the draws.
+  * Cumulative upkeep scales fast: at 4 age counters you draw 4 cards on
+    upkeep, but you're also burning a land per end step.
+  * Double-blue ({U}{U}) commitment in the cost.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Psychic Vortex is a quirky old card-draw enchantment that has been
+thoroughly outclassed in modern Commander. Rhystic Study, Mystic Remora,
+Smothering Tithe, Sylvan Library, and Phyrexian Arena all generate card
+advantage without forcing self-discard or land sacrifice. Psychic Vortex
+trades its raw draw count for serious self-harm and is one of the only
+"cumulative upkeep -- draw a card" designs ever printed.
+
+Its best Commander homes lean into the drawbacks. With Sundial of the
+Infinite you end your turn before the sacrifice-and-discard step fires,
+keeping your draws and lands. With Words of Wisdom, Waste Not, or
+Megrim-style discard payoffs the self-discard becomes a feature. In a
+land-sacrifice deck (Crucible of Worlds + fetchlands, Lord Windgrace
+recursion) the land loss can be turned positive. Outside of those
+specific brews the enchantment self-destroys faster than it pays off.
+
+In cEDH it has no role -- four-mana setup that immediately starts
+breaking your own mana base is too slow and too punishing relative to
+the fast combos that define the format.
+
+CONCLUSION
+----------
+Psychic Vortex is a flavorful, self-destructive Reserved List card-draw
+engine with one of the most unusual cumulative-upkeep costs ever printed
+(draw a card -- normally upside, here genuinely a cost). It is too
+self-punishing for fair play but has real combo applications with
+Sundial of the Infinite or discard-matters payoffs. A niche brew piece,
+not a staple.
+
+Sources
+-------
+  * Scryfall, Psychic Vortex:
+    https://scryfall.com/search?q=%21%22Psychic+Vortex%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

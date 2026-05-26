@@ -1,0 +1,93 @@
+CADAVEROUS BLOOM
+================
+
+CARD DETAILS
+------------
+Name:        Cadaverous Bloom
+Mana Cost:   {3}{B}{G}
+Type:        Enchantment
+Oracle Text: Exile a card from your hand: Add {B}{B} or {G}{G}.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cadaverous Bloom is a five-mana enchantment that converts cards in hand
+into mana at a rate of one card for TWO mana of a single color. The
+exchange is excellent: each exile gives you {B}{B} or {G}{G}, so a hand
+of five cards becomes ten mana of black or green at will. There is no
+tap requirement, no limitation per turn, and no cost beyond the card
+itself -- you can chain multiple activations on the same turn to fuel
+a giant payoff spell.
+
+The card is the engine for the legendary Mirage-era "ProsBloom" combo
+deck (Prosperity + Cadaverous Bloom): play Cadaverous Bloom, draw a
+huge hand with Prosperity, then convert the cards in hand into mana to
+cast a lethal Drain Life. Even outside that combo, the Bloom is a
+flexible mana sink for any deck that floods on cards.
+
+The cost is the cards themselves. Each activation removes a card from
+your future card-draw pool. Without massive hand-refilling (Prosperity,
+Wheel of Fortune, Necropotence), the engine self-extinguishes. But
+because each card yields two mana, the conversion is significantly
+more efficient than a typical one-for-one ritual.
+
+Key strengths:
+  * No tap requirement -- chain activations freely.
+  * Two mana of a single color per card is a strong ratio.
+  * Exiles, so cards are not graveyard-recoverable normally (a downside
+    in graveyard decks, but a non-issue here).
+  * Produces either {B}{B} or {G}{G} flexibly per activation.
+
+Mechanical drawbacks:
+  * Each activation costs a card.
+  * Five-mana setup cost is hefty.
+  * Mana produced is two of the SAME color per activation -- you cannot
+    split a card into one black and one green.
+  * Vulnerable to enchantment removal between cast and activation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Cadaverous Bloom is a genuinely interesting Commander engine for Golgari
+storm or combo shells. Pair it with Necropotence (draw your deck for
+life), or with Wheel of Fortune-style mass refills, or with Yawgmoth's
+Bargain (draw your deck for life payments), and the Bloom converts your
+overflowing hand into mana for a one-shot lethal payoff (Torment of
+Hailfire, Exsanguinate, Debt to the Deathless).
+
+In a Sidisi, Brood Tyrant or Meren of Clan Nel Toth list, the Bloom
+loses value because exiling cards short-circuits graveyard recursion.
+But in a Tasigur, the Golden Fang or Vraska, Golgari Queen control
+shell, the Bloom can fuel large midgame X-spells (Crippling Fear's
+older cousin Damnation; the X-cost Bloodspore Thrinax; or Worldspine
+Wurm storage).
+
+The biggest competition is Cabal Coffers + Urborg, Tomb of Yawgmoth,
+which produce massive black mana without sacrificing card resources.
+And Songs of the Damned or Bubbling Muck spike huge one-shot mana for
+much cheaper. Bloom's edge is sustained, multi-turn mana availability
+without needing creatures to die.
+
+CONCLUSION
+----------
+Cadaverous Bloom is a niche combo enabler with a real but narrow home
+in Golgari storm and combo Commander decks. Pair with mass card-draw
+for a one-shot lethal payoff. Reserved List status keeps it scarce but
+its price has historically been modest, making it an affordable combo
+piece for brewers who want the ProsBloom experience in Commander.
+
+Sources
+-------
+  * Scryfall, Cadaverous Bloom:
+    https://scryfall.com/search?q=%21%22Cadaverous+Bloom%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

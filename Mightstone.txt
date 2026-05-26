@@ -1,0 +1,100 @@
+MIGHTSTONE
+==========
+
+CARD DETAILS
+------------
+Name:        Mightstone
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: Attacking creatures get +1/+0.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mightstone is a four-mana colorless artifact that grants +1/+0 to ALL
+attacking creatures -- yours and your opponents' alike. The effect is a
+global, symmetric anthem applied only on attacks, similar in flavor to the
+much more modern Coat of Arms (tribal) or the strictly-better Tempered
+Steel (artifact creatures, +1/+1). The rate of four mana for a +1/+0
+anthem that buffs every player's attackers (not blockers, no toughness)
+is poor by modern standards.
+
+Mechanically, Mightstone scales linearly with the active player's attacker
+count. If you attack with 5 creatures, they collectively get +5/+0 across
+the board -- but the same is true for any opponent who untaps and swings
+back. Compared to single-creature pump (Bonesplitter, +3/+0 for one mana
+plus {1} to equip), Mightstone is only better when YOU are the player
+attacking wide, and it actively helps your opponents when they're the
+aggressor.
+
+The card is half of a flavor pair with Weakstone (its sister card). In
+Antiquities, both were "Brothers' War" artifacts representing the
+conflicting wills of Urza and Mishra. Mechanically, Mightstone is a
+slightly more useful effect than Weakstone (which gives -1/-0 to
+attackers, similarly conditional).
+
+Key strengths:
+  * Anthem effect applies to every attacker, every combat.
+  * Repeatable across turns, no activation cost.
+  * Pairs with go-wide token strategies that out-attack opponents.
+  * Affects all attackers without targeting, including those with shroud
+    or hexproof.
+  * Colorless, so splashable into any commander.
+
+Mechanical drawbacks:
+  * Four mana for +1/+0 is well below modern rate.
+  * Symmetric: opponents' attackers also benefit, which is a real cost
+    in multiplayer.
+  * Only affects attackers, not blockers or static power.
+  * Outclassed by modern anthems (Honor of the Pure, Anthem of Rakdos,
+    Glorious Anthem) and by Bonesplitter / Loxodon Warhammer in single-
+    creature pump.
+  * Doesn't grant toughness, so it doesn't help survive combat.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mightstone is a near-unplayable Reserved List Commander card by modern
+standards. Four mana for a symmetric +1/+0 to all attackers is well
+below curve -- Honor of the Pure (two mana, +1/+1 to your white
+creatures, only your side) is strictly better for a comparable role,
+and Glorious Anthem (three mana, +1/+1 to your creatures) is also
+strictly better. Even narrow tribal anthems (Lord of Atlantis,
+Veteran's Sidearm) provide better rate, and none of them buff the
+opposing team.
+
+Niche use cases:
+- Pure flavor / Antiquities tribute decks paying homage to the Brothers'
+  War.
+- Pairs with Weakstone for a "Brothers' War" themed flavor build.
+
+Compared to direct alternatives, every modern anthem outclasses
+Mightstone. The card has essentially no competitive role in any tier
+of Commander.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+dollars for played copies. Accessible compared to most Reserved List
+cards but unjustified by mechanical value.
+
+CONCLUSION
+----------
+Mightstone is a historical / flavor Reserved List Antiquities artifact
+whose mechanical effect is completely outclassed by modern anthems. Its
+only role in modern Commander is in Brothers' War flavor decks or as a
+collector's piece. Not competitive in any meaningful sense.
+
+Sources
+-------
+  * Scryfall, Mightstone:
+    https://scryfall.com/search?q=%21%22Mightstone%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

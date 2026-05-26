@@ -1,0 +1,103 @@
+DISHARMONY
+==========
+
+CARD DETAILS
+------------
+Name:        Disharmony
+Mana Cost:   {2}{R}
+Type:        Instant
+Oracle Text: Cast this spell only during combat before blockers are declared.
+             Untap target attacking creature and remove it from combat. Gain control of that creature until end of turn.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Disharmony is a three-mana instant with a tightly restricted casting window:
+it can only be cast during combat, before blockers are declared. When you
+cast it, you choose a target attacking creature, untap it, remove it from
+combat, and gain control of it until end of turn. It does NOT grant haste,
+and it is NOT a generic Threaten -- the target must currently be attacking,
+and the creature is pulled out of combat rather than redirected.
+
+For comparison, Act of Treason ({2}{R}) is a sorcery that gains control,
+untaps, AND grants haste, letting you swing the stolen creature that turn.
+Disharmony costs the same mana but trades flexibility (any creature, any
+time, sorcery speed) for instant speed and the narrow combat-only window.
+Because Disharmony only targets attackers and removes them from combat, it
+functions primarily as a defensive blowout: a player declares attackers
+against you (or another opponent), you take the scariest attacker, the
+attack fizzles, and you control the creature until end of turn.
+
+Key strengths:
+  * Instant speed, used during your opponent's combat, makes it a surprise
+    defensive tool.
+  * Removing the target from combat neutralizes a key attacker entirely --
+    it deals no combat damage that turn.
+  * Briefly controlling the creature lets you tap it, sacrifice it to an
+    outlet, or use any "you control" triggers before it returns at end of
+    turn.
+  * Synergizes with sacrifice outlets (Phyrexian Altar, Goblin Bombardment,
+    Greater Gargadon) to convert a one-turn steal into a permanent removal.
+
+Mechanical drawbacks:
+  * Can only be cast during combat, before blockers are declared -- it is
+    a dead card outside that single window.
+  * Target must be an attacking creature; you cannot steal a defender, a
+    tapped non-attacker, or a creature that hasn't entered combat.
+  * No haste: even if cast during your own combat, the stolen creature has
+    been removed from combat and cannot attack on the same turn.
+  * Control lasts only until end of turn, so without a sacrifice outlet
+    the creature returns to its owner.
+  * Single target, single use.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Disharmony is a narrow, situational card in Commander. Its combat-only,
+attacker-only restriction makes it strictly worse than Act of Treason for
+the typical "steal-and-swing" plan, since you cannot attack with the stolen
+creature on the same turn. Where Disharmony shines is as a defensive trick:
+when an opponent attacks you with a lethal Commander or a giant Eldrazi,
+you can pull the attacker out of combat and gain control of it for the
+remainder of the turn. Pairing this with a sacrifice outlet that doesn't
+require haste (Phyrexian Altar, Ashnod's Altar, Goblin Bombardment) lets
+you permanently delete an opposing threat for three mana at instant speed.
+
+Compared to red's standard Commander toolbox -- Word of Seizing (instant,
+{2}{R}{R}, no combat restriction), Insurrection (steals all creatures and
+grants haste), Zealous Conscripts (a creature that untaps and steals on
+ETB) -- Disharmony's narrower window is a real cost. Word of Seizing in
+particular is the obvious comparison: one more mana, but it works on any
+creature at any time and it does grant haste, making it the more flexible
+tool. Disharmony's main niche is being an instant-speed combat-phase steal
+in mono-red or Rakdos sacrifice decks that can reliably convert a one-turn
+borrow into a permanent removal.
+
+The Reserved-List status keeps the card moderately priced and is the main
+reason it sees relatively little play, even at the casual Commander tier.
+
+CONCLUSION
+----------
+Disharmony is a narrow, combat-only instant whose use case is more
+defensive than offensive: it pulls a key attacker out of combat and hands
+it to you for the rest of the turn. Without haste and without the ability
+to target non-attackers, it is strictly less flexible than Act of Treason
+or Word of Seizing, and is best built around with a sacrifice outlet. A
+legitimate sideboard-style tool for red sacrifice decks in Commander, but
+not a generally strong card on rate.
+
+Sources
+-------
+  * Scryfall, Disharmony:
+    https://scryfall.com/search?q=%21%22Disharmony%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

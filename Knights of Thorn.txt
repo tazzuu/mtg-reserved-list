@@ -1,0 +1,80 @@
+KNIGHTS OF THORN
+================
+
+CARD DETAILS
+------------
+Name:        Knights of Thorn
+Mana Cost:   {3}{W}
+Type:        Creature — Human Knight
+Oracle Text: Protection from red; banding (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Knights of Thorn is a four-mana ({3}{W}) white Human Knight with
+protection from red and full banding. Protection from red gives it
+immunity to red damage, red blockers, red equipment/auras, and red
+targeted effects. Banding lets it attack in a band with other banding
+creatures and lets the controller redirect combat damage allocation
+when blocking or being blocked.
+
+In 1994, protection from red was a powerful sideboard answer against
+the era's red-burn decks, and banding gave the Knight a defensive
+combat role. The single-white casting cost is friendly to splashing
+in multicolor builds.
+
+Key strengths:
+  * Protection from red blanks all red burn, red blockers, and red
+    targeted removal -- a strong hate card against mono-red.
+  * Banding allows defensive damage assignment and synergizes with
+    other banding creatures.
+  * Single-white pip is easy to cast in multicolor decks.
+
+Mechanical drawbacks:
+  * Plain 2/2-class body at four mana is below modern rate.
+  * Color hate is narrow -- dead against non-red decks.
+  * Banding's rules complexity creates real interactive tax.
+  * Outclassed by Mirran Crusader ({1}{W}{W}, 2/2 double strike,
+    protection from black AND green) and other modern protection
+    Knights.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Knights of Thorn is comprehensively outclassed by more efficient
+protection creatures. For protection-from-red specifically, options
+like Paladin en-Vec (protection from black and red, first strike,
+{1}{W}{W}) or Mother of Runes (granting protection on demand) provide
+more value per mana.
+
+In a Knight tribal Commander deck (Syr Gwyn, Hero of Ashvale; Aragorn,
+the Uniter; or any white Knight commander), Knights of Thorn is a
+flavor inclusion -- its relevance depends on whether the player needs
+another protection-from-red body and an extra tribal count, and whether
+the deck has other banding creatures to leverage that ability. Most
+lists would prefer Knight of the Reliquary, Knight Exemplar, or
+Stoneforged Blade-toting Knights instead.
+
+CONCLUSION
+----------
+Knights of Thorn is a historically interesting white Knight that has been
+strictly outclassed by Mirran Crusader and other modern white Knights. It
+is a Reserved List flavor pick for Knight tribal at most, with no
+competitive role in modern Commander.
+
+Sources
+-------
+  * Scryfall, Knights of Thorn (The Dark):
+    https://scryfall.com/search?q=%21%22Knights+of+Thorn%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,110 @@
+OMEN OF FIRE
+============
+
+CARD DETAILS
+------------
+Name:        Omen of Fire
+Mana Cost:   {3}{R}{R}
+Type:        Instant
+Oracle Text: Return all Islands to their owners' hands. Each player sacrifices a Plains or a white permanent of their choice for each white permanent they control.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Omen of Fire is a five-mana red INSTANT that does two distinct things in
+sequence. First, it returns every Island in play to its owner's hand --
+a global blue-mana bounce. Second, for each white permanent each player
+controls, that player must sacrifice a Plains or a white permanent of
+their choice. The second clause is a wide-ranging punishment of any
+white-heavy board: if you control five white creatures and three Plains,
+you sacrifice five permanents from among your Plains and white
+permanents, in any combination you choose.
+
+Importantly, the second clause taxes white PERMANENTS broadly -- not just
+creatures, but enchantments, artifacts with white identity (in a multi-
+color or commander identity sense the card itself just looks at color),
+and white planeswalkers all count toward the "for each white permanent"
+total, even though the sacrifice payment can be either a Plains or any
+white permanent. A player with no Plains and only white creatures must
+sacrifice white creatures to satisfy the count. The choice is the
+controlling player's, however, so they can chain-sacrifice their worst
+white permanents first.
+
+This is, in effect, a one-sided mass land destruction against blue mana
+bases plus a mass sacrifice effect against white boards. Played at
+instant speed, it can be used as a Stifle-style mana denial in response
+to a key spell, or held up as a counterspell-substitute against a critical
+white play.
+
+The symmetry: it hits you too. In mono-red, you control no Islands and no
+white permanents, so the spell is entirely one-sided. In any deck running
+white or blue, you pay your own price.
+
+Key strengths:
+  * Instant speed -- can be used responsively, blowing up a key Island in
+    response to a counterspell or stripping white permanents mid-stack.
+  * Bounces ALL Islands across the table.
+  * Punishes wide white boards with mass forced sacrifice.
+  * Entirely one-sided in mono-red decks.
+
+Mechanical drawbacks:
+  * Five mana with double red -- color-restrictive and slow for an effect
+    that does nothing against, say, a Golgari or Gruul opponent.
+  * Does NOT destroy lands -- Islands return to hand, so opponents replay
+    them next turn.
+  * Plains specifically are only hit via the sacrifice clause, and only if
+    the player controls white permanents.
+  * Against decks with few white permanents and no Islands, Omen of Fire
+    is a dead card.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Omen of Fire is a narrow, pod-dependent card in Commander. Against a table
+with no Azorius or mono-white opponents it is a dead draw; against a
+table dominated by Azorius control, Bant control, or mono-white go-wide,
+it is a tempo blowout that strips blue mana entirely and forces a wide
+white board to crumble.
+
+The instant speed is the key upgrade in the current oracle text. Holding
+Omen of Fire as a five-mana response to a critical Azorius play (a
+Cyclonic Rift overload, a Teferi resolution) lets you tempo-blow the
+opponent's mana while also gutting their white permanents. Compare to
+sorcery-speed land sweepers like Boom // Bust or Cataclysm, which telegraph
+intent on the previous turn.
+
+Best slotted in dedicated mono-red prison or punishment Commander shells:
+Daretti, Scrap Savant; Neheb, the Eternal; Zo-Zu the Punisher; or Torbran,
+Thane of Red Fell. In a sweeper-heavy deck like Jaya Ballard, Task Mage,
+it serves as a flexible Stone Rain plus Mass Sacrifice rolled into one.
+
+Modern fetch/dual-land mana bases dilute the Island bounce somewhat -- a
+Bant deck with multiple fetches, shocks, and triomes will run only a few
+basic Islands. But the white-permanent sacrifice clause is unaffected by
+fetches and bites into go-wide white boards regardless of land setup.
+
+CONCLUSION
+----------
+Omen of Fire is a flexible, instant-speed punishment spell aimed at
+white-blue strategies. The combination of Island bounce and forced
+sacrifice for white permanents makes it potent in dedicated mono-red
+denial Commander decks against W/U-heavy pods. Too narrow for general
+inclusion but a strong tech card when the meta warrants it. Reserved
+List status means it is a flavor-and-collector pick as much as a
+mechanical one.
+
+Sources
+-------
+  * Scryfall, Omen of Fire:
+    https://scryfall.com/search?q=%21%22Omen+of+Fire%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

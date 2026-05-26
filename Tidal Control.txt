@@ -1,0 +1,107 @@
+TIDAL CONTROL
+=============
+
+CARD DETAILS
+------------
+Name:        Tidal Control
+Mana Cost:   {1}{U}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Pay 2 life or {2}: Counter target red or green spell. Any player may activate this ability.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tidal Control is a three-mana blue enchantment with cumulative upkeep
+{2}, providing a repeated counter against red or green spells. Its
+activated ability -- which any player may activate -- counters a target
+red or green spell for the cost of either 2 life or {2}. The ability
+has no tap requirement, can be used any number of times per turn, and
+is open to all players, making it a shared anti-red/green firewall.
+
+The cumulative upkeep is steep: turn 1 of its life costs {2} to keep
+in play, turn 2 costs {4}, turn 3 costs {6}, and so on. The enchantment
+self-destructs after a few turns unless the controller keeps paying.
+This severely limits the long-term presence of Tidal Control.
+
+The key strategic implication is that any player can pay 2 life or {2}
+to counter a red or green spell -- including opponents. So if you cast
+Tidal Control and an opponent has a red or green spell on the stack,
+ANY player at the table can elect to spend 2 life or {2} to counter
+it. This makes the card a "shared counterspell engine" against R/G --
+useful in a meta where everyone wants red/green spells countered, but
+also enabling opponents to counter YOUR red/green spells if you have
+any.
+
+Notably, this is a hard color-hoser, only effective against red or
+green spells. Against blue, black, white, or colorless spells, Tidal
+Control does nothing.
+
+Key strengths:
+  * Repeatable counterspell against red and green spells.
+  * Open activation -- any player can pay to counter.
+  * Pay 2 life as an alternative cost means even mana-tapped opponents
+    can interact.
+  * Three-mana cast cost for a permanent counter engine is cheap.
+  * Multiplayer-friendly when the table has shared anti-R/G interest.
+
+Mechanical drawbacks:
+  * Only counters RED or GREEN spells -- useless against the other
+    three colors.
+  * Cumulative upkeep scales fast, sacrificing the enchantment within a
+    few turns unless heavily paid.
+  * Symmetric activation -- opponents can use it against your own red
+    or green spells (if you have any).
+  * Useless in non-RG metas.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tidal Control is a deeply niche color-hoser. In a Commander meta with
+multiple red or green decks (Krenko aggro, Edric/Bant-base ramp,
+Atarka burn, Selesnya tokens, Gruul stompy), the card provides a
+shared anti-R/G firewall that opponents will appreciate -- they can
+pay 2 life to counter a Wrath of Earthquake or a Tooth and Nail and
+not even use their own card slot. In a single-mage pod the card sees
+no use against blue/black/white opponents.
+
+The cumulative upkeep limits the card's longevity. In practice you get
+maybe 2-3 turns of activations before the upkeep becomes unaffordable.
+A Solemnity-style "no age counters" effect would lock the card in play
+indefinitely, but Solemnity is a hate piece that hurts other strategies.
+
+In multiplayer with a Hydra/Burn/Beanstalk opponent, Tidal Control
+becomes a real anti-finisher tool that the rest of the pod will be
+happy to pay into. Outside that exact meta, the card is a flavor /
+nostalgia inclusion.
+
+Compared to modern alternatives, generic counterspells (Counterspell,
+Negate, Force of Negation, Force of Will) are universally better
+because they hit all colors. Tidal Control's argument is its open
+activation -- the table can collectively spend their resources on it
+-- and its repeatable nature.
+
+CONCLUSION
+----------
+Tidal Control is a Reserved List blue enchantment that creates a
+shared anti-red/green counterspell engine, but its cumulative upkeep
+limits its lifespan to a few turns. Useful in metas with multiple
+RG-heavy opponents who would pay into the activation; useless against
+non-RG threats. A niche multiplayer color-hoser, not a general-purpose
+counterspell.
+
+Sources
+-------
+  * Scryfall, Tidal Control:
+    https://scryfall.com/search?q=%21%22Tidal+Control%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

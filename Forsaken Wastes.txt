@@ -1,0 +1,115 @@
+FORSAKEN WASTES
+===============
+
+CARD DETAILS
+------------
+Name:        Forsaken Wastes
+Mana Cost:   {2}{B}
+Type:        World Enchantment
+Oracle Text: Players can't gain life.
+             At the beginning of each player's upkeep, that player loses 1 life.
+             Whenever this enchantment becomes the target of a spell, that spell's controller loses 5 life.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+Forsaken Wastes is a three-mana mono-black World Enchantment with three
+interlocking effects: it shuts off all life-gain across the entire table,
+it makes every player lose 1 life on each of their own upkeeps, and it
+punishes any spell that targets it by making the spell's controller lose
+5 life.
+
+The no-lifegain clause is the most important effect. It shuts down Soul
+Sisters, Cradle of Vitality, Karlov of the Ghost Council, lifelink-based
+decks, and dozens of other strategies. It is functionally a Rule of Law
+on lifegain, with no exceptions.
+
+The 1 life lost per upkeep is a slow but steady "everybody loses" ticker.
+In Commander with 40 life, it represents a 40-turn clock per player --
+practically irrelevant on its own. Note that because it is LIFE LOSS, not
+damage, it cannot be amplified by damage doublers (Furnace of Rath,
+Gisela, Blade of the Brokenhearted), prevented by Forcefield, or stopped
+by damage-prevention abilities. It also can't be redirected or scaled --
+it is exactly 1 life lost per upkeep, period.
+
+The third clause is the new protection mechanism. Any spell that targets
+Forsaken Wastes -- typically a Disenchant, Naturalize, or single-target
+enchantment removal -- costs its controller 5 life. The Wastes is not
+indestructible or hexproof, but the life-loss tax makes opponents think
+twice about pointing a targeted removal at it. Non-targeted removal
+(sweepers like Farewell or Wrath of God modes that hit enchantments)
+bypasses this penalty entirely.
+
+Key strengths:
+  * Hard-locks all lifegain strategies.
+  * Symmetric life loss means everyone is on a clock, favoring the player
+    who started ahead.
+  * Cheap at three mana.
+  * Built-in protection from targeted removal: any spell that targets it
+    costs the caster 5 life.
+  * As a World Enchantment, it self-replaces any prior copy, but more
+    importantly it does not stack with other Worlds, meaning only one is
+    in play at a time.
+
+Mechanical drawbacks:
+  * Symmetric -- YOU also lose 1 life per upkeep and lose lifegain too.
+  * The life loss is small and not amplifiable (it is life loss, not
+    damage).
+  * Vulnerable to mass enchantment removal or sweepers that don't target.
+  * The 5-life tax does not protect against indirect removal (sweepers,
+    Cyclonic Rift's bounce mode, etc.).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Forsaken Wastes is a genuinely strong group-slug enchantment in Commander.
+The no-lifegain clause alone justifies inclusion in many black decks -- it
+shuts down Sanguine Bond + Exquisite Blood combos (by preventing the
+lifegain step), Heliod, Sun-Crowned counters, and any deck that wins via
+lifegain attrition.
+
+In a dedicated group-slug shell (Toshiro Umezawa; Vito, Thorn of the Dusk
+Rose; Marchesa, the Black Rose), Forsaken Wastes contributes to the plan.
+Note that because the upkeep clause causes life LOSS rather than damage,
+damage doublers (Furnace of Rath, Gisela, Wound Reflection's damage half)
+do not multiply it. However, "loses twice as much life" effects (some Heroes
+and Liliana-related cards) can. Bloodchief Ascension, Pestilence, and
+Sangromancer pair well with the no-lifegain shutdown to grind opponents
+down.
+
+The symmetric self-life-loss is a real cost, but black has plenty of ways
+to mitigate it: Platinum Angel/Phyrexian Unlife protection, or simply
+having more than 40 life via Necropotence / Yawgmoth's Bargain card draw.
+Note that Forsaken Wastes itself prevents you from gaining life to undo
+the damage, so the controller must plan around the symmetric attrition.
+
+The new 5-life targeting tax makes Forsaken Wastes notably harder to
+remove with surgical answers. Three mana of investment plus a five-life
+deterrent on most enchantment removal is an excellent rate.
+
+For competitive black control or group-slug Commander, Forsaken Wastes
+is a top-tier Reserved List card from Mirage. The combination of a hard
+lifegain hate-piece with steady chip life-loss and built-in removal
+protection is unique.
+
+CONCLUSION
+----------
+Forsaken Wastes is one of the best Reserved List enchantments from Mirage
+for Commander play. The no-lifegain clause is meta-defining hate, the
+symmetric life-loss is a slow but inexorable clock, and the new 5-life
+targeting tax makes it surprisingly resilient. A premier inclusion in
+mono-black group-slug or Sanguine Bond combo-hate Commander decks.
+
+Sources
+-------
+  * Scryfall, Forsaken Wastes:
+    https://scryfall.com/search?q=%21%22Forsaken+Wastes%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

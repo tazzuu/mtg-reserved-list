@@ -1,0 +1,90 @@
+GAEA'S AVENGER
+==============
+
+CARD DETAILS
+------------
+Name:        Gaea's Avenger
+Mana Cost:   {1}{G}{G}
+Type:        Creature — Treefolk
+Oracle Text: Gaea's Avenger's power and toughness are each equal to 1 plus the number of artifacts your opponents control.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gaea's Avenger is a three-mana green Elemental whose power and toughness
+both equal the number of artifacts your opponents control. The card is
+designed for the Antiquities-block metagame, where artifact creatures and
+mana artifacts dominated, but its mechanical role in modern Commander
+varies enormously with the table composition.
+
+The power/toughness depends on opponents' artifacts specifically -- your
+own artifacts don't count, which makes the card mostly a meta-call.
+Against an Urza, Lord High Artificer deck with 20+ artifacts, the Avenger
+arrives as a massive 20/20 body for three mana. Against a non-artifact
+deck (mono-green stompy, dragon tribal, lifegain), the Avenger is a 0/0
+that immediately dies as a state-based action.
+
+Without protection or pump effects, the Avenger's variability makes it
+unreliable. In an artifact-heavy meta -- common at competitive Commander
+tables where Sol Ring, Arcane Signet, mana rocks, equipment, and combo
+artifacts proliferate -- the Avenger can be a 5-15/5-15 body for three
+mana, which is exceptional rate.
+
+Key strengths:
+  * Massive power/toughness in artifact-heavy meta.
+  * Three-mana cost is efficient for a potential 10/10+ body.
+  * Pairs with mass-bounce or sacrifice effects in green to "punish"
+    artifact accumulation.
+
+Mechanical drawbacks:
+  * 0/0 with no opponent artifacts -- dies immediately.
+  * Unreliable -- depends entirely on opponents' deck composition.
+  * No keyword abilities (no trample, no evasion, no protection).
+  * Vulnerable to removal and to opponents sacrificing their own artifacts
+    to shrink the Avenger.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gaea's Avenger is a niche pick in modern Commander, best suited to
+artifact-hate green decks that can capitalize on opponents' artifact
+counts. In a Bane of Progress / Collector Ouphe / Null Rod shell, the
+Avenger functions as a finishing threat that scales naturally with the
+hate the deck punishes. In a typical Commander pod with Sol Ring,
+Arcane Signet, and several utility artifacts per opponent, the Avenger
+arrives as a 6-12/6-12 body easily.
+
+Compared to alternatives: Tarmogoyf (in graveyard contexts), Multani,
+Yavimaya's Avatar (in graveyard contexts), and Phyrexian Dreadnought
+(big-cheap-body archetype) all serve similar "huge body for low mana"
+roles with different conditional triggers. The Avenger's specific
+"opponents' artifacts" clause is unique.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+to low-three-figure dollars for played copies. Accessible compared to
+many Reserved List rares.
+
+CONCLUSION
+----------
+Gaea's Avenger is a flavorful and surprisingly potent Reserved List
+green creature for artifact-heavy metas. In competitive Commander tables
+where artifact mana and equipment are ubiquitous, the Avenger is a
+3-mana 6-15/6-15 body. Against non-artifact decks, it is a dead card.
+A solid meta-call inclusion for green decks expecting artifact-heavy
+opposition; less reliable for general builds.
+
+Sources
+-------
+  * Scryfall, Gaea's Avenger:
+    https://scryfall.com/search?q=%21%22Gaea%27s+Avenger%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

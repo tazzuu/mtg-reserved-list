@@ -1,0 +1,100 @@
+SURVIVAL OF THE FITTEST
+=======================
+
+CARD DETAILS
+------------
+Name:        Survival of the Fittest
+Mana Cost:   {1}{G}
+Type:        Enchantment
+Oracle Text: {G}, Discard a creature card: Search your library for a creature card, reveal that card, put it into your hand, then shuffle.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Survival of the Fittest is one of the most powerful tutors ever printed. For a
+two-mana enchantment and a one-mana activation, you exchange any creature in
+your hand for any creature in your library. The activation is repeatable, the
+mana cost is trivial, and the only consumable resource is creature cards in
+hand. With even moderate card flow, Survival turns into a one-mana
+"transmute a creature into any creature" engine that wins games on the spot.
+
+The card's role in Magic's history is enormous. In its heyday (late 1990s
+through the mid-2000s), Survival decks dominated extended formats by chaining
+the enchantment with creatures that drew cards or recurred themselves
+(Squee, Goblin Nabob; Genesis; Anger; Wonder; Loyal Retainers). The engine
+allowed pilots to assemble multi-card combos, fetch the best creature for
+the matchup, and grind out card advantage indefinitely.
+
+The discard cost is itself a benefit in graveyard decks. Pitching Anger gives
+your creatures haste; pitching Wonder gives them flying; pitching Genesis
+gives you free recursion; pitching a reanimation target lets you Reanimate it
+the next turn. The synergy with graveyard payoffs is what pushed Survival
+from "powerful" to "format-warping."
+
+Key strengths:
+  * One-mana repeatable creature tutor on a two-mana enchantment.
+  * Discard cost feeds graveyard strategies (reanimator, dredge, Anger/Wonder,
+    flashback).
+  * Searches for any creature -- silver-bullet toolbox engine.
+  * Banned in Legacy, indicating raw competitive power.
+
+Mechanical drawbacks:
+  * Requires creatures in hand to fuel activations.
+  * Only finds creatures, not noncreature spells.
+  * Vulnerable to enchantment removal.
+  * Banned in Legacy, so unavailable in that format.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Survival of the Fittest is a premier Commander card and a near-auto-include in
+any green deck capable of supporting it. Its applications are nearly
+limitless: in Meren of Clan Nel Toth and Karador, Ghost Chieftain decks, it
+serves as both tutor and discard engine; in The Gitrog Monster decks, it
+fuels lands-matter triggers and pitches creatures for reanimation; in
+Yisan, the Wanderer Bard or Captain Sisay shells, it functions as a backup
+tutor; in any creature-combo deck, it assembles win conditions like Protean
+Hulk piles in two activations.
+
+In cEDH, Survival is a known and respected card but sees less play than in
+mid-power and high-power tables, because cEDH increasingly favors fast,
+deterministic two-card kills over tutor-then-cast engines. Even so, it
+appears in green-based reanimator and value lists where its flexibility and
+graveyard synergy outweigh its tempo cost.
+
+The Legacy ban speaks to the card's ceiling. Survival was banned in Legacy
+in 2011 (after a brief unbanning experiment) because Survival decks
+consistently dominated tournament results, particularly Bant Survival and
+Rock Survival builds running Vengevine. The ban remains in place because the
+Vengevine interaction alone is considered too strong for the format.
+
+Reserved List status combined with consistent Commander demand keeps prices
+high -- typically $200-$400 depending on printing and condition, with the
+Exodus original commanding a premium.
+
+CONCLUSION
+----------
+Survival of the Fittest is one of the most powerful creature tutors ever
+printed and a top-shelf Commander card in any green graveyard or
+creature-combo deck. Its repeatable, mana-cheap tutor effect combines with
+the discard-as-resource model of modern graveyard strategies to produce an
+engine that has been format-defining in every format that has allowed it.
+Reserved List status and a Legacy ban make it both expensive and unique,
+but for serious green Commander players, it is one of the best dollars you
+can spend on a single card.
+
+Sources
+-------
+  * Scryfall, Survival of the Fittest:
+    https://scryfall.com/search?q=%21%22Survival+of+the+Fittest%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,112 @@
+WHEEL OF FORTUNE
+================
+
+CARD DETAILS
+------------
+Name:        Wheel of Fortune
+Mana Cost:   {2}{R}
+Type:        Sorcery
+Oracle Text: Each player discards their hand, then draws seven cards.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wheel of Fortune is a three-mana red sorcery that resets every player's
+hand: each player discards their entire hand to the graveyard, then draws
+seven cards. It is the red half of the original "wheel" effect (paired
+with Timetwister in blue), and the cleanest, most efficient, most format-
+defining red card-advantage spell ever printed.
+
+The strategic implications are substantial. Wheel of Fortune is a one-card
+"draw seven" effect for the controller, refilling an empty hand to a full
+grip, while symmetrically discarding opponents' cards. Unlike Timetwister
+(which shuffles graveyard back), Wheel of Fortune discards to the
+graveyard, which means graveyard-recursion strategies actively benefit
+from the discard (Reanimate targets, Yawgmoth's Will replays, Underworld
+Breach setup, dredge enablers).
+
+In Commander, Wheel of Fortune is a defining card in red shells that empty
+their hand quickly (Storm, big-mana ramp, mono-red aggro, treasure-fueled
+combo) and want to refill while denying their opponents' set-up cards. The
+"each player draws seven" symmetric clause can be a downside if opponents
+have just resolved expensive setup spells, but in practice the controller
+of Wheel cast it because their hand was empty and the symmetric refill is
+net-positive for them.
+
+Key strengths:
+  * Three mana for a full hand refresh -- a 4-7 card swing depending on
+    hand state.
+  * Discards graveyard fodder for reanimation strategies.
+  * Punishes opponents who have been hoarding cards (counterspells,
+    answers, combo pieces).
+  * Pairs especially well with Storm, with Underworld Breach, with The
+    Locust God / Niv-Mizzet (each card drawn triggers), with Notion Thief
+    (steals opponents' draws).
+
+Mechanical drawbacks:
+  * Symmetric -- opponents draw seven, which can hand them a fresh game.
+  * Helps opponents' graveyard strategies if they have one.
+  * Reserved List, so expensive (low-thousands-of-dollars for played
+    copies), though Wheel of Fortune is cheaper than the Power Nine.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wheel of Fortune is legal and is one of the most genuinely playable
+Reserved List cards in Commander. It is an auto-include in many red decks
+that want raw card advantage: Krenko, Mob Boss; Purphoros, God of the
+Forge; Neheb, the Eternal; Heartless Hidetsugu; Jeska, Thrice Reborn;
+Kaalia of the Vast; Yidris, Maelstrom Wielder; and dozens of other red
+commanders.
+
+The legal alternatives in red and red-adjacent colors are abundant and
+mostly weaker:
+  * Wheel of Misfortune ({2}{R}): vote-based wheel; one player loses
+    life equal to the highest bid and that player discards/draws seven.
+    Politically interesting, fundamentally a different card.
+  * Time Reversal ({3}{U}{U}): five-mana blue functional reprint that
+    shuffles hand and graveyard back.
+  * Winds of Change ({R}): one-mana wheel-style effect, shuffles each
+    hand back and redraws same number. Different mechanic.
+  * Reforge the Soul ({2}{R}{R}): four-mana red wheel that miracles for
+    {R}. The closest legal red functional reprint at a real cost.
+  * Magus of the Wheel ({2}{R}): creature-mode wheel, sac the Magus to
+    wheel. Vulnerable to creature removal.
+  * Jace's Archivist ({1}{U}{U}): repeatable wheel for {1}{U}{U} per
+    activation.
+  * Whispering Madness, Dark Deal, Burning Inquiry, and Day's Undoing
+    round out the wheel suite.
+
+Wheel of Fortune is strictly better than every one of these on rate. It is
+three mana, sorcery speed, and unconditional. The closest legal substitute
+is Reforge the Soul (four mana, miracle for {R}), which is the de facto
+"budget Wheel of Fortune" in Commander.
+
+Pricing: Wheel of Fortune is the most accessible of the high-impact
+Reserved List red cards. Played copies typically sit in the $200-400 range,
+with mint Alpha copies in the low-five-figure range. Reasonable for a
+serious red Commander deck to pick up.
+
+CONCLUSION
+----------
+Wheel of Fortune is one of the most playable Reserved List cards in
+Commander -- legal, unbanned, and the gold standard for red card-advantage
+spells. Auto-include in any red deck that wants raw card draw, and the
+Reserved List price is reasonable enough that committed Commander players
+genuinely target it as an acquisition. A top-tier Reserved List inclusion.
+
+Sources
+-------
+  * Scryfall, Wheel of Fortune:
+    https://scryfall.com/search?q=%21%22Wheel+of+Fortune%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,102 @@
+CLEANSING
+=========
+
+CARD DETAILS
+------------
+Name:        Cleansing
+Mana Cost:   {W}{W}{W}
+Type:        Sorcery
+Oracle Text: For each land, destroy that land unless any player pays 1 life.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cleansing is a symmetrical mass land destruction spell with an unusual "tax"
+clause: every land in play (yours included) is destroyed unless any player
+pays 1 life per land. Because the wording is "any player" rather than "its
+controller," the payment is open to the table -- any single player can step
+up to save a given land, regardless of who controls it. In a duel that asks
+roughly 7-8 life total from someone; in a four-player Commander pod the
+spell can demand 20+ life from the table at once, distributed however the
+players choose.
+
+The "any player" clause produces unusual political moments. A flooded
+opponent may decline to pay, hoping someone else covers the cost; a player
+with a key land (an Urza piece, a Cabal Coffers) may pay aggressively to
+keep it. The caster can also choose to keep their own lands by paying the
+life themselves. It is essentially a triple-white Armageddon variant gated
+by a politically interesting life-buying mechanic, and it is one of the
+older "you can pay to keep your stuff" effects -- a design pattern Wizards
+has largely abandoned because it tends to play out as either trivially
+ignored (someone pays for every land) or game-ending (no one can afford it).
+
+Key strengths:
+  * Triple-white at three mana total makes it the cheapest Armageddon-style
+    sweeper ever printed -- a full mana faster than Armageddon itself.
+  * Asymmetric in practice if you have a low land count and opponents are
+    flooded -- you can afford to pay for your few lands while the opponent
+    on 12 lands faces a 12-life tax.
+  * Triple-white cost is heavy color-fixing-wise but light on overall mana,
+    enabling it to come down on turn three in a mono-white shell.
+  * "Any player pays" allows political deals -- you can let an opponent's
+    key utility land survive in exchange for cooperation.
+
+Mechanical drawbacks:
+  * Hits your own lands too.
+  * In Commander, 40-life starting totals mean opponents can usually afford
+    the tax and simply pay through it, leaving you down a card.
+  * Triple-white in WWW makes it nearly unsplashable -- only mono-white or
+    very white-heavy decks can reliably cast it on curve.
+  * Because any player can pay for any land, an opponent can keep their own
+    lands alive without your input, blunting the political leverage.
+  * Sorcery speed.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Cleansing is genuinely interesting at three mana, though the triple-white
+color requirement keeps it niche. Compared to Armageddon ({3}{W}, four
+mana, unconditional), Cleansing is a full mana cheaper but lets opponents
+pay through it; in practice Armageddon usually wins out because the "pay 1
+life per land" tax is easy to meet in a 40-life format. Ravages of War
+({3}{W}) is similarly unconditional. Catastrophe ({4}{W}{W}) and Wildfire
+({4}{R}) offer different tradeoffs at higher costs.
+
+The most compelling argument for Cleansing in Commander is the "tax"
+framing -- it bleeds the table for life as a soft Wound Reflection effect
+while threatening lands. Pairing it with Wound Reflection itself or with
+life-loss multipliers could turn the tax into significant damage; pairing
+it with life-gain triggers (Aetherflux Reservoir, Wall of Blood-style
+shells) could even let you profit from the payments. That is, however, a
+deeply niche build-around in a format where simpler, cheaper mass land
+destruction already exists.
+
+Socially, mass land destruction is widely considered a "non-bo" in casual
+Commander pods, so even if Cleansing were stronger it would face the same
+table-friction problem as Armageddon and Jokulhaups.
+
+CONCLUSION
+----------
+Cleansing is a curiously efficient Armageddon variant -- the cheapest in
+total mana ever printed -- but the triple-white color requirement and the
+"any player pays" loophole hold it back from being a real upgrade over
+Armageddon or Ravages of War in most builds. It is a Reserved List
+build-around for mono-white life-matters or life-loss-payoff shells, not a
+generic land-destruction staple.
+
+Sources
+-------
+  * Scryfall, Cleansing (The Dark):
+    https://scryfall.com/search?q=%21%22Cleansing%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

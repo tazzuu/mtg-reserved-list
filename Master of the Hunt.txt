@@ -1,0 +1,91 @@
+MASTER OF THE HUNT
+==================
+
+CARD DETAILS
+------------
+Name:        Master of the Hunt
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Human
+Oracle Text: {2}{G}{G}: Create a 1/1 green Wolf creature token named Wolves of the Hunt. It has "bands with other creatures named Wolves of the Hunt." (Any creatures named Wolves of the Hunt can attack in a band as long as at least one has "bands with other creatures named Wolves of the Hunt." Bands are blocked as a group. If at least two creatures named Wolves of the Hunt you control, one of which has "bands with other creatures named Wolves of the Hunt," are blocking or being blocked by the same creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Master of the Hunt is a four-mana ({2}{G}{G}) green Human whose activated
+ability creates 1/1 green Wolf tokens named Wolves of the Hunt for {2}{G}{G}
+-- four mana per token. Each Wolf has "bands with other creatures named
+Wolves of the Hunt," meaning Wolves of the Hunt tokens can attack in a
+band together and benefit from the banding combat-damage assignment rules
+when blocking or blocked alongside each other.
+
+Banding is one of Magic's most arcane keywords. In short: a band of
+attackers all named Wolves of the Hunt (with at least one carrying the
+"bands with other creatures named Wolves of the Hunt" keyword) can declare
+themselves a single combat group, blocked as a group. When the band is
+blocking or being blocked by the same creature, you -- not the controller
+of that creature -- divide its combat damage among the creatures it is
+blocked by or blocking. Practically, banding turns a swarm of Wolves into
+a surprise combat tool: you choose how the opposing creature's damage is
+distributed across your Wolves, letting you keep a Wolf alive and stuff
+damage into another.
+
+Note that the modern Oracle text removed the older "block as though they
+had flying" clause, so the Wolves no longer have any built-in anti-air
+ability -- they band, and that's it.
+
+Key strengths:
+  * Repeatable source of green tokens with built-in tribal naming for
+    banding synergies.
+  * Banding interactions are obscure enough to surprise opponents.
+  * Wolf tribal payoff for tribal Wolf or Werewolf decks.
+
+Mechanical drawbacks:
+  * Four mana per Wolf is slow -- you net at best one token per turn.
+  * Banding requires opponents (and you) to understand the rules; many
+    players misplay around it.
+  * Tokens evaporate to any board wipe.
+  * No anti-air ability on the Wolves in the modern templating.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Master of the Hunt is a niche tribal piece. In a Wolf or Werewolf deck (Tovolar,
+Dire Overlord; Arlinn, the Pack's Hope), it adds bodies and tribal count,
+though at a poor rate. In a banding-themed brew (Adriana, Captain of the
+Guard; Sidar Kondo of Jamuraa as one of the few banding-relevant commanders),
+he is one of the format's only repeatable banding token producers and has
+real flavor value.
+
+Mechanically, almost every modern token generator outclasses him: Avenger of
+Zendikar produces dozens of bodies on ETB; Hornet Queen makes four 1/1
+deathtouch flyers immediately; many modern designs offer far more rate per
+mana. Even within Wolf tribal, Arlinn, the Pack's Hope and Tovolar's
+Huntmaster generate more Wolves faster, and without losing the old flying-
+block clause that the modern Oracle stripped from the Wolves.
+
+The card's real home is a Sidar Kondo banding tribal brew, where the Wolves'
+banding ability matters every combat. There he is one of the few "auto-
+includes," and the deck wins by overwhelming pseudo-evasion in mass swings.
+
+CONCLUSION
+----------
+Master of the Hunt is a flavor and tribal niche pick. Legal in Commander but
+hopelessly slow by modern rates outside a dedicated banding or Wolf-tribal
+shell. Worth running only if banding is a deck theme, or for nostalgia in a
+Legends-flavor build.
+
+Sources
+-------
+  * Scryfall, Master of the Hunt:
+    https://scryfall.com/search?q=%21%22Master%20of%20the%20Hunt%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

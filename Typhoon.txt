@@ -1,0 +1,95 @@
+TYPHOON
+=======
+
+CARD DETAILS
+------------
+Name:        Typhoon
+Mana Cost:   {2}{G}
+Type:        Sorcery
+Oracle Text: Typhoon deals damage to each opponent equal to the number of Islands that player controls.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Typhoon is a three-mana ({2}{G}) green sorcery that deals damage to each
+opponent equal to the number of Islands they control. It is a one-shot,
+anti-blue burn spell -- a single resolution of the spell deals the
+damage and then the card goes to the graveyard like any other sorcery.
+
+Against a mono-blue or blue-heavy opponent running 10+ Islands, Typhoon
+can deal 10+ damage to that opponent in a single cast -- enough to be
+seriously threatening or even lethal in multiplayer Commander. Against
+multiple blue opponents in a pod, the damage stacks across each of them
+(each opponent takes damage based on their own Island count).
+
+The card is asymmetric in target: it damages each opponent, not its
+controller, so a green deck with no Islands of its own (or with non-Island
+green sources) takes no damage. Pair with Spreading Seas, Aquitect's Will,
+or Sea's Claim to artificially inflate opponents' Island counts before
+casting; pair with damage doubling (Furnace of Rath, Wound Reflection,
+Solphim, Mayhem Dominus) for amplified one-shot damage.
+
+Key strengths:
+  * Cheap mono-green cost ({2}{G}) -- easy to splash into any green deck.
+  * Scales with opponents' Island count -- can be a finisher against
+    blue-heavy pods.
+  * Damages each opponent on a single cast (multiplayer reach).
+  * Pairs with Island-making effects (Spreading Seas etc.) for inflated
+    damage totals.
+  * Mono-green color identity for an anti-blue effect is unusual and
+    flexible.
+
+Mechanical drawbacks:
+  * One-shot sorcery -- not a repeating enchantment effect.
+  * Useless against opponents with few or zero Islands.
+  * Sorcery speed -- no surprise damage.
+  * Easy to telegraph: opponents will simply hold off playing Islands
+    while Typhoon is in your hand.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Typhoon is a niche but real Commander anti-blue hate piece in a mono-green
+or green-touching shell. In a pod with multiple blue opponents, a single
+Typhoon can deal lethal or near-lethal damage across the table for just
+three mana. Pair with Spreading Seas / Sea's Claim to convert opposing
+lands into Islands and inflate the damage; pair with damage doublers to
+amplify it.
+
+Legal alternatives for anti-blue hate include Choke (no Island untap),
+Boil/Boiling Seas (destroy all Islands), Back to Basics (nonbasic land
+shutdown), and Carpet of Flowers (Islands give YOU mana). Choke and Boil
+are red mono-color hate, while Typhoon is unique in being a green
+damage-based answer.
+
+In a Simic Spreading Seas deck (sometimes called "Land Aquatic" or built
+around Tatyova, Benthic Druid), Typhoon's payoff combines naturally with
+the Island-spreading game plan. In a non-themed deck, the narrow color
+targeting and one-shot nature make it a flex slot that comes in for
+blue-heavy metas and stays out otherwise.
+
+In cEDH, no role -- the format does not lean on Island-count-based burn.
+
+CONCLUSION
+----------
+Typhoon is a cheap, niche green sorcery that punishes Island-heavy
+opponents for three mana. As a one-shot it lacks the recurring pressure
+of an enchantment-based hate piece, but the low cost and mono-green color
+identity make it a reasonable flex slot for any green-touching deck
+expecting to face blue. A flavorful, narrowly-targeted Reserved List pick.
+
+Sources
+-------
+  * Scryfall, Typhoon:
+    https://scryfall.com/search?q=%21%22Typhoon%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

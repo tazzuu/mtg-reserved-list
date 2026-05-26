@@ -1,0 +1,112 @@
+DAUGHTER OF AUTUMN
+==================
+
+CARD DETAILS
+------------
+Name:        Daughter of Autumn
+Mana Cost:   {2}{G}{G}
+Type:        Legendary Creature — Avatar
+Oracle Text: {W}: The next 1 damage that would be dealt to target white creature this turn is dealt to Daughter of Autumn instead.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Daughter of Autumn is a 2/4 legendary green Avatar for four mana. She has a
+unique activated ability: pay {W} to redirect the next 1 damage that would
+be dealt to a target *white* creature this turn onto herself instead. Note
+the color paradox here -- Daughter of Autumn is a mono-green creature whose
+activation cost is white, and whose target must be a white creature. She
+herself is not white, so she cannot redirect damage onto herself with her
+own ability (the target must be white).
+
+The card is a deeply niche white-creature-protection piece embedded on a
+green body. The mana cost is mono-green, but the activation requires
+white mana, so in practice the card belongs in Selesnya (GW) decks. The
+"target white creature" restriction limits the protected pool to white
+creatures only, dramatically narrowing the use case. You can save a fellow
+white creature from a Lightning Bolt across multiple activations, but you
+cannot save your own non-white creatures or your green commander.
+
+The 2/4 stat line is below the curve for four mana, which is why the card
+is mostly a flavor / utility piece rather than a beater.
+
+Key strengths:
+  * Cheap activation cost ({W}) for a damage-redirect.
+  * Four toughness lets her absorb multiple incoming damage points before
+    dying.
+  * Repeatable on each turn -- can chain activations as long as you have
+    white mana.
+  * Legendary supertype enables Captain Sisay tutoring and similar effects.
+
+Mechanical drawbacks:
+  * Only redirects 1 damage per activation -- against a Lightning Bolt
+    (3 damage), you'd need three activations and three white mana to fully
+    absorb the spell.
+  * Restricted target: only WHITE creatures can be the recipient. Useless
+    for protecting non-white creatures (and Daughter herself is green, not
+    white).
+  * 2/4 for four mana is a poor rate for the body alone.
+  * GG in cost + W in activation = needs GW mana base, restricting deck
+    construction.
+  * Redirect does not help against destroy, exile, -X/-X, or sacrifice
+    effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Daughter of Autumn is a flavor piece for Selesnya decks that
+field a critical mass of white creatures. The "target white creature" gate
+points her toward white-weenie, Angels, Soldiers, or Cleric tribal lists
+splashing green -- decks like Sigarda, Host of Herons; Bruna, the Fading
+Light; or Trostani, Selesnya's Voice. In those shells she can soak
+incidental damage off of key white pieces (Mother of Runes, Giver of
+Runes, Heliod, Sun-Crowned) one point at a time.
+
+Compared to alternatives, she is broadly outclassed. Better defensive
+options in modern Selesnya:
+
+  * Mother of Runes / Giver of Runes: cheaper, grant full protection from
+    a chosen color rather than 1-damage redirects.
+  * Asceticism: blanket hexproof + regenerate for all your creatures.
+  * Heroic Intervention: instant-speed indestructible + hexproof for the
+    whole board.
+  * Pariah / Pariah's Shield: redirect ALL damage dealt to you onto a
+    creature, not 1-at-a-time.
+  * Brash Taunter / Stuffy Doll: dedicated damage-soakers with built-in
+    damage-redirect on a more durable chassis.
+
+The one genuinely unique angle is the damage-onto-Daughter combo with
+self-damage or "deal damage to your own creatures" payoffs. In a deck
+running Repercussion, Furnace of Rath, or similar damage-doublers, the
+incoming damage on Daughter cascades through the doublers; but even then,
+the 1-damage-per-activation gate kneecaps the synergy.
+
+Verdict: Strictly a flavor pick. The narrow targeting clause ("target
+white creature") and the GG mana cost combined with W activation make her
+awkward to slot into any modern deck.
+
+CONCLUSION
+----------
+Daughter of Autumn is a Homelands-era Avatar whose oddly-templated
+white-creature-protection ability is interesting in concept but practically
+unusable. A 2/4 green creature with a white-mana redirect of 1 damage at a
+time to a white target only is a deeply specific effect that has been
+comprehensively outclassed by simpler, broader protection options. Her
+Reserved List status sustains modest collector interest; her gameplay
+relevance is minimal.
+
+Sources
+-------
+  * Scryfall, Daughter of Autumn:
+    https://scryfall.com/search?q=%21%22Daughter%20of%20Autumn%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

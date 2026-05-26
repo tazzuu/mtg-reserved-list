@@ -1,0 +1,88 @@
+TANIWHA
+=======
+
+CARD DETAILS
+------------
+Name:        Taniwha
+Mana Cost:   {3}{U}{U}
+Type:        Legendary Creature — Serpent
+Oracle Text: Trample
+             Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             At the beginning of your upkeep, all lands you control phase out. (They phase in before you untap during your next untap step.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Taniwha is a five-mana 7/7 legendary trampling Serpent with two phasing
+clauses. First, Taniwha itself has phasing -- it phases out at the start
+of every one of your untap steps and phases back in the next, so it only
+exists on the battlefield on alternating turns. Second, at the beginning
+of your upkeep, all lands you control phase out. They phase back in at
+the start of your next untap step, so effectively you skip a mana step
+every turn while Taniwha is alive. The body is enormous and tramples for
+the cost, but the dual-phasing makes deploying anything else difficult.
+
+The interaction is unusual: phased-out permanents are not "tapped," "in
+graveyard," or "exiled" -- they simply don't exist for the turn. This
+means no Maze of Ith on your attacker, no Wasteland, no fetchland
+sacrifice from opponents touching them. The same applies to Taniwha
+itself: while phased out it cannot be targeted, killed, or interacted
+with at all, providing alternating-turn invulnerability.
+
+Key strengths:
+  * 7/7 trample body for five mana is exceptional rate.
+  * Triple-blue creature in an era when serpents were rare.
+  * Phasing creates strange interactions; lands phasing out dodge land
+    destruction, and Taniwha phasing out dodges removal.
+  * Legendary, can be a commander.
+
+Mechanical drawbacks:
+  * Lands phase out every upkeep, so casting anything else becomes a turn-
+    by-turn challenge.
+  * Taniwha itself phases out every other turn, halving its battlefield
+    presence as an attacker.
+  * Heavy blue commitment (two blue pips).
+  * Effective land-denial against yourself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Taniwha is a build-around commander or 99 for phasing-themed Commander
+decks. With Vodalian Illusionist, Sage of Lat-Nam, and other phasing-matters
+cards, plus a strategy that turns the land-phasing into upside (e.g.,
+Crucible-of-Worlds-style recursion, or activating Strip Mine before the
+phase-out), the card can power unique gameplay.
+
+As a commander, Taniwha is a single-color (blue) seven-power trampling
+voltron threat with built-in phasing-as-protection: Taniwha itself
+phases out every other untap step, so on alternating turns he cannot be
+the target of removal at all. This makes him surprisingly hard to kill
+permanently -- opponents must answer him during the narrow windows he
+is phased in.
+
+In a Yidris- or Animar-style cost-reduction deck, the no-mana-on-upkeep
+clause is less painful; everything happens during your main phase after
+phase-in. Outside of these specialized builds, Taniwha is too punishing.
+
+CONCLUSION
+----------
+Taniwha is a flavorful Reserved List Serpent with a powerful body and a
+brutal land-phasing drawback. It is a build-around or commander pick for
+phasing-themed decks, and a curiosity for general blue strategies. A real
+phasing tribal piece, otherwise a nostalgia inclusion.
+
+Sources
+-------
+  * Scryfall, Taniwha:
+    https://scryfall.com/search?q=%21%22Taniwha%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

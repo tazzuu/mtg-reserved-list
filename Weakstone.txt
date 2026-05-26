@@ -1,0 +1,107 @@
+WEAKSTONE
+=========
+
+CARD DETAILS
+------------
+Name:        Weakstone
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: Attacking creatures get -1/-0.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Weakstone is the sister card to Mightstone -- a four-mana colorless
+artifact that applies -1/-0 to ALL attacking creatures, including
+your own. The effect is a passive symmetric anti-combat tool that
+softens combat damage globally without destroying any creatures.
+
+The -1/-0 modifier reduces power but not toughness, so it weakens
+damage output without killing creatures with 1 power (the creature
+drops to 0 power but stays at its original toughness). For a 1/1
+attacker, the effect is a kill of its offensive utility (0/1 cannot
+deal combat damage, doesn't die from -1/-0 but is ineffective). For
+larger attackers, the -1 modifier is incremental.
+
+The symmetry is the major design point: in any deck that ever wants
+to attack, Weakstone is also reducing your own attackers' power.
+That makes it a piece for stax / pillowfort builds that don't intend
+to win through combat, or for decks whose attackers are individually
+large enough that -1 power is a rounding error (a 6/6 attacker still
+hits for 5, while a 1/1 token is shut out entirely).
+
+Compared to similar effects: Ensnaring Bridge (no attacks with power
+> hand size), Crawlspace (limited number of attackers), Propaganda
+(tax to attack), No Mercy (kills attackers that deal damage to you).
+All of these are more impactful than Weakstone's symmetric -1/-0
+power reduction.
+
+Key strengths:
+  * Passive, no activation cost.
+  * Affects every attacker on the battlefield simultaneously.
+  * Pairs with Mightstone for Brothers' War flavor decks.
+  * Effectively neutralizes 1-power attackers (including token
+    swarms) since they go to 0 power.
+
+Mechanical drawbacks:
+  * -1/-0 is minimal -- doesn't stop attacks from large creatures,
+    just reduces damage.
+  * Doesn't kill any creatures.
+  * Affects YOUR attackers too -- you can't attack profitably with
+    1-power creatures of your own.
+  * Four mana for the effect is poor rate.
+  * Outclassed by Ensnaring Bridge, Propaganda, Ghostly Prison, No
+    Mercy.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Weakstone is a near-unplayable Reserved List Commander card. The -1/-0
+modifier is too small to meaningfully disrupt larger attacks, and the
+symmetric effect punishes your own attackers as well. Four mana is
+well above the curve for the effect. Modern anti-attack pieces
+(Propaganda, Ghostly Prison, Crawlspace, Ensnaring Bridge) all provide
+significantly more impactful and one-sided disruption at comparable
+or lower mana costs.
+
+Niche use cases:
+- Pure flavor / Antiquities tribute decks paying homage to the Brothers'
+  War (Weakstone + Mightstone pair).
+- Token-heavy meta decks where shutting off opposing 1/1s matters --
+  but only in builds that don't attack with 1-power creatures
+  themselves.
+- Stax / pillowfort shells that win through alternate routes
+  (mill, life loss, combo) and don't care about their own attack
+  steps.
+
+Compared to alternatives, every modern combat-disruption piece outclasses
+Weakstone. The card has essentially no competitive role in any tier of
+Commander.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+dollars for played copies. Among the more accessible Reserved List
+cards but mechanically unjustified.
+
+CONCLUSION
+----------
+Weakstone is a flavor / collector Reserved List Antiquities artifact
+whose effect is too small to merit play in modern Commander. Its only
+role is in Brothers' War flavor decks or as a paired piece with
+Mightstone. Recommended only for collector or thematic builds. Not
+competitive in any tier of Commander.
+
+Sources
+-------
+  * Scryfall, Weakstone:
+    https://scryfall.com/search?q=%21%22Weakstone%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

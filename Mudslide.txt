@@ -1,0 +1,113 @@
+MUDSLIDE
+========
+
+CARD DETAILS
+------------
+Name:        Mudslide
+Mana Cost:   {2}{R}
+Type:        Enchantment
+Oracle Text: Creatures without flying don't untap during their controllers' untap steps.
+             At the beginning of each player's upkeep, that player may choose any number of tapped creatures without flying they control and pay {2} for each creature chosen this way. If the player does, untap those creatures.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mudslide is a three-mana ({2}{R}) red enchantment that locks down ground
+creatures. Creatures without flying simply do not untap during their
+controllers' untap steps -- once tapped (by attacking, blocking,
+activating, or any other tap effect), they stay tapped permanently
+unless their controller chooses to pay the upkeep ransom: at the
+beginning of each player's upkeep, that player may select any number
+of their tapped non-flying creatures and pay {2} for each one to untap
+them.
+
+The lockdown is severe. A single attack with a non-flying creature
+costs that creature's controller an extra {2} on their next upkeep to
+get it back, or the creature stays tapped indefinitely (a soft tap-
+lock). Multiple attacks compound the cost: swinging with four non-
+flying creatures requires {8} on the following upkeep to fully untap
+them, which is more mana than most decks have available outside of
+green ramp shells. Blocking is similarly punished -- if any of your
+non-flying creatures blocks, it stays tapped until you pay {2} on your
+next upkeep.
+
+Critically, Mudslide is symmetric in text -- it affects YOUR non-
+flying creatures as well as opponents'. The asymmetry comes from
+deckbuilding: in a fliers-only or "stax pillow fort" red deck where
+your own creatures fly or are non-existent, Mudslide locks down
+opposing ground attackers while leaving your side untouched.
+
+Key strengths:
+  * Three-mana ground-creature soft-stax in red -- a color with very few
+    tap-lockdown options.
+  * Permanently locks down any non-flying creature that taps, unless its
+    controller pays a {2}-per-creature ransom every upkeep.
+  * Devastating against token swarms, mana-dork bases, and creature
+    combo lines that need to tap creatures.
+  * Pairs naturally with red's "all-fliers" or "no creatures" archetypes
+    so the symmetric clause does not bite you.
+
+Mechanical drawbacks:
+  * Doesn't lock down fliers at all -- evasive aerial threats bypass it
+    entirely.
+  * Symmetric: it shuts down your own ground creatures too, so you must
+    build around it.
+  * {2}-per-creature ransom is affordable in mid-game for opponents
+    with mana abundance; the lockdown is softer against ramp decks.
+  * Easily removed by enchantment hate (which red lacks but green and
+    white have in abundance).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mudslide is a real but niche pillow-fort / soft-stax piece for red
+Commander decks built around fliers or non-creature damage. Paired
+with Glacial Crevasses (red Fog), Manabarbs, Sulfuric Vortex, and
+Citadel of Pain, it forms a "red pillow fort" archetype where you
+discourage ground attacks while building incidental damage from your
+other permanents.
+
+The {2}-per-attacker ransom is a real cost against token swarm decks
+that produce many small bodies. Decks like Krenko, Mob Boss; Adriana,
+Captain of the Guard; or Saskia the Unyielding face crippling
+slowdowns when every Goblin token costs {2} to untap after a swing.
+Conversely, fast aggro that overruns before you can establish Mudslide
+ignores it entirely.
+
+In a chaos / political mono-red deck (Norin the Wary, Yidris alt
+builds, Marisi, Breaker of the Coil), Mudslide aims pressure at
+specific opponents who run ground-based aggro. In a Dragon-tribal or
+all-fliers red shell (Lathliss, Dragon Queen; Najeela alternate
+builds), the symmetric clause is irrelevant because your own
+creatures fly.
+
+The combo with creature-stealing effects is also interesting: if you
+steal an opponent's commander and let it stay tapped, Mudslide
+ensures they never get it back without paying {2} per upkeep. Pair
+with Polymorphist's Jest-style "all creatures become 1/1 Frogs" to
+strip flying off everyone's board, then Mudslide locks the entire
+table.
+
+CONCLUSION
+----------
+Mudslide is a solid niche pillow-fort enchantment for red Commander
+decks that don't rely on ground creatures. The permanent-tap-without-
+ransom mechanic is genuinely devastating to ground-creature
+strategies and is unique among red enchantments. Reserved List,
+niche use, real but limited play.
+
+Sources
+-------
+  * Scryfall, Mudslide:
+    https://scryfall.com/search?q=%21%22Mudslide%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

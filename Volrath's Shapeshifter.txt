@@ -1,0 +1,96 @@
+VOLRATH'S SHAPESHIFTER
+======================
+
+CARD DETAILS
+------------
+Name:        Volrath's Shapeshifter
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Phyrexian Shapeshifter
+Oracle Text: As long as the top card of your graveyard is a creature card, this creature has the full text of that card and has the text "{2}: Discard a card." (This creature has that card's name, mana cost, color, types, abilities, power, and toughness.)
+             {2}: Discard a card.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Volrath's Shapeshifter is a 0/1 for {1}{U}{U} that copies the entire
+profile of the top creature card of your graveyard -- name, mana cost,
+color, types, abilities, power, and toughness -- plus the text
+"{2}: Discard a card." Combined with its built-in {2}: discard a card
+sequence, the Shapeshifter is a self-fueled toolbox: discard the
+creature you want to be, attack as it next turn, then discard a
+different one and attack as something else.
+
+Because it copies the whole profile, the Shapeshifter inherits things like
+"enters the battlefield" replacement effects on second thought (it doesn't
+re-trigger ETBs, since it didn't enter as that creature), but it does
+inherit static abilities, activated abilities, triggered abilities, mana
+cost (which affects things like Counterspell targeting and mana value),
+name, and creature types. This makes it relevant for tribal interactions
+(a Slivered Shapeshifter is a Sliver, and is even NAMED that other
+creature for legend-rule and name-matters purposes) and for "creatures
+with mana value X" effects.
+
+Key strengths:
+  * Three-mana access to any creature card in your graveyard, repeatedly.
+  * Built-in discard outlet helps stock the graveyard with the right targets.
+  * Can become a 12/12 trampler one turn and a flying 5/5 with hexproof the
+    next, all off a single 0/1 body.
+  * Loops well with mill, looting effects, and Top-of-graveyard rearrangement
+    tools (Volrath's Stronghold, Buried Alive, Entomb).
+
+Mechanical drawbacks:
+  * 0/1 with no graveyard support -- a vanilla 0/1 is functionally dead.
+  * Needs the right creature on top of the graveyard, which requires either
+    careful sequencing or graveyard-ordering effects.
+  * Two-mana discard activation is slow as a setup engine on its own.
+  * Replacement of the text box is finicky and produces a lot of unusual
+    interactions that newer players find confusing.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Volrath's Shapeshifter is a fun combo and toolbox piece, but
+rarely a top-tier inclusion. It functions essentially as a "Birthing Pod in
+the command zone" effect for a single slot: every creature in your graveyard is
+a potential body for the Shapeshifter to inhabit. In a deck that runs Hermit
+Druid, Buried Alive, or Entomb, the Shapeshifter can become any tutored
+creature for {1}{U}{U} -- which can be a huge tempo win compared to hard-casting
+a 7- or 8-mana finisher.
+
+The card is most at home in graveyard-recursion shells (Muldrotha, the Gravetide;
+Sidisi, Brood Tyrant; Tasigur, the Golden Fang; Lazav, the Multifarious) where
+graveyard ordering is already part of the game plan. It also has historical
+relevance as a Legacy combo piece (the "Cephalid Breakfast" -- mill yourself,
+have Shapeshifter become Cephalid Illusionist or another piece in the chain,
+infinite-combo out -- though more often that role is filled by other shifters
+today).
+
+Pricing is modest by Reserved List standards (typically $10-$20) because
+demand is niche. There is no functional reprint and there will not be one,
+but the existence of cheaper, more flexible alternatives like Sakashima of a
+Thousand Faces and Lazav, the Multifarious has kept the price down.
+
+CONCLUSION
+----------
+Volrath's Shapeshifter is a clever, mechanically distinct card that rewards
+deck-building around it. It is legal in Commander and a fine inclusion in
+graveyard-centric blue decks that want a flexible toolbox slot. It is not a
+generic include and will underperform without dedicated support, but in the
+right shell -- mill, recursion, or top-of-graveyard manipulation -- it can be
+one of the most interesting cards on the battlefield.
+
+Sources
+-------
+  * Scryfall, Volrath's Shapeshifter:
+    https://scryfall.com/search?q=%21%22Volrath%27s%20Shapeshifter%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

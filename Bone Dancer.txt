@@ -1,0 +1,99 @@
+BONE DANCER
+===========
+
+CARD DETAILS
+------------
+Name:        Bone Dancer
+Mana Cost:   {1}{B}{B}
+Type:        Creature — Zombie
+Oracle Text: Whenever this creature attacks and isn't blocked, you may put the top creature card of defending player's graveyard onto the battlefield under your control. If you do, this creature assigns no combat damage this turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bone Dancer is a three-mana 1/1 Zombie whose combat trigger functions as a
+repeatable reanimation engine. Whenever it attacks and is not blocked, you
+may reanimate the top creature card of the defending player's graveyard
+directly onto the battlefield under your control. The tradeoff is that Bone
+Dancer assigns no combat damage that turn -- you trade its tiny 1 point of
+damage for a full reanimation.
+
+The card depends entirely on the defending player having a creature on top
+of their graveyard at the moment Bone Dancer connects unblocked. Unlike
+classic reanimator spells (Reanimate, Animate Dead, Exhume), Bone Dancer
+draws from your OPPONENT's graveyard, and you only get whatever happens to
+be on top -- there is no choice between buried creatures. In multiplayer
+Commander, you can choose which opponent to attack, which lets you select
+the most attractive top-of-graveyard target.
+
+The fact that you only get the TOP creature card is significant: if your
+opponent's last graveyard entry was a non-creature spell, the ability is
+optional but yields nothing useful. The top of the graveyard order matters,
+and self-mill or discard from opponents shapes what is available.
+
+Key strengths:
+  * Repeatable steal-style reanimation on a body for three mana.
+  * Pulls from any opponent's graveyard in Commander -- triggers per attack,
+    not just on your own turn cycle.
+  * Synergizes with cards/effects that fill opponents' graveyards with
+    creatures (mill, edict effects, forced sacrifice).
+  * Reanimated creature comes in under your control permanently.
+  * Cheap to cast, so it can sneak in early before opponents have answers.
+
+Mechanical drawbacks:
+  * Must attack AND go unblocked -- no evasion of its own on a 1/1 body.
+  * Gives up combat damage that turn when the ability is used.
+  * 1/1 toughness dies to virtually all removal and most blockers.
+  * Effect is only as good as the top creature card of an opponent's yard --
+    can yield nothing if the top is a noncreature card.
+  * No control over which creature you get (top of graveyard only).
+  * Triple-cost {1}{B}{B} requires double-black, slightly restrictive in
+    multicolored builds.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bone Dancer is a sweet, off-the-beaten-path inclusion for a black theft or
+reanimator-style Commander deck. Captain N'ghathrod (Horror tribal mill)
+loves Bone Dancer -- mill an opponent so a fat creature sits on top of their
+graveyard, then connect with Bone Dancer to drag it across the battlefield.
+Anowon, the Ruin Thief; Yuriko, the Tiger's Shadow; and any mill-heavy
+Dimir or mono-black build all appreciate the combat-keyed steal engine.
+Equip with Whispersilk Cloak, Rogue's Passage, or trample/menace effects to
+ensure the unblocked condition.
+
+The card scales tremendously with opponent mill: Mindcrank, Bruvac the
+Grandiloquent, Glimpse the Unthinkable, and Traumatize can stack large
+creatures on top of an opponent's graveyard, then Bone Dancer pulls them
+into play directly. Even without dedicated mill, a long Commander game
+naturally seeds opponent graveyards with creatures (combat losses, edicts,
+board wipes), giving Bone Dancer multiple realistic targets each cycle.
+
+In cEDH it is too slow and fragile to compete with established reanimator
+engines like Animate Dead, Reanimate, or Necromancy. Its strength lies in
+casual-to-mid-power tables where the slow grind rewards repeated triggers.
+
+CONCLUSION
+----------
+Bone Dancer is a charming, underrated Reserved List three-drop that can
+serve as the centerpiece of a graveyard-steal Commander deck. Its combat
+trigger pairs beautifully with opponent mill and unblockable enablers,
+turning every opposing creature in the graveyard into a potential gift to
+your battlefield. Not competitive, but a genuinely fun build-around for
+casual to mid-power tables.
+
+Sources
+-------
+  * Scryfall, Bone Dancer:
+    https://scryfall.com/search?q=%21%22Bone+Dancer%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

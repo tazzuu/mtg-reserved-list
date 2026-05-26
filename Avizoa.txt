@@ -1,0 +1,87 @@
+AVIZOA
+======
+
+CARD DETAILS
+------------
+Name:        Avizoa
+Mana Cost:   {3}{U}
+Type:        Creature — Jellyfish
+Oracle Text: Flying
+             {0}: This creature gets +2/+2 until end of turn. You skip your next untap step. Activate only once each turn.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Avizoa is a four-mana flying Jellyfish whose only real text is a free-to-
+activate combat pump: {0} once per turn to give itself +2/+2 until end of
+turn, at the cost of skipping its next untap step. There is no cumulative
+upkeep, no untap-target ability, and no built-in protection -- just an
+evasive body that can swing as a much larger creature on alternating
+turns.
+
+The trade-off is straightforward. On the turn you activate, Avizoa is a
+much bigger threat (a 4/4 flyer if it's a 2/2 base, for example). The
+following turn, it stays tapped and contributes nothing on offense or
+defense. In practice it works best when you can untap it through other
+means (Quicksilver Dagger-style untap effects, Awakening, Seedborn Muse,
+Wilderness Reclamation, etc.) so the drawback never matters.
+
+Key strengths:
+  * Free activation -- no mana cost to pump, so it works under heavy
+    counterspell pressure or in mana-tight turns.
+  * Flying body is naturally evasive and difficult for green or red
+    ground-only decks to interact with.
+  * Combines with untap-step effects (Seedborn Muse, Awakening) to remove
+    the drawback entirely.
+  * Activating during an opponent's turn lets it block as a larger body.
+
+Mechanical drawbacks:
+  * Four mana for a small flyer is below the modern curve.
+  * Skip-next-untap means after using the ability, it cannot block or
+    attack the following turn -- a real tempo cost.
+  * Pump is only +2/+2 for the rest of the turn, so it doesn't scale into
+    the late game.
+  * Activate-only-once-each-turn caps the upside to a single pump per
+    cycle.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Avizoa's only real Commander home is a Jellyfish tribal pet project or a
+mono-blue list that already runs Seedborn Muse / Awakening / Wilderness
+Reclamation, where the skip-untap drawback is neutralized. In those decks
+it becomes a reliably pumped 4/4 (or bigger, with anthems) evasive
+threat that costs no mana to activate.
+
+Outside of those shells, the rate is poor. Mono-blue Commander has a deep
+bench of four-mana plays -- Vendilion Clique, Sower of Temptation, Stormtide
+Leviathan with cost reduction, Whirler Rogue, Aetherling, Brazen Borrower
+flip side -- that produce more impact for the same mana. The free pump
+ability is cute but not enough to overcome the small body and the
+crippling skip-untap.
+
+cEDH has no role for it; four-mana evasive bodies with no card advantage
+or interaction don't survive at competitive tables.
+
+CONCLUSION
+----------
+Avizoa is a flavorful Weatherlight Reserved List Jellyfish with a quirky
+free-pump ability that is most interesting in untap-step shells. The skip-
+next-untap drawback keeps it from threatening any real Commander tier
+list. It earns a spot only in nostalgia or themed builds; fun, not strong.
+
+Sources
+-------
+  * Scryfall, Avizoa:
+    https://scryfall.com/search?q=%21%22Avizoa%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

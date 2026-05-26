@@ -1,0 +1,83 @@
+GRANDMOTHER SENGIR
+==================
+
+CARD DETAILS
+------------
+Name:        Grandmother Sengir
+Mana Cost:   {4}{B}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: {1}{B}, {T}: Target creature gets -1/-1 until end of turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Grandmother Sengir is a five-mana legendary Human Wizard whose
+activated ability costs {1}{B}, {T} to give a target creature -1/-1
+until end of turn. Functionally she is a slow Royal Assassin-adjacent
+debuff piece: each turn, pay two mana and tap her to shrink a creature,
+kill any X/1, or set up combat math.
+
+The ability is repeatable, but the per-activation cost of {1}{B} on
+top of the tap is meaningful -- two mana per -1/-1 is a high rate
+compared to modern alternatives. Stacked with permanent -1/-1 effects
+(proliferate, persist, infect-adjacent), her one-turn debuff can be
+made permanent through trickery. The -1/-1 also kills any 1-toughness
+creature outright (mana dorks, utility creatures, opposing pingers,
+weenies).
+
+Key strengths:
+  * Repeatable removal, even if it costs two mana per use.
+  * Kills 1-toughness creatures dead each turn.
+  * Legendary Human Wizard -- viable as a Commander, fits Wizard
+    tribal builds.
+  * Mono-black color identity is easy to slot.
+
+Mechanical drawbacks:
+  * Five-mana cost is a steep entry for a small utility creature.
+  * Two-mana activation cost on top of the tap means each debuff
+    costs {1}{B} plus an action.
+  * -1/-1 only kills X/1 creatures by itself; against bigger threats
+    it is just a combat trick.
+  * Summoning-sick the turn she enters.
+  * The Sengir family in lore is more iconic than her game text
+    suggests; she is a Human Wizard, not a Vampire.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Grandmother Sengir is a marginal utility creature in mono-black Wizard
+tribal or -1/-1 counter Commander decks. As a commander herself she is
+too weak to lead a competitive list -- her ability does not scale, the
+body provides no protection, and the five-mana cost is steep for what
+amounts to a slow shrink engine. As a 99, she fits Wizard tribal lists
+(Inalla, Archmage Ritualist; Azami, Lady of Scrolls) or -1/-1 counter
+shells where her debuff stacks with Hapatra, Vizier of Poisons, Black
+Sun's Zenith proliferate plans, or persist creatures.
+
+Better alternatives exist: Liliana, the Last Hope's -2 effect,
+Pestilence, Massacre Girl, Plague Engineer, even simple targeted
+removal. The Grandmother is best treated as a flavor inclusion.
+Reserved List status preserves her as a Homelands legend curiosity.
+
+CONCLUSION
+----------
+Grandmother Sengir is a flavorful but slow utility legend with a
+modest repeatable -1/-1 ability that costs two mana per use. Niche
+but legitimate in -1/-1 counter or Wizard tribal Commander 99s. Not a
+strong commander herself.
+
+Sources
+-------
+  * Scryfall, Grandmother Sengir:
+    https://scryfall.com/search?q=%21%22Grandmother%20Sengir%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,97 @@
+RYSORIAN BADGER
+===============
+
+CARD DETAILS
+------------
+Name:        Rysorian Badger
+Mana Cost:   {2}{G}
+Type:        Creature — Badger
+Oracle Text: Whenever this creature attacks and isn't blocked, you may exile up to two target creature cards from defending player's graveyard. If you do, you gain 1 life for each card exiled this way and this creature assigns no combat damage this turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rysorian Badger is a 2/2 Badger for three mana whose unblocked-attack
+trigger may exile up to two target creature cards from the defending
+player's graveyard. If you do, you gain 1 life for each card exiled this
+way -- and Rysorian Badger assigns no combat damage that turn. This is one
+of the earliest "graveyard hate plus lifegain" stapled creatures in Magic.
+
+The exile is conditional on attacking and being unblocked, which is a real
+limitation -- a 2/2 with no evasion gets blocked easily in any developed
+board state. The lifegain is also very modest: a maximum of 2 life per
+trigger (1 life per card, up to two cards). More importantly, the trigger
+is optional ("you may") and gating the exile on a damage-canceling clause
+forces a real choice each combat: punch for 2 damage, or trade the swing
+for graveyard removal plus a token amount of life.
+
+The graveyard hate is still meaningful in modern Commander, where graveyard
+recursion is a major part of the meta (Muldrotha, the Gravetide; Meren of
+Clan Nel Toth; reanimator decks) -- and exile (rather than mill or
+removal) is the gold-standard answer because it bypasses recursion entirely.
+The creature-card restriction does limit which graveyards you can profitably
+attack into: spell-heavy yards (storm, flashback) are off-limits.
+
+Key strengths:
+  * Repeatable exile-based graveyard hate on a creature body.
+  * Hits the most important graveyard targets: reanimator creatures.
+  * Mono-green Badger (Badger is a rare creature type).
+  * Cheap mana cost (3 mana for a recurring effect).
+
+Mechanical drawbacks:
+  * Must be unblocked to trigger.
+  * 2/2 body has no evasion.
+  * Triggering cancels Rysorian Badger's combat damage that turn, so the
+    creature stops being a clock when it is doing its main job.
+  * Lifegain is only 1 per card (max 2 per trigger) -- essentially flavor.
+  * Only exiles creature cards, not all cards (no answer to flashback,
+    delve, or non-creature reanimation targets).
+  * Depends on opponents having creature cards in their graveyard.
+  * Best graveyard-hate effects (Bojuka Bog, Leyline of the Void, Rest in
+    Peace) work without combat damage requirements.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rysorian Badger has a niche home in Commander as a creature-based
+graveyard-hate piece. In a mono-green or Selesnya deck running evasion
+enablers (Whispersilk Cloak, Trailblazer's Boots, Rogue's Passage), the
+Badger becomes a recurring exile engine that snipes reanimator targets out
+of opposing yards. Note that the "assigns no combat damage" clause means
+trample alone is not a useful enabler -- the Badger simply does no damage
+when its trigger resolves regardless of blockers.
+
+The card is in tension with itself: it is a 2/2 attacker that gives up its
+damage to do its job, in a color (green) that does not naturally bring
+unblockable evasion. The 1-life-per-card payoff is essentially flavor at
+the modern lifetotal scale of Commander (40-life format). Green's better
+graveyard hate options are Scavenger Grounds, Bojuka Bog (universal), and
+artifact answers like Soul-Guide Lantern. The Badger's saving grace is
+that it is a creature -- it can be tutored with Survival of the Fittest,
+recurred with Eternal Witness, and copied with cloning effects -- giving
+it a flexibility that lands and artifacts lack. A flavor-and-niche pick
+in mono-green or Bant lists.
+
+CONCLUSION
+----------
+Rysorian Badger is a flavorful one-of in mono-green graveyard-hate
+Commander builds. A 2/2 with a conditional unblocked-attack exile trigger
+that trades its combat damage for graveyard removal and a token amount of
+life. Unique among Reserved List Homelands cards for marrying graveyard
+hate to a creature body. Niche but legitimate.
+
+Sources
+-------
+  * Scryfall, Rysorian Badger:
+    https://scryfall.com/search?q=%21%22Rysorian%20Badger%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

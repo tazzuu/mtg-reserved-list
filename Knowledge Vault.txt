@@ -1,0 +1,94 @@
+KNOWLEDGE VAULT
+===============
+
+CARD DETAILS
+------------
+Name:        Knowledge Vault
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {2}, {T}: Exile the top card of your library face down.
+             {0}: Sacrifice this artifact. If you do, discard your hand, then put all cards exiled with this artifact into their owner's hand.
+             When this artifact leaves the battlefield, put all cards exiled with it into their owner's graveyard.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Knowledge Vault is a four-mana artifact that operates as a delayed,
+high-risk "wheel" engine. Each activation of the first ability ({2}, {T})
+exiles the top card of your library face down -- you don't see it. The
+sacrifice activation costs {0} but forces you to discard your hand
+before all face-down exiled cards return to your hand.
+
+So over multiple turns you stockpile face-down cards, then on a chosen
+turn you free-sacrifice the Vault, dumping your current hand into the
+graveyard and receiving the stockpiled cards in return. The crucial
+catch is the third clause: if the Vault leaves the battlefield any
+other way (destroyed by removal, bounced, exiled), the stockpiled
+cards go to their owner's graveyard instead of being returned.
+
+Key strengths:
+  * The {0} sacrifice activation makes the payoff itself free -- only
+    the stockpiling costs mana.
+  * Discarding your hand as a cost can be a feature in graveyard-matters
+    decks (madness, reanimator, flashback).
+  * Face-down exile hides information from opponents until the payoff.
+  * Colorless, fits any deck.
+
+Mechanical drawbacks:
+  * Four-mana initial cost plus {2} per stockpile makes it slow.
+  * The discard cost on sacrifice is a real downside if you have a good
+    hand at payoff time.
+  * Extremely vulnerable to artifact removal -- if the Vault is destroyed
+    or otherwise leaves the battlefield without you sacrificing it, every
+    stockpiled card is lost to the graveyard.
+  * No card selection -- you blind-exile and get what you get.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Knowledge Vault is a quirky, niche artifact in Commander. The face-down
+exile mechanic is unusual, and modern decks have far better and more
+efficient card-draw engines. Rhystic Study, Mystic Remora, Sylvan Library,
+Phyrexian Arena, Esper Sentinel, Smothering Tithe (indirectly via treasure
+draw), and countless creature-based card draw engines are all faster and
+more reliable.
+
+Where Knowledge Vault has genuine appeal is as a "delayed wheel" in
+decks that actively want to discard their hand -- madness shells
+(Anje Falkenrath), reanimator builds, or graveyard-matters decks where
+dumping the current hand to the graveyard is upside, not cost. With
+Voltaic Key or Manifold Key, you can untap the Vault for double
+stockpile activations per turn. In a Sai, Master Thopterist or
+Padeem, Consul of Innovation artifact deck, Knowledge Vault is a
+flavor inclusion.
+
+The biggest practical concern is artifact removal. In a typical
+Commander pod with multiple Vandalblast / Bane of Progress / Krark-Clan
+Ironworks-style effects available, the Vault is a high-priority target
+and losing it after several stockpile activations means losing all
+those cards to the graveyard.
+
+CONCLUSION
+----------
+Knowledge Vault is a flavorful Reserved-List artifact with a unique
+face-down exile + bulk return mechanic, gated by hand-discard and a
+crippling drawback if removed before sacrificed. Outclassed by nearly
+every modern card-draw engine in Commander. A real flavor inclusion in
+artifact-themed, madness, or graveyard-matters decks; not a competitive
+build piece.
+
+Sources
+-------
+  * Scryfall, Knowledge Vault:
+    https://scryfall.com/search?q=%21%22Knowledge+Vault%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

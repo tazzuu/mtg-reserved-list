@@ -1,0 +1,91 @@
+MERCHANT SHIP
+=============
+
+CARD DETAILS
+------------
+Name:        Merchant Ship
+Mana Cost:   {U}
+Type:        Creature — Human
+Oracle Text: This creature can't attack unless defending player controls an Island.
+             Whenever this creature attacks and isn't blocked, you gain 2 life.
+             When you control no Islands, sacrifice this creature.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Merchant Ship is a one-mana ({U}) blue Human with two interlocking
+conditional mechanics. First, it can only attack if the defending player
+controls an Island. Second, when it attacks and isn't blocked, the
+controller gains 2 life. Third, it self-sacrifices if you control no
+Islands.
+
+Mechanically, this is a niche aggressive lifegain piece. Unlike its older
+templating, the modern Oracle drops the "remove from combat without
+dealing damage" clause -- the Ship proceeds to the damage step normally.
+In its original printing the Ship has 0 power, so it deals no combat
+damage even when unblocked, but its trigger does generate 2 life when an
+attack lands.
+
+In modern multiplayer Commander, Merchant Ship can theoretically loop:
+attack an Island-controlling opponent each turn for 2 life, never get
+blocked profitably (the opponent has to spend a real creature to kill a
+small body they get nothing from killing), and the controller accrues 2
+life per turn. In practice the upside is so small that this rarely
+matters.
+
+Key strengths:
+  * One-mana creature -- mana-efficient deployment.
+  * Repeatable 2 life per turn against any Island-running opponent.
+  * Flavor / Arabian Nights ship-themed inclusion.
+
+Mechanical drawbacks:
+  * Only attacks Island-controlling players.
+  * 0-power body deals no combat damage, so it does not actually pressure
+    opponents' life totals on the damage step.
+  * Self-sacrifices if controller loses all Islands.
+  * Small body is fragile and trades up for almost nothing.
+  * 2 life per turn is small in a 40-life format.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Merchant Ship is a flavor / collector card in modern Commander. The
+mechanical effect -- 2 life per turn against an Island player -- is too
+small and too conditional to matter in a 40-life multiplayer format. The
+creature type is Human, not Pirate, so it doesn't even slot cleanly into
+Pirate tribal builds (Admiral Beckett Brass, Malcolm + Breeches), and
+modern one-drop blue creatures offer vastly more value (Tribute Mage
+chains, Cephalid Looter, Faerie Seer, etc.).
+
+The card sees occasional inclusion in Arabian-Nights-themed flavor decks
+as one of the original ship-themed creatures in the game. Outside of
+those contexts, the slot is far better spent on virtually any other
+one-drop blue creature.
+
+Price: Reserved List Arabian Nights, typically high-double-digit to
+low-three-figure dollars for played copies. Collector premium with little
+mechanical justification.
+
+CONCLUSION
+----------
+Merchant Ship is a quirky Arabian Nights Reserved List card whose mechanical
+relevance is essentially nil. The Island-conditional trigger, no-combat-
+damage clause, and tiny lifegain make it functionally a "do nothing" card
+in modern Commander. Recommended only for flavor / collector inclusion in
+Pirate tribal or Arabian Nights tribute builds.
+
+Sources
+-------
+  * Scryfall, Merchant Ship:
+    https://scryfall.com/search?q=%21%22Merchant+Ship%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

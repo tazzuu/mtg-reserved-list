@@ -1,0 +1,73 @@
+UNFULFILLED DESIRES
+===================
+
+CARD DETAILS
+------------
+Name:        Unfulfilled Desires
+Mana Cost:   {1}{U}{B}
+Type:        Enchantment
+Oracle Text: {1}, Pay 1 life: Draw a card, then discard a card.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Unfulfilled Desires is a three-mana Dimir (blue/black) enchantment with a
+repeatable looting ability: {1} and 1 life to draw a card and discard a
+card. The mana cost per loot is just one generic, the life cost is trivial,
+and the enchantment provides unlimited card selection over a long game.
+
+Looting is a fundamentally strong effect in graveyard-fill, reanimator, and
+combo decks where filtering cards matters more than raw card advantage.
+Unfulfilled Desires offers persistent looting at the price of mana over
+time.
+
+Key strengths:
+  * Three-mana enchantment with cheap, repeatable looting ({1} + 1 life).
+  * Functions as a graveyard-filler for reanimator and graveyard combo.
+  * Life cost is trivial in Commander.
+  * Hard to remove once in play (enchantment, less common removal target).
+
+Mechanical drawbacks:
+  * Dimir color identity ({U}{B}) limits it to decks with both colors.
+  * No card advantage -- loots, not draws net.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Unfulfilled Desires is a solid niche piece for Dimir reanimator
+and self-mill builds. The Locust God and other looting payoff decks love
+persistent looting effects. For a three-mana enchantment that pays {1} and
+one life per loot, it competes with Faithless Looting (sorcery, flashback),
+Frantic Search, and other instant-speed loots.
+
+The advantage of an enchantment is permanence -- once on the table, you have
+ongoing looting until removed. In a Wheel of Misfortune-style discard
+matters deck (Nekusar, Niv-Mizzet decks), Unfulfilled Desires fills a real
+role.
+
+Modern blue looters like Jace, Vryn's Prodigy or Merfolk Looter are usually
+better, but the enchantment status is a feature.
+
+CONCLUSION
+----------
+Unfulfilled Desires is a solid Reserved List looting enchantment for Dimir
+graveyard and reanimator strategies. Persistent, hard to remove, and
+unlimited in use, it earns real slots in dedicated U/B builds. The Reserved
+List status limits accessibility but it remains a fair pick.
+
+Sources
+-------
+  * Scryfall, Unfulfilled Desires:
+    https://scryfall.com/search?q=%21%22Unfulfilled+Desires%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

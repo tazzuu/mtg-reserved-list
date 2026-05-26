@@ -1,0 +1,78 @@
+LEECHES
+=======
+
+CARD DETAILS
+------------
+Name:        Leeches
+Mana Cost:   {1}{W}{W}
+Type:        Sorcery
+Oracle Text: Target player loses all poison counters. Leeches deals that much damage to that player.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Leeches is a three-mana ({1}{W}{W}) white sorcery that targets a player,
+removes all poison counters from them, and then deals damage to that
+same player equal to the number of poison counters removed. It is an
+anti-infect / anti-poison card: it cures the poisoned player of their
+counters at the cost of taking immediate damage.
+
+This is a defensive tool aimed at a very narrow situation -- a teammate
+or yourself being run down by an infect / toxic / corrupted strategy.
+Removing poison counters before they reach 10 (the loss threshold) can
+save the player from a poison loss, at the cost of converting those
+poison counters into damage. The conversion is one-to-one and is dealt
+to the same player whose counters are removed.
+
+Key strengths:
+  * One of the only ways to remove poison counters from a player.
+  * Cheap, three-mana sorcery.
+  * Genuinely lifesaving in formats or games where poison is a real
+    finisher (Phyrexian / infect decks).
+
+Mechanical drawbacks:
+  * Dead in any game where no player has poison counters.
+  * The damage clause means using it on yourself trades poison-loss for
+    direct damage -- still useful, but it's not a free cure.
+  * Triple-white-and-one in cost (effectively {W}{W} on top of {1}) means
+    it requires a white-heavy mana base.
+  * Sorcery speed -- can't be used as a combat trick or reaction.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Leeches has almost no place in modern Commander. Poison counters are
+rare outside dedicated infect / toxic decks, which are themselves
+fringe in the format. As a maindeck card it is functionally dead;
+even as a sideboard answer to infect in formats that allow sideboards,
+white has cleaner protective options (Heroic Intervention is green,
+but white has Teferi's Protection, Selfless Spirit, and similar).
+
+Leeches's narrow window is "I (or my teammate) am sitting on 7-9
+poison counters; if I don't clear them this turn I lose to the next
+infect attack." In that exact scenario it can be a lifesaver. Outside
+it, the card is fundamentally a relic. Reserved List status preserves
+it as a curiosity.
+
+CONCLUSION
+----------
+Leeches is a forgettable utility sorcery whose sole mode -- stripping
+all poison counters from a player at the cost of equal damage -- is
+too narrow to justify a slot in modern decks outside metagames where
+infect is a real threat. Reserved List preservation only.
+
+Sources
+-------
+  * Scryfall, Leeches:
+    https://scryfall.com/search?q=%21%22Leeches%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

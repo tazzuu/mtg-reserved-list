@@ -1,0 +1,110 @@
+CORROSION
+=========
+
+CARD DETAILS
+------------
+Name:        Corrosion
+Mana Cost:   {1}{B}{R}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of your upkeep, put a rust counter on each artifact target opponent controls. Then destroy each artifact with mana value less than or equal to the number of rust counters on it. Artifacts destroyed this way can't be regenerated.
+             When this enchantment leaves the battlefield, remove all rust counters from all permanents.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Corrosion is a Rakdos-colored artifact-destruction enchantment with a
+cumulative upkeep clock. Each upkeep, you target an opponent and put a rust
+counter on each artifact they control; then any artifact whose mana value is
+less than or equal to its rust-counter count is destroyed and cannot be
+regenerated. Cheap artifacts die quickly: a Sol Ring (mana value 1) is
+destroyed on the very first upkeep, signets (mana value 2) die on the
+second, three-drops on the third, and so on. The upper bound is set by the
+cumulative upkeep cost, which doubles, triples, and rapidly snowballs each
+turn.
+
+Cumulative upkeep means Corrosion is self-limiting. The first upkeep costs
+{1}, the second {2}, the third {3}, the fourth {6} (total ages accumulate as
+1+2+3+4 etc.). In practice this caps Corrosion at three to five upkeeps
+before the cost becomes unsupportable, which is usually enough to wipe an
+opponent's low-cost artifact mana base entirely. The "When this enchantment
+leaves the battlefield, remove all rust counters from all permanents" clause
+also matters: if Corrosion dies or is sacrificed to cumulative upkeep, the
+counters wipe cleanly, so any artifacts that survived live to fight another
+day.
+
+Key strengths:
+  * Asymmetric repeated artifact destruction that ignores regeneration --
+    devastating against artifact-heavy decks (cEDH mana bases, affinity-style
+    builds, Urza / Sydri shells).
+  * Cheap artifacts -- Sol Ring, Mana Vault, Mana Crypt, Moxen -- die on the
+    first upkeep without recourse.
+  * Three-mana enchantment is much harder to remove than an artifact
+    destruction spell -- it dodges Vandalblast, Shatterstorm, and other
+    artifact-hate.
+  * Cumulative upkeep cost is paid in generic mana, so any deck running BR
+    can sustain it for several turns.
+
+Mechanical drawbacks:
+  * Cumulative upkeep means Corrosion is a temporary effect -- it will
+    typically sacrifice itself within three to five turns regardless of the
+    board state.
+  * Targets a single opponent per upkeep; in a four-player Commander pod you
+    can only ruin one player's artifacts at a time.
+  * Trigger places counters at sorcery speed during your upkeep, so the
+    targeted opponent can tap and use their mana rocks one more time at
+    end-of-turn before the next counter lands.
+  * Useless against non-artifact strategies -- in a creature-based pod this
+    is a dead card.
+  * The leave-the-battlefield clause means a well-timed Disenchant or
+    Naturalize wipes all your progress.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Corrosion is a meta-dependent hate card in Commander. In Rakdos shells that
+expect to face artifact-heavy opponents -- cEDH Urza / Paradox Engine
+combos, Sydri Galvanic Genius, Breya Etherium Shaper, or simply pods where
+everyone is running Sol Ring and a full signet/talisman package -- it can
+single-handedly dismantle the mana base of one opponent while ignoring
+regeneration. The Rakdos color identity is a real constraint: it fits
+naturally into decks like Judith, the Scourge Diva; Olivia, Crimson Bride;
+Kardur, Doomscourge; or any BR commander that can support both colors.
+
+Compared to one-shot artifact wipes -- Vandalblast, Shatterstorm, By Force,
+Meltdown -- Corrosion is slower but recurring, ignores regeneration, and
+lives on an enchantment chassis that dodges artifact-only removal. The
+trade-off is that fast combo decks may simply win before the counters
+accumulate, and the cumulative upkeep means Corrosion will not stick around
+to handle later artifacts that opponents deploy.
+
+Outside artifact-heavy metas, Corrosion has very limited application.
+Against creature-based pods it is a dead card. As a generic include it is
+weak; as a meta call against an artifact-heavy table it is genuinely
+powerful.
+
+CONCLUSION
+----------
+Corrosion is a niche but legitimate artifact-hate enchantment for Rakdos
+decks. It is a strong choice in BR stax / control builds expecting a heavy
+artifact meta, with the unique angle of repeated, regeneration-proof
+artifact destruction on an enchantment body. The cumulative upkeep limits
+its lifespan, but a few turns is usually enough to break the targeted
+opponent's mana base. Reserved List collectability keeps the price up; the
+effect itself is genuinely useful when pointed at the right opponent.
+
+Sources
+-------
+  * Scryfall, Corrosion:
+    https://scryfall.com/search?q=%21%22Corrosion%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

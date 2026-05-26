@@ -1,0 +1,105 @@
+LION'S EYE DIAMOND
+==================
+
+CARD DETAILS
+------------
+Name:        Lion's Eye Diamond
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: Discard your hand, Sacrifice this artifact: Add three mana of any one color. Activate only as an instant.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lion's Eye Diamond is one of the most iconic and infamous Reserved List
+cards in Magic history. A zero-mana artifact (it costs no mana to cast)
+that, when activated, is sacrificed and forces you to discard your entire
+hand -- in exchange for three mana of any one color. Crucially, the
+ability has no tap cost and can only be activated as an instant, so it
+can be fired in response to spells and abilities (including your own
+on the stack). The mana comes out as {B}{B}{B} or {U}{U}{U} or any other
+single color.
+
+The rate is staggering. Compared to Mox Diamond ({0}, sacrifice a land
+when ETB, taps for one color), Lion's Eye Diamond produces THREE mana
+of one color for {0} and a sacrificed artifact. The discard-your-hand
+clause is the cost that defines it -- you cannot keep cards while
+generating the mana.
+
+The card's defining mechanical interaction is with storm and combo. If
+you cast a spell that triggers from-the-graveyard effects (Yawgmoth's
+Will, Past in Flames, Underworld Breach), you discard your hand to LED
+just before resolving the spell -- the cards in your hand become
+graveyard fuel for the very effect you are casting. Or, with Infernal
+Tutor, you discard your hand to LED in response to Tutor's resolution,
+giving your last-card-in-hand condition for finding the combo piece
+you need.
+
+LED enables turn-one combo kills in Legacy and Vintage Storm decks
+(Ad Nauseam Tendrils, ANT). In Vintage it is restricted to one copy.
+In Commander it is fully legal -- enabling LED-Hermit Druid combos,
+LED-Sevinne's Reclamation graveyard storms, LED-Underworld Breach
+infinite mana loops.
+
+Key strengths:
+  * Zero mana cost to cast.
+  * Three mana of any color on activation.
+  * Discard-hand clause enables graveyard combos.
+  * Iconic storm and combo engine.
+
+Mechanical drawbacks:
+  * Discard your entire hand on activation (devastating outside combo
+    contexts).
+  * One-shot use (sacrificed).
+  * Restricted in Vintage; price is very high (hundreds of dollars per
+    physical copy on the secondary market).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lion's Eye Diamond is a cornerstone of competitive Commander combo
+strategies. In cEDH (competitive Commander), LED is a top-shelf
+inclusion in storm-style decks (Codie, Vociferous Codex; The Mind
+Sculptor variants; Doomsday combo with Tasigur, the Golden Fang). The
+discard clause is a feature, not a bug -- you discard your hand into a
+graveyard you intend to abuse (Yawgmoth's Will, Underworld Breach,
+Songs of the Damned-style payoffs).
+
+The most famous Commander combo: LED + Underworld Breach + Brain Freeze.
+LED sacrificed for three mana, Underworld Breach lets you cast LED
+from graveyard by exiling a card, recast LED for three more mana,
+repeat for infinite mana, then Brain Freeze mills the table out. This
+combo is a cEDH staple.
+
+In casual Commander, LED is harder to justify -- the hand-discard cost
+is too steep without a payoff to abuse the graveyard. Most casual
+brewers prefer Mox Diamond, Chrome Mox, or Mox Opal at this slot.
+
+Lion's Eye Diamond is the most valuable card in this Mirage Reserved
+List analysis -- physical copies command hundreds to thousands of
+dollars due to scarcity and the Reserved List guarantee of no reprint.
+
+CONCLUSION
+----------
+Lion's Eye Diamond is the crown jewel of the Mirage Reserved List. A
+zero-mana, three-mana-producing artifact that enables turn-one combo
+kills and is the foundation of LED Storm and combo Commander decks.
+Fully legal in Commander and a cEDH staple. The Reserved List status
+combined with competitive playability makes it one of the most valuable
+cards in the game.
+
+Sources
+-------
+  * Scryfall, Lion's Eye Diamond:
+    https://scryfall.com/search?q=%21%22Lion%27s+Eye+Diamond%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

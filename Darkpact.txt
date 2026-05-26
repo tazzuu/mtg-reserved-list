@@ -1,0 +1,62 @@
+DARKPACT
+========
+
+CARD DETAILS
+------------
+Name:        Darkpact
+Mana Cost:   {B}{B}{B}
+Type:        Sorcery
+Oracle Text: Remove this card from your deck before playing if you're not playing for ante.
+             You own target card in the ante. Exchange that card with the top card of your library.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Darkpact is an ante card -- one of the small group of Alpha-era cards whose
+mechanics presuppose that the game is being played for ante (with players
+wagering cards from their decks on the outcome). Mechanically, Darkpact lets
+you swap one of your cards in the ante zone with the top card of your library.
+The intent: if you've anted a Black Lotus, you can swap it for whatever was on
+top of your deck, hoping the top card is less valuable.
+
+In any sanctioned or modern game, this card is unplayable. The "remove from
+your deck before playing if you're not playing for ante" clause is part of the
+card's actual text and is enforceable by the rules: if you're not in an ante
+game, you cannot legally have Darkpact in your deck. Ante itself has been
+illegal in DCI tournament play since the 1990s.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Not viable. Darkpact is on the Commander banned list as one of the format's
+blanket-banned ante cards. Even in a casual home game where ante rules were
+voluntarily enacted, the practical issue is that wagering a Reserved-List card
+worth several thousand dollars is unappealing to nearly all players.
+
+There is essentially no Commander deck for which Darkpact is a real
+consideration. The "swap a card from the ante zone with the top of your library"
+effect doesn't translate into any non-ante mechanic that you'd want; modern
+Magic has no analogue.
+
+CONCLUSION
+----------
+Darkpact is a Reserved-List collectible, period. Its in-game effect is
+inseparable from ante mechanics, which are illegal in every sanctioned format
+and explicitly banned by the Commander Rules Committee. The card has historical
+and curiosity value, not gameplay value.
+
+Sources
+-------
+  * Scryfall, Darkpact (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Darkpact%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

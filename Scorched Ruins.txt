@@ -1,0 +1,84 @@
+SCORCHED RUINS
+==============
+
+CARD DETAILS
+------------
+Name:        Scorched Ruins
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice two untapped lands instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {C}{C}{C}{C}.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Scorched Ruins is the colorless cousin of Lotus Vale (same Weatherlight
+set). Same entry tax -- sacrifice two untapped lands -- but instead of
+three mana of any one color, Scorched Ruins taps for FOUR colorless mana.
+That's a huge mana burst on a single tap, the equivalent of a free Sol
+Ring per turn after the initial setup.
+
+The math: sacrifice two lands (typically 2 mana/turn potential) for one
+land producing 4 colorless mana per turn. Net change: +2 mana per turn,
+-1 land. In a colorless or mostly-colorless deck (Eldrazi, Tron-style
+ramp shells, artifact-heavy decks), this is one of the strongest single-
+tap effects on a land in the game.
+
+Pair it with land recursion (Crucible of Worlds, Ramunap Excavator,
+Splendid Reclamation) and the downside vanishes -- you replay the
+sacrificed lands later and net the full mana advantage.
+
+Key strengths:
+  * Four colorless mana from a single tap is enormous ramp.
+  * Free to cast (0 mana), takes a land drop slot.
+  * Colorless mana is fungible across costs (with the limitation that it
+    can't satisfy colored mana symbols).
+
+Mechanical drawbacks:
+  * Sacrificing two untapped lands is a brutal tempo and resource hit.
+  * Colorless only -- can't directly cast colored spells with the mana.
+  * Net land count decreases by 1.
+  * If you can't pay the entry cost, the card is exiled / sent to
+    graveyard.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Scorched Ruins shines in colorless mana-hungry decks. Eldrazi commanders
+(Kozilek, Butcher of Truth; Ulamog, the Infinite Gyre; Emrakul, the Aeons
+Torn; Kozilek, the Great Distortion), Tron-style mana shells, and big-
+mana ramp decks all love Scorched Ruins. Four colorless mana per turn is
+casting-an-eldrazi-cheaper-by-half money.
+
+In lands-matter / Crucible-of-Worlds shells (Lord Windgrace, Omnath,
+Locus of Creation, World Shaper), the sacrifice cost is mitigated by
+replaying the sacrificed lands. Combined with Splendid Reclamation,
+World Shaper, or Roiling Regrowth-style effects, Scorched Ruins becomes
+free strong ramp.
+
+Compared to Cabal Coffers, Nykthos Shrine to Nyx, Ancient Tomb, or Mishra's
+Workshop, Scorched Ruins is colorless-only and pays an entry cost, but
+provides a higher fixed output. Niche but real.
+
+CONCLUSION
+----------
+Scorched Ruins is a strong colorless ramp land for Eldrazi and high-mana
+colorless-heavy Commander decks. The two-land entry tax is brutal without
+recursion, but in the right shell its four mana per tap is genuinely
+elite. A Reserved List staple for colorless ramp builders.
+
+Sources
+-------
+  * Scryfall, Scorched Ruins:
+    https://scryfall.com/search?q=%21%22Scorched+Ruins%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

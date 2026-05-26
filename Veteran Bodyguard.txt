@@ -1,0 +1,110 @@
+VETERAN BODYGUARD
+=================
+
+CARD DETAILS
+------------
+Name:        Veteran Bodyguard
+Mana Cost:   {3}{W}{W}
+Type:        Creature — Human
+Oracle Text: As long as this creature is untapped, all damage that would be dealt to you by unblocked creatures is dealt to this creature instead.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Veteran Bodyguard is a five-mana ({3}{W}{W}) 2/5 white Human with one
+of the most distinctive defensive abilities in early Magic. As long
+as it's untapped, all damage that would be dealt to you by unblocked
+attackers is instead dealt to the Bodyguard. The redirect is
+automatic and unconditional (the controller does NOT choose source by
+source) -- every point of damage from an unblocked attacker is funneled
+into the Bodyguard while it stands ready.
+
+The math is straightforward but powerful. The Bodyguard has 5
+toughness, so it can absorb 5 total damage before dying. That's a
+meaningful buffer against combat aggression. The effect does NOT
+extend to noncombat damage -- a Lightning Bolt at your face, or
+direct damage from a planeswalker, or Commander damage from a
+combat-blocked creature, all still hit you normally. Only damage
+from creatures that successfully connect because they were not
+blocked is redirected.
+
+The "untapped" clause is critical. Once the Bodyguard taps -- whether
+by attacking, by being targeted by a tap effect, or by some ability
+that requires tapping -- the redirect turns off and you take damage
+from unblocked attackers as normal. Most defensive plans keep the
+Bodyguard back as a blocker (which doesn't tap), but if you ever
+attack with it the redirect drops for the rest of the turn.
+
+Key strengths:
+  * Redirects all unblocked-attacker damage from you to the Bodyguard --
+    effectively a 5-life soak each turn while it remains untapped and
+    alive.
+  * 2/5 body is a competent blocker, so the Bodyguard can both block one
+    attacker and intercept any others left unblocked.
+  * White, so plays well with white life-gain and damage-prevention
+    suites (Soul Sisters, Worship, Children of Korlis).
+
+Mechanical drawbacks:
+  * Only 5 toughness, so it dies once it's absorbed 5 damage in a
+    turn; multiple unblocked attackers can chip it down quickly.
+  * Does not prevent damage, just moves it -- damage-doublers (Furnace
+    of Rath, Gisela, Blade of Goldnight) still apply.
+  * Only redirects damage from UNBLOCKED CREATURES; direct damage,
+    spells, and triggered/static damage all still hit you.
+  * Stops working the moment the Bodyguard taps -- attacking with it
+    turns off the protection until your next untap step.
+  * Five mana is a real tempo cost for a creature with no offensive
+    capability.
+  * Dies to standard removal, leaving its controller with no redirect
+    backup.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Veteran Bodyguard is legal in Commander but rarely played. The damage-
+redirection effect competes with the broader white damage-mitigation suite:
+Worship ({3}{W}, prevents lethal damage), Glacial Chasm ({0}, lose 2 life
+per upkeep but no damage), Solitary Confinement ({1}{W}{W}, skip your turn
+mechanics for total damage prevention), Phyrexian Unlife ({2}{W}{W}, ten
+poison counters of grace), and Avacyn, Angel of Hope ({5}{W}{W}{W},
+indestructibility for everything).
+
+The most direct modern analogue is Stuffy Doll ({5}, indestructible 0/1
+that can choose to take damage and redirect, with a damage-back trigger).
+Stuffy Doll's indestructible body and damage-reflection trigger make it
+strictly more durable. For a similar effect on a creature, Mother of
+Runes and Giver of Runes provide source-by-source protection rather
+than damage soaking, with neither restricted to unblocked-attacker
+damage the way the Bodyguard is.
+
+In a Commander deck that specifically wants a "tank" creature to soak
+incoming damage in a politically-dynamic multiplayer game, Veteran Bodyguard
+provides a unique flavor. In serious competitive play, however, it is
+outclassed by more efficient defensive options.
+
+Reserved List pricing keeps Veteran Bodyguard in the moderate tier --
+typically $50-150 for played copies. A reasonable flavor pickup for white
+Commander decks.
+
+CONCLUSION
+----------
+Veteran Bodyguard is a flavorful, mechanically interesting Reserved List
+white defender that modern Commander has outpaced with better damage-
+prevention tools. Legal, unbanned, but rarely competitive. A flavor and
+casual pick rather than a competitive include.
+
+Sources
+-------
+  * Scryfall, Veteran Bodyguard:
+    https://scryfall.com/search?q=%21%22Veteran+Bodyguard%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

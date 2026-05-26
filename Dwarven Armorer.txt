@@ -1,0 +1,103 @@
+DWARVEN ARMORER
+===============
+
+CARD DETAILS
+------------
+Name:        Dwarven Armorer
+Mana Cost:   {R}
+Type:        Creature — Dwarf
+Oracle Text: {R}, {T}, Discard a card: Put a +0/+1 counter or a +1/+0 counter on target creature.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dwarven Armorer is a one-mana red Dwarf with a repeatable activated
+ability: pay one red mana, tap, and discard a card to put either a +0/+1
+counter or a +1/+0 counter on a target creature. The counters are
+PERMANENT, not "until end of turn," which is the most important feature
+of the card. Each activation grows a creature by one toughness or one
+power, and the choice of mode each activation gives flexibility.
+
+The activation cost is, however, significant: red mana plus a discard
+per counter. The discard is a non-random hand cost (the player chooses
+what to discard), which limits the rate at which the Armorer can grow
+threats and ties the card's effectiveness to the controller having a
+steady stream of replaceable cards.
+
+For one mana the Armorer enters as a 1/1, which is acceptable rate for
+a turn-one play. Its repeatable counter-pump can slowly build a small
+creature into a real threat or stack counters on a Commander.
+
+Key strengths:
+  * One mana to cast for a 1/1 with a repeatable pump ability is a fine
+    early-game rate.
+  * The counters are permanent, so the Armorer builds value across turns.
+  * Mode-choice between +0/+1 and +1/+0 lets the controller respond to
+    the board (toughness against burn, power against blockers).
+  * Synergizes naturally with discard / madness / Hellbent strategies in
+    red and Rakdos, where discarding a card has secondary upsides.
+  * Counter-based, so the buff carries through any -X/-X effect that
+    affects base power/toughness and stacks with other counter synergies
+    (Hardened Scales, Branching Evolution, proliferate).
+
+Mechanical drawbacks:
+  * Each activation requires a card from hand -- prolonged use empties
+    the hand quickly.
+  * Slow rate: one counter per turn requires a card and one red mana per
+    use.
+  * Activated ability requires tap, so summoning sickness blocks turn-one
+    activations.
+  * Single counter at a time -- no burst potential.
+  * 1/1 body is fragile to any sweeper or efficient removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Dwarven Armorer occupies an interesting niche: a one-mana red repeatable
+counter-placer. In a +1/+1 (or +0/+1 / +1/+0) counter-themed Commander
+deck, particularly one running Hardened Scales, Branching Evolution, or
+Conclave Mentor effects, the Armorer can multiply each placement and
+produce real swing-turns. The discard cost is a meaningful drawback, but
+in Rakdos or mono-red discard-matters builds (Anje Falkenrath, Tinybones,
+Trinket Thief, Greven, Predator Captain), discarding a card can trigger
+additional value -- madness, reanimation setup, or "whenever you
+discard" triggers.
+
+In Dwarf tribal Commander (Depala, Pilot Exemplar; Magda, Brazen
+Outlaw), the Armorer provides a creature type and a turn-one play.
+Magda specifically rewards tapping Dwarves for treasure, which doesn't
+quite line up here, but the tribal slot still has value.
+
+That said, the rate of one counter per turn for one mana plus a discard
+is slow in Commander, where games are won by larger swings. Stronger
+options for "permanent counter generation" include Quirion Ranger
+(doesn't put counters, but recurs activations), Walking Ballista
+(scales naturally with mana), and Mikaeus, the Lunarch (proliferates
+counters on multiple creatures simultaneously). The Armorer is best
+viewed as a flavorful one-mana role-player rather than a centerpiece.
+
+CONCLUSION
+----------
+Dwarven Armorer is an underappreciated one-mana red creature that
+contributes a slow but permanent counter-pump engine. The discard cost
+keeps it honest, but in a counter-multiplier shell or a discard-matters
+deck, it earns its slot. Reserved List status keeps it a Fallen Empires
+curiosity, but the redesign into a permanent-counter producer is a real
+mechanical improvement over the original "+0/+2 until end of turn"
+template.
+
+Sources
+-------
+  * Scryfall, Dwarven Armorer:
+    https://scryfall.com/search?q=%21%22Dwarven+Armorer%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

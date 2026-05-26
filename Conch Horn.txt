@@ -1,0 +1,90 @@
+CONCH HORN
+==========
+
+CARD DETAILS
+------------
+Name:        Conch Horn
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: Draw two cards, then put a card from your hand on top of your library.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Conch Horn is a two-mana artifact that costs an additional one mana and a
+tap (plus sacrifice) to draw two cards and put one card from hand back on
+top of the library. The net effect is +1 card with a stacked library top.
+The total investment is three mana plus the card itself, with a net card
+advantage of a single card.
+
+The "put one on top of your library" rider is significant. It can serve as
+Brainstorm-style library sculpting -- you draw two, pick the better one,
+and put the worse card on top to be drawn later or shuffled away with a
+fetch / tutor effect. In a deck running Sensei's Divining Top, fetch lands,
+or other shuffle effects, the stacked top card can be reset profitably.
+Without shuffle effects, the top card is locked in for your next draw.
+
+Key strengths:
+  * Cheap two-mana artifact body that fits into any artifact-care strategy
+    (Urza ETB triggers, prowess-style artifact counts, metalcraft).
+  * Functions as a sacrifice outlet for an artifact when needed.
+  * Library top control for shuffle-and-draw decks (Brainstorm-adjacent).
+  * Colorless, fits any deck color identity.
+
+Mechanical drawbacks:
+  * Three total mana for net +1 card with a stacked top is mediocre.
+  * Sacrifice cost means it's one-shot -- no repeatable card flow.
+  * Locked top card is a real disadvantage without shuffle support.
+  * Sorcery-speed in practice -- the cost is steep enough that you usually
+    cannot leave it up alongside other plays.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Conch Horn is a marginal include even at the improved three
+mana total. Compare:
+  * Skullclamp ({1}) -- repeatable 2-for-1 on equipped creature death.
+  * Wheel of Fortune / Windfall -- complete hand refill at lower cost.
+  * Sensei's Divining Top ({1}, repeatable top-3 scry with draw mode).
+  * Mind Stone ({2}) -- ramps for one mana and cracks for a card at the
+    same total cost as Conch Horn's activation.
+  * Hedron Archive ({4}) -- ramps for two mana and cracks for two cards
+    at a similar overall investment.
+
+Conch Horn loses to most of these on rate. Its one genuine selling point
+is being a cheap, sacrificable artifact: in Daretti, Scrap Savant or
+Marvin, Murderous Mimic shells, it fuels the graveyard and triggers
+artifact-cares-payoffs while still cantripping. In Urza, Lord High
+Artificer it adds an artifact body that taps for mana before being
+sacrificed for filtering. Brainstorm-style "draw and stack" play patterns
+also enjoy synergy with fetch lands and shuffle tutors.
+
+For most general Commander decks, simpler card draw -- Phyrexian Arena,
+Night's Whisper, Read the Bones, Sign in Blood -- is a stronger pick.
+Conch Horn is best in dedicated artifact-graveyard or top-of-library
+shells rather than as a generic card draw slot.
+
+CONCLUSION
+----------
+Conch Horn is a cheap, one-shot card-filter artifact that fills a niche
+in artifact-sacrifice and Brainstorm-style top-deck strategies. At three
+mana total for +1 card with top-of-library control, it is no longer the
+embarrassment it was at higher costs, but it remains outclassed for
+general card draw. A solid pick in narrow artifact builds; a flavor pick
+elsewhere.
+
+Sources
+-------
+  * Scryfall, Conch Horn:
+    https://scryfall.com/search?q=%21%22Conch+Horn%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

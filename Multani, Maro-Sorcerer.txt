@@ -1,0 +1,109 @@
+MULTANI, MARO-SORCERER
+======================
+
+CARD DETAILS
+------------
+Name:        Multani, Maro-Sorcerer
+Mana Cost:   {4}{G}{G}
+Type:        Legendary Creature — Elemental Sorcerer
+Oracle Text: Shroud (This creature can't be the target of spells or abilities.)
+             Multani's power and toughness are each equal to the total number of cards in all players' hands.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Multani, Maro-Sorcerer is a six-mana ({4}{G}{G}) legendary green creature
+whose power and toughness equal the combined card count of every player's
+hand at any given moment. He is a member of the "Maro" cycle of creatures (named after
+designer Mark Rosewater) whose size scales off some external resource; this
+one keys off hands across the table.
+
+In a four-player Commander game where each opponent is holding a typical
+mid-game hand of 4-7 cards, Multani routinely lands as a 16/16 to 28/28
+on entry. Shroud means he cannot be targeted by spells or abilities --
+including most spot removal, Swords-style equipment, and your own auras --
+so practically the only ways to remove him are board wipes, edicts, damage
+based wraths, and "destroy all" effects. Combat-wise, Shroud means he is
+also immune to Lightning Bolt-tier burn.
+
+His drawback is that his size is dynamic. Discard outlets, end-of-turn
+hand-size enforcement, and opponents emptying their hands all shrink him.
+Conversely, mass-draw effects (Wheel of Fortune, Windfall, your own
+Howling Mine, etc.) inflate him dramatically. Pairing him with a "no
+maximum hand size" effect (Reliquary Tower, Spellbook, Thought Vessel) and
+heavy card draw turns him into a one-shot commander damage threat.
+
+Key strengths:
+  * Naturally huge in any multiplayer environment.
+  * Shroud blanks the majority of spot removal.
+  * Trampling him (Rancor, Berserk, Loxodon Warhammer, Embercleave-style
+    equipment) turns him into a likely one-hit commander damage kill (21
+    is easy to reach if he is 21+ and unblocked).
+  * Scales with effects you would already run -- group-hug card draw,
+    your own Howling Mines, Mind's Eye, etc.
+
+Mechanical drawbacks:
+  * Shroud is symmetric -- you cannot target him with your own buffs,
+    protection spells, or saves either.
+  * Power is in the controller's and opponents' hands literally: discard
+    spells, Hymn to Tourach effects, and reactive empty-handed opponents
+    shrink him.
+  * No evasion baseline -- he is a 6cmc legendary green creature with no
+    flying, trample, or unblockable mode.
+  * Vulnerable to board wipes, edicts, and "destroy all creatures with
+    power 4 or greater" style removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Multani, Maro-Sorcerer is squarely a Commander card in 2026. He is legal as
+a commander or in the 99, and as a commander he anchors a focused mono-green
+voltron / commander-damage strategy: load him up with trample (Rancor,
+Primal Rage), give him haste (Lightning Greaves does NOT help because of
+Shroud's targeting clause), and swing for a one-shot kill. Note that
+Shroud prevents most "equip" interactions because equipping targets the
+creature; this is a real deckbuilding constraint and is the single most
+important Multani-specific rules quirk.
+
+A more reliable build is "everyone draws cards." Howling Mine, Font of
+Mythos, Dictate of Kruphix, Otherworld Atlas, and the like keep all hands
+full, which keeps Multani enormous, while also benefiting you. Combine with
+a "win when an opponent draws X cards" or "discard punisher" plan and the
+deck has a real shape.
+
+Multani is also a strong inclusion in the 99 of any green deck that wraps
+the hand-size axis: Yeva, Selvala, or any Reliquary Tower / Thought Vessel
+deck. He functions as a six-mana beater with built-in removal protection.
+
+A second legendary version, Multani, Yavimaya's Avatar (Dominaria, 2018),
+is more commonly played at high-power tables because it has reach, trample,
+and recursion; the original Multani trades those for Shroud and a
+hand-based scaling effect. They are different cards aimed at different
+strategies.
+
+CONCLUSION
+----------
+Multani, Maro-Sorcerer is a niche but legitimately powerful Commander card
+and a viable budget-friendly (in terms of mana cost, not Reserved List
+price) commander for green voltron and group-hug-draw strategies. Shroud
+is both his greatest defense and his biggest deckbuilding constraint, and
+his power is genuinely game-warping when opponents are holding seven-card
+hands. As a Reserved List card he will not be reprinted, but he is fully
+legal in Commander and the only real cost of entry is the secondary-market
+price of an original copy.
+
+Sources
+-------
+  * Scryfall, Multani, Maro-Sorcerer:
+    https://scryfall.com/search?q=%21%22Multani%2C%20Maro-Sorcerer%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

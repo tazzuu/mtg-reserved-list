@@ -1,0 +1,112 @@
+SQUANDERED RESOURCES
+====================
+
+CARD DETAILS
+------------
+Name:        Squandered Resources
+Mana Cost:   {B}{G}
+Type:        Enchantment
+Oracle Text: Sacrifice a land: Add one mana of any type the sacrificed land could produce.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Squandered Resources is a two-mana BG enchantment that lets you
+sacrifice a land to add one mana of any type that land could
+produce. Sacrifice a Forest, get {G}. Sacrifice a Bayou, get {B}
+or {G}. Sacrifice a Mana Confluence, get one mana of any color.
+Sacrifice a Cabal Coffers... it only adds one mana, regardless of
+the land's normal "swamps you control" output.
+
+The conversion is one-for-one in raw mana terms (one land yields
+one mana). What Squandered Resources actually does is shift mana
+in time and color: a land you've already tapped this turn can be
+sacrificed for a fresh untapped mana of its color (since the
+sacrifice activation does not require the land to be untapped).
+That makes it a tempo / timing tool rather than a ramp engine on
+its face -- but it becomes a powerful combo piece once paired
+with land recursion.
+
+Key strengths:
+  * Cheap (two mana) to deploy.
+  * "One mana of any type the land could produce" is unusually
+    flexible color-fixing -- a Bayou sacrificed gives you a
+    choice of {B} or {G}, and lands with type-changing effects
+    (Urborg, Tomb of Yawgmoth) widen what counts as "any type
+    the land could produce."
+  * Lets you cash already-tapped lands into fresh mana, useful
+    for finishing a combo turn or burning the last of your
+    manabase for an X-cost finisher.
+  * Combos powerfully with land-recursion (Crucible of Worlds,
+    Ramunap Excavator, Life from the Loam, Splendid Reclamation,
+    World Shaper) where the same land can be sacrificed repeatedly.
+  * Pairs with Zuran Orb-style sac-lands and on-sacrifice triggers
+    (Korvold; Aesi, Tyrant of Gyre Strait's landfall analogs;
+    Tatyova landfall lifegain / draw).
+
+Mechanical drawbacks:
+  * Net mana from a single sacrifice is neutral -- one land in,
+    one mana out -- so without recursion it's not a "ramp" card,
+    it's a mana-timing card.
+  * Permanently destroys lands, costing board state and
+    landfall-trigger frequency unless recurred.
+  * Sacrifices the land before the mana is added, so the land
+    must be on the battlefield when activated.
+  * Two-color cost ({B}{G}) restricts deckbuilding to BG-or-deeper
+    builds.
+  * Doesn't help on the turn it enters unless you're willing to
+    immediately start burning lands.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Squandered Resources is a strong piece in Lands-based BG Commander
+decks. The card's real value emerges when paired with land
+recursion -- Crucible of Worlds or Ramunap Excavator plus a
+fetchland turns Squandered Resources into repeatable mana on every
+re-sacrifice loop. With Life from the Loam returning fetches each
+upkeep, the engine generates a steady stream of mana across turns.
+
+Decks led by Lord Windgrace; Tatyova, Benthic Druid; Aesi, Tyrant
+of Gyre Strait; Omnath, Locus of Creation; or Yarok-style landfall
+shells benefit doubly: Squandered Resources lets you cash idle
+lands for color-fixed mana while feeding landfall triggers on
+replay from the graveyard.
+
+The card also pairs with Splendid Reclamation, World Shaper, and
+similar mass land-recursion effects: stack the graveyard with
+lands, sacrifice them throughout the turn for fixed mana, then
+mass-return them. Combined with Cabal Coffers, Boseiju-style
+utility lands, or fetchable Bayou / Overgrown Tomb-style duals,
+the manabase becomes a flexible resource pool.
+
+In Legacy Lands.dec, the original heavy-recursion Lands shell has
+historically relied on this kind of land-as-mana flexibility, but
+in Commander the card is most at home in dedicated landfall /
+lands-matter builds rather than in generic ramp.
+
+CONCLUSION
+----------
+Squandered Resources is a two-mana BG enchantment that converts
+each sacrificed land into one mana of any type that land could
+produce. On its own it's a mana-timing and color-fixing tool, not
+a raw ramp engine -- but with land recursion (Crucible of Worlds,
+Ramunap Excavator, Life from the Loam), it becomes a centerpiece
+of Lands-combo strategies in BG Commander. A genuinely strong
+Reserved List card in the right shell.
+
+Sources
+-------
+  * Scryfall, Squandered Resources:
+    https://scryfall.com/search?q=%21%22Squandered%20Resources%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

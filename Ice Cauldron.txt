@@ -1,0 +1,82 @@
+ICE CAULDRON
+============
+
+CARD DETAILS
+------------
+Name:        Ice Cauldron
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {X}, {T}: You may exile a nonland card from your hand. You may cast that card for as long as it remains exiled. Put a charge counter on this artifact and note the type and amount of mana spent to pay this activation cost. Activate only if there are no charge counters on this artifact.
+             {T}, Remove a charge counter from this artifact: Add this artifact's last noted type and amount of mana. Spend this mana only to cast the last card exiled with this artifact.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ice Cauldron is one of the most rules-text-dense cards in Magic's early
+history. Its purpose is to "store" a spell with its mana attached, so you
+can cast it later for free (well, free at the time of casting -- you paid
+the mana up front). The activation: pay {X}, tap, put a charge counter on
+it, exile a nonland card from your hand. The mana spent on X is noted. The
+release: tap, remove the charge counter, add that noted mana (which can
+only be used to cast the exiled card).
+
+The intended applications were sneaky: store a counterspell with the right
+mana up so you can cast it on your opponent's turn even if you tap out, or
+store an expensive spell for later use. In practice the four-mana entry
+cost plus the up-front payment make this slow, and the once-at-a-time
+limitation makes it a one-shot tool.
+
+Key strengths:
+  * Lets you "save" mana for a specific spell, which can be useful for
+    holding up an instant-speed answer while tapping out for a threat.
+  * Stores any nonland card -- versatile.
+  * Storing instants for opponent's turn is a real tempo gain in a slow
+    matchup.
+
+Mechanical drawbacks:
+  * Four mana for the artifact, plus X mana to charge it, plus the original
+    card cost effectively up front -- enormously slow.
+  * Stores only one card at a time.
+  * Reset to charge a new card requires removing the existing one.
+  * The "noted mana" rules are arcane and confuse most players.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ice Cauldron is a Janky's Janky -- a flavor-rich, mechanically-fascinating
+card that almost never makes the cut in a serious Commander deck. Modern
+"mana storage" effects like Lotus Vale, Astral Cornucopia, or Mana Vault
+are simply better for storing mana. For "cast later" effects, suspend
+mechanics, Mind's Desire-style cascade, Aetherflux Reservoir, and
+flashback/jump-start give better rates.
+
+There is a charming combo with Power Artifact, Voltaic Construct, or
+Manifold Key to untap Ice Cauldron immediately and chain spells, but it's
+fragile and slow compared to standard untap-artifact combos with Mana
+Vault or Grim Monolith.
+
+For a Mishra, Artificer Prodigy / Urza / Sydri artifact-themed deck looking
+for genuinely weird artifacts, Ice Cauldron is a flavor pick.
+
+CONCLUSION
+----------
+Ice Cauldron is one of the most legendary "what does this card do?" pieces
+of cardboard in Magic. Mechanically fascinating, but its rate is too slow
+for competitive Commander. Reserved List, expensive, charmingly weird --
+keep it as a pet card in an artifact-flavor build.
+
+Sources
+-------
+  * Scryfall, Ice Cauldron:
+    https://scryfall.com/search?q=%21%22Ice+Cauldron%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

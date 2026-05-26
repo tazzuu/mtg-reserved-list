@@ -1,0 +1,89 @@
+ANCESTRAL RECALL
+================
+
+CARD DETAILS
+------------
+Name:        Ancestral Recall
+Mana Cost:   {U}
+Type:        Instant
+Oracle Text: Target player draws three cards.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ancestral Recall is, by raw rate, the most efficient card-draw spell ever printed
+in Magic: The Gathering. For a single blue mana at instant speed it produces three
+cards. The standard "rate" benchmark for fair card draw is roughly one mana per
+card (e.g., Brainstorm at {U} replaces itself and digs two, Divination at {2}{U}
+draws two, Concentrate at {2}{U}{U} draws three). Ancestral Recall outpaces all of
+these by an enormous margin -- it is essentially a one-mana Concentrate.
+
+Key strengths:
+  * Three-for-one card advantage on a one-mana spell.
+  * Instant speed, so it can be held up with countermagic or used on an opponent's
+    end step for maximum efficiency.
+  * "Target player" means it can also be politically aimed at an opponent in
+    multiplayer to break a stalemate, force a discard interaction, or feed a
+    "whenever a player draws a card" trigger you control.
+  * Trivial to cast off any blue source, including off a turn-one Sol Ring or Mox
+    in fast formats.
+
+Mechanical drawbacks: practically none. The only real cost is the card itself
+plus one mana.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+               is on the Reserved List, so it will not be printed into Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+  * cEDH:      BANNED (as it is in Commander generally).
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+"Is it viable?" splits into two very different questions:
+
+1) Is the card powerful enough to see play if it were legal?
+   Yes -- overwhelmingly so. In Commander, where games are longer, mana is more
+   plentiful, and card advantage compounds across multiple opponents, a one-mana
+   "draw three" is essentially a strict upgrade over every blue draw spell in the
+   format. It would be an auto-include in any deck with access to blue, and would
+   be a defining card in cEDH the same way Mana Crypt and Sol Ring already are.
+   Comparable effects that ARE legal -- Ancestral Vision (suspend 4), Treasure
+   Cruise (delve), Dig Through Time (delve) -- all have to pay a real cost in
+   tempo, graveyard resources, or build-around constraints to approximate what
+   Recall does on turn one for {U}.
+
+2) Is it legal / available to actually play with?
+   No. It is banned in Commander and on the Reserved List. The Reserved List
+   guarantees no functional reprint, and the Commander RC has held the line on
+   the Power Nine since the format's inception. Practically, the card is also
+   prohibitively expensive (genuine Alpha/Beta/Unlimited copies run into the
+   tens of thousands of dollars, and even the Vintage Masters reprint -- which is
+   online-only on Magic Online -- is hundreds of tix).
+
+CONCLUSION
+----------
+Ancestral Recall is the textbook example of a card that is too powerful for
+modern play. From a pure-power standpoint it would be format-warping in Commander
+-- a one-mana three-card draw at instant speed has no peer among legal cards.
+From a practical standpoint it is unplayable in Commander: it is banned by the
+Rules Committee, it is on the Reserved List so no accessible reprint will ever
+exist, and physical copies are out of reach for nearly all players. If you want
+the *feel* of Ancestral Recall in a Commander deck, the closest legal substitutes
+are Ancestral Vision (free at suspend, but you wait four turns), Brainstorm (one
+mana, but replaces itself rather than netting cards), and Deep Analysis (with
+flashback, the closest to a Recall-style three-card payoff over time).
+
+Sources
+-------
+  * Scryfall, Ancestral Recall (Unlimited printing):
+    https://scryfall.com/card/2ed/48/ancestral-recall
+  * Scryfall, Ancestral Recall (Vintage Masters):
+    https://scryfall.com/card/vma/1/ancestral-recall
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

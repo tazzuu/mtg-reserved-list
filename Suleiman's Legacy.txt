@@ -1,0 +1,99 @@
+SULEIMAN'S LEGACY
+=================
+
+CARD DETAILS
+------------
+Name:        Suleiman's Legacy
+Mana Cost:   {R}{W}
+Type:        Enchantment
+Oracle Text: When this enchantment enters, destroy all Djinns and Efreets. They can't be regenerated.
+             Whenever a Djinn or Efreet enters, destroy it. It can't be regenerated.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Suleiman's Legacy is a two-mana Boros ({R}{W}) hate enchantment
+specifically targeting Djinn and Efreet creature types. When it
+enters the battlefield, it destroys every Djinn and Efreet already
+in play (yours and opponents'), and they cannot be regenerated.
+Thereafter, whenever any player puts a Djinn or Efreet onto the
+battlefield, the new creature is destroyed on its ETB and cannot
+be regenerated either.
+
+The card is a flavor reference to "The Tale of Aladdin" and the
+binding of djinni in lamps -- Suleiman the wise king sealing away
+the Djinn race. In Magic terms, it is a hyper-narrow hate enchantment
+that combines a one-shot wipe of the named tribes with an ongoing
+ban on them.
+
+Key strengths:
+  * Two-mana cost is very cheap.
+  * ETB destroys every existing Djinn and Efreet at once, including
+    creatures already on opposing boards -- it's a one-card answer
+    to multiple Djinn/Efreet threats.
+  * Hard-removes future Djinn/Efreet on ETB -- they never get to
+    use their abilities.
+  * Bypasses regeneration explicitly.
+  * Cannot be played around by indestructibility-from-shroud Djinn
+    builds unless the creatures also have indestructible (destroy
+    is the operative effect, and indestructible blocks "destroy"
+    even with the "can't be regenerated" rider).
+  * Asymmetric in any deck not running Djinn or Efreet.
+
+Mechanical drawbacks:
+  * Extremely narrow target -- most opponents are not running Djinn
+    or Efreet, leaving the card dead.
+  * Two-color cost ({R}{W}) restricts deckbuilding to Boros / Mardu
+    / Naya / Jeskai-or-deeper shells.
+  * If your own deck runs Djinns or Efreets (Captive Djinn, Mahamoti
+    Djinn, etc.), you can't deploy them while Suleiman's Legacy is
+    out.
+  * Enchantment, removable by Disenchant / Naturalize / Krosan Grip.
+  * Doesn't affect Djinn or Efreet tokens generated as something
+    else, nor creatures with changed types after entering.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Suleiman's Legacy is almost entirely a flavor piece in modern
+Commander. Djinn and Efreet tribal decks are rare enough that this
+card sits dead in most pods. Even in a meta that includes one
+Djinn/Efreet deck, dedicating a slot to a tribe-specific hate piece
+is rarely worth it -- though the ETB wipe makes it more impactful
+than a pure trigger-only hate enchantment, since it removes existing
+threats as well as banning future ones.
+
+The card's main use cases are: (1) flavor pods themed around
+Arabian Nights references; (2) Boros-color anti-Djinn / anti-Efreet
+sideboarding in casual duel Commander; (3) collector and Reserved
+List nostalgia. In a Kaalia of the Vast meta (Kaalia cheats in
+Djinns and Efreets along with Demons / Dragons / Angels), Suleiman's
+Legacy is a marginal hate card -- it answers the Djinn/Efreet half
+but does nothing about Angels, Demons, or Dragons.
+
+In a true Djinn-mirror metagame (essentially never the case), the
+card would be devastating, but such metagames don't exist.
+
+cEDH does not use it.
+
+CONCLUSION
+----------
+Suleiman's Legacy is a hyper-narrow Reserved List flavor card with almost
+zero modern Commander utility outside Arabian Nights flavor decks and
+specific anti-Djinn/Efreet hate. A collector piece more than a play piece.
+
+Sources
+-------
+  * Scryfall, Suleiman's Legacy:
+    https://scryfall.com/search?q=%21%22Suleiman%27s%20Legacy%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

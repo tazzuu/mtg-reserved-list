@@ -1,0 +1,90 @@
+MESMERIC TRANCE
+===============
+
+CARD DETAILS
+------------
+Name:        Mesmeric Trance
+Mana Cost:   {1}{U}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             {U}, Discard a card: Draw a card.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mesmeric Trance is a three-mana blue enchantment that functions as a repeatable
+"loot" engine -- pay {U} and discard a card to draw a card. It does not modify
+your draw step; instead it gives you an activated ability you can use as often
+as you can afford it. The catch is cumulative upkeep {1}: the first upkeep
+costs {1} (one age counter), the second {2}, the third {3}, and so on. Mana
+spent paying the upkeep is mana not spent activating, so even before opponents
+interact the card winds itself down.
+
+Each activation is straight card filtering, not card advantage -- one card in,
+one card out -- but it is still valuable for digging to specific answers,
+fueling the graveyard, and enabling discard payoffs. The fact that the
+activation cost includes "discard a card" means the trigger conditions of
+external "whenever you discard" effects fire each time you activate.
+
+Key strengths:
+  * Repeatable, instant-speed looting in mono-blue at a cheap {U} per use.
+  * Enables madness, flashback, and reanimator strategies by parking
+    specific cards in the graveyard.
+  * Pairs with "whenever you discard" triggers (Nekusar, the Mindrazer's
+    wheel synergies, Bone Miser, The Locust God) to convert loots into
+    value.
+  * Cheap mana cost ({1}{U}{U}) means it lands early enough to matter.
+
+Mechanical drawbacks:
+  * Cumulative upkeep grows linearly, so within a few turns the upkeep
+    tax eats your turn's mana and you sacrifice the enchantment.
+  * Each loot is card-neutral, not card advantage -- value comes from
+    selection and graveyard interactions.
+  * Vulnerable to enchantment removal before you get meaningful value.
+  * Without a graveyard-matters or discard-payoff shell, the effect is
+    fair filtering at best.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mesmeric Trance is a niche but functional looting engine in Commander shells
+that care about discards or want to dig through their deck. In Madness,
+Reanimator, and graveyard-value decks the activation is a clean enabler. In
+decks helmed by Nekusar, the Mindrazer or The Locust God, each Trance
+activation converts into damage or tokens via "whenever you discard" /
+"whenever you draw" triggers.
+
+The most important synergy is with Solemnity, which prevents age counters
+from being placed and so removes the cumulative upkeep entirely; in that
+configuration Mesmeric Trance is a permanent, free-upkeep loot engine at
+{U} per use. Without Solemnity the upkeep tax limits effective use to a
+handful of turns.
+
+Compared to modern looting effects (Faithless Looting, Thrill of Possibility,
+or commanders like Anje Falkenrath that loot for free), Mesmeric Trance is
+slower and more fragile, but its inclusion is justified in dedicated
+discard/graveyard archetypes that want every redundant looter available.
+
+CONCLUSION
+----------
+Mesmeric Trance is a fair-rate repeatable looter weighed down by cumulative
+upkeep. It is a real role-player in Madness, Reanimator, and "whenever you
+discard" Commander decks, and turns into a premier engine if combined with
+Solemnity. Outside those shells it is a slow, self-eroding filter spell.
+Reserved List status keeps supply tight but demand is modest.
+
+Sources
+-------
+  * Scryfall, Mesmeric Trance:
+    https://scryfall.com/search?q=%21%22Mesmeric+Trance%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,119 @@
+HAKIM, LOREWEAVER
+=================
+
+CARD DETAILS
+------------
+Name:        Hakim, Loreweaver
+Mana Cost:   {3}{U}{U}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: Flying
+             {U}{U}: Return target Aura card from your graveyard to the battlefield attached to Hakim. Activate only during your upkeep and only if Hakim isn't enchanted.
+             {U}{U}, {T}: Destroy all Auras attached to Hakim.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hakim, Loreweaver is a five-mana mono-blue legendary Wizard with three
+relevant pieces of text: flying, an Aura-reanimation ability, and an
+Aura-destruction ability. The flying makes him a real evasive body for
+five mana. The first activated ability, {U}{U}, returns a target Aura
+card from YOUR graveyard to the battlefield attached to Hakim --
+restricted to once-per-upkeep AND only if Hakim isn't already
+enchanted. The second activated ability, {U}{U}, {T}, destroys ALL
+Auras attached to Hakim.
+
+The reanimation restriction is critical: Hakim can only have one Aura
+attached at a time via his own ability, because the "only if Hakim
+isn't enchanted" clause prevents the activation while any Aura is
+already on him. To equip a second Aura, you must first destroy the
+existing Aura (via the second activated ability, {U}{U} and a tap),
+then return another from the graveyard next upkeep. This is a slow,
+one-at-a-time Aura cycle: upkeep one, attach Aura A; main phase or
+later, destroy Aura A (the {U}{U}, {T} ability); upkeep two, attach
+Aura B. The pacing is roughly one new Aura per turn cycle.
+
+The Aura must be in YOUR graveyard -- Hakim can't reanimate from
+other graveyards, unlike some open-graveyard recursion effects. The
+Aura also must be one that can legally enchant Hakim -- enchant
+creature Auras work; enchant land or enchant artifact Auras do not.
+
+Key strengths:
+  * Flying makes Hakim a real evasive 5-drop body, not just a
+    dedicated Aura-recursion engine.
+  * Recurs Auras from your graveyard at upkeep at no card cost.
+  * The self-destruct activated ability lets you cycle Auras at
+    will, useful for triggering "when an Aura dies" or "discard an
+    Aura" payoffs.
+  * Legendary -- viable as Commander.
+  * Mono-blue color identity is simple to support.
+
+Mechanical drawbacks:
+  * One Aura at a time -- the "only if Hakim isn't enchanted"
+    restriction means he can never run a stack of Auras
+    simultaneously.
+  * Reanimation only fires on YOUR upkeep, not at any other time.
+  * Limited to YOUR graveyard -- no stealing Auras from opponents'
+    graveyards.
+  * Destruction of attached Auras costs an additional {U}{U} and a
+    tap.
+  * Body is fragile for a five-mana legend with no toughness rider
+    beyond the flying.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hakim, Loreweaver is a niche but flavorful mono-blue Voltron-with-Auras
+commander. The intended play pattern is to discard or mill Auras into
+the graveyard, then each upkeep attach one to Hakim, swing in the air,
+and either keep the Aura for permanence or destroy it to swap to a
+better one.
+
+The one-Aura-at-a-time restriction is the main competitive weakness.
+Most Aura-Voltron commanders (Bruna, Light of Alabaster; Killian, Ink
+Duelist; Tuvasa the Sunlit; Estrid, the Masked) gain power from
+stacking many Auras at once. Hakim cannot do that natively -- he can
+have one Aura at a time from his own ability, plus any number from
+hand-cast Auras (since "isn't enchanted" gates only the activated
+ability, not Auras cast on him from elsewhere).
+
+The hand-cast loophole is the key: cast Auras normally from hand
+onto Hakim, and use his ability to add ONE additional Aura from the
+graveyard per turn cycle. Combined with discard outlets and the {U}{U}
+self-destruct that recycles Auras through the graveyard, Hakim becomes
+a slow but resilient Voltron threat.
+
+The competition for Aura-recursion commanders is fierce in modern
+Commander. Tuvasa, Estrid, and Killian all do similar things with
+better bodies and broader color identities. Hakim is mono-blue, which
+limits his Aura pool, but the flying body and Reserved List flavor
+keep him in the conversation.
+
+In a 99 inside a blue Aura deck (Bruna, Light of Alabaster), Hakim is
+a defensible inclusion as a backup Aura reanimation engine. As a
+commander, he has flavor value and a real if slow gameplan.
+
+CONCLUSION
+----------
+Hakim, Loreweaver is a flavorful mono-blue Aura-Voltron legend with
+flying, slow but free Aura recursion from his own graveyard, and a
+built-in Aura-destruction ability for cycling. The one-Aura-at-a-time
+limit on his reanimation ability keeps him from competing with modern
+Aura-stacking commanders, but the flying body and unique self-cycle
+mechanic make him a real Commander option in flavor-driven brews. A
+Reserved List card with real but niche gameplay value.
+
+Sources
+-------
+  * Scryfall, Hakim, Loreweaver:
+    https://scryfall.com/search?q=%21%22Hakim%2C+Loreweaver%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,117 @@
+SPLINTERING WIND
+================
+
+CARD DETAILS
+------------
+Name:        Splintering Wind
+Mana Cost:   {2}{G}{G}
+Type:        Enchantment
+Oracle Text: {2}{G}: This enchantment deals 1 damage to target creature. Create a 1/1 green Splinter creature token. It has flying and "Cumulative upkeep {G}." When it leaves the battlefield, it deals 1 damage to you and each creature you control. (At the beginning of its controller's upkeep, that player puts an age counter on it, then sacrifices it unless they pay its upkeep cost for each age counter on it.)
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Splintering Wind is a four-mana green enchantment with an activated
+ability that does three things at once for {2}{G}: it pings a target
+creature for 1 damage, it creates a 1/1 green Splinter token with
+flying, and that token comes with cumulative upkeep {G} plus a
+leaves-the-battlefield trigger that punishes you for losing it.
+
+The cumulative upkeep mechanic is a Mirage / Alliances-era treadmill:
+each upkeep, you put an age counter on the token, then must pay {G}
+for every age counter present or sacrifice the token. Turn 1 of the
+token's life costs {G}, turn 2 costs {G}{G}, turn 3 costs {G}{G}{G},
+and so on -- the cost compounds quickly and forces you to drop the
+token within a few turns. When you do drop it (or it's destroyed,
+exiled, bounced, etc.), the leaves-the-battlefield trigger deals 1
+damage to you and each creature you control.
+
+So each activation is genuinely double-edged: you spend {2}{G}, you
+ping an opposing creature for 1 damage, and you put a 1/1 flier on
+your side that will eventually deal 1 damage to you and each of your
+creatures when it dies. Multiple tokens in play stack their leaves-
+the-battlefield triggers and stack their cumulative upkeep costs --
+running two tokens for two turns each means paying {G}{G}{G}{G} in
+mana on the second upkeep just to keep them alive.
+
+Key strengths:
+  * Combined modes: targeted 1-damage ping plus a flying body for
+    a single activation.
+  * The flying token has evasion and can attack in the air, even
+    if only for a few turns.
+  * Synergy with sacrifice / death payoffs (Korvold, Fae-Cursed
+    King; Mazirek, Kraul Death Priest; Pitiless Plunderer; Grave
+    Pact / Dictate of Erebos) -- the tokens are guaranteed to die,
+    fueling those payoffs.
+  * Repeatable -- the enchantment stays on the battlefield, so
+    each turn you can spend another {2}{G} for another ping +
+    token.
+
+Mechanical drawbacks:
+  * Cumulative upkeep makes each token a wasting asset; left
+    alone, tokens cost more and more mana to keep, becoming
+    practically a sacrifice within 2-3 upkeeps.
+  * The leaves-the-battlefield trigger punishes your own board.
+    Multiple tokens dying simultaneously (board wipe, end-of-turn
+    sacrifice) compounds the damage.
+  * Damage to "you and each creature you control" is symmetric to
+    your board only -- opponents take no damage from the token
+    death.
+  * Four mana to deploy plus {2}{G} per activation is a real
+    mana investment.
+  * The ping is only 1 damage; against most relevant Commander
+    threats it's incidental rather than removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Splintering Wind has a real niche in green sacrifice / "tokens die"
+Commander decks where the Splinter tokens function as guaranteed
+fodder for death triggers. Each token is destined to die (either to
+cumulative upkeep or to combat), so they reliably feed sacrifice
+payoffs: Korvold, Fae-Cursed King; Mazirek, Kraul Death Priest;
+Yawgmoth, Thran Physician; Savra, Queen of the Golgari; Grave Pact /
+Dictate of Erebos style attrition.
+
+In a Korvold deck the chain is especially nice: spend {2}{G}, ping
+something for 1, make a token that dies in 1-2 turns. Each token
+death triggers Korvold for +1/+1 and a card. With a sacrifice
+outlet (Ashnod's Altar, Phyrexian Altar, Viscera Seer), you can
+short-circuit the cumulative upkeep entirely -- sacrifice the
+tokens for value the turn they come down, before age counters
+matter. The leaves-the-battlefield damage to your own board can be
+mitigated by indestructibility, protection effects, or simply by
+keeping no other creatures around.
+
+In generic green decks the card is below the bar -- modern green
+token producers (Verdant Embrace, Avenger of Zendikar, Beast
+Within's token clause) provide more impact without the cumulative-
+upkeep drawback. Splintering Wind is best understood as a niche
+sacrifice-fuel engine, not a general value card.
+
+CONCLUSION
+----------
+Splintering Wind is a four-mana green enchantment that converts
+{2}{G} into a 1-damage ping plus a flying Splinter token saddled
+with cumulative upkeep and a self-damaging death trigger. In
+sacrifice / death-payoff shells with a free sacrifice outlet, the
+tokens become reliable fodder for Korvold, Mazirek, and friends.
+In generic green decks the upkeep treadmill and self-damage
+clause make it a poor fit. A flavor-rich Reserved List pick with
+real synergy in the right build.
+
+Sources
+-------
+  * Scryfall, Splintering Wind:
+    https://scryfall.com/search?q=%21%22Splintering+Wind%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

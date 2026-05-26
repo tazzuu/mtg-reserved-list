@@ -1,0 +1,87 @@
+FUNGAL BLOOM
+============
+
+CARD DETAILS
+------------
+Name:        Fungal Bloom
+Mana Cost:   {G}{G}
+Type:        Enchantment
+Oracle Text: {G}{G}: Put a spore counter on target Fungus.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Fungal Bloom is a two-mana ({G}{G}) green enchantment whose activated
+ability costs {G}{G} to put a spore counter on a target Fungus. The card
+is a support piece for Fallen Empires' Fungus theme -- it accelerates the
+natural spore-counter accumulation of cards like Thallid, Thelonite Druid,
+Elvish Farmer, and other Fungi, allowing them to spawn Saproling tokens
+faster.
+
+The card is essentially a counter-accelerator strictly tied to the Fungus
+creature type. Each activation costs {G}{G} (no tap required), which means
+two green mana per extra spore counter. Importantly, the ability has no
+tap symbol, so it can be activated multiple times per turn if you have the
+mana, and the enchantment itself does not need to be tapped or untapped.
+
+Key strengths:
+  * Accelerates Fallen Empires Fungus theme.
+  * Counts as a green enchantment (Sigarda, Heron's Grace synergy; Sythis,
+    Harvest's Hand triggers).
+  * Repeatable, and with no per-turn cap and no tap requirement, multiple
+    activations per turn are possible if you have the green mana.
+  * Cheap to deploy at {G}{G}.
+
+Mechanical drawbacks:
+  * Two mana per spore counter is a poor rate -- proliferate (free across
+    all permanents) outpaces it dramatically.
+  * Only targets Fungi specifically, so it doesn't work on non-Fungus
+    Saproling-makers or general counter strategies.
+  * Double-green activation locks it to mono-green or heavily green decks.
+  * No card advantage rider.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fungal Bloom is only relevant in a dedicated Fallen Empires Fungus deck
+running Thallid, Thallid Devourer, and Elvish Farmer. Outside that
+extremely narrow context, the card does nothing because no modern card
+naturally interacts with spore counters except through Fallen Empires-
+era support pieces.
+
+Compared to legal alternatives in Saproling/Fungus Commander:
+  * Hardened Scales ({G}, free +1/+1 counter doubling).
+  * Doubling Season ({4}{G}{G}, doubles all counters and tokens).
+  * Branching Evolution ({2}{G}, doubles +1/+1 counters).
+  * Proliferate effects (Atraxa, Praetors' Voice; Karn's Bastion).
+
+Proliferate, in particular, would accelerate spore counters for free
+across all your Fungi simultaneously -- Atraxa's trigger is much better
+than Fungal Bloom's activation. Even a budget Saproling Commander deck
+should run proliferate over Fungal Bloom.
+
+For pure flavor -- a Fallen Empires-themed Fungus tribal deck -- Fungal
+Bloom is appropriate. Outside that context it's worthless.
+
+CONCLUSION
+----------
+Fungal Bloom is a deeply narrow Fallen Empires support enchantment that
+only matters in Fungus/spore-counter shells. Proliferate effects render
+it obsolete even within its niche. A collector's piece and pure flavor
+inclusion.
+
+Sources
+-------
+  * Scryfall, Fungal Bloom:
+    https://scryfall.com/search?q=%21%22Fungal+Bloom%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,126 @@
+SOUL ECHO
+=========
+
+CARD DETAILS
+------------
+Name:        Soul Echo
+Mana Cost:   {X}{W}{W}
+Type:        Enchantment
+Oracle Text: This enchantment enters with X echo counters on it.
+             You don't lose the game for having 0 or less life.
+             At the beginning of your upkeep, sacrifice this enchantment if there are no echo counters on it. Otherwise, target opponent may choose that for each 1 damage that would be dealt to you until your next upkeep, you remove an echo counter from this enchantment instead.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Soul Echo is an X-cost white enchantment that buys you a window of
+near-invulnerability. It enters with X echo counters on it (where X
+is the amount of generic mana paid). For as long as it has at least
+one echo counter, it provides two stacked protections: first, you do
+not lose the game for having 0 or less life; second, at each upkeep,
+a target opponent may elect to redirect damage that would be dealt
+to you over the next turn into removing echo counters from Soul Echo
+instead, on a one-for-one basis.
+
+The redirection is fiddly and worth unpacking. At your upkeep, you
+pick an opponent, and that opponent decides whether the redirection
+applies for the coming turn cycle. If the opponent chooses yes, each
+1 damage that would be dealt to you removes an echo counter from
+Soul Echo instead. If the opponent says no, damage hits you
+normally -- but because the "0 or less life" clause keeps you in the
+game regardless, you don't die from it. When the enchantment runs
+out of counters, the next upkeep trigger sacrifices it, and the "0
+or less life" protection vanishes -- so the very next damage step
+after the sacrifice can kill you if you are already below 1.
+
+Crucially, unlike the original printing, Soul Echo no longer says
+"you lose the game" if it goes to the graveyard. The card simply
+sacrifices itself once it's empty, and the "0 or less life"
+shield ends at that point.
+
+Key strengths:
+  * Buys an enormous shield window: for {X}{W}{W} you set up a
+    "you can't die from damage" buffer scaling with X.
+  * The "0 or less life" clause is independent of damage redirection
+    -- it keeps you alive even at -20, -50, etc., as long as Soul
+    Echo is on the battlefield with at least one counter.
+  * Enchantment, so harder to remove than a creature on most
+    boards and shielded by Sterling Grove, Privileged Position,
+    Greater Auramancy, etc.
+  * Stops infinite-damage burn plans cold for a turn cycle while
+    the enchantment is up.
+
+Mechanical drawbacks:
+  * Target opponent chooses whether to redirect damage -- if they
+    refuse, damage hits you normally (you survive thanks to the
+    "0 or less" clause, but no counters are spent and you take
+    no permanent benefit).
+  * Doesn't prevent non-damage life loss (Sanguine Bond, Necropotence
+    payments, mana from City of Brass, commander tax life loss,
+    Phyrexian mana, etc.) -- you only "don't lose for 0 or less";
+    drain effects that pay specific costs still apply.
+  * Doesn't stop alternate win conditions (Approach of the Second
+    Sun, Maze's End, Laboratory Maniac / Thassa's Oracle,
+    commander damage exceeds 21, mill).
+  * Commander damage (21 from a single commander) is a state-based
+    loss that this card does not prevent -- "you don't lose the
+    game for having 0 or less life" only addresses the life-total
+    state-based action.
+  * X mana investment up front; small X gives a small shield.
+  * Once the counters are gone, Soul Echo sacrifices and the
+    protection vanishes -- you can be killed immediately afterward
+    if you are already at 0 or below.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Soul Echo is a quirky lifegain / damage-prevention tool. In Commander,
+where life totals start at 40, a reasonable X (say X=10 to X=20)
+turns Soul Echo into a substantial damage shield, and the "0 or less
+life" rider gives you a longer leash even when an opponent declines
+to redirect damage.
+
+The card pairs well with stax / pillowfort builds (Ghostly Prison,
+Propaganda, Solitary Confinement, Sphere of Safety) where you are
+already deterring attacks and need just a few extra turns to win.
+In dedicated enchantment-protection shells (Daxos the Returned;
+Sram, Senior Edificer; Estrid, the Masked), Soul Echo becomes hard
+to remove and provides a meaningful turn-buying window.
+
+The "target opponent chooses" clause is unusual: a savvy opponent
+who can stop you from winning will simply decline to spend counters,
+hoping the enchantment is removed instead. In multiplayer pods this
+can be partially worked around by aiming the trigger at whichever
+opponent is most likely to be attacking you, but the design leaves
+the actual shield strength in opposing hands.
+
+Commander damage is a notable hole: 21 from a single commander
+still kills you regardless of Soul Echo, since that's a separate
+state-based action. The card is therefore much stronger against
+burn / spell-based damage strategies than against Voltron commanders.
+
+CONCLUSION
+----------
+Soul Echo is a Reserved List white enchantment that combines a
+"can't die from 0-or-less-life" clause with an opponent-gated damage
+redirection over X echo counters. It is a flavorful pillowfort and
+stax payoff, especially in enchantment-protection builds, but
+limited by the opponent's ability to refuse the redirection and by
+its inability to stop commander damage or alternate win conditions.
+A characterful pick rather than a top-tier defensive tool.
+
+Sources
+-------
+  * Scryfall, Soul Echo:
+    https://scryfall.com/search?q=%21%22Soul+Echo%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

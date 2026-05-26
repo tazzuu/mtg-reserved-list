@@ -1,0 +1,103 @@
+TOLARIAN ENTRANCER
+==================
+
+CARD DETAILS
+------------
+Name:        Tolarian Entrancer
+Mana Cost:   {1}{U}
+Type:        Creature — Human Wizard
+Oracle Text: Whenever this creature becomes blocked by a creature, gain control of that creature at end of combat.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tolarian Entrancer is a two-mana blue 1/1 (or whatever its printed stats are)
+Human Wizard whose ability triggers when it becomes blocked: at end of combat,
+its controller gains control of each creature that blocked it. Functionally
+it's a "punish the blocker" creature -- attacking with the Entrancer dares an
+opponent to block, and any creature they commit to the block is forfeited at
+end of combat.
+
+The effect resembles a creature-stealing variant of Triskelavus-style "deterrent"
+attackers. If left unblocked, the Entrancer is just a 1/1 body that does
+trivial damage. If blocked, the attacker turns the block into a permanent
+creature swap -- a punishing exchange for the defender if they used a valuable
+creature to chump or trade.
+
+It does nothing if opponents simply decline to block (which a 1/1 invites them
+to do), so unblockability-granting effects or evasion are counterproductive --
+the Entrancer wants to be blocked to trigger. The right way to use it is to
+threaten attacks with a pump effect or combat trick in hand, forcing opponents
+to choose between taking the damage or risking the loss of a blocker.
+
+Key strengths:
+  * Cheap at two mana ({1}{U}).
+  * Punishes blockers by stealing them permanently (until-end-of-combat is
+    the timing, but the control change has no duration so it persists).
+  * Steals any blocking creature regardless of its size or toughness.
+  * Political tool: opponents must decide whether their blocker is worth
+    losing.
+
+Mechanical drawbacks:
+  * Tiny body (1/1 power-wise; vanilla without the trigger).
+  * Trigger only fires if it actually becomes blocked -- opponents can let
+    the small body through to negate the ability.
+  * Needs to survive combat to get the steal (it can die from combat damage
+    and still trigger, since the control change happens at end of combat
+    regardless, but if removed before combat damage / end-of-combat resolves
+    the trigger may fizzle on a destroyed-blocker target).
+  * Dies to any removal pre-combat.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+At two mana, Tolarian Entrancer is cheap enough to slot into casual blue
+Commander decks that want a steady drip of opposing creatures into their
+own board -- a kind of political "don't block me" piece. The effect is best
+in decks that already have ways to make the Entrancer threatening enough
+to demand a block (Curiosity-style payoffs, pump effects, or commanders
+that buff a tribal lord). Tribal Wizard decks (Inalla, Archmage Ritualist;
+Adrix and Nev) could include it as a flavorful inclusion, but it competes
+with much stronger two-drop Wizards (Sage of Epityr, Sigil Tracer,
+Naban, Dean of Iteration).
+
+Compared to better-known "steal creatures via combat" effects: Roil Elemental
+(landfall steals), Bribery (just tutor and steal), Treachery (Aura steal),
+and Control Magic effects all bypass the combat requirement and are
+substantially more reliable. The Entrancer's appeal is that the steal is
+permanent and conditional on the opponent's choice -- if they choose not to
+block, you get nothing, but the threat itself can change combat math.
+
+In cEDH, the card is essentially absent -- the format moves too fast and
+non-combat-based wins dominate.
+
+Practical lines: pair with evasion-removal (force-blocked effects like
+Bullwhip / Goad effects that compel attacks rather than blocks are the
+wrong direction) or with pump effects that make ignoring the Entrancer
+costly. A simple Curiosity / Keen Sense on Tolarian Entrancer + a pump
+spell gives card draw on connection or a tempting block.
+
+CONCLUSION
+----------
+Tolarian Entrancer is a low-power, flavorful two-mana blue Wizard whose
+"steal the blocker" ability is interesting but easily neutralized by simply
+not blocking. Reserved List status keeps the card expensive and uncommon at
+tables, but the effect itself is firmly mid-tier even in casual Commander.
+It is best understood as a quirky political include in tribal-Wizard or
+"punish the blocker" themed decks rather than a competitive card.
+
+Sources
+-------
+  * Scryfall, Tolarian Entrancer:
+    https://scryfall.com/search?q=%21%22Tolarian+Entrancer%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

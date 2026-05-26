@@ -1,0 +1,99 @@
+QUARUM TRENCH GNOMES
+====================
+
+CARD DETAILS
+------------
+Name:        Quarum Trench Gnomes
+Mana Cost:   {3}{R}
+Type:        Creature — Gnome
+Oracle Text: {T}: If target Plains is tapped for mana, it produces colorless mana instead of white mana. (This effect lasts indefinitely.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Quarum Trench Gnomes is a four-mana red Gnome creature whose activated
+ability is an anti-white mana hoser. Tap the Gnomes to target a Plains;
+from then on, whenever that Plains is tapped for mana it produces {C}
+instead of {W}. The parenthetical "this effect lasts indefinitely" makes
+clear the change is permanent (until another effect overrides it or the
+Plains leaves the battlefield).
+
+The targeting is per-Plains, not a global effect, so to neutralize an
+entire white manabase you have to spend one activation per Plains. Each
+activation also requires the Gnomes to untap, so realistically you can
+strip one Plains per turn. The effect does not destroy the land or
+prevent it from being tapped -- it converts the colored mana it produces
+into colorless, which means white spells in opponent's hand become
+uncastable (or castable only off of nonbasic white sources, mana rocks,
+or non-Plains lands).
+
+The effect is significant against pure mono-white opponents who lean on
+basic Plains, but in a modern Commander manabase with shock lands, fetch
+lands, mana rocks, and dual lands, basic Plains are a small fraction of
+white sources. The activation only targets a "Plains" -- so it works on
+any land with the Plains subtype (Plateau, Hallowed Fountain, Savannah,
+Tundra, Brushland-style lands that are technically Plains), but it does
+not affect non-Plains white sources.
+
+Key strengths:
+  * Permanent (indefinite) shutoff of {W} production on a target Plains.
+  * Repeatable -- can be activated each turn against a different Plains
+    target.
+  * Hits dual lands and shock lands with the Plains subtype, not just
+    basic Plains.
+  * Acts as an unusual color-hoser body in mono-red or red-heavy decks.
+
+Mechanical drawbacks:
+  * Single-target -- one Plains per activation, one activation per untap
+    cycle.
+  * Useless against opponents not running Plains-typed lands (mono-blue,
+    mono-black, mono-red, mono-green, or decks built around nonbasic
+    fixers like City of Brass or Mana Confluence).
+  * 4-mana red creature body is below modern rate; the Gnomes themselves
+    have no combat-relevant abilities listed.
+  * Cannot affect Plains that have already been removed from play or that
+    enter after the effect.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Quarum Trench Gnomes is a deeply niche anti-white hate piece in modern
+Commander. Compared to broader mana hate -- Blood Moon (turns nonbasics
+into Mountains, gutting every multicolor manabase), Magus of the Moon
+(creature version of Blood Moon), Back to Basics (taps nonbasics), Boil
+(destroys Islands), Choke (taps Islands) -- the Gnomes are far narrower
+and slower. Even compared to specific anti-Plains options, Wave of
+Indifference and similar mono-targeted removal handle the role better.
+
+The card's most plausible Commander home is a mono-red or Rakdos prison
+shell that wants to grind out a mono-white opponent specifically, or a
+flavor-driven Legends-era stax build. Even there, the one-Plains-per-turn
+restriction means the Gnomes lag behind global lockout pieces like Blood
+Moon.
+
+Gnome tribal exists only as a deep curio (Marit Lage and Karn-style
+artifact-creature themes occasionally include them), and the four-mana
+red Gnomes body is unremarkable on its own.
+
+CONCLUSION
+----------
+Quarum Trench Gnomes is a flavorful but very narrow Reserved List anti-
+Plains hoser. Legal in Commander but mechanically outclassed by broader,
+faster mana hate. A nostalgia and collection pick rather than a real
+competitive option.
+
+Sources
+-------
+  * Scryfall, Quarum Trench Gnomes:
+    https://scryfall.com/search?q=%21%22Quarum%20Trench%20Gnomes%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

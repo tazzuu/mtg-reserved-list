@@ -1,0 +1,114 @@
+ROCK HYDRA
+==========
+
+CARD DETAILS
+------------
+Name:        Rock Hydra
+Mana Cost:   {X}{R}{R}
+Type:        Creature — Hydra
+Oracle Text: This creature enters with X +1/+1 counters on it.
+             For each 1 damage that would be dealt to this creature, if it has a +1/+1 counter on it, remove a +1/+1 counter from it and prevent that 1 damage.
+             {R}: Prevent the next 1 damage that would be dealt to this creature this turn.
+             {R}{R}{R}: Put a +1/+1 counter on this creature. Activate only during your upkeep.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rock Hydra is the original Hydra creature in Magic: The Gathering -- the
+template that every later Hydra (Hydra Broodmaster, Polukranos, Genesis
+Hydra, Primordial Hydra, etc.) was designed against. For {X}{R}{R} it
+enters with X +1/+1 counters on it. Its modern Oracle splits the
+classic "regenerating heads" flavor across two distinct mechanics:
+
+  1. AUTOMATIC damage absorption: for each 1 damage that would be dealt
+     to Rock Hydra, if it has a +1/+1 counter on it, a counter is
+     removed and the damage is prevented -- automatically, without
+     any mana cost.
+  2. ACTIVATED prevention: {R} prevents the next 1 damage that would
+     be dealt to Rock Hydra this turn -- this does NOT consume a
+     counter, so it can be used to preserve the Hydra's stats while
+     fending off burn.
+
+Mechanically the Hydra is mid-tier even by Alpha standards. Pumping
+{X}{R}{R} into an X/X with deep damage redundancy (X=4, total 6 mana
+for a 4/4 that survives 4 damage automatically plus more for {R} per
+point) is a competitive rate. Crucially, the automatic counter-eating
+prevention happens without spending mana, so the Hydra is exceptionally
+durable against incidental damage. The {R}{R}{R}-during-upkeep growth
+clause remains brutally inefficient -- six mana per stat per turn cycle,
+once per upkeep -- but is supplemental to the deep "shrink before you
+die" durability.
+
+Compared to modern Hydras, Rock Hydra is severely outclassed:
+  * Primordial Hydra ({X}{G}, doubles its counters each upkeep, gets trample
+    and haste at 10 counters) is the gold standard.
+  * Hydra Broodmaster ({4}{G}{G}, big tokens) generates real card advantage.
+  * Polukranos, World Eater ({2}{G}{G}, fight-style removal) is a removal
+    engine.
+
+Key strengths:
+  * Scaling mana cost -- can be cast for X=0 or X=10 depending on
+    resources.
+  * Automatic damage absorption via counter removal -- survives
+    Lightning Bolts and combat damage by losing power instead of dying
+    outright, without spending any mana.
+  * Optional {R}-per-point damage prevention preserves counters when
+    mana is available, layering on top of the automatic absorption.
+  * Hydra tribal in green-red commander decks (Gargos, Vicious Watcher
+    -- though that's mono-green) or as a red Hydra in red-heavy builds.
+
+Mechanical drawbacks:
+  * {R}{R} double-red on top of X is a real color requirement.
+  * Upkeep-only growth is one counter per turn cycle for 3 mana --
+    glacial.
+  * No evasion, no trample (in Alpha; modern Hydras typically get
+    trample or haste).
+  * Once counters are exhausted, the automatic absorption stops and
+    Rock Hydra dies to any 1 damage that overcomes the manual
+    prevention.
+  * Outclassed by every modern Hydra.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rock Hydra is legal in Commander but rarely seen in serious builds. Hydra-
+tribal Commander decks (Gargos, Vicious Watcher; The Locust God's bug
+synergies are off-tribe; Vorinclex, Voice of Hunger doubles counters which
+helps any Hydra) exist, and Rock Hydra technically qualifies as a Hydra for
+those tribal purposes. But the competition is fierce: Primordial Hydra,
+Hydra Broodmaster, Genesis Hydra, Hydra Omnivore, Apocalypse Hydra, Khalni
+Hydra, and dozens of others all offer better rates and more decisive
+effects.
+
+The one genuine niche is a red-leaning Hydra deck where Rock Hydra's red
+mana cost (instead of green, which is the standard Hydra color) lets it
+fit into a mono-red or Gruul shell. In such a deck, Rock Hydra is a
+mid-curve threat that scales with available mana -- a Heartless Hidetsugu /
+Neheb, the Eternal-style ramp shell could plausibly cast it for X=6 or X=8
+and use Doubling Season / Hardened Scales to scale it further.
+
+Reserved List status keeps prices in the low-hundreds-of-dollars range, but
+demand is modest because the card is mechanically outclassed.
+
+CONCLUSION
+----------
+Rock Hydra is a flavorful, historically significant, but mechanically
+outclassed Alpha Hydra. Legal in Commander, but Primordial Hydra and a
+dozen other modern Hydras occupy its conceptual slot more effectively.
+Reserved List collector pick rather than a competitive include.
+
+Sources
+-------
+  * Scryfall, Rock Hydra:
+    https://scryfall.com/search?q=%21%22Rock+Hydra%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

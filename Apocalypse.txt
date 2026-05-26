@@ -1,0 +1,103 @@
+APOCALYPSE
+==========
+
+CARD DETAILS
+------------
+Name:        Apocalypse
+Mana Cost:   {2}{R}{R}{R}
+Type:        Sorcery
+Oracle Text: Exile all permanents. You discard your hand.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Apocalypse is exactly what the name says: a five-mana mono-red sorcery
+that effectively ends the game state. It exiles every permanent on the
+battlefield, including lands, and the caster discards their hand. It is
+one of the most absolute single-card resets ever printed -- nothing
+regenerates, nothing dies-triggers (because everything is exiled), no
+permanent survives except those with shroud/hexproof/protection-from-red
+that the targeting rules grant (and even then, this is a non-targeted
+mass effect, so most protections don't apply).
+
+The asymmetry comes from the discard clause. Only the caster discards
+their hand, not opponents. Opposing players keep their cards but lose
+their entire battlefield, including all lands. The caster also loses
+their battlefield, but if they sequenced Apocalypse with no permanents
+of their own (or only permanents in graveyard / exile that survive),
+they will be the only player able to actually rebuild from hand-in-play
+draws over the next several turns.
+
+Key strengths:
+  * Wipes all permanents, including lands, with exile -- the strongest
+    sweeper effect in the game in terms of permanents removed.
+  * Asymmetric discard -- only you discard, so opponents keep their cards
+    but have no lands to cast them with.
+  * Mono-red, a color that historically has very few mass-wipe options
+    that hit lands and nonlands together at once.
+
+Mechanical drawbacks:
+  * Five mana with triple-red is hard to support outside mono-red or
+    red-heavy shells.
+  * Symmetric on the board -- you lose your own permanents and lands.
+  * You discard your hand, so you must plan to rebuild from topdecks or
+    from cards you've stashed outside hand and battlefield (graveyard,
+    exile, command zone).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Apocalypse is a niche but legitimate Commander card. It shines in mono-red
+or red-heavy combo and stax shells that can rebuild faster than opponents
+-- specifically, decks with a commander in the command zone (which is not
+wiped) and a graveyard- or exile-based recovery plan. Commanders like
+Norin the Wary stax builds, Jeska, Thrice Reborn, or Krenko-style combo
+shells with reanimation outside the battlefield can use Apocalypse as a
+game-ending button.
+
+The interaction with the command zone is critical in Commander: your
+commander is not on the battlefield to be exiled, so it remains a
+resource you can re-cast (paying commander tax) the following turn. With
+mana acceleration outside permanents -- ritual effects from hand (which
+you no longer have), graveyard-cast effects like Dockside Extortionist
+reanimation, or planeswalkers/creatures with cast-from-graveyard
+abilities -- you can sometimes "win on top" of an Apocalypse the same
+turn or the turn after.
+
+Cards like Jokulhaups (one less mana, hits all artifacts/creatures/
+lands but does not hit enchantments/planeswalkers and does not exile)
+and Obliterate (uncounterable, similar non-exile non-enchantment scope)
+often compete for the "nuke" slot. Apocalypse's exile clause and its
+sweep of enchantments and planeswalkers make it the most absolute of the
+three.
+
+For most Commander tables, casting Apocalypse is also a strong social
+signal -- it is a "the game stops now" play, and politically it can
+paint a target on the caster. Expect to be focused as the archenemy for
+the rest of the game.
+
+CONCLUSION
+----------
+Apocalypse is a flavorful, brutal, niche red sweeper that fits a very
+specific brand of mono-red stax or graveyard-rebuild combo deck in
+Commander. It is legal, relatively affordable for a Reserved List card,
+and uniquely powerful in its narrow lane -- mass exile of every permanent
+including lands is unmatched in mono-red. Most red decks will still
+prefer Jokulhaups, Obliterate, or Blasphemous Act for a more flexible
+reset. Build around it, or skip it.
+
+Sources
+-------
+  * Scryfall, Apocalypse:
+    https://scryfall.com/search?q=%21%22Apocalypse%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

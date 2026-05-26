@@ -1,0 +1,94 @@
+TREACHERY
+=========
+
+CARD DETAILS
+------------
+Name:        Treachery
+Mana Cost:   {3}{U}{U}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             When this Aura enters, untap up to five lands.
+             You control enchanted creature.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Treachery is a Control Magic with a built-in mana refund. The aura's mana
+value is five ({3}{U}{U}), but the ETB trigger untaps up to five of your
+lands, effectively making it free if you cast it with five untappable lands
+already deployed. The net effect is that Treachery steals a creature without
+losing tempo -- you tap five for the cost, untap them on resolution, and now
+control whatever you targeted while still holding up all your mana for
+countermagic or further plays.
+
+The card has an interesting interaction with mana doublers (Mana Reflection,
+Caged Sun) and with mana sources that produce more than one mana per land
+(Cabal Coffers, Gaea's Cradle). In those builds, untapping five lands can
+generate well more than the five you spent, making Treachery genuinely
+mana-positive. Even at face value, it is the most cost-efficient permanent
+creature theft ever printed.
+
+Key strengths:
+  * Effectively free (net zero mana) when cast off five untappable lands.
+  * Permanent control change -- it's a long-term steal, not a temporary one.
+  * Synergizes with mana doublers, Cabal Coffers, Gaea's Cradle, Nykthos,
+    Shrine to Nyx, and similar "many mana per land" effects.
+  * Only two blue pips ({U}{U}) -- splashable into any blue-touching deck.
+
+Mechanical drawbacks:
+  * Aura -- vulnerable to enchantment removal, and if the enchanted creature
+    dies or is exiled, Treachery falls off (you also lose the creature).
+  * The five-mana-value cost limits practical splashing into very
+    light-blue decks.
+  * Doesn't bypass hexproof or shroud, and won't target indestructible
+    legendary tokens (or anything you can't legally target with an aura).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Treachery is one of the most powerful creature-steal effects in Commander, full
+stop. The format is full of high-value commanders, big finishers, and combo
+pieces that, once stolen, simply win you the game -- imagine grabbing an
+opposing Craterhoof Behemoth, Avenger of Zendikar, Consecrated Sphinx, or
+Niv-Mizzet, Parun. Because Treachery is effectively free, it doesn't cost you
+the tempo of a real five-drop the way Control Magic, Mind Control, or
+Confiscate do.
+
+In mono-blue and U-heavy decks (Urza, Lord High Artificer; Talrand, Sky
+Summoner; Empress Galina, who specializes in stealing legendary stuff),
+Treachery is borderline auto-include. In ramp-heavy U/G or U/B builds it gets
+even better, as Cabal Coffers, Nykthos, and Gaea's Cradle can produce a huge
+mana profit on the untap trigger.
+
+The two real downsides in Commander are aura fragility (anyone with Cyclonic
+Rift, Krosan Grip, or even basic enchantment removal can undo your investment
+and lose you the creature, since when an aura attached to a creature you don't
+own falls off, the creature goes back to its owner) and the Reserved List
+price tag. The Mercadian Masques-and-later mass-steals (Bribery, Acquire,
+Hellkite Tyrant) all have their own niches, but for pure mana-positive permanent
+theft, Treachery is in a class of its own.
+
+CONCLUSION
+----------
+Treachery is a top-tier Commander card -- a permanent, effectively free
+creature steal that scales upward in ramp shells. The only real obstacles are
+Reserved List pricing (it is one of the more expensive Urza's Destiny cards
+specifically because it is so playable in Commander) and the inherent fragility
+of auras. In any mono-blue or blue-heavy Commander build, it's a clear
+inclusion if budget allows.
+
+Sources
+-------
+  * Scryfall, Treachery:
+    https://scryfall.com/search?q=%21%22Treachery%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

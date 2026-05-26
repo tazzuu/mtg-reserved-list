@@ -1,0 +1,90 @@
+AUSPICIOUS ANCESTOR
+===================
+
+CARD DETAILS
+------------
+Name:        Auspicious Ancestor
+Mana Cost:   {3}{W}
+Type:        Creature — Human Cleric
+Oracle Text: When this creature dies, you gain 3 life.
+             Whenever a player casts a white spell, you may pay {1}. If you do, you gain 1 life.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Auspicious Ancestor is a four-mana white Human Cleric with two abilities.
+First, when it dies, you gain 3 life -- a small built-in cushion that
+makes it harder for opponents to feel good about spending removal on it.
+Second, whenever any player (you or an opponent) casts a white spell,
+you may pay {1} and gain 1 life. The mana-pumping ability triggers off
+the entire pod's white spells, not just your own.
+
+The body itself is unremarkable for four mana, so the card is really a
+slow lifegain engine. Each white spell on the stack is a chance to convert
+{1} into one life and, more importantly, one lifegain trigger -- which
+matters far more than the raw life total in decks built around lifegain
+payoffs like Heliod, Sun-Crowned, Trelasarra, Moon Dancer, Bolas's
+Citadel, or Cleric tribal staples like Cleric of Life's Bond.
+
+Key strengths:
+  * Triggers on ANY white spell cast at the table, including opponents',
+    giving it real density in white-heavy pods.
+  * Pay-on-trigger format lets you sequence lifegain on demand for combo
+    payoffs (Aetherflux Reservoir, Sanguine Bond, Wall of Limbs).
+  * Death trigger of 3 life means even removing it costs the opponent
+    some incidental value.
+  * Cleric typeline plays cleanly with Orzhov / mono-white cleric tribal.
+
+Mechanical drawbacks:
+  * Four mana for a small body with no immediate impact -- it does
+    nothing the turn it lands unless a white spell follows.
+  * Costs {1} per activation, so the engine eats real mana to produce
+    one life at a time.
+  * Only one life per trigger; raw lifegain rate is poor.
+  * Useless if nobody at the table casts white spells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Auspicious Ancestor is a fringe role-player in Commander lifegain builds.
+In a mono-white or Orzhov lifegain deck (Karlov of the Ghost Council,
+Heliod, Sun-Crowned, Trelasarra, Moon Dancer), it slots in as a slow
+trigger-generator: every white spell you and your opponents cast becomes
+a potential lifegain event, which fuels Heliod counters, Bolas's Citadel
+life payments, and similar engines.
+
+The card's best niche is mono-white or Orzhov decks that already count
+lifegain triggers rather than total life gained. A four-mana 1/2 body is
+embarrassing in 2026 Commander, but the pay-{1}-per-spell engine is
+real card text in the right shell. In a Cleric tribal list it also lines
+up with cleric-matters payoffs (Edgewalker, Battle Screech-style
+cleric synergies).
+
+For most tables, simpler upgrades exist: Soul Warden, Soul's Attendant,
+Esper Sentinel, and Trelasarra herself all do more for fewer mana. As a
+Reserved List card its scarcity is mostly cosmetic.
+
+CONCLUSION
+----------
+Auspicious Ancestor is a slow, white-spell-dependent lifegain engine on
+a fragile four-mana body. In a dedicated lifegain-trigger or Cleric
+tribal Commander build it has a niche role -- every white spell on the
+stack is incremental life and an extra lifegain trigger. Outside of
+those shells, it is a Reserved List curiosity with a weak body and an
+ability that demands a specific deck around it.
+
+Sources
+-------
+  * Scryfall, Auspicious Ancestor:
+    https://scryfall.com/search?q=%21%22Auspicious+Ancestor%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,93 @@
+ELDER SPAWN
+===========
+
+CARD DETAILS
+------------
+Name:        Elder Spawn
+Mana Cost:   {4}{U}{U}{U}
+Type:        Creature — Spawn
+Oracle Text: At the beginning of your upkeep, unless you sacrifice an Island, sacrifice this creature and it deals 6 damage to you.
+             This creature can't be blocked by red creatures.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Elder Spawn is a seven-mana 6/6 blue Spawn with a brutal upkeep tax: every
+upkeep, unless you sacrifice an Island, you sacrifice Elder Spawn itself
+AND it deals 6 damage to you. On top of the upkeep clause, it cannot be
+blocked by red creatures -- a small but flavorful anti-red rider. The card
+is a textbook "drawback to the body" -- a 6/6 with limited evasion for
+seven mana is acceptable on raw rate, but the Island-sacrifice clock makes
+it self-destructing in any non-Island-heavy deck.
+
+In mono-blue decks with many Islands, the Spawn is a real threat -- you can
+afford to sacrifice a few Islands while swinging for 6 each turn. In two-
+or three-color decks, the Island count drops and the Spawn becomes a
+ticking time bomb. Even in mono-blue, paying one Island per turn cycle is
+a real strain on the manabase over a long game.
+
+Key strengths:
+  * 6/6 body for seven mana is an acceptable rate for mono-blue, which
+    historically lacks large beaters.
+  * Cannot be blocked by red creatures -- niche, but a real combat
+    advantage in mono-red or Boros-heavy pods.
+  * Mono-blue beatdown rarely sees creatures this big; Elder Spawn is a
+    legitimate finisher for blue decks short on threats.
+  * Spawn creature type and sea-monster flavor fit Kraken / Leviathan
+    tribal shells.
+
+Mechanical drawbacks:
+  * Sacrificing Islands every turn is mana-positive for the Spawn but
+    mana-negative for you in the long term.
+  * 6 damage to yourself when the Spawn self-destructs is a real penalty.
+  * "Sacrifice an Island" -- any land with the Island subtype counts
+    (Tropical Island, Underground Sea), making the cost potentially
+    painful for dual-color decks.
+  * Vulnerable to all standard removal and to the upkeep self-kill if
+    Islands run dry.
+  * Seven mana with triple-blue is a heavy commitment.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Elder Spawn is a flavorful sea-monster finisher with one specific home:
+mono-blue Kraken / Sea Monster / Leviathan tribal Commander. With cards like
+Quest for Ula's Temple, Lorthos, the Tidemaker, Stormtide Leviathan, and
+Tromokratis, plus modern support like Aboleth Spawn and the Kraken cycle from
+recent sets, blue has a real tribal sea-monster archetype.
+
+Even there, Elder Spawn is mid-tier. The Island-sacrifice cost is a real
+liability in Commander, where lands are precious and ramp pieces are
+limited. Compared to other large blue beaters (Tromokratis, Stormtide
+Leviathan, Tidespout Tyrant, Hullbreaker Horror), Elder Spawn brings only
+the 6/6 body and a narrow "can't be blocked by red creatures" rider, with
+no other relevant keyword.
+
+For old-school 93/94 brews, mono-blue beatdown lists do run Elder Spawn as
+a top-end finisher because the alternatives (Mahamoti Djinn, Serendib
+Efreet) are smaller. In modern Commander, the Spawn is mostly nostalgic.
+
+CONCLUSION
+----------
+Elder Spawn is a Reserved-List 6/6 with a self-destruct timer and minor
+anti-red evasion, suitable for mono-blue beatdown or sea-monster tribal in
+old-school formats. In modern
+Commander he is outclassed by newer Leviathans and Krakens without
+self-sacrifice clauses. Run him for flavor in 93/94 or theme decks; reach
+for Stormtide Leviathan or Tromokratis for real power.
+
+Sources
+-------
+  * Scryfall, Elder Spawn:
+    https://scryfall.com/search?q=%21%22Elder+Spawn%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

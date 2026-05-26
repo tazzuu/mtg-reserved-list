@@ -1,0 +1,92 @@
+FYNDHORN POLLEN
+===============
+
+CARD DETAILS
+------------
+Name:        Fyndhorn Pollen
+Mana Cost:   {2}{G}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             All creatures get -1/-0.
+             {1}{G}: All creatures get -1/-0 until end of turn.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Fyndhorn Pollen is a three-mana green enchantment with cumulative upkeep
+{1}. While it's on the battlefield, every creature gets -1/-0 as a
+continuous static effect. For an additional {1}{G}, you can pump that
+into a -1/-0 boost until end of turn, stacking with the static effect to
+give every creature -2/-0 for the turn.
+
+The power-reduction approach is unusual: it doesn't kill creatures
+outright the way a toughness shrink would, but it neuters damage output.
+A board of 2/2s becomes 1/2s; 1/1 mana dorks become 0/1s and can't attack
+into anything meaningfully. With a single activation it becomes a -2/-0
+turn that can effectively Fog a midrange attack by reducing damage to
+negligible levels.
+
+Cumulative upkeep {1} means it pays 1, 2, 3, 4 ... generic per upkeep to
+keep alive. Three or four turns of an always-on -1/-0 with an optional
+extra -1/-0 per turn is a respectable soft-defense effect, but the costs
+ramp quickly.
+
+Key strengths:
+  * The static -1/-0 is permanent while the enchantment stays on the
+    battlefield -- no activation needed for the baseline effect.
+  * The activated ability stacks with the static effect, allowing a
+    -2/-0 swing on demand for one turn.
+  * Hits every creature, including 1-power utility creatures.
+  * Symmetric power reduction is less punishing for green decks that
+    typically run high-power, high-toughness threats.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {1} ramps the cost quickly; by turn four it's
+    costing four generic per upkeep on top of the original three mana.
+  * Symmetric -- your own 1-power mana dorks and utility creatures
+    become useless.
+  * -1/-0 doesn't kill anything by itself; only damage output is
+    reduced.
+  * Easily removed by any enchantment hate.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Fyndhorn Pollen is a pillow-fort and damage-reduction tool that has been
+substantially outclassed. Modern equivalents -- Ghostly Prison, Propaganda,
+Crawlspace, Sphere of Safety -- discourage attacks more decisively, and
+mass power-reduction effects like Meekstone or Dauthi Embrace are stronger
+in their respective niches.
+
+The Solemnity combo applies here: with Solemnity in play, cumulative
+upkeep never triggers (age counters can't be placed), and Fyndhorn Pollen
+becomes a permanent free -1/-0 to every creature. In a Solemnity /
+Glacial Chasm / Phyrexian Unlife shell it has a home as one more
+cumulative-upkeep card that becomes free.
+
+Outside that combo it's a niche pick for green pillow-fort or stax decks
+where shrinking attackers' power has utility.
+
+CONCLUSION
+----------
+Fyndhorn Pollen is a three-mana cumulative-upkeep enchantment with an
+always-on -1/-0 effect and an activated ability to deepen the shrink for
+a turn. Outclassed in most modern Commander environments, but a real
+combo piece in Solemnity shells. Reserved List status keeps the price
+interesting; the card itself is niche.
+
+Sources
+-------
+  * Scryfall, Fyndhorn Pollen:
+    https://scryfall.com/search?q=%21%22Fyndhorn+Pollen%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

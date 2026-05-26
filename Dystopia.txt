@@ -1,0 +1,91 @@
+DYSTOPIA
+========
+
+CARD DETAILS
+------------
+Name:        Dystopia
+Mana Cost:   {1}{B}{B}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep—Pay 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             At the beginning of each player's upkeep, that player sacrifices a green or white permanent of their choice.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dystopia is a three-mana black enchantment that is, in essence, a slow,
+color-hosed Smallpox aimed exclusively at green and white. At the beginning
+of EACH player's upkeep (the controller's included), that player sacrifices
+a green or white permanent of their choice. Crucially, the controller pays
+cumulative upkeep in life: 1, then 2, then 3, and so on, so Dystopia has a
+built-in self-destruct timer.
+
+In its original Ice Age / Alliances context Dystopia was a sideboard hammer
+against white weenie and green-based decks. The fact that it forces a
+sacrifice each upkeep -- a true edict, not a targeted removal -- meant
+shroud, hexproof, and indestructible permanents were all forced into the
+choice. Because the trigger fires for every player including the controller,
+running Dystopia in a deck that itself relies on green or white permanents
+is suicidal; it is best suited to mono-black or to black paired with red
+or blue.
+
+Key strengths:
+  * Triggers on every player's upkeep -- a single Dystopia eats one G/W
+    permanent from every player per turn cycle.
+  * Bypasses hexproof, protection, and indestructible by sacrifice.
+  * Hits any green-or-white permanent: creatures, enchantments, lands.
+  * Three mana for a recurring edict is a strong rate.
+
+Mechanical drawbacks:
+  * Cumulative upkeep in life makes it self-limiting (1 + 2 + 3 + 4... life
+    paid over successive upkeeps).
+  * The controller is also subject to the sacrifice trigger -- you must
+    avoid running green or white permanents yourself, or you'll feed your
+    own enchantment.
+  * Does literally nothing against opponents with no green or white
+    permanents.
+  * No "lose life if you can't" failsafe -- if a player has no G/W
+    permanents to sacrifice, the trigger simply does nothing for them.
+  * Color-hosed: useless at many tables.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Dystopia is a precision tool, not a generalist card. Most pods do
+not contain three green-and-white opponents -- but the format is full of Bant,
+Selesnya, and mono-green decks, and against any of those Dystopia is a brutal
+ongoing tax. Against a Bant enchantress build or a token-flooded Trostani
+opponent, Dystopia is genuinely backbreaking, because the sacrifice clause
+ignores indestructible tokens' usual protection.
+
+The cumulative upkeep cost is much more bearable in Commander, where life
+totals start at 40 and life loss matters less than spell damage. Paying 1, 2,
+3 life over three turns to grind down a green opponent's board is excellent
+exchange rate. Pairing Dystopia with cumulative-upkeep mitigation -- Paradox
+Haze for the opposite reason (no, you do not want this doubled), Mystic Reflection,
+or simply removing it before the cost spikes -- is the standard play pattern.
+
+That said, Dystopia is a hate card. It is not a Commander staple in 99s; it
+lives in sideboards and in pods where you know to expect heavy G/W presence.
+
+CONCLUSION
+----------
+Dystopia is a powerful, format-specific hate piece against green and white. In
+the right matchup it is devastating; in the wrong one it is a blank that costs
+you life every upkeep. Treat it as a sideboard or pod-specific tech card, not a
+default Commander inclusion.
+
+Sources
+-------
+  * Scryfall, Dystopia:
+    https://scryfall.com/search?q=%21%22Dystopia%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

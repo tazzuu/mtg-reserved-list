@@ -1,0 +1,102 @@
+SHALLOW GRAVE
+=============
+
+CARD DETAILS
+------------
+Name:        Shallow Grave
+Mana Cost:   {1}{B}
+Type:        Instant
+Oracle Text: Return the top creature card of your graveyard to the battlefield. That creature gains haste until end of turn. Exile it at the beginning of the next end step.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Shallow Grave is a two-mana ({1}{B}) black instant that returns the TOP
+creature card of your graveyard to the battlefield, gives it haste, and
+exiles it at the beginning of the next end step. It is a temporary,
+instant-speed reanimation effect tuned for ETB abuse, attack triggers,
+and combat blowouts -- but you do not get to choose which creature
+returns; it is whatever sits on top of your graveyard.
+
+Comparable to other ephemeral reanimation spells, but tweaked along two
+dimensions: the target-selection problem (you must sequence your
+graveyard so the top creature is what you want) and the exile-not-
+sacrifice ending. Exile means you cannot recur the same creature via
+Blood Artist + sac outlet loops as easily, and Eldrazi Monument-style
+"don't sacrifice" effects do not save it -- the exile is a separate
+zone change. Conversely, exile bypasses any "when this creature dies"
+triggers that could let opponents punish your reanimation, and it bypasses
+death replacement effects entirely.
+
+The haste rider is the key combat upgrade: any creature you bring back
+can attack immediately, making Shallow Grave a clean combat-trick
+reanimation play.
+
+Key strengths:
+  * Two-mana, instant-speed reanimation with built-in haste.
+  * Abuses ETB and attack triggers on a creature without paying its
+    mana cost.
+  * Exile (not sacrifice) bypasses opposing "creature dies" punish
+    triggers and death-replacement effects.
+  * Excellent in fast reanimator shells where the top of your graveyard
+    is a tutored or chosen creature.
+
+Mechanical drawbacks:
+  * No target selection -- you reanimate the TOP creature card of your
+    graveyard, not any creature card. Graveyard-stacking effects
+    (Buried Alive, Entomb) become essential to control the outcome.
+  * The creature is exiled at the next end step, so no permanent
+    presence and no future graveyard recursion.
+  * Discard, self-mill, or specific tutors required to put a desirable
+    creature on top of your graveyard.
+  * Two mana, not one -- a meaningful cost bump versus the cheapest
+    reanimation effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Shallow Grave is a workable redundancy piece in Commander reanimator and
+combo shells. At two mana instant-speed with haste, it powers turn-two
+or turn-three Griselbrand/Razaketh plays in fast strategies, provided you
+have set up the top of your graveyard via Entomb, Buried Alive, or
+self-mill. The "top creature card only" clause is the principal planning
+constraint: Entomb (one mana, find any creature and put it on top of
+your graveyard) is essentially a tutor for Shallow Grave's target.
+
+The Reserved List status keeps it scarce. Compared to Animate Dead (also
+Reserved but more permanent), Reanimate, and Necromancy, Shallow Grave
+is strictly worse for "keep the creature" plans -- the exile clause ends
+the engagement at end of turn -- but the haste rider lets it function as
+a "one-shot attack with a fatty" effect. It is a fine niche pick in fast
+reanimator builds where the goal is an immediate attack-trigger or
+ETB-trigger payoff, and where Animate Dead and Reanimate are already in
+the 99.
+
+cEDH reanimator shells generally prioritize Reanimate, Animate Dead, and
+Necromancy for permanence; Shallow Grave is a fringe pick rather than a
+staple.
+
+CONCLUSION
+----------
+Shallow Grave is a niche Reserved List reanimation instant: two mana,
+instant speed, returns only the top creature card of your graveyard
+with haste, and exiles that creature at the next end step. Useful for
+ETB- and attack-trigger payoffs in dedicated graveyard decks where the
+top of your graveyard can be controlled. A flavorful but secondary
+reanimation tool compared to Reanimate, Animate Dead, and Necromancy.
+
+Sources
+-------
+  * Scryfall, Shallow Grave:
+    https://scryfall.com/search?q=%21%22Shallow+Grave%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

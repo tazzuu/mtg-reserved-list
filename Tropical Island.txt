@@ -1,0 +1,118 @@
+TROPICAL ISLAND
+===============
+
+CARD DETAILS
+------------
+Name:        Tropical Island
+Mana Cost:   --
+Type:        Land — Forest Island
+Oracle Text: ({T}: Add {G} or {U}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tropical Island is one of the ten original "dual lands" from Alpha. Because
+it carries the basic land types Forest and Island, it inherits the intrinsic
+mana abilities of those basic types -- it can be tapped for {G} or {U} --
+without itself being a basic land. Critically, it has no other text: it
+enters the battlefield untapped, it does not deal damage to its controller,
+it does not require a condition to produce colored mana, and it has no
+activation cost beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic.
+Because Tropical Island has the subtypes Forest and Island, it is a legal
+target for every "search your library for a Forest" effect and every "search
+your library for an Island" effect. That makes Tropical Island fetchable by
+every Simic-pair fetch land (Misty Rainforest primarily, plus Flooded
+Strand, Polluted Delta, Wooded Foothills, Verdant Catacombs), as well as by
+ramp pieces like Nature's Lore, Three Visits, Skyshroud Claim, Cultivate,
+Farseek, and Wood Elves -- all of which look for basic types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Simic fetch lands grab it at instant speed, enable landfall,
+    and dodge shuffle effects.
+  * Nature's Lore and Three Visits can put it onto the battlefield untapped
+    for {1}{G}, one of the most efficient ramp-and-fix interactions in
+    Commander.
+  * Multiple basic land subtypes interact positively with Island-matters
+    cards (Back to Basics has nothing to fear here; Quicken; High Tide as
+    counted on Islands) and Forest-matters cards (Yavimaya, Cradle of
+    Growth).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon (turns it into a Mountain, removing both
+    colors) and Magus of the Moon. Also vulnerable to Back to Basics
+    (turns nonbasics into Plains, hurting you because you lose the green
+    and blue and gain only white -- wait, Back to Basics is "nonbasic
+    lands don't untap" -- so it shuts Tropical down entirely).
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tropical Island is one of the single best Simic (green/blue) mana fixers
+ever printed, and it is the gold standard for two-color manabases in
+Commander. Compared to the legal alternatives, the trade-offs look like
+this:
+
+  * Breeding Pool (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $15. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Hinterland Harbor (check land): enters tapped unless you control a
+    Forest or Island. Fine on turn 2+, awkward on turn 1.
+  * Botanical Sanctum (fast land): comes in untapped on turns 1-2 only.
+  * Yavimaya Coast (pain land): untapped, but {G} or {U} costs 1 life and
+    it only taps for colorless without paying.
+  * Barkchannel Pathway (modal dual): enters untapped as Forest or Island;
+    flexible but commits you to one color choice per game.
+
+Tropical Island is strictly better than every one of those on rate --
+untapped, no life cost, no condition. The reason it isn't an auto-include
+in every Simic deck is price, not power: even moderately-played copies are
+several hundred dollars (Tropical Island is among the most expensive duals
+because Simic is the most popular Commander color pair for blue-green
+ramp/value decks) and pristine Alpha copies run into five figures.
+
+In Commander specifically, Tropical Island's Forest subtype is invaluable
+because Nature's Lore ({1}{G}) and Three Visits ({1}{G}) treat it as a
+"Forest" for ramp purposes -- a {1}{G} two-mana ramp piece that fetches a
+dual land untapped is one of the highest-rate plays in green-blue
+manabases.
+
+Verdict: Maximally viable. If price weren't a barrier, every Simic
+Commander deck would play Tropical Island. Players who cannot source one
+should default to the Revised reprint (also Reserved List, but typically
+cheaper than Alpha/Beta) or fall back to Breeding Pool + Hinterland Harbor
++ Botanical Sanctum + Yavimaya Coast.
+
+CONCLUSION
+----------
+Tropical Island is among the most playable Reserved List cards in Commander
+-- legal, unbanned, and a strict upgrade over every Simic dual that has
+been printed since. Its only "drawback" is its market price, which exists
+precisely because the Reserved List guarantees it will never receive a
+functional reprint. Of all the dual lands, Tropical Island and Underground
+Sea are the two with the highest market prices, reflecting their massive
+play in cEDH and Legacy.
+
+Sources
+-------
+  * Scryfall, Tropical Island (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Tropical+Island%22+s%3Alea
+  * Scryfall, Tropical Island (Revised):
+    https://scryfall.com/search?q=%21%22Tropical+Island%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

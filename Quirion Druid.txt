@@ -1,0 +1,107 @@
+QUIRION DRUID
+=============
+
+CARD DETAILS
+------------
+Name:        Quirion Druid
+Mana Cost:   {2}{G}
+Type:        Creature — Elf Druid
+Oracle Text: {G}, {T}: Target land becomes a 2/2 green creature that's still a land. (This effect lasts indefinitely.)
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Quirion Druid is a three-mana Elf Druid whose activated ability animates a
+target land into a 2/2 green creature on a permanent basis. The cost is
+{G} plus a tap, and the parenthetical "this effect lasts indefinitely"
+makes the conversion stick -- the targeted land remains a 2/2 green
+creature (and still a land) until it leaves the battlefield or another
+effect overrides the conversion.
+
+The targeting is unrestricted -- it says "target land," not "target
+Forest" or "target land you control." That means Quirion Druid can
+animate any land on the battlefield, including opposing lands. Once a
+land is converted into a 2/2 creature, it becomes vulnerable to creature
+removal, board wipes, and combat damage. Animating an opponent's key
+utility land effectively turns it into a removable target: cast Quirion
+Druid, animate Gaea's Cradle or Maze of Ith, then any creature-removal
+spell can take it out, since destroying a creature land destroys the
+land along with it.
+
+The animated land retains its land status, so it still taps for mana
+according to its land subtypes and other abilities. It also gains
+summoning sickness while it remains a creature, which limits aggressive
+use of newly-animated lands on the turn of conversion.
+
+Key strengths:
+  * Cheap, repeatable land animation -- one mana plus a tap each turn.
+  * Permanent (indefinite) effect on each animated land, accumulating
+    threats over multiple turns.
+  * Can target any land, including opposing lands -- opens up a removal
+    angle on key opposing utility lands.
+  * Druid type and green color align with land-matters and Druid tribal
+    builds.
+
+Mechanical drawbacks:
+  * 2/2 body on each animated land is small -- easily traded in combat or
+    removed by spot removal.
+  * Animating an opponent's land puts it under their control as a 2/2,
+    so they get an attacker/blocker; the value is in making it killable,
+    not in stealing it.
+  * Animated lands gain summoning sickness on the turn of conversion --
+    no immediate attack value.
+  * Quirion Druid himself is a fragile body that dies to any removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Quirion Druid has a quirky niche in green Commander as both a land
+animator and a utility-land removal angle. In a Druid tribal shell
+(Marwyn, the Nurturer; Selvala, Heart of the Wilds; Captain Sisay-led
+legendary tribal pulling Druids) he provides on-tribe synergy plus a
+repeatable activated effect. In a land-animation deck, his ability
+stacks with your own animation effects to build a wide board of 2/2
+creature-lands from your own manabase.
+
+The more interesting use is as targeted removal against opposing utility
+lands. Animating Gaea's Cradle, Cabal Coffers, Maze of Ith, or The
+Tabernacle at Pendrell Vale converts them into creatures, which any
+creature-removal effect in your deck (or a teammate's) can then destroy.
+Path to Exile, Swords to Plowshares, or even a 3/3 blocker in combat
+neutralizes an animated utility land permanently.
+
+Modern alternatives offer more impact per card. Living Lands and
+Awakening of Vitu-Ghazi turn your own lands into creatures at scale,
+and effects like Beast Within or Generous Gift handle opposing lands
+directly without needing a two-step animate-then-kill plan. Quirion
+Druid's niche is the cheap, repeatable activation -- {G} plus a tap is
+trivial to maintain across many turns.
+
+cEDH does not use it -- the three-mana setup plus per-turn activation is
+too slow compared to instant-speed land destruction or immediate
+disruption.
+
+CONCLUSION
+----------
+Quirion Druid is a niche Reserved List Druid that animates any land into
+a permanent 2/2 green creature for one green mana and a tap. The most
+interesting application is turning opposing utility lands into killable
+creatures, which gives green an indirect answer to lands it usually
+cannot interact with. A solid casual pick and a legitimate sleeper
+inclusion in land-animation or Druid tribal Commander shells.
+
+Sources
+-------
+  * Scryfall, Quirion Druid:
+    https://scryfall.com/search?q=%21%22Quirion%20Druid%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

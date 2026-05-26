@@ -1,0 +1,84 @@
+MANA WEB
+========
+
+CARD DETAILS
+------------
+Name:        Mana Web
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: Whenever a land an opponent controls is tapped for mana, tap all lands that player controls that could produce any type of mana that land could produce.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mana Web is a stax piece that punishes opponents for tapping lands. When
+any opponent taps a land, they must also tap every other land they control
+that produces the same color of mana. So if an opponent taps a Mountain
+for {R}, they must also tap every other Mountain (and every other Mountain-
+producing land like Sacred Foundry, Stomping Ground, etc.). They effectively
+get only ONE color burst per turn cycle.
+
+In multi-color decks, the effect is muted because they can still tap their
+non-shared colors. But against mono-color decks, it's a hard lock -- they
+can essentially tap their lands once per turn for one big spend.
+
+Note the "where possible" clause: opponents only have to tap lands they
+COULD tap (i.e., untapped lands they control). Tapped lands or restricted
+lands are not double-tapped. The card also doesn't punish opponents for
+tapping artifacts, creatures, or other mana sources -- only lands.
+
+Key strengths:
+  * Hard-stax against mono-color decks -- one spell per turn.
+  * Colorless artifact, fits any deck.
+  * Triggers per-tap, so a single big-mana turn with multiple land taps
+    becomes a full-board exhaustion.
+
+Mechanical drawbacks:
+  * Largely neutered against multi-color decks (they tap different
+    colors freely).
+  * Doesn't affect artifact mana, creature mana, or rituals.
+  * Three mana cost is medium-fast for stax; opponents may already be
+    set up.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mana Web is a real stax piece for white/blue/colorless control decks
+looking to lock the board. In a Derevi, Empyrial Tactician stax deck, in
+a Grand Arbiter Augustin IV deck, or in a Winter Orb / Static Orb / Rising
+Waters style mass-tapper deck, Mana Web compounds the lock by making each
+land tap exhaust the entire color base.
+
+The card is especially strong in cEDH and high-power Commander pods that
+include mono-color decks (mono-blue Urza, mono-black K'rrik, mono-red
+Krenko). Against these decks, Mana Web is a near-Armageddon every turn
+cycle. Against multi-color decks (which dominate Commander), it's
+significantly weaker.
+
+It pairs well with other stax pieces: Winter Orb, Static Orb, Stasis,
+Back to Basics, Tangle Wire. In a Winter Orb deck, Mana Web ensures the
+single untap per turn happens on a land that exhausts all same-color
+lands, effectively double-locking the opponent.
+
+CONCLUSION
+----------
+Mana Web is a respected stax piece for Commander, especially valuable in
+metas with mono-color decks or in builds that pair it with mass-tap or
+land-denial effects. It is meta-dependent but in the right pod a real
+lock piece. Reserved List staple for stax players.
+
+Sources
+-------
+  * Scryfall, Mana Web:
+    https://scryfall.com/search?q=%21%22Mana+Web%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

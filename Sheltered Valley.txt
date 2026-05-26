@@ -1,0 +1,98 @@
+SHELTERED VALLEY
+================
+
+CARD DETAILS
+------------
+Name:        Sheltered Valley
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, instead sacrifice each other permanent named Sheltered Valley you control, then put this land onto the battlefield.
+             At the beginning of your upkeep, if you control three or fewer lands, you gain 1 life.
+             {T}: Add {C}.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sheltered Valley is a colorless land that enters untapped, taps for {C},
+and triggers 1 life on each upkeep -- but ONLY if you control three or
+fewer lands at that point. It has a unique entry replacement: when a
+Sheltered Valley would enter the battlefield, you sacrifice each OTHER
+permanent named Sheltered Valley you control, then the new one enters.
+This is a "singleton in play" rule -- you can run multiple copies in
+your deck, but only one can exist on the battlefield at any time.
+
+The card was designed as a small early-game lifegain engine for slow
+manabases. The "three or fewer lands" condition means the Valley
+actively rewards being behind on lands; once you ramp past three lands,
+the lifegain switches off. This is the opposite of how most modern
+lifegain lands work (which scale with lands or pay a small bonus at any
+point) -- Sheltered Valley specifically catches up slow draws.
+
+In modern Commander where 5-7+ lands are routine by mid-game, the
+lifegain clause is dead text after turn 3-4. The land remains useful
+purely as a colorless source, but its on-paper upside is largely lost
+once your manabase develops.
+
+Key strengths:
+  * Enters untapped, taps for {C} -- a fair colorless source.
+  * Recurring 1-life-per-upkeep trigger during the early game (turns
+    1-3, before you typically reach 4 lands).
+  * Colorless: any deck can run it.
+  * Triggers lifegain payoffs (Soul Sisters, Vito, Karlov of the Ghost
+    Council, Heliod, Sun-Crowned) -- but only while you're at three or
+    fewer lands.
+
+Mechanical drawbacks:
+  * Lifegain shuts off once you reach four lands -- usually after turn
+    3-4 in a modern Commander deck.
+  * "Singleton in play" rule means redundant copies in hand are dead
+    until the on-board copy is destroyed.
+  * Taps only for colorless.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sheltered Valley has a narrow home in Commander. The three-or-fewer-lands
+condition limits the lifegain to the first few turns of the game, after
+which the land becomes a vanilla colorless source. In a slow,
+mana-light lifegain shell -- Karlov of the Ghost Council, Oloro, Ageless
+Ascetic, Trostani, Selesnya's Voice -- the early triggers can stack
+small lifegain payoffs (Soul Warden, Ajani's Welcome, Karlov's growth)
+before your manabase eclipses the threshold.
+
+In modern Commander, lifegain decks have many more efficient triggers
+(Soul Warden, Soul's Attendant, Cleric tribal, Bolas's Citadel-adjacent
+lifegain rocks) and full manabases rapidly. The Valley's lifegain
+clause turns off precisely when other lifegain payoffs scale up. As a
+strictly mana-fixing land, an untapped colorless source is fine but
+nothing special -- comparable to a basic Wastes with a small early
+lifegain bonus.
+
+Outside lifegain payoffs, the Valley is genuinely a mediocre land --
+colorless-only and easily replaced by Wastes or a utility colorless
+land. The unique "singleton in play" replacement effect means you cannot
+get multiple Valleys triggering at once.
+
+CONCLUSION
+----------
+Sheltered Valley is a small early-game lifegain trigger attached to a
+colorless land slot. The 1-life-per-upkeep trigger only fires while you
+control three or fewer lands, which restricts the payoff to the opening
+turns of the game. A niche flavor pick for very slow lifegain shells;
+otherwise outclassed by modern lifegain lands and dual lands.
+
+Sources
+-------
+  * Scryfall, Sheltered Valley:
+    https://scryfall.com/search?q=%21%22Sheltered+Valley%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

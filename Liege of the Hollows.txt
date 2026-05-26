@@ -1,0 +1,83 @@
+LIEGE OF THE HOLLOWS
+====================
+
+CARD DETAILS
+------------
+Name:        Liege of the Hollows
+Mana Cost:   {2}{G}{G}
+Type:        Creature — Spirit
+Oracle Text: When this creature dies, each player may pay any amount of mana. Then each player creates a number of 1/1 green Squirrel creature tokens equal to the amount of mana they paid this way.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Liege of the Hollows is a four-mana ({2}{G}{G}) green Spirit whose
+death distributes Squirrel tokens to each player based on how much
+mana they each chose to pay. The "each player may pay" structure is
+symmetric, but in practice the controller of the Liege gets first
+choice and can pay the maximum, and other players have to decide
+whether to spend their own mana to keep up.
+
+The card is iconic among Squirrel tribal players because it's one of the
+few cards that explicitly creates 1/1 green Squirrel tokens. With
+Chatterfang, Squirrel General as a commander (or other Squirrel tribal
+payoffs), the tokens become real threats with anthems, multipliers, or
+death triggers stacked on.
+
+Key strengths:
+  * Death trigger guarantees value -- you'll get some Squirrels even on
+    a sweeper.
+  * Four-mana cost is reasonable for a body plus a death payoff.
+  * Squirrel tribal payoffs (Chatterfang, Squirrel Sovereign, Earl of
+    Squirrel) compound the value.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents also get Squirrels, which can matter in
+    aggressive metas.
+  * Requires Liege to die to trigger; doesn't help if it's exiled or
+    bounced.
+  * The mana-paid clause means the opponent's Squirrel count scales
+    with their open mana, so a wide-open opponent can match you.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Liege of the Hollows is a near-mandatory inclusion in Chatterfang,
+Squirrel General Commander decks. Chatterfang creates an extra Squirrel
+token whenever you create a creature token, doubling Liege's output for
+you. With Chatterfang plus Doubling Season plus Liege of the Hollows
+dying, you get massive Squirrel armies. Pair with a free sacrifice
+outlet (Phyrexian Altar, Ashnod's Altar) and you have an infinite-Squirrel
+combo engine.
+
+It also fits in token-doubling green decks (Doubling Season, Parallel
+Lives, Anointed Procession via white splash), in green sacrifice shells,
+and as a flavor Squirrel-tribal piece. The "everyone gets Squirrels"
+clause makes it a political card in casual multiplayer -- everyone gets
+chump-blockers and a small army.
+
+In cEDH it has no role -- a four-mana setup body that needs to die
+before doing anything meaningful is too slow.
+
+CONCLUSION
+----------
+Liege of the Hollows is a beloved Squirrel-tribal Reserved List Spirit
+that anchors Chatterfang and Earl of Squirrel-themed Commander builds.
+Its political "everyone gets Squirrels" clause and tribal payoff
+synergies make it a thematic centerpiece. Niche but iconic.
+
+Sources
+-------
+  * Scryfall, Liege of the Hollows:
+    https://scryfall.com/search?q=%21%22Liege+of+the+Hollows%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

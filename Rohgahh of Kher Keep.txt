@@ -1,0 +1,102 @@
+ROHGAHH OF KHER KEEP
+====================
+
+CARD DETAILS
+------------
+Name:        Rohgahh of Kher Keep
+Mana Cost:   {2}{B}{B}{R}{R}
+Type:        Legendary Creature — Kobold
+Oracle Text: At the beginning of your upkeep, you may pay {R}{R}{R}. If you don't, tap Rohgahh and all creatures named Kobolds of Kher Keep, then an opponent gains control of them.
+             Creatures you control named Kobolds of Kher Keep get +2/+2.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rohgahh of Kher Keep is a six-mana 4/4 Rakdos (red/black) legendary Kobold
+with a punishing upkeep cost: each turn you must pay {R}{R}{R} or tap Rohgahh
+and every creature named "Kobolds of Kher Keep" you control, then hand all of
+them over to an opponent. His static buff only pumps creatures named "Kobolds
+of Kher Keep" specifically (+2/+2) -- not Kobolds generally, just that one
+named card. This is an unusually narrow lord effect.
+
+The Kobold tribe is essentially a Legends-set joke: Kobolds (Crookshank
+Kobolds, Crimson Kobolds, Kobolds of Kher Keep) cost zero mana to cast and
+are 0/1 vanilla creatures, plus a few utility Kobolds (Kobold Drill Sergeant,
+Kobold Overlord, Kobold Taskmaster). The "tribe" exists primarily for combo
+and casual archetypes -- decks that drop seven free 0/1s on turn one and
+swing for nothing.
+
+Because Rohgahh's pump is restricted to creatures actually named "Kobolds of
+Kher Keep," only that single 0/1 free Kobold benefits from his anthem (other
+named Kobolds like Crookshank or Crimson Kobolds get nothing). With a full
+playset deployed plus Kobold Taskmaster, Coat of Arms or Door of Destinies,
+the Kher Keep tokens swing as 2/3s with broader anthem support stacked on.
+Note also that the failure penalty -- giving Rohgahh AND all your Kobolds of
+Kher Keep to an opponent -- is unique and brutal: missing the {R}{R}{R} tax
+literally hands your board to a rival.
+
+Key strengths:
+  * One of the very few Kobold-specific lords printed.
+  * 4/4 body for six mana is on-rate for the era.
+  * Rakdos identity opens up sacrifice and reanimation themes.
+
+Mechanical drawbacks:
+  * {R}{R}{R} upkeep tax indefinitely -- ties up triple-red every turn.
+  * Six mana ({2}{B}{B}{R}{R}) with double-black AND double-red is a hard
+    casting cost outside a dedicated Rakdos manabase.
+  * Anthem only buffs creatures named "Kobolds of Kher Keep," not Kobolds
+    in general -- a vastly narrower payoff than a true tribal lord.
+  * Failure to pay upkeep gives Rohgahh and all your Kher Keep Kobolds to
+    an opponent, not merely sacrificing them -- catastrophic tempo swing.
+  * Useless without specifically Kobolds of Kher Keep on the battlefield.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rohgahh is essentially a tribal-flavor card and a curiosity. As a Commander,
+he leads a Kobold-tribal Rakdos deck -- a deeply janky but real archetype.
+The deck wins by deploying free 0/1 Kobolds (Crookshank, Crimson, Kobolds
+of Kher Keep), pumping them with general Kobold lords (Kobold Taskmaster),
+Coat of Arms, Door of Destinies, and swinging in. Rohgahh himself only
+buffs the Kher Keep variants, so the broader tribal payoffs come from other
+cards in the deck.
+
+The {R}{R}{R} upkeep is genuinely punishing in a Rakdos shell -- you need
+six mana to deploy him and three red mana every subsequent turn just to
+keep him AND your Kher Keep Kobolds from defecting to an opponent. In
+multiplayer Commander where the threat of giving creatures away is even
+more lopsided, missing a single upkeep can effectively end the game.
+
+In the 99 of other decks, Rohgahh only makes sense in Prossh, Skyraider of
+Kher decks (Jund Kobold tribal) -- and even there, Prossh's own tokens are
+the main payoff and Rohgahh's narrow anthem rarely earns its slot. Some
+lists include him for flavor; many do not.
+
+Modern alternatives for Rakdos aggro lord effects (Krenko, Mob Boss for
+Goblins; Edgar Markov for Vampires; Lord of the Accursed for Zombies) are
+all far stronger. Rohgahh is unique only in his tribe.
+
+CONCLUSION
+----------
+Rohgahh of Kher Keep is a Kobold tribal curio, legal in Commander, with a
+narrow home in dedicated Kobold builds (often paired with Prossh as
+Commander). The {R}{R}{R} upkeep-or-give-them-away clause and the anthem
+restricted to creatures named "Kobolds of Kher Keep" make him far weaker
+than a generic tribal lord. Outside of Kobold theme decks he is essentially
+unplayable -- a collection or flavor pick.
+
+Sources
+-------
+  * Scryfall, Rohgahh of Kher Keep:
+    https://scryfall.com/search?q=%21%22Rohgahh%20of%20Kher%20Keep%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

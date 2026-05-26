@@ -1,0 +1,101 @@
+HALLS OF MIST
+=============
+
+CARD DETAILS
+------------
+Name:        Halls of Mist
+Mana Cost:   --
+Type:        Land
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Creatures that attacked during their controller's last turn can't attack.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Halls of Mist is a free-to-cast Land with cumulative upkeep {1} that prevents
+any creature that attacked on its controller's previous turn from attacking
+again. The effect is symmetric -- your own attackers also can't attack the
+turn after they swing -- but in practice it functions as a hard "no repeat
+attacks" lock across the entire battlefield.
+
+The rules are stark: creatures that attacked last turn simply can't attack,
+full stop. There's no tax to pay, no way to push through with extra mana.
+This is much more powerful than the original Ice Age printing's tap-tax
+wording -- modern oracle turns Halls of Mist into a true attack lock that
+roughly halves everyone's offensive tempo. Aggressive decks effectively
+have to commit only half of their creatures per swing, or rotate batches of
+attackers turn over turn.
+
+Because it's a Land, Halls of Mist doesn't cost you a card slot in your mana
+curve. You play it instead of a basic and it occupies a land drop. It also
+sidesteps enchantment hate entirely -- only land destruction or non-color-
+specific removal answers it.
+
+Key strengths:
+  * Hard attack lock for any creature that just swung -- no opt-out.
+  * Free entry on a land drop; no mana investment to cast.
+  * Immune to enchantment removal (Naturalize, Disenchant); only land
+    destruction or universal answers (Vandalblast, Karn Liberated) hit it.
+  * Pairs catastrophically with Solemnity, which prevents age counters from
+    accruing and turns the cumulative upkeep off entirely.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {1} adds an escalating colorless tax every turn:
+    {1}, {2}, {3}, {4} ... eventually unsustainable without a Solemnity-
+    style lock.
+  * Symmetric -- your own attackers also miss their follow-up swing.
+  * Doesn't stop the first attack from any given creature, only the second.
+  * Doesn't stop creatures that haven't attacked (fresh deployments, hasty
+    creatures the first turn they hit, etc.).
+  * Eats a land slot; doesn't tap for mana.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Halls of Mist is a real piece in dedicated pillow-fort, stax, or "go-tall"
+Commander shells that want to slow the table's offensive engine without
+losing a card slot. Because it's a colorless land, it slots into any deck
+regardless of color identity, which is a major advantage over enchantment-
+based attack hate like Propaganda or Ghostly Prison.
+
+The standout combo is with Solemnity: Solemnity prevents age counters from
+accruing on Halls of Mist, so the cumulative upkeep never triggers and the
+attack lock stays on indefinitely for free. In a Solemnity / Phyrexian
+Unlife / Glacial Chasm shell, Halls of Mist becomes a permanent half-board
+attack denial. Decree of Silence-style locks deepen the position further.
+
+Without Solemnity, the cumulative upkeep grinds the controller out within
+4-5 turns, but those 4-5 turns of half-attack denial may be enough to
+stabilize and pivot to a wincon. In a slow control build, Halls of Mist is
+a stalling tool that buys time at low resource cost.
+
+Compared to other attack hosers -- Propaganda, Ghostly Prison, Crawlspace,
+No Mercy -- Halls of Mist is unique in that it works against everything
+(every color, every creature type) and doesn't ask the attacker to pay
+anything. It also stacks with those cards, layering multiple attack
+denials in the same shell.
+
+CONCLUSION
+----------
+Halls of Mist is an underrated colorless attack lock on a land slot. Its
+modern oracle text makes it a hard "can't attack twice in a row" effect,
+which is stronger than the original tap-tax design. Best paired with
+Solemnity to skip the cumulative upkeep entirely; respectable as a temporary
+stall tool even without that combo. A genuine sleeper pick for pillow-fort
+and stax Commander.
+
+Sources
+-------
+  * Scryfall, Halls of Mist:
+    https://scryfall.com/search?q=%21%22Halls+of+Mist%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

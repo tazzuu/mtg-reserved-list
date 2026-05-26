@@ -1,0 +1,92 @@
+LURKER
+======
+
+CARD DETAILS
+------------
+Name:        Lurker
+Mana Cost:   {2}{G}
+Type:        Creature — Beast
+Oracle Text: This creature can't be the target of spells unless it attacked or blocked this turn.
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lurker is a three-mana green Beast with a conditional self-targeting
+immunity: spells cannot target it unless it has already attacked or blocked
+during the current turn. In effect, Lurker is a hexproof creature against
+spells while it is "lurking" -- and only loses its protection once it
+commits to combat that turn.
+
+This is a defensive utility creature with a built-in survival switch. So
+long as Lurker stays out of combat, opposing spot removal (Path to Exile,
+Swords to Plowshares, Doom Blade, Lightning Bolt) cannot target it. The
+moment it attacks or blocks, however, it is fully targetable for the rest
+of that turn. The protection resets next turn -- if it does not attack or
+block, it becomes untargetable again.
+
+Note the wording: "spells" only. Targeted abilities (activated or triggered)
+can still touch Lurker. So Vraska's -3, a Liliana's edict-style targeted
+sacrifice from an ability, or a Walking Ballista ping (which is an activated
+ability) can all hit Lurker regardless. That is a notable narrowing compared
+to true hexproof.
+
+Key strengths:
+  * Self-protection from spells while not in combat -- dodges most spot
+    removal.
+  * Three-mana cost for a hexproof-ish green Beast is reasonable rate.
+  * The "attacked or blocked this turn" condition resets each turn, so a
+    Lurker that just attacks-and-survives goes back to safe state next turn.
+
+Mechanical drawbacks:
+  * Protects itself only -- does nothing for the rest of the team.
+  * Only blocks spells, not abilities -- Walking Ballista, Cabal Therapy-
+    style activated discard, and many planeswalker ultimates still hit it.
+  * Once it attacks or blocks, it is wide open for the remainder of that
+    turn.
+  * Vanilla body (small stat line in the original printing) with no
+    offensive keywords means it is not a strong attacker on its own.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lurker has aged poorly. Modern legal options give equivalent or stronger
+protection at lower or comparable cost:
+
+  * True hexproof creatures (Slippery Bogle, Witchstalker Frenzy targets,
+    Sylvan Tutor's hand of green hexproof creatures) ignore even abilities,
+    not just spells.
+  * Asceticism ({3}{G}{G}) grants the whole team hexproof.
+  * Lightning Greaves and Swiftfoot Boots provide repeatable hexproof/
+    shroud as equipment.
+  * Vines of Vastwood / Tamiyo's Safekeeping give targeted protection at
+    instant speed.
+
+In green specifically, Lurker has historical interest as one of the earliest
+"conditional hexproof" creatures, but green has access to so many cleaner
+protection effects that a 1990s template is rarely chosen. A toolbox or
+defensive green deck might find a slot for it, but Asceticism out of any
+green shell or Lightning Greaves in any color is generally superior.
+
+CONCLUSION
+----------
+Lurker is a niche, conditional self-protection Beast from The Dark. It has
+nostalgic and Reserved List value but is outclassed by cleaner, more durable
+protection effects -- both for the individual creature and for the team.
+Flavor pick at best.
+
+Sources
+-------
+  * Scryfall, Lurker (The Dark):
+    https://scryfall.com/search?q=%21%22Lurker%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

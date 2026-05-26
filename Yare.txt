@@ -1,0 +1,111 @@
+YARE
+====
+
+CARD DETAILS
+------------
+Name:        Yare
+Mana Cost:   {2}{W}
+Type:        Instant
+Oracle Text: Target creature defending player controls gets +3/+0 until end of turn. That creature can block up to two additional creatures this turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Yare is a three-mana white instant cast during another player's combat
+that buffs a defending creature and lets it block additional attackers.
+The targeted creature must be one the defending player controls -- so
+Yare is cast in response to an attack at someone else (or by you on your
+own defensive turn), and the chosen creature is given +3/+0 until end of
+turn plus the ability to block up to two additional creatures this turn.
+
+In effect Yare turns one of the defender's blockers into a three-way
+blocker with a meaningful power boost. A 2/2 becomes a 5/2 that can soak
+up three attackers at once. Used on your own creature during an attack
+into you, it cleans up a wide alpha-strike with a single blocker. Used
+on an ally's creature during an attack into them, it functions as a
+"hand the ally a sweeper" political tool in Commander.
+
+The card is one of white's earliest multi-block enablers, sitting in
+the same niche as later effects like Master Decoy variants, Saving
+Grace and (much later) Finest Hour-adjacent multi-block tricks. Unlike
+Fog, it does not prevent damage but instead lets blocking math actually
+work in the defender's favor.
+
+Key strengths:
+  * Multi-block enabler at instant speed: one creature blocks up to
+    three attackers in a single combat.
+  * +3/+0 buff is substantial, often turning a 2/2 blocker into a
+    favorable trade against multiple attackers.
+  * Targets a creature the defending player controls -- can be used on
+    your own creatures defensively or on another player's defenders
+    politically to disrupt a third party's attack.
+  * Instant speed, surprise value during combat.
+
+Mechanical drawbacks:
+  * Only +3/+0 (no toughness boost), so a single attacker can still
+    kill the buffed blocker through damage.
+  * Three mana for a single-creature combat trick is a steep rate; one-
+    mana tricks (Mother of Runes, Apostle's Blessing) are more
+    efficient against single threats.
+  * Useless outside of combat -- specifically, outside of a combat
+    step where someone is attacking the targeted creature's
+    controller.
+  * Cannot save the blocker from board wipes, exile removal, or
+    edicts.
+  * Political-tool aspect can be a downside: handing another player a
+    great block makes you the next target.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Yare is a niche political combat trick for white-based
+decks that care about defensive multiblocks or about helping (or
+manipulating) a teammate or opponent during combat. Commanders like
+Queen Marchesa (politics), Akroma, Vision of Ixidor (combat tricks),
+or any white control / pillow-fort build can use Yare to break up an
+opponent's alpha-strike against a third player or to defend
+themselves with a single deathtouch / first-strike blocker.
+
+Compared to legal alternatives:
+
+  * Master Warcraft ({1}{R}{W}{U}): choose attackers AND blockers,
+    much more powerful but much more colored.
+  * Mass Calcify-style Fog effects: prevent all combat damage rather
+    than redirecting blocking.
+  * Settle the Wreckage ({2}{W}{W}): exile attacking creatures
+    instead of multi-blocking them, strictly better in many
+    situations.
+  * Goblin Trenches / blocker-token generators: produce extra
+    blockers rather than buffing one.
+
+Yare's main edge is being a single-card political swing at instant
+speed: redirecting a 3-attacker swing into one chump multiblock can
+end a player's offensive turn and shift the table. In dedicated
+politics decks it has a real role; elsewhere it is outclassed by
+more general-purpose combat tricks and protection spells.
+
+CONCLUSION
+----------
+Yare is a three-mana white instant that gives a defending player's
+creature +3/+0 and the ability to block two additional attackers.
+A niche political and defensive trick for Commander, most at home in
+politics-flavored white decks where redirecting a third player's
+attack is worth a card. Outclassed by modern alternatives in most
+straightforward defensive roles; primarily a Reserved List nostalgia
+piece with situational utility.
+
+Sources
+-------
+  * Scryfall, Yare:
+    https://scryfall.com/search?q=%21%22Yare%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

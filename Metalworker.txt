@@ -1,0 +1,85 @@
+METALWORKER
+===========
+
+CARD DETAILS
+------------
+Name:        Metalworker
+Mana Cost:   {3}
+Type:        Artifact Creature — Construct
+Oracle Text: {T}: Reveal any number of artifact cards in your hand. Add {C}{C} for each card revealed this way.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Metalworker is a mana engine that converts artifact cards in your hand into
+colorless mana, two mana per card. The current Oracle reads "{T}: Reveal any
+number of artifact cards in your hand. Add {C}{C} for each card revealed this
+way," producing two mana per artifact revealed. The result is one of the most
+explosive mana producers ever printed in a colorless shell: a hand with four
+artifacts taps Metalworker for eight mana on turn three or four, enabling
+Mishra's Workshop-tier plays without the actual Workshop.
+
+The card is the engine of the Legacy "MUD" / "Stax" and Vintage "Shops" / "Forge-
+master" decks at various points, and is iconic in Commander artifact lists.
+Untapping Metalworker (Voltaic Key, Manifold Key, Clock of Omens, Unwinding
+Clock) trivially leads to triple-digit mana production.
+
+Key strengths:
+  * Best-in-slot colorless ramp in dense artifact decks.
+  * Scales linearly with hand size, so curve-out hands snowball immediately.
+  * Triggerless and instant-speed via the tap symbol -- only stops if removed.
+  * Colorless casting cost makes it splashable into any commander.
+
+Mechanical drawbacks:
+  * 1/2 body dies to almost anything: bolts, edicts, fight effects, sweepers.
+  * Summoning-sick on the turn it lands; no value until untap.
+  * Empty hand = zero mana. Top-decking Metalworker late is mediocre.
+  * Vulnerable to artifact-hate (Bane of Progress, Vandalblast) on the support
+    pieces as much as on itself.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Metalworker is an A-tier ramp piece in any deck that runs a high
+density of artifacts. The flagship homes are Urza, Lord High Artificer; Breya,
+Etherium Shaper; Daretti, Scrap Savant; Bosh, Iron Golem; Karn, Silver Golem;
+and any "Eldrazi tribal" or "Tron-style big mana" shell that needs to dump a
+colossal threat (Blightsteel Colossus, It That Betrays, Ulamog) onto the table
+early.
+
+The card is also a known cEDH staple in dedicated artifact-combo lines, where
+combining it with Staff of Domination, Voltaic Construct, or Rings of
+Brighthearth creates infinite-mana loops. Even outside combo, the sheer raw mana
+generation makes Metalworker a "must-answer" creature -- opponents who fail to
+remove it on the first untap step are usually conceding a huge tempo swing.
+
+The major friction point is the Reserved List itself: Metalworker has never
+been functionally reprinted at the same cost, and the closest analogues (Goblin
+Welder, Daretti's emblem) work differently. Copies are expensive and the
+original 1999 print is the only one. Despite this, Metalworker is one of the
+most-played Reserved List cards in Commander artifact strategies because there
+simply is no substitute at its rate.
+
+CONCLUSION
+----------
+Metalworker is among the most powerful Reserved List cards still in active
+Commander play. A {3}-cost mana engine that effectively doubles every artifact
+in your hand into colorless mana is format-warping in artifact decks, and the
+lack of any functional reprint means it remains uniquely valuable. Legal in
+Commander, vital to its decks, and a defining card of Urza's Destiny.
+
+Sources
+-------
+  * Scryfall, Metalworker:
+    https://scryfall.com/search?q=%21%22Metalworker%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

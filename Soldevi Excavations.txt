@@ -1,0 +1,94 @@
+SOLDEVI EXCAVATIONS
+===================
+
+CARD DETAILS
+------------
+Name:        Soldevi Excavations
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice an untapped Island instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {C}{U}.
+             {1}, {T}: Scry 1.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Soldevi Excavations is the blue member of the Alliances "ETB sacrifice a
+basic" land cycle. To enter, you must sacrifice an untapped Island --
+if you can't (or won't), the land is sent to the graveyard. Once in
+play, it taps for {C}{U} (one colorless and one blue, like the original
+Karoo cycle's two-color lands), and for {1} and a tap it performs a
+true scry 1.
+
+The trade is a tempo / card-investment hit for an upgraded land. The
+"untapped Island" clause is significant: you cannot land-drop Soldevi
+Excavations after tapping your Island for mana the same turn -- the
+Island must still be untapped when Excavations' replacement effect
+resolves. In exchange you get two mana from a single land plus a
+recurring scry engine.
+
+Key strengths:
+  * Net two mana ({C}{U}) from a single land drop, equivalent to the
+    Karoo cycle but on a Reserved-List blue land.
+  * Recurring true scry 1 from a land slot for {1}, {T}.
+  * Strong synergy with "top of library matters" effects -- Sensei's
+    Divining Top, Future Sight, Magus of the Future, Bolas's Citadel,
+    miracle cards, Vexing Sphinx.
+
+Mechanical drawbacks:
+  * ETB cost: requires sacrificing an untapped Island, a real
+    card-and-tempo investment. Without an Island in play (and untapped)
+    on the turn it enters, the land is lost.
+  * The scry costs {1} and the land's tap, so you cannot both produce
+    mana and scry from Excavations on the same turn.
+  * Sacrificing the Island means you trade a basic land for a slightly
+    better one -- minus-one land on the battlefield until the next
+    land drop.
+  * No color fixing beyond mono-blue; the colorless half doesn't help
+    splashes.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Soldevi Excavations has a niche in blue Commander decks that care about
+the top of the library, and a broader appeal for any mono-blue or
+heavy-blue deck that wants modest, repeatable card filtering from a
+land slot. Sensei's Divining Top, Future Sight, Magus of the Future,
+Bolas's Citadel, Yuriko, the Tiger's Shadow, and miracle-style decks
+all benefit from cheap, repeatable scry.
+
+The two-for-one mana is comparable to Lonely Sandbar / Halimar Depths
+in spirit, but Excavations grants the mana every turn rather than as a
+one-shot. The Karoo-style replacement, however, means a tempo loss --
+modern blue decks often prefer Halimar Depths (scry-3-on-ETB without
+sacrificing a basic) or fast-mana fixing lands.
+
+In a dedicated top-of-library deck Excavations earns a slot; in
+generic mono-blue Commander it competes with cheaper, faster scry
+lands and utility lands. It is a flavor and pet pick more often than
+a power one.
+
+CONCLUSION
+----------
+Soldevi Excavations is a niche blue utility land that taps for {C}{U}
+and provides recurring scry 1 at the cost of sacrificing an untapped
+Island on entry. The ETB cost makes it a real tempo investment, but
+the two-mana production plus repeatable scry has a home in
+top-of-library decks. Modern alternatives outclass it for raw power,
+leaving Excavations a flavor pick for blue Reserved-List enthusiasts.
+
+Sources
+-------
+  * Scryfall, Soldevi Excavations:
+    https://scryfall.com/search?q=%21%22Soldevi+Excavations%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

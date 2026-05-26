@@ -1,0 +1,104 @@
+BLACK LOTUS
+===========
+
+CARD DETAILS
+------------
+Name:        Black Lotus
+Mana Cost:   {0}
+Type:        Artifact
+Oracle Text: {T}, Sacrifice this artifact: Add three mana of any one color.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Black Lotus is widely regarded as the most powerful card ever printed in Magic:
+The Gathering. It costs zero mana to cast, enters the battlefield as an
+artifact, and -- on the same turn it is played -- can be sacrificed for three
+mana of a single chosen color.
+
+The combination of three properties makes this card singular:
+  1. It is free to cast. Most "ritual" effects (Dark Ritual, Seething Song,
+     Cabal Ritual) require you to pay something first, so they net only one or
+     two mana. Lotus *nets* three mana in a single turn from a single card with
+     no upfront investment.
+  2. It is an artifact, so it interacts with every artifact-recursion engine
+     (Goblin Welder, Daretti, Academy Ruins, Memnarch), every artifact-payoff
+     (Affinity, Cranial Plating, Karn), and every artifact tutor (Trinket Mage
+     can't grab it because its converted mana cost is 0, but Tinker, Inventors'
+     Fair-style tutors, and Reshape can).
+  3. It produces all of its mana in one color. Where Lion's Eye Diamond produces
+     three of a chosen color at instant speed but only at the cost of your
+     hand, Lotus does so with no hand-discard requirement.
+
+Key strengths:
+  * The single most efficient "fast mana" source in the game's history.
+  * Enables explosive turn-one plays: a turn-one Lotus into a turn-one Yawgmoth's
+    Bargain, Necropotence, or any 3-mana planeswalker is iconic for a reason.
+  * As an artifact, sacrifices feed Krark-Clan Ironworks, Goblin Welder loops,
+    Daretti's recursion, and so on.
+
+Mechanical drawbacks: essentially none. The only "cost" is that Lotus sacrifices
+itself when used, so it is single-use unless you recur it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+  * cEDH:      BANNED (as in Commander generally).
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+"Is Black Lotus viable?" splits, as with Ancestral Recall, into two questions:
+
+1) Is it powerful enough to see play if legal?
+   Yes -- catastrophically so. In Commander, where most decks deploy a 3- to
+   5-CMC commander on turn 3-5, a turn-one Black Lotus enables turn-one
+   commanders, turn-one Sol Ring + Mana Crypt + Lotus opens that lead straight
+   into a turn-two combo, and any deck running Lotus has a strict mana advantage
+   over decks that don't. cEDH would warp around it immediately. The closest
+   legal analogues -- Lotus Petal (one mana of any color, one shot), Mana Vault
+   ({3} on the next untap step, then you eat 1 damage per turn), and Lotus Bloom
+   (suspend three) -- all pay real costs (color, time, or damage) that Lotus
+   doesn't.
+
+2) Is it legal or available?
+   No. Lotus is banned in Commander, banned in Legacy, restricted to one in
+   Vintage, and on the Reserved List. It is also the single most expensive card
+   in MTG history -- Alpha copies have sold for over $500,000 in graded
+   condition, and Unlimited copies routinely transact above $10,000. The
+   Vintage Masters digital reprint exists for Magic Online Vintage but is not
+   physical.
+
+VIABILITY IN OTHER FORMATS
+--------------------------
+  * cEDH: banned. Would be format-defining if unbanned.
+  * Vintage: restricted; an auto-include in any restricted-list-tier deck. The
+    one-copy restriction is exactly what stops it from breaking the format.
+  * Legacy: banned, would be banned again the moment it was unbanned.
+  * Casual Commander: most groups would house-ban it on sight even if the RC
+    unbanned it, because of the price barrier alone.
+
+CONCLUSION
+----------
+Black Lotus is the platonic ideal of a "broken" Magic card: zero-cost,
+three-mana, any-color, on an artifact body that interacts with every recursion
+engine in the game. It is also unequivocally not viable in any sanctioned
+Commander game -- banned by rule, gated by Reserved List, and gated again by
+price. For the *feel* of Lotus in a Commander deck, the closest legal analogues
+are Lotus Petal (one mana for one card, but free), Lion's Eye Diamond (three
+mana, but discard your hand), and Jeweled Lotus (three mana but only for
+casting your commander -- and itself banned in 2024).
+
+Sources
+-------
+  * Scryfall, Black Lotus (Vintage Masters):
+    https://scryfall.com/search?q=%21%22Black+Lotus%22+s%3Avma
+  * Scryfall, Black Lotus (Unlimited):
+    https://scryfall.com/search?q=%21%22Black+Lotus%22+s%3A2ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

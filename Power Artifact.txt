@@ -1,0 +1,92 @@
+POWER ARTIFACT
+==============
+
+CARD DETAILS
+------------
+Name:        Power Artifact
+Mana Cost:   {U}{U}
+Type:        Enchantment — Aura
+Oracle Text: Enchant artifact
+             Enchanted artifact's activated abilities cost {2} less to activate. This effect can't reduce the mana in that cost to less than one mana.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Power Artifact is one of the most infamous combo enablers in Magic's
+history. It is a two-mana Aura that enchants an artifact and reduces
+the cost of that artifact's activated abilities by {2}, with the
+floor restriction that activation costs cannot be reduced below one
+mana.
+
+The famous combo is Power Artifact + Basalt Monolith (or + Grim Monolith).
+Basalt Monolith taps for {C}{C}{C} and has an untap cost of {3}. With
+Power Artifact attached, the untap cost is reduced to {1}. Tap Basalt
+Monolith for {C}{C}{C}, pay {1} to untap, net {C}{C}. Repeat indefinitely
+for infinite colorless mana. This is one of the cleanest infinite-mana
+loops in Magic, and it has been a centerpiece of blue-color combo decks
+since the Antiquities era.
+
+Other targets: Grim Monolith (taps for {C}{C}{C}, untap is {4}, reduced
+to {2}; tap for {C}{C}{C}, untap for {2}, net {C}{C} infinitely);
+Voltaic Construct + Power Artifact + Mana Vault chains; Pemmin's Aura
++ similar mana rocks. Any artifact with an activated ability that can
+recoup more mana than the reduced cost generates infinite mana.
+
+Key strengths:
+  * Two-mana enabler for infinite-mana combos with Basalt Monolith,
+    Grim Monolith, and similar.
+  * Cheap blue-color combo piece.
+  * Universal -- applies to ANY artifact's activated abilities.
+  * Permanent Aura -- doesn't get used up.
+
+Mechanical drawbacks:
+  * Aura -- vulnerable to enchantment removal and to the enchanted
+    artifact being destroyed (Aura falls off).
+  * "Can't reduce below one mana" floor prevents some otherwise-free
+    loops.
+  * Requires a target artifact with appropriate activated abilities.
+  * Vulnerable to counterspells on the cast.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Power Artifact is a top-tier Reserved List Commander combo piece. In
+any blue-color deck running Basalt Monolith, Grim Monolith, or similar
+mana rocks, Power Artifact enables one of the cleanest infinite-mana
+combos in the format. Notable homes: Urza, Lord High Artificer (which
+itself generates mana from artifacts); Yawgmoth's Vile Offering shells;
+Niv-Mizzet, Parun; Talrand, Sky Summoner; and any Storm-themed deck.
+
+Compared to alternatives: Rings of Brighthearth (3 mana, copies activated
+abilities) provides a different infinite-mana angle. Isochron Scepter +
+Dramatic Reversal (with mana rocks) is a different infinite-mana loop.
+Power Artifact's specific Basalt Monolith / Grim Monolith combo is
+arguably the cheapest blue-color infinite-mana enabler in the format.
+
+Price: Reserved List Antiquities uncommon, typically high-three to low-
+four-figure dollars for played copies. Among the more valuable Reserved
+List combo enablers due to its specific role.
+
+CONCLUSION
+----------
+Power Artifact is one of the strongest Reserved List combo pieces in
+Commander, enabling infinite mana with Basalt Monolith or Grim Monolith
+for just two blue mana. In any blue-color combo or artifact deck, it is
+essentially an auto-include subject only to budget. Highly recommended
+for combo-oriented Commander builds.
+
+Sources
+-------
+  * Scryfall, Power Artifact:
+    https://scryfall.com/search?q=%21%22Power+Artifact%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

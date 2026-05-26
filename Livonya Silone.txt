@@ -1,0 +1,87 @@
+LIVONYA SILONE
+==============
+
+CARD DETAILS
+------------
+Name:        Livonya Silone
+Mana Cost:   {2}{R}{R}{G}{G}
+Type:        Legendary Creature — Human Warrior
+Oracle Text: First strike; legendary landwalk (This creature can't be blocked as long as defending player controls a legendary land.)
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Livonya Silone is a six-mana Gruul-color (red/green) legendary creature with
+first strike and legendary landwalk. Her color identity is just R/G -- the
+heavy {2}{R}{R}{G}{G} cost is double-pip in both colors but contains no
+white, so she is a Gruul commander, not Naya. The stat line (2/2 in original
+printing) is unimpressive for the cost, with first strike helping her trade
+up in combat and legendary landwalk providing a near-useless form of evasion.
+
+Legendary landwalk only matters against opponents who control a legendary
+land. In Commander, where most decks run a handful of legendary lands at
+most -- and many run zero -- this ability fires only situationally. Even
+when it does fire, it makes her unblockable for that opponent only; against
+opponents without legendary lands, she has no evasion at all.
+
+Her Gruul color identity in a Legends-era legendary is reasonably rare, and
+she can be used as a Commander herself, but the six-mana cost combined with
+the small body and conditional evasion makes her one of the least mechanically
+rewarding Reserved List legendary creatures.
+
+Key strengths:
+  * Two-color (Gruul) Commander identity in a set without many options.
+  * First strike helps her trade up against equal-sized creatures.
+  * Legendary landwalk is functional evasion when opponents do run legendary
+    lands.
+
+Mechanical drawbacks:
+  * Six-mana cost for a 2/2 is far below modern rate.
+  * Heavy double-pip-in-two-colors cost ({R}{R}{G}{G}) is hard to support.
+  * Legendary landwalk is contingent on opposing board state -- many decks
+    run no legendary lands.
+  * No card advantage, ramp, or protection built in.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Livonya Silone is playable as a Commander primarily for theme or for players
+who want a Reserved List face commander in Gruul colors. Mechanically, almost
+every modern Gruul legend outclasses her: Xenagos, God of Revels; Omnath,
+Locus of Rage; Grumgully, the Generous; Radha, Heart of Keld; Halana and
+Alena, Partners. Each provides more impact for less mana, or scaling value
+that Livonya simply does not offer.
+
+In the 99 of a deck she is essentially never run. Six mana for a 2/2 with
+conditional evasion is unjustifiable when the slot could hold a finisher
+like Etali, Primal Storm or a tribal lord that meaningfully changes the
+board.
+
+The most plausible home is a "legendary lands matter" brew that intentionally
+forces opponents to control legendary lands (via Vesuva copying a legendary
+land, or by gifting legendary lands through politics) to enable the landwalk.
+Even there, the deck is a casual project rather than a tuned build.
+
+CONCLUSION
+----------
+Livonya Silone is a flavor-and-theme pick: a Reserved List Gruul legend with
+modest abilities, a steep mana cost, and conditional evasion who can lead a
+quirky Commander deck but who is mechanically outclassed by virtually every
+modern alternative. Worth keeping if you have one for collection value or
+for a janky legendary-lands brew; not a card to chase for gameplay reasons.
+
+Sources
+-------
+  * Scryfall, Livonya Silone:
+    https://scryfall.com/search?q=%21%22Livonya%20Silone%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

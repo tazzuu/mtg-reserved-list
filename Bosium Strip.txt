@@ -1,0 +1,92 @@
+BOSIUM STRIP
+============
+
+CARD DETAILS
+------------
+Name:        Bosium Strip
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {3}, {T}: Until end of turn, you may cast instant and sorcery spells from the top of your graveyard. If a spell cast this way would be put into a graveyard, exile it instead.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bosium Strip is a Past-in-Flames-style recursion engine. Activate for {3}
+plus a tap, and until end of turn you may cast ANY instant or sorcery
+spells from the top of your graveyard. Each spell you replay is cast for
+its normal mana cost (or alternative cost), so it isn't "free" -- you pay
+both the activation and each spell's own cost. The replacement clause
+sends any spell cast this way to exile instead of back to the graveyard,
+so each card is a one-shot replay.
+
+You can only cast from the TOP of the graveyard at a given moment, so you
+need to sequence your yard (or use top-of-graveyard manipulation: Mortuary
+Mire effects, Volrath's Shapeshifter, etc.) to chain multiple spells in
+one activation -- although as each spell is exiled, the next-down card
+becomes the new top during the same turn, allowing chains to unfold
+naturally once the top spell is consumed.
+
+The activation cost is steep: three mana plus tap, plus each spell's own
+mana cost. To recast Brainstorm you spend {3} + {T} + {U} = four mana
+total. To recast Damnation you spend {3} + {T} + {2}{B}{B} = seven mana.
+Compare to The Reality Chip, Mizzix's Mastery, Past in Flames, Yawgmoth's
+Will, or even Charmbreaker Devils -- Bosium Strip is slow and small-bore
+by 2026 standards.
+
+Key strengths:
+  * Colorless, so it fits any deck.
+  * Lets you cast multiple instants/sorceries from the top of the graveyard
+    in a single turn, given enough mana and the right ordering.
+  * Doesn't require shuffle or self-mill -- the graveyard naturally fills.
+
+Mechanical drawbacks:
+  * Steep three-mana activation on top of each recast spell's mana cost.
+  * Spells cast this way are EXILED if they would go to the graveyard,
+    so each recur is one-shot -- no looping the same spell across turns.
+  * Only works on the TOP of the graveyard at the moment you cast, so
+    you need to sequence your yard or rely on incidental ordering.
+  * Once per turn only.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bosium Strip is a niche, flavorful spellslinger artifact. In a Mizzix of the
+Izmagnus, Veyran, Voice of Duality, or Kalamax, the Stormsire deck that
+wants every possible recursion outlet, the Strip is a fine, colorless,
+artifact-typed line of attack. Sequencing graveyard order via Crucible of
+Worlds, Sevinne's Reclamation, or self-mill makes it more reliable.
+
+The competition, though, is brutal. Past in Flames, Underworld Breach,
+Mizzix's Mastery, and Wildfire Eternal all do "replay your graveyard"
+better and faster -- and most of them flashback or replay without
+restricting you to the top card. Charmbreaker Devils provides a
+self-shuffling random recursion source. The Reality Chip, Magus of the
+Future, and Future Sight all interact with top-of-library plays for
+similar tempo.
+
+Bosium Strip's main appeal in 2026 is purely as a Reserved List collector
+piece and a deeply on-flavor inclusion for a Weatherlight-themed Commander
+deck (the Strip belonged to Hanna). It is not competitive.
+
+CONCLUSION
+----------
+Bosium Strip is a quaint old-frame recursion artifact with too many strings
+attached to compete with modern instant/sorcery recursion options. It earns
+a slot in flavor builds, Weatherlight tributes, or top-of-graveyard themed
+decks, but never in optimized lists. Reserved List curio.
+
+Sources
+-------
+  * Scryfall, Bosium Strip:
+    https://scryfall.com/search?q=%21%22Bosium+Strip%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

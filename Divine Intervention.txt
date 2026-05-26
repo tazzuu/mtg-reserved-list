@@ -1,0 +1,94 @@
+DIVINE INTERVENTION
+===================
+
+CARD DETAILS
+------------
+Name:        Divine Intervention
+Mana Cost:   {6}{W}{W}
+Type:        Enchantment
+Oracle Text: This enchantment enters with two intervention counters on it.
+             At the beginning of your upkeep, remove an intervention counter from this enchantment.
+             When you remove the last intervention counter from this enchantment, the game is a draw.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Divine Intervention is the original "draw the game" enchantment. It enters
+with two counters, removes one per upkeep, and when the last counter is gone,
+the game ends in a draw -- not a win, not a loss, but a formal draw. The
+counter-removal triggers on YOUR upkeep, so after Divine Intervention enters,
+on your second-following upkeep (when the last counter is removed), the game
+draws.
+
+Functionally, this gives you a four-turn clock to a forced draw, assuming no
+one disrupts the enchantment. The clock is from when it resolves: it enters
+with two counters, your next upkeep removes one (one counter left), the
+following upkeep removes the second (zero counters; game draws). So roughly
+two of YOUR upkeeps pass before the draw triggers.
+
+Key strengths:
+  * One of very few cards in Magic that can force a draw rather than a loss.
+  * Removes the win condition from the game for everyone -- so if you're
+    losing, you can stall and "tie" rather than losing.
+  * Hard to interact with once it has resolved -- only enchantment removal
+    or counter manipulation stops it.
+
+Mechanical drawbacks:
+  * "Game is a draw" isn't a WIN -- it's a draw. For Swiss tournament play,
+    a draw is sometimes useful (avoiding a loss), but in Commander it
+    accomplishes nothing meaningful beyond annoying the table.
+  * Easily removed in the two upkeeps before resolution (Naturalize, Krosan
+    Grip, Anguished Unmaking, Disenchant).
+  * Counter-manipulation effects (Vampire Hexmage, Proliferate, etc.) can
+    speed it up or slow it down by your opponents.
+  * Eight mana with double-white is a very heavy investment for a
+    non-winning effect.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Divine Intervention sits in the unusual niche of "draw-the-game" cards
+alongside Oblivion Ring-and-friends... no, the actual peer cards are Time
+Stop, Final Fortune effects... no. The actual analogues are: Angel's Grace
+(prevent losing this turn, related but different), the cycle of "this turn
+is the last turn of the game" cards like Final Fortune. The only real
+forced-draw peer is Door to Nothingness's loss cousin or Approach of the
+Second Sun's "you win" effect. For a draw specifically, Divine Intervention
+is essentially unique.
+
+In Commander, drawing the game accomplishes very little. You don't win; you
+share a non-loss with the table. Some players use it as a "rage-quit" tool
+in a losing position to deny opponents the win, which is politically
+expensive and quickly tilts the pod. The card has cult appeal among
+old-school players who enjoy "weird wincons" and is a fun build-around for
+flavorful 93/94 brews.
+
+For a competitive draw-locking strategy, Glacial Chasm + Solitary Confinement
+or a Stax lock that prevents opponents from progressing is far more
+effective -- you're not winning, but you're also not letting anyone else
+win, which essentially produces the same outcome over time.
+
+CONCLUSION
+----------
+Divine Intervention is one of the most flavorful and bizarre cards in
+Magic's history, a sincere "you can't win, but neither can they" mechanic
+that has no direct modern peer. It is essentially useless competitively in
+Commander because drawing is no better than losing in most pod contexts, but
+it remains a cherished casual / flavor card for old-school enchantress and
+defensive decks. Reserved-List status keeps physical copies pricey.
+
+Sources
+-------
+  * Scryfall, Divine Intervention:
+    https://scryfall.com/search?q=%21%22Divine+Intervention%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

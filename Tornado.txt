@@ -1,0 +1,97 @@
+TORNADO
+=======
+
+CARD DETAILS
+------------
+Name:        Tornado
+Mana Cost:   {4}{G}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {G} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             {2}{G}, Pay 3 life for each velocity counter on this enchantment: Destroy target permanent and put a velocity counter on this enchantment. Activate only once each turn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tornado is a five-mana green enchantment ({4}{G}) with cumulative upkeep of
+{G} and a repeatable activated ability: for {2}{G} plus a life payment that
+escalates each use, destroy ANY target permanent (no nonland restriction).
+The first activation is cheap -- {2}{G} and no life payment, since there are
+no velocity counters yet -- but every subsequent activation costs three more
+life per existing velocity counter. The ability is limited to once per turn.
+
+The cumulative-upkeep clock interacts with the velocity-counter escalation
+in two ways: the longer Tornado stays on the field, the more green mana you
+pay each upkeep AND the more life each subsequent activation costs.
+Effectively the card is a queue of "destroy any permanent" charges that get
+progressively more expensive in life.
+
+Notable: because Tornado destroys ANY permanent, it is unusually flexible
+for a green card -- creatures, artifacts, enchantments, planeswalkers, and
+even lands are all legal targets. Green has very few "destroy any
+permanent" effects at this rate.
+
+Key strengths:
+  * Destroys ANY target permanent -- including lands and planeswalkers --
+    which is unusual for green.
+  * Repeatable removal, not a one-shot effect.
+  * First activation is cheap ({2}{G}, no life payment).
+  * Holdable: cast, wait for a worthwhile target, then activate.
+  * Solemnity (no counters can be put on permanents) shuts off cumulative
+    upkeep AND velocity counters, locking the activation cost at {2}{G} and
+    zero life forever.
+
+Mechanical drawbacks:
+  * Cumulative upkeep eats green mana each turn.
+  * Velocity counters make each subsequent activation cost three more life
+    -- 3, 6, 9, 12 life across consecutive uses.
+  * Once-per-turn activation rate caps the speed of the removal.
+  * Vulnerable to enchantment removal before any activation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tornado is a niche option in modern Commander. The Solemnity interaction
+is the headline: in a Solemnity shell, Tornado becomes a permanent
+"{2}{G}: destroy any target permanent, once per turn" engine with no life
+payment, no cumulative-upkeep cost, and no escalation. That is genuinely
+strong removal for a green deck.
+
+Without Solemnity, Tornado is below the bar versus modern green removal:
+Beast Within (three mana, destroy any permanent, gives opponent a 3/3
+Beast), Krosan Grip (two mana, no responses, artifact / enchantment),
+Force of Vigor (alt-cost free, two artifacts / enchantments), and the
+flexible Pongify-style Generous Gift. None of them have the cumulative
+upkeep or velocity-counter complications.
+
+Decks that build around counter-prevention or counter-removal -- Heliod,
+Sun-Crowned shells with Solemnity, Hapatra with -1/-1 counter themes,
+Atraxa with proliferate played in reverse -- can plausibly find a slot
+for Tornado as a recurring "destroy anything" engine.
+
+In cEDH, no role -- the format is far too fast to use enchantment-based
+removal that ramps in cost.
+
+CONCLUSION
+----------
+Tornado is a flexible, repeatable green "destroy any permanent" enchantment
+with cumulative upkeep and an escalating life-payment activation cost. In
+a Solemnity-equipped shell, it becomes a serious removal engine for green
+decks that otherwise lack flexible answers to creatures and lands. Outside
+that niche, it is outclassed by modern green removal at much lower cost.
+A flavorful build-around piece for the right deck.
+
+Sources
+-------
+  * Scryfall, Tornado:
+    https://scryfall.com/search?q=%21%22Tornado%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

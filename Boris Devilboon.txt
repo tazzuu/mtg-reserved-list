@@ -1,0 +1,87 @@
+BORIS DEVILBOON
+===============
+
+CARD DETAILS
+------------
+Name:        Boris Devilboon
+Mana Cost:   {3}{B}{R}
+Type:        Legendary Creature — Zombie Wizard
+Oracle Text: {2}{B}{R}, {T}: Create a 1/1 black and red Demon creature token named Minor Demon.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Boris Devilboon is a five-mana 2/2 Rakdos (black-red) legendary that taps to
+create 1/1 Demon tokens for four more mana per activation. The token rate is
+poor -- four mana for a 1/1 is wildly below the curve in any era -- but the
+fact that the tokens are Demons (a tribe with a small but real synergy
+ecosystem) is meaningful. They are also creature tokens that can be sacrificed,
+copied, or used as fuel for engines.
+
+The total cost is steep: five mana to cast Boris, then four mana per token.
+Most strict comparisons -- Goblin Token generators like Krenko, Mob Boss, or
+Goblin Rabblemaster, or Skeleton creature-token effects -- produce more for
+less. Where Boris pulls slight value is in the Demon subtype, which interacts
+with Liliana's Contract, Sifter of Skulls (well, that's an Eldrazi creator),
+Whip of Erebos shenanigans, or Demon-tribal commanders.
+
+Key strengths:
+  * Repeatable token generation; Boris never runs out of fuel as long as you
+    have mana.
+  * Tokens are Demons -- a relatively rare creature type with niche tribal
+    payoffs.
+  * Rakdos colors are good for sacrifice engines, aristocrat strategies, and
+    burn-based reach.
+  * Legendary, so eligible as a commander.
+
+Mechanical drawbacks:
+  * Four mana per 1/1 is a TERRIBLE rate.
+  * Boris himself is a fragile 2/2 with no evasion or protection.
+  * Tap ability means summoning sickness applies.
+  * Mana-sink without payoff is rarely worth a slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Boris Devilboon is a quirky, flavorful Demon-tribal commander option in the
+Rakdos color identity. Modern Commander has FAR better Demon commanders --
+Rakdos, Lord of Riots (free mana for big creatures); Kaalia of the Vast
+(reanimator-light); Liesa, Forgotten Archangel; Tergrid, God of Fright (not
+demon but Rakdos discard) -- and FAR better token producers (Krenko, Mob
+Boss; Skullclamp loops; Bitterblossom; Ophiomancer).
+
+Where Boris finds a sliver of relevance is in budget Demon-tribal builds, in
+93/94 / Old-School Rakdos lists where his unique status as a Demon-token
+generator on a legendary body is appreciated, and in flavor / nostalgia
+decks. Sacrifice synergy decks (Bastion of Remembrance, Pitiless Plunderer)
+can generate value off the tokens, but a Goblin Bombardment-Krenko core does
+the same thing far more efficiently.
+
+If you want the Demon-tribal feel, run Kaalia, Lord of the Pit, Reaper from
+the Abyss, Ob Nixilis, Unshackled, and Liliana's Contract. Boris is a
+flavorful sidekick, not an engine.
+
+CONCLUSION
+----------
+Boris Devilboon is a charming Legends rare with high flavor and low function.
+His Demon-token generation is too expensive to compete with modern token
+makers, but his unique status as one of the few Demon-token-producing
+legendary creatures gives him a home in casual flavor decks. Reserved-List
+status keeps prices firm but not exorbitant. Run him for the name and the
+art, not the rate.
+
+Sources
+-------
+  * Scryfall, Boris Devilboon:
+    https://scryfall.com/search?q=%21%22Boris+Devilboon%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

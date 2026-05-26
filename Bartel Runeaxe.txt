@@ -1,0 +1,96 @@
+BARTEL RUNEAXE
+==============
+
+CARD DETAILS
+------------
+Name:        Bartel Runeaxe
+Mana Cost:   {3}{B}{R}{G}
+Type:        Legendary Creature — Giant Warrior
+Oracle Text: Vigilance
+             Bartel Runeaxe can't be the target of Aura spells.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bartel Runeaxe is a six-mana ({3}{B}{R}{G}) Jund-colored legendary Giant
+Warrior with vigilance and a narrow "can't be the target of Aura spells"
+clause. The Aura-immunity protects him from hostile enchantment removal
+like Pacifism, Faith's Fetters, Imprisoned in the Moon, Song of the
+Dryads, Darksteel Mutation, and Lignify -- a small but real defensive
+upgrade in any pod where opponents lean on Aura-based prison effects.
+
+Vigilance is the headline keyword. The Jund (B/R/G) color identity gives
+him access to all three of Magic's deepest creature-based color pies, but
+the rate is the problem: at six mana he must compete with planeswalkers,
+finishers, and engine creatures across all three colors. Note that "can't
+be the target of Aura spells" only protects against Auras at the spell-
+casting stage; an opponent who somehow gets an Aura attached through other
+means (Aura recursion that doesn't target, Animate Dead-style enchantments)
+can still bypass the clause, though such interactions are rare.
+
+Key strengths:
+  * Vigilance plus a solid (printed 5/4) body makes him a reliable
+    attacker/blocker every turn.
+  * Aura-targeting immunity blanks Pacifism, Faith's Fetters, Imprisoned
+    in the Moon, Song of the Dryads, Lignify, Darksteel Mutation, and
+    similar prison Auras.
+  * Jund color identity is the deepest creature-color combination, giving
+    a Bartel-helmed deck access to ramp (green), removal (black), and
+    burn (red).
+  * Legendary; eligible as a commander.
+
+Mechanical drawbacks:
+  * Six mana for a vanilla-ish vigilant body is poor rate in 2026.
+  * Three-color casting cost ({B}{R}{G}) is restrictive on consistency.
+  * No protection against the major targeted removal spells (Swords to
+    Plowshares, Path to Exile, Doom Blade, Murder, Beast Within, Krosan
+    Grip), since those are not Auras.
+  * Vulnerable to all forms of sweeper, edict, and counterspell.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In 2026 Commander, Bartel Runeaxe is firmly a flavor pick. As a Jund
+commander he competes with Korvold, Fae-Cursed King; Prossh, Skyraider
+of Kher; Lord Windgrace; Karador (Abzan, not Jund, but similar slot);
+Yidris, Maelstrom Wielder; and dozens of newer Jund-color designs that
+bring keyword evasion, value engines, or tribal payoffs. Bartel offers
+none of those.
+
+The Aura-targeting immunity is real but unimpressive in a format dominated
+by destroy-target-creature, exile-target-creature, sweepers, and edicts.
+Modern Commander runs Wrath of God, Toxic Deluge, Damnation, Farewell,
+Cyclonic Rift, and Vandalblast -- none of which Bartel resists. The
+printed 5/4 with vigilance stat line is no longer remarkable for six
+mana.
+
+If you want a defensively-keyed Jund commander, Korvold (card advantage
+on death triggers), Vaevictis Asmadi, the Dire (high-impact attack
+trigger), or in the 99, Sigarda, Heron's Grace (hexproof for your team,
+in Selesnya) all do strictly more. Bartel could see play in a 93/94 Old
+School build, in an "all Legends legends" theme deck, or as a Norse-
+flavored 99 in Jund tribal Giants/Warriors lists.
+
+CONCLUSION
+----------
+Bartel Runeaxe is a competent but unremarkable Jund legend from Legends.
+His Aura-targeting immunity and vigilance are real but narrow benefits,
+and a vanilla-ish vigilant body for six mana is poor rate in modern
+Commander. Use him in flavor, 93/94, or theme builds; reach for stronger
+Jund commanders if you want to win games.
+
+Sources
+-------
+  * Scryfall, Bartel Runeaxe:
+    https://scryfall.com/search?q=%21%22Bartel+Runeaxe%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

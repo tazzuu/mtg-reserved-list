@@ -1,0 +1,102 @@
+CARRION
+=======
+
+CARD DETAILS
+------------
+Name:        Carrion
+Mana Cost:   {1}{B}{B}
+Type:        Instant
+Oracle Text: As an additional cost to cast this spell, sacrifice a creature.
+             Create X 0/1 black Insect creature tokens, where X is the sacrificed creature's power.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Carrion is a three-mana instant that converts a creature you sacrifice
+into a swarm of 0/1 black Insect tokens. Cast {1}{B}{B} with an
+additional sacrifice cost, and you create X 0/1 black Insect creature
+tokens where X equals the SACRIFICED creature's power. This is a
+token-generating "spawning swarm" effect, not a damage-based removal
+spell.
+
+The math is exciting in aristocrats and high-power-creature shells.
+Sacrifice a 4/4 to make four 0/1 Insects. Sacrifice a Craterhoof
+Behemoth (5/5 base, often boosted)-- five or more 0/1 tokens. Sacrifice
+a Ghalta, Primal Hunger (12/12) and you get twelve 0/1 Insects. The
+sacrificed creature is gone, but its power has been converted into a
+wide board of expendable 0/1 bodies.
+
+Being an instant matters: you can cast Carrion in response to a
+removal spell on your big creature, converting it into a token swarm
+just before it dies anyway. You can also cast it at the end of an
+opponent's turn to flood the board before your own turn.
+
+The tokens are tiny (0/1) but they are real creatures: they can be
+sacrificed for value, attack as a unblockable cloud against weak
+defenses, be pumped by anthems, or feed engines like Skullclamp,
+Phyrexian Altar, or Pitiless Plunderer.
+
+Key strengths:
+  * Instant speed, so it can convert a creature into tokens in response
+    to removal.
+  * Scales with the POWER of the sacrificed creature -- big creatures
+    create wide token swarms.
+  * Tokens are creatures, so they fuel sacrifice synergies, anthems,
+    and engines.
+  * Cheap base cost ({1}{B}{B}, three mana).
+
+Mechanical drawbacks:
+  * Requires a creature to sacrifice as an additional cost (no
+    alternative).
+  * Tokens are 0 power on their own -- a low-power sacrifice yields
+    nothing useful.
+  * 0/1 tokens die to almost any sweeper (Pyroclasm, Anger of the Gods).
+  * Not a removal spell -- does NOT damage opposing creatures.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Carrion is a niche token-generation tool for sacrifice-themed Commander
+decks built around high-power creatures. In a Korvold, Fae-Cursed King,
+Prossh, Skyraider of Kher, or Marchesa, the Black Rose shell, the cost
+of sacrificing a creature is already part of the gameplan -- Carrion
+turns that sacrifice into a wide board of fodder for further sacrifice
+engines, Skullclamp draws, or attacks.
+
+The scaling is the key. In an aristocrats deck with reanimated big
+creatures (Reanimate target a Worldspine Wurm into Carrion = 15 tokens),
+or in a Ghalta/Vorinclex/Avenger of Zendikar shell with massive power
+on the board, Carrion can flood the field. Compared to a typical token
+maker (Bitterblossom, Empty the Warrens), Carrion's scaling potential
+is higher but requires a big creature on the board to fuel it.
+
+The biggest competition is more efficient token producers and engines
+that don't require a sacrifice (Bitterblossom, Ophiomancer, Pawn of
+Ulamog, Pitiless Plunderer with sac outlets). Carrion's edge is its
+instant speed and its scaling: converting a doomed big creature into
+many bodies in response to removal is a unique line.
+
+CONCLUSION
+----------
+Carrion is a narrow but flavorful black instant token-maker. Best in
+aristocrats and sacrifice shells with access to high-power creatures
+to convert into swarms of tiny Insects. Reserved List status keeps it
+under-the-radar but the gameplay value is real for the right build --
+particularly Korvold, Prossh, Marchesa, and similar token-and-sacrifice
+synergy commanders.
+
+Sources
+-------
+  * Scryfall, Carrion:
+    https://scryfall.com/search?q=%21%22Carrion%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

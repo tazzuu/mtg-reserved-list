@@ -1,0 +1,103 @@
+CIRCLE OF DESPAIR
+=================
+
+CARD DETAILS
+------------
+Name:        Circle of Despair
+Mana Cost:   {1}{W}{B}
+Type:        Enchantment
+Oracle Text: {1}, Sacrifice a creature: The next time a source of your choice would deal damage to any target this turn, prevent that damage.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Circle of Despair is a three-mana Orzhov enchantment that functions like
+a repeatable, more flexible Circle of Protection. Each activation costs
+{1} plus a creature sacrifice, and prevents the next damage from a chosen
+source for the rest of the turn. Unlike traditional Circles of Protection
+(which target by color), Despair targets by source -- so it can prevent
+damage from colorless burn, artifact damage, planeswalker abilities,
+anything.
+
+The card has an additional flexibility built into the modern oracle: it
+prevents damage to ANY target, not just to you or your permanents. So
+you can save your own creature, save an opponent's creature you're
+trying to keep alive politically, save a planeswalker from a chump-block
+damage, save yourself from a player swing, or even redirect protection
+elsewhere at the table.
+
+The cost is heavy. Each activation requires sacrificing a creature in
+addition to one mana -- a real card-economy hit. Against a multi-source
+attack (a swarm of creatures), each activation only stops one source's
+damage AND eats one of your own creatures, so the Circle is brutal on
+your own board against wide boards. Against a single big source (a
+12/12 commander, a Lightning Bolt copied with Reverberate), the
+exchange is more reasonable.
+
+Key strengths:
+  * Source-based, not color-based -- handles colorless and combo damage.
+  * Protects ANY target -- creatures, planeswalkers, players, on either
+    side of the table, opening political plays.
+  * Cheap mana cost to activate ({1}), making the limiting factor the
+    creature sacrifice rather than mana.
+
+Mechanical drawbacks:
+  * Sacrifice cost: each activation eats one of your creatures, a real
+    card disadvantage.
+  * One source per activation -- multi-attacker swarms overwhelm it AND
+    drain your creature pool fast.
+  * Two-color cost ({W}{B}) restricts deck identity.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Circle of Despair is a niche pillowfort and sacrifice tool in Orzhov
+Commander decks. The repeatable damage prevention is strong against
+burn-based combos (Heartless Hidetsugu, Insurrection alpha strikes,
+Repercussion combos), but the creature-sacrifice cost makes it slow
+and expensive against typical aggro pressure. Compared to Ghostly
+Prison, Propaganda, or Sphere of Safety, the Circle prevents damage
+retail rather than wholesale -- and it costs a creature per activation.
+
+The best home is an aristocrats deck where sacrificing creatures is
+already the gameplan. Teysa, Orzhov Scion; Teysa Karlov; Korvold,
+Fae-Cursed King (in Mardu builds); or Athreos, God of Passage shells
+can fuel the Circle by sacrificing creature tokens or recurring
+creatures (Reassembling Skeleton, Bloodsoaked Champion, Gravecrawler).
+In a token deck with cheap fodder, each activation is essentially free.
+
+The flexibility to redirect protection to any target gives the Circle
+political value -- you can save a key opponent's creature to curry favor,
+or save your own commander, or both. In a long midgame, it acts as a
+recurring panic button so long as you have creatures to feed it.
+
+The card competes for slots with much stronger Orzhov defensive options:
+Ghostly Prison (taxes attackers wholesale), Smothering Tithe (turns
+opponent's draws into treasures), and Crested Sunmare (free horses on
+lifegain). Circle of Despair is more flexible per activation but slower
+in aggregate and more demanding on board resources.
+
+CONCLUSION
+----------
+Circle of Despair is a flexible but resource-hungry damage-prevention
+enchantment that finds a niche in Orzhov aristocrats or pillowfort
+Commander decks. The creature-sacrifice activation cost rewards
+sacrifice-themed shells where creatures are abundant. A Reserved List
+curiosity that retains real utility in the right build.
+
+Sources
+-------
+  * Scryfall, Circle of Despair:
+    https://scryfall.com/search?q=%21%22Circle+of+Despair%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

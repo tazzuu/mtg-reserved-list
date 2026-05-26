@@ -1,0 +1,91 @@
+THE TABERNACLE AT PENDRELL VALE
+==============================
+
+CARD DETAILS
+------------
+Name:        The Tabernacle at Pendrell Vale
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: All creatures have "At the beginning of your upkeep, destroy this creature unless you pay {1}."
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+The Tabernacle at Pendrell Vale is one of the most powerful and famously
+expensive cards in Magic. A legendary land with no mana ability, Tabernacle
+taxes every creature on the battlefield {1} per turn or that creature is
+destroyed. The effect is global, symmetric, and applies to every creature
+including tokens.
+
+The implications are profound. In any deck reliant on a wide board of small
+creatures (tokens, elf tribal, goblin tribal, weenie aggro), Tabernacle is a
+slow-motion death sentence: each turn the controller must pay {1} per
+creature, draining their mana pool. Against a board of 10 tokens, that's
+{10} per turn -- almost certainly more mana than the player has available.
+
+Tabernacle pairs viciously with land destruction (Strip Mine, Wasteland,
+Crucible of Worlds, Sinkhole, Armageddon), creature wipes (after a Tabernacle
+upkeep destroys most creatures, follow up with sweepers), and stax pieces
+(Winter Orb, Tangle Wire, Smokestack). It's a defining card of "Lands.dec"
+in Legacy and a foundation of stax/lands decks in Commander.
+
+Crucially, it does NOT tap for mana, so it competes with utility lands for
+slots. And the controller pays the tax too -- it's symmetric.
+
+Key strengths:
+  * Hard tax on EVERY creature, every turn.
+  * Land slot -- no mana cost, no card slot in terms of spell space.
+  * Indestructible to creature removal (it's a land).
+  * Synergizes with stax, land destruction, and creature wipes.
+  * Foundation of Lands.dec, one of the format pillars of Legacy.
+
+Mechanical drawbacks:
+  * Symmetric -- you pay too for your own creatures.
+  * Doesn't tap for mana, so it's a utility land slot.
+  * Land destruction (Strip Mine, Wasteland, Ghost Quarter) can answer it.
+  * Reserved List, so prices are extreme (~$1000+ for played copies in 2025).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+The Tabernacle at Pendrell Vale is a top-tier Commander stax piece. In any
+land/stax deck (Lord Windgrace; Titania, Protector of Argoth; Yarok, the
+Desecrated; Sidisi, Brood Tyrant; Karador, Ghost Chieftain -- specifically
+in heavier stax variants), Tabernacle is a backbreaking lock piece against
+creature-based opponents.
+
+The card has no real budget substitute. Pendrell Mists is the closest non-
+Reserved analog: an enchantment with the same upkeep tax, but at four mana
+({1}{U}{U}{U}) it costs colors and a slot. Cursed Land variants and Smokestack
+(slowly destroys permanents) offer different angles but don't quite match.
+Tabernacle's uniqueness is being a LAND -- it takes the place of, say, a
+basic Plains while doing all the stax work.
+
+In high-power Commander, Tabernacle is a centerpiece of lands.dec-style
+decks alongside Crucible of Worlds, Ramunap Excavator, Strip Mine, and
+Wasteland. Its price (~$1000+) is the real barrier; mechanically it is
+fully legal and extremely powerful.
+
+CONCLUSION
+----------
+The Tabernacle at Pendrell Vale is one of the most powerful Reserved List
+cards for Commander. Legal in Commander and Legacy, foundational to land
+stax archetypes, with no real budget substitute (Pendrell Mists is the
+closest). The barrier to play is purely financial -- mechanically, it is a
+defining card of high-power stax strategies.
+
+Sources
+-------
+  * Scryfall, The Tabernacle at Pendrell Vale:
+    https://scryfall.com/search?q=%21%22The%20Tabernacle%20at%20Pendrell%20Vale%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

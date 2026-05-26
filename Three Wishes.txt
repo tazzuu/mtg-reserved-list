@@ -1,0 +1,113 @@
+THREE WISHES
+============
+
+CARD DETAILS
+------------
+Name:        Three Wishes
+Mana Cost:   {1}{U}{U}
+Type:        Instant
+Oracle Text: Exile the top three cards of your library face down. You may look at those cards for as long as they remain exiled. Until your next turn, you may play those cards. At the beginning of your next upkeep, put any of those cards you didn't play into your graveyard.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Three Wishes is a three-mana blue instant that exiles the top three
+cards of your library face down. You may look at them while they're
+exiled, and you may play them until your next turn (i.e., for the
+remainder of THIS turn and through the rest of your opponents' turns
+until your turn begins again). At your next upkeep, any of those cards
+you didn't play go to your graveyard.
+
+The key shift from older readings is that the cards are NOT available
+across multiple upkeeps -- you have a single window of approximately
+one turn cycle to play them, and they cost their full mana cost (the
+"play" wording means normal play, with normal costs). If you can't pay
+for them in that window, they hit the graveyard.
+
+The card functions as a delayed three-card Impulse with the caveat
+that the cards remain face down (hidden) until you play them. Played
+at end of opponent's turn, you get to look at three new options and
+play them with your full next-turn mana available. This is a real
+card-advantage burst: you "draw" three cards' worth of choices for one
+spell slot.
+
+Note: because the play window includes your opponents' turns until
+your next turn, you can flash-cast spells from the exile if they have
+instant speed. Sorceries and creatures wait until your main phase.
+
+Key strengths:
+  * Three cards of look-and-play at instant speed.
+  * Cards remain face-down (hidden from opponents) until played -- a
+    real informational advantage.
+  * Combos with deck-stacking effects (Brainstorm, Sensei's Divining
+    Top, Sylvan Library, Mystical Tutor) to set the top three.
+  * Graveyard interaction: cards not played go to the yard, fueling
+    delve, reanimation, surveil, escape strategies.
+
+Mechanical drawbacks:
+  * Cards still cost their full mana cost when played -- this is NOT a
+    free-cast effect.
+  * Window is only until your next turn, so unused cards go to the
+    yard (one full turn of available mana).
+  * Sorcery- and creature-cards require your main phase to play, so
+    instant-speed flexibility is limited.
+  * Lose the cards from your deck permanently if not played (they go to
+    yard, not back to deck).
+  * Three mana for what amounts to a delayed Impulse + graveyard fuel
+    is a real but modest rate.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Three Wishes has a niche home as a card-selection instant in blue
+Commander decks. With Brainstorm, Vampiric Tutor, or Sylvan Library
+setup, the controller can stack the top three with three high-value
+cards (a Mana Drain, a Counterspell, a Cyclonic Rift) and effectively
+have a flexible toolbox ready for the next turn cycle.
+
+In graveyard-themed decks (Muldrotha, Kess, Tasigur), the cards-to-
+graveyard outcome is a feature: cards you can't play go to the yard
+for recursion, delve, or reanimation. The card becomes a triple-impulse
+plus self-mill in one cast.
+
+In Yidris-style or Sneak-Attack-style decks, the unplayed exile pile
+can be revisited by cards that interact with exile (Riftsweeper-
+style returns), though this is rare.
+
+Compared to modern alternatives:
+  * Brainstorm ({U}) -- look at top 3, swap 2 from hand. Better at
+    raw filtering, no exile.
+  * Impulse ({1}{U}) -- look at top 4, draw 1. Simpler and one card.
+  * Personal Tutor ({U}) -- search for a sorcery.
+  * Mystical Tutor ({U}) -- search for instant or sorcery.
+
+Three Wishes is unique in giving access to all three cards (you can
+play any or all of them) at the cost of paying their mana costs. In
+cEDH it does not see play -- too slow, too mana-intensive. In casual
+to mid-power Commander it's a flavorful Reserved List card-selection
+spell.
+
+CONCLUSION
+----------
+Three Wishes is a flavorful Reserved List card-selection instant that
+exiles three cards face-down and lets you play them (paying their mana
+costs) within a single turn cycle. With deck-stacking it becomes a
+flexible toolbox; without setup it is a modest random Impulse with
+graveyard-fuel as a consolation. A real, if narrow, Commander
+selection spell.
+
+Sources
+-------
+  * Scryfall, Three Wishes:
+    https://scryfall.com/search?q=%21%22Three%20Wishes%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

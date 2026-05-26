@@ -1,0 +1,120 @@
+PHYREXIAN MARAUDER
+==================
+
+CARD DETAILS
+------------
+Name:        Phyrexian Marauder
+Mana Cost:   {X}
+Type:        Artifact Creature — Phyrexian Construct
+Oracle Text: This creature enters with X +1/+1 counters on it.
+             This creature can't block.
+             This creature can't attack unless you pay {1} for each +1/+1 counter on it.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Marauder is an {X} artifact creature that enters as an X/X --
+one mana per +1/+1 counter, a substantially better base rate than its
+old {X}{X}{X} printing. The two static drawbacks are what limit it: it
+can never block, and it cannot attack unless you pay {1} for each +1/+1
+counter on it (so attacking an X/X costs an additional X mana on top of
+whatever X you paid to cast it).
+
+The combat math is sobering. A Marauder for X=4 enters as a 4/4 for four
+mana, but attacking that same 4/4 next turn costs 4 mana. A Marauder for
+X=8 is an 8/8 for eight mana that requires another 8 mana to swing. And
+since it cannot block, the body offers zero defensive value while it sits
+on the table waiting for an attack window. Effectively the printed cost is
+just the down payment; the full price of a single attack is 2X mana spread
+across two turns.
+
+Where the design becomes interesting is in counter manipulation. The
+attack tax scales with the NUMBER of counters on the Marauder, not the
+mana value invested. Cards that ADD counters (Hardened Scales, Doubling
+Season, Pir's "if a player would put one or more counters... put one
+more" effect, Branching Evolution, proliferate from Karn's Bastion or
+Atraxa, Praetors' Voice) make the body bigger AND the attack tax bigger.
+Cards that REMOVE counters (Power Conduit, Vampire Hexmage, Hex Parasite,
+or simply suffering damage) shrink the attack tax but also shrink the
+body.
+
+The optimal play pattern is to find a way to reduce or zero out the
+attack tax while preserving the power. Vampire Hexmage / Hex Parasite
+remove counters but kill the threat. The cleanest workaround is granting
+the Marauder a way to deal damage WITHOUT attacking -- Triskelion-style
+counter removal for damage, Walking Ballista (no synergy on the Marauder
+itself), or simply pumping with effects that grant power without
+counters. Or, more practically, ignore combat entirely and treat the
+Marauder as a sacrifice target / artifact-count enabler.
+
+Key strengths:
+  * Cheap-per-counter scaling: a Marauder for X=N enters as N/N for N
+    mana, a strong base rate before drawbacks.
+  * Splashable -- artifact, fits any color identity.
+  * +1/+1 counter payoff and Phyrexian artifact creature subtypes for
+    tribal payoffs (K'rrik, Phyrexian Altar, Arcbound creatures).
+  * Modulate / counter-moving effects (Arcbound Ravager, Power Conduit,
+    Hex Parasite) can shed counters to relevant places.
+  * Plays well with cast-cost-reduction (K'rrik, Son of Yawgmoth) since
+    the new {X} cost can include life-payment substitutions.
+
+Mechanical drawbacks:
+  * Can't block, ever. Zero defensive value.
+  * Can't attack without paying {1} per counter -- effectively doubles
+    the mana cost of any swing.
+  * 0/0 base, dies the moment all counters are removed.
+  * No evasion, no protection, no trample -- a vanilla beater that
+    actively resists going on the offensive.
+  * Counter doublers boost the body AND the attack tax in lockstep,
+    diluting the synergy.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Phyrexian Marauder finds modest homes in dedicated +1/+1 counter shells
+and modular / counter-moving builds. Arcbound Ravager-style decks can
+shift the Marauder's counters onto other creatures before death, salvaging
+value; modular and Animation Module + Hardened Scales engines can use it
+as a counter battery. In Atraxa or Pir/Toothy proliferate shells, the
+Marauder grows quickly but the matching attack tax means it functions
+more as a sacrifice piece or counter source than as a combat threat.
+
+For Phyrexian tribal (K'rrik, Son of Yawgmoth; Geth, Lord of the Vault),
+the artifact creature subtype and Phyrexian name tag fit cleanly and pair
+with Phyrexian Altar, Phyrexian Arena, and similar Phyrexian-name
+payoffs. K'rrik enables paying life for the X cost, letting a Marauder
+for X=10 hit the table off a few lands and a swing of life. Even there,
+the can't-attack-without-paying clause keeps the Marauder from being a
+direct kill condition.
+
+Outside those archetypes, the rate is poor. Modern X-cost finishers
+(Hydroid Krasis, Walking Ballista, Endless One, Hangarback Walker) all
+do more with their counters and lack the attack and block restrictions.
+
+In cEDH it has no role.
+
+CONCLUSION
+----------
+Phyrexian Marauder is a Reserved List counter-scaling artifact creature
+whose updated {X} cost gives it a respectable entry rate but whose
+can't-block / can't-attack-unless-pay restrictions keep it from being a
+reliable threat. Its real home is in +1/+1 counter shells and Phyrexian
+tribal decks that use it as a counter source or sacrifice piece rather
+than a beater. A flavorful but mechanically self-limiting Visions
+artifact.
+
+Sources
+-------
+  * Scryfall, Phyrexian Marauder:
+    https://scryfall.com/search?q=%21%22Phyrexian%20Marauder%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

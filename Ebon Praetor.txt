@@ -1,0 +1,105 @@
+EBON PRAETOR
+============
+
+CARD DETAILS
+------------
+Name:        Ebon Praetor
+Mana Cost:   {4}{B}{B}
+Type:        Creature — Avatar Praetor
+Oracle Text: First strike, trample
+             At the beginning of your upkeep, put a -2/-2 counter on this creature.
+             Sacrifice a creature: Remove a -2/-2 counter from this creature. If the sacrificed creature was a Thrull, put a +1/+0 counter on this creature. Activate only during your upkeep and only once each turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ebon Praetor is a six-mana 5/5 black Avatar with first strike and trample,
+saddled with a self-decay mechanic. Every upkeep, a -2/-2 counter is
+automatically placed on the Praetor, shrinking it by 2 power and 2
+toughness permanently unless the controller intervenes. To remove that
+counter, the controller sacrifices a creature -- once per turn, during
+their upkeep. If the sacrificed creature is specifically a Thrull, the
+sacrifice also grants a +1/+0 counter, which is a permanent power boost.
+
+The math: each upkeep the Praetor loses 2/2 if not maintained. Sacrificing
+any non-Thrull creature simply offsets the decay (no net change in
+stats). Sacrificing a Thrull each turn offsets the decay AND adds +1/+0
+permanently, slowly growing the Praetor's power while toughness erodes.
+Over time, this creates an oddly asymmetric stat line -- a Thrull-fed
+Praetor becomes a high-power, low-toughness threat. Without a steady
+sacrifice diet, the Praetor shrinks itself to death in three upkeeps.
+
+Key strengths:
+  * 5/5 with first strike and trample for six mana is a respectable rate.
+  * Acts as a sacrifice payoff: a steady supply of fodder keeps it on the
+    board, and Thrull tokens (or actual Thrulls) grow its power
+    permanently.
+  * Synergizes with token producers, Aristocrats shells, and reanimation.
+  * Black gives access to tutors and graveyard recursion to find or
+    rebuy the Praetor.
+
+Mechanical drawbacks:
+  * Six mana with double black is a meaningful investment.
+  * Without continuous sacrifice fodder, it decays rapidly: three upkeeps
+    without a sacrifice and it's a -1/-1 creature, which dies as a
+    state-based action.
+  * The sacrifice ability can only be activated once per turn, during
+    your upkeep -- you cannot activate it multiple times to remove
+    multiple -2/-2 counters in one window.
+  * The Thrull-specific +1/+0 bonus is power-only; toughness continues to
+    erode via the -2/-2 counter accumulation if you fall behind.
+  * No built-in protection from removal.
+  * Activation restricted to your upkeep, so timing is inflexible.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ebon Praetor has a narrow niche in Commander Aristocrats and Thrull-themed
+decks. In any black sacrifice shell (Meren of Clan Nel Toth, Endrek Sahr,
+Master Breeder, Korvold, Fae-Cursed King), the Praetor can be fed via the
+deck's natural fodder supply. Endrek Sahr specifically generates Thrull
+tokens, making him the most thematically perfect commander to pair Ebon
+Praetor with -- each Thrull sacrificed both maintains the Praetor and
+grows its power.
+
+The "once per turn during your upkeep" restriction on the sacrifice
+ability is a real limitation: even if you have a flood of Thrulls, the
+Praetor cannot stack +1/+0 counters faster than one per turn. This caps
+the snowball potential significantly compared to a "free" sacrifice
+trigger.
+
+Compared to modern black six-drops -- Massacre Girl, Sheoldred, the
+Apocalypse, Sheoldred, Whispering One, Demon of Dark Schemes -- Ebon
+Praetor is mechanically more interesting but less raw-power efficient.
+A 5/5 first-strike trampler is fine, but the upkeep maintenance and the
+need for a steady Thrull supply make it a build-around rather than a
+generic threat.
+
+For Avatar tribal or Thrull-flavor decks, the Praetor is a centerpiece.
+For most other Commander builds, it is outclassed.
+
+CONCLUSION
+----------
+Ebon Praetor is a mechanically distinctive six-mana 5/5 first-strike
+trampler whose value is tied to a steady sacrifice diet -- ideally
+Thrulls, who grow the Praetor's power permanently. In an Endrek Sahr or
+dedicated Thrull-themed Commander deck it is a flavor anchor and a
+respectable threat; in a generic Aristocrats deck it is outclassed by
+more efficient modern alternatives. Reserved List status keeps it a
+collectible curiosity.
+
+Sources
+-------
+  * Scryfall, Ebon Praetor:
+    https://scryfall.com/search?q=%21%22Ebon+Praetor%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

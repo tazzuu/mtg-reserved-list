@@ -1,0 +1,107 @@
+NATURAL SELECTION
+=================
+
+CARD DETAILS
+------------
+Name:        Natural Selection
+Mana Cost:   {G}
+Type:        Instant
+Oracle Text: Look at the top three cards of target player's library, then put them back in any order. You may have that player shuffle.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Natural Selection is a one-mana green instant that lets you look at the top
+three cards of any player's library, rearrange them in any order, and
+optionally force that player to shuffle. It is one of green's earliest forays
+into library manipulation, and structurally it is a one-mana, one-shot
+Sensei's Divining Top activation -- you see three cards and choose the order.
+
+The card has two main applications. The first is offensive: target an
+opponent's library, see their next three draws, and rearrange to put the
+weakest card on top, or force a shuffle to disrupt a known draw (a fetch land
+crack, an opponent's Brainstorm setup, or a known top-deck after a Vampiric
+Tutor). The second is defensive on your own library: set up your own top
+three draws after a Sensei's Divining Top is unavailable, or to set up a
+Sylvan Library / Brainstorm follow-up.
+
+It is also a soft counter to tutors: if an opponent casts Vampiric Tutor or
+Mystical Tutor in response to your Natural Selection, you can target their
+library after their tutor resolves and shuffle away the card they just put
+on top. That's a one-mana answer to a one-mana tutor, with the bonus of
+information.
+
+Key strengths:
+  * One-mana cost is extremely cheap for a library-manipulation effect.
+  * Instant speed, so it can be held up for interaction or chained with
+    fetch lands.
+  * Targeted at any player, so it interacts with opponents' top-of-library.
+  * Pairs with Brainstorm / Sensei's Divining Top / Crystal Ball setups.
+
+Mechanical drawbacks:
+  * Does not draw a card -- pure library manipulation, no card-advantage.
+  * The "force shuffle" mode is symmetric in effect (it costs the opponent
+    no card economy, just disrupts known top-of-library); against decks
+    with no known top, the shuffle is wasted.
+  * Green is not a color traditionally associated with library manipulation,
+    so the synergies in mono-green decks are limited.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Natural Selection is legal in Commander but rarely played. Library manipulation
+in green has steadily improved over the years -- Sylvan Library, Sylvan
+Tutor, Worldly Tutor, Beast Within (different effect), and Once Upon a Time
+all offer green-colored top-deck shaping or tutor-style search.
+
+Compared to legal alternatives:
+  * Worldly Tutor: {G}, search your library for a creature, put it on top.
+    Strictly better for tutor-style use; a Commander all-star.
+  * Sylvan Tutor: {G}, search your library for any card, put it on top, then
+    shuffle. Effectively a green Vampiric Tutor.
+  * Once Upon a Time: {2}{G}, alternate cost {0} if it's the first spell in
+    a game, finds a creature or land. A turn-zero ramp piece.
+  * Brainstorm (blue): {U}, draw three, put two back. Different color, but
+    the same "top-deck-setup" effect on yourself.
+
+Natural Selection's unique advantage is that it can target opponents and that
+it does not commit to a card from your library, which makes it the cheapest
+"look at and rearrange someone else's top" effect in green. The closest
+direct analogue is Conjurer's Bauble (a colorless way to shuffle a card on
+top of your library) and Praetor's Counsel-style effects (not similar in
+function).
+
+In a Brainstorm-style top-deck-manipulation Commander deck (Yuriko, the Tiger's
+Shadow; Tasigur the Golden Fang's top-deck Sultai shells), Natural Selection
+slots in as a one-mana flexible piece that doubles as opponent-disruption.
+Outside of those decks it is replaceable by Worldly Tutor or Sylvan Tutor at
+a fraction of the price.
+
+Reserved List status keeps Natural Selection in moderate-collector territory
+(typically tens to low-hundreds of dollars), but it is one of the more
+affordable Alpha rares.
+
+CONCLUSION
+----------
+Natural Selection is a legal, mechanically interesting, but rarely-played
+green instant. Its one-mana cost and instant speed are real virtues, but
+green's modern tutor and library-manipulation suite has largely outclassed
+it for card-advantage purposes. A niche pick for top-deck-control or
+political-disruption Commander shells, and a flavorful Reserved List
+inclusion.
+
+Sources
+-------
+  * Scryfall, Natural Selection:
+    https://scryfall.com/search?q=%21%22Natural+Selection%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

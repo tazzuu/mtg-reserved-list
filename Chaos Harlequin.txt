@@ -1,0 +1,76 @@
+CHAOS HARLEQUIN
+===============
+
+CARD DETAILS
+------------
+Name:        Chaos Harlequin
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Human
+Oracle Text: {R}: Exile the top card of your library. If that card is a land card, this creature gets -4/-0 until end of turn. Otherwise, this creature gets +2/+0 until end of turn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chaos Harlequin is a four-mana 3/3 (in modern rules updates) with a gambling
+pump ability: pay {R}, exile the top of your library. Hit a nonland and the
+Harlequin grows by +2/+0; hit a land and it shrinks by -4/-0. The mechanic
+captures the chaotic Alliances flavor: each activation is a coin flip you do
+not control, weighted by how land-light your deck is.
+
+The power-down clause matters. Because -4/-0 can drop the Harlequin to negative
+power without any "until end of turn" protection on toughness, the card can
+overshoot in either direction. A creature with negative power deals zero combat
+damage but is still legal to attack and block with. Players historically used
+Chaos Harlequin alongside library-thinning effects (Sylvan Library, Sensei's
+Divining Top, or even self-mill in modern shells) to control what the next
+flip would reveal.
+
+Key strengths:
+  * Cheap activation cost ({R}) means the pump scales with mana available.
+  * In a land-light deck, the upside is much more frequent than the downside.
+  * Functions as a self-exile engine for cards-that-care effects.
+
+Mechanical drawbacks:
+  * Variance: hitting lands shuts down the combat plan immediately.
+  * No evasion, no protection -- a vanilla 3/3 body that grows.
+  * Exiling your own cards is permanent card loss.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chaos Harlequin is a deeply niche card in Commander. As a four-mana 3/3 with a
+random pump, it is well below modern rate -- mono-red has access to far more
+reliable beaters and far more reliable damage payoffs. The Harlequin's only
+real home is in chaos-themed or coin-flip-adjacent decks like Norin the Wary
+side projects, Zedruu the Greathearted "fun cards" tables, or Yusri, Fortune's
+Flame-style gambling builds.
+
+There is one genuinely interesting angle: any deck that wants to exile cards
+from its own library (delve fuel, Bolas's Citadel manipulation, Valakut Exploration
+synergies, or "exile matters" cards like Prosper, Tome-Bound) gets free
+self-exile from each {R} activation. In a mono-red Prosper deck, for instance,
+each activation that hits a nonland both pumps the Harlequin and gives Prosper
+a card to cast off the top. That said, Prosper itself does this better.
+
+CONCLUSION
+----------
+Chaos Harlequin is a flavor-first card, not a competitive one. Its random pump
+ability has occasional homes in chaos decks and self-exile shells, but at four
+mana for a fragile body it cannot compete with modern red threats. Treat it as
+a casual or thematic inclusion.
+
+Sources
+-------
+  * Scryfall, Chaos Harlequin:
+    https://scryfall.com/search?q=%21%22Chaos+Harlequin%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

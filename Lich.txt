@@ -1,0 +1,110 @@
+LICH
+====
+
+CARD DETAILS
+------------
+Name:        Lich
+Mana Cost:   {B}{B}{B}{B}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, you lose life equal to your life total.
+             You don't lose the game for having 0 or less life.
+             If you would gain life, draw that many cards instead.
+             Whenever you're dealt damage, sacrifice that many nontoken permanents. If you can't, you lose the game.
+             When this enchantment is put into a graveyard from the battlefield, you lose the game.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lich is one of the original "alternate life total" enchantments and one of the
+strangest cards in Alpha. For four black mana you transform your relationship
+with the game: your life total instantly goes to 0 (or as close as you started
+above 0), you stop losing for having no life, every point of incoming damage
+becomes a sacrifice trigger, every point of life gain becomes a card draw, and
+the moment Lich leaves the battlefield -- to any zone change, including a
+bounce or exile -- you lose the game on the spot.
+
+The flavor and the mechanical hook is "trade your life total for card draw,
+but death is one removal spell away." The combo with Words of Worship, Soul
+Warden, Bishop of Wings, Trostani Discordant, Aetherflux Reservoir, or any
+significant life-gain engine becomes a draw engine: each life-gain trigger is
+a card. Pair Lich with Children of Korlis (sacrifice for life loss conversion)
+or Solemnity (doesn't directly interact but anti-loss synergies), or use
+Platinum Angel as a redundant "you cannot lose" enabler so that even Lich
+leaving doesn't kill you.
+
+The combat math under Lich is brutal: every point of damage taken
+sacrifices that many nontoken permanents of your choice, so a Lava
+Spike (3 damage) costs three nontoken permanents -- and if you can't
+sacrifice enough, you lose the game. Tokens do NOT count toward the
+sacrifice cost (the modern oracle specifies "nontoken permanents"),
+which means treasure tokens, soldier tokens, and Bitterblossom Faeries
+are not valid fodder. You bleed away real, nontoken permanents very
+quickly.
+
+Key strengths:
+  * Converts life-gain into card draw at a 1:1 rate, which scales arbitrarily
+    with engines like Aetherflux Reservoir, Felidar Sovereign, Soul Warden,
+    Bishop of Wings.
+  * Permanent enchantment, so resilient to creature removal.
+  * Synergizes with Platinum Angel, Worship, and "you can't lose" effects to
+    eliminate the leave-the-battlefield drawback.
+
+Mechanical drawbacks:
+  * Dies to any enchantment removal, and when it dies you lose the game on
+    the spot.
+  * Sets your life to 0 on entry, so a single point of damage forces a
+    nontoken sacrifice immediately.
+  * Tokens cannot be sacrificed to satisfy the damage trigger -- if your
+    only permanents are tokens, taking damage costs you the game.
+  * Quadruple-black mana cost is restrictive even in mono-black.
+  * Bounce effects (Cyclonic Rift) end you instantly.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lich is legal in Commander but extraordinarily fragile. The card's natural
+home is a mono-black or black-x life-as-resource deck that pairs it with
+redundant "you can't lose" effects: Platinum Angel, Phyrexian Unlife, Angel's
+Grace, plus a life-gain-into-card-draw payoff (Aetherflux Reservoir, Sanguine
+Bond, Vito, Thorn of the Dusk Rose, Defiant Bloodlord).
+
+Compared to legal modern equivalents, the closest analogues are Necropotence
+(life-into-cards on a different axis -- pay 1 life as an activation rather
+than receive a passive trigger), Doomsday (life-cost combo enabler), and
+Phyrexian Reclamation. Lich's distinctive ability is its life-gain-to-cards
+conversion, which is unique and combos with white life-gain splash decks like
+Karlov of the Ghost Council, Vito, or Heliod, Sun-Crowned (Heliod into
+Walking Ballista to ping yourself, but Lich doesn't really play with damage
+the way Heliod does).
+
+The biggest problem in Commander is removal density. With three opponents and
+roughly 8-12 removal pieces per deck, Lich rarely survives a full turn cycle
+after deployment. Most Lich combo lists are an exotic mono-black brew rather
+than a competitive shell. Reserved List status keeps prices moderate (low
+hundreds of dollars for played copies), but the card's playability is
+limited.
+
+CONCLUSION
+----------
+Lich is a legal, mechanically fascinating, but extraordinarily fragile combo
+piece. In a dedicated mono-black or W/B life-engine Commander deck with
+"can't lose" backup, it can headline a creative win condition. In serious
+multiplayer or cEDH play, it is too fragile to survive a single removal spell
+without elaborate protection. A flavor and combo-aficionado pick rather than
+a top-tier inclusion.
+
+Sources
+-------
+  * Scryfall, Lich:
+    https://scryfall.com/search?q=%21%22Lich%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,95 @@
+ICATIAN LIEUTENANT
+==================
+
+CARD DETAILS
+------------
+Name:        Icatian Lieutenant
+Mana Cost:   {W}{W}
+Type:        Creature — Human Soldier
+Oracle Text: {1}{W}: Target Soldier creature gets +1/+0 until end of turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Icatian Lieutenant is a two-mana white Human Soldier whose activated
+ability pumps a target Soldier creature by +1/+0 until end of turn for
+{1}{W}. The pump targets ANY Soldier creature you control (or any
+opponent's, though that's rarely strategically useful), not just the
+Lieutenant himself. There is no once-per-turn restriction in the modern
+oracle, so as long as you have the mana, you can repeat the activation
+multiple times per turn -- pumping one Soldier multiple times, or pumping
+different Soldiers in turn.
+
+The card is a Soldier-tribal pump anchor from Fallen Empires' Icatian
+theme: a 1/1 2-drop that can convert excess mana into +1/+0 boosts on a
+key Soldier attacker. The double-white pip on the casting cost is heavy
+for a 1/1, but it slots into mono-white tribal builds cleanly.
+
+In modern terms, the card is wildly outclassed. Champion of the Parish
+(1-mana Human Tribal lord that grows on each Human cast), Thalia's
+Lieutenant (Human-tribal pump on each Human ETB), and Soldier of the
+Pantheon (1-mana 2/1 protection from multicolored) all out-rate it. But
+the repeated-activation Soldier pump is an effect that few cheap modern
+cards replicate exactly -- most modern tribal pumps are either passive
+anthems or one-shot ETB triggers.
+
+Key strengths:
+  * Two-mana Soldier with a Soldier-tribal pump activation.
+  * Pump can target any Soldier, including hasty attackers or blockers.
+  * No once-per-turn restriction -- mana-flood turns can convert mana
+    into damage by pumping repeatedly.
+  * Soldier/Human creature types for tribal lists.
+
+Mechanical drawbacks:
+  * 1/1 body for {W}{W} is below modern standards.
+  * {1}{W} activation cost for only +1/+0 is poor rate.
+  * +1/+0 with no toughness boost means the buffed Soldier still dies
+    to small blockers in combat trades.
+  * Outclassed by modern Human/Soldier 2-drops.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Soldier or Human tribal Commander (Adeline, Resplendent Cathar; Captain
+Sisay [for legendary tribal]; Darien, King of Kjeldor), Icatian Lieutenant
+offers a creature type and a mana sink for unused white mana on
+attacking turns. The modern alternatives are strictly better:
+
+  * Soldier of the Pantheon ({W} 2/1 protection from multicolored).
+  * Champion of the Parish ({W} 1/1 with +1/+1 counters on Human cast).
+  * Esper Sentinel ({W} 1/1 with card-draw tax).
+  * Thalia, Heretic Cathar (Human Soldier with tap-disruption).
+  * Mentor of the Meek (Soldier-payoff card-draw).
+
+The repeated-activation Soldier-only pump is a unique-but-underpowered
+niche. It can convert leftover mana on the attack step into +1/+0 on a
+combat-critical Soldier (a Soldier with double strike or unblockable, for
+instance, where the +1/+0 doubles to +2/+0 effective damage). Outside
+that very narrow case, the card doesn't do enough.
+
+For Reserved List flavor builds focused on Fallen Empires Icatian
+Soldiers, Lieutenant fits the theme. For competitive Soldier tribal it
+has no role.
+
+CONCLUSION
+----------
+Icatian Lieutenant is a weak two-mana Soldier from Fallen Empires whose
+modern oracle reveals it as a Soldier-tribal pump anchor rather than a
+self-pumping creature. Comprehensively outclassed by modern Human/Soldier
+2-drops. Flavor pick for Icatian-themed decks; no competitive value.
+
+Sources
+-------
+  * Scryfall, Icatian Lieutenant:
+    https://scryfall.com/search?q=%21%22Icatian+Lieutenant%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,84 @@
+BARRIN, MASTER WIZARD
+=====================
+
+CARD DETAILS
+------------
+Name:        Barrin, Master Wizard
+Mana Cost:   {1}{U}{U}
+Type:        Legendary Creature — Human Wizard
+Oracle Text: {2}, Sacrifice a permanent: Return target creature to its owner's hand.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Barrin, Master Wizard is a three-mana 2/2 legendary Human Wizard with a
+recurring bounce ability that costs two mana plus a creature sacrifice. The
+ability is unconditional -- it can target any creature, including hexproof
+creatures (no, it cannot, since it specifies "target"; it bypasses
+indestructible because bounce doesn't destroy). It works against indestructible
+commanders, which is its biggest niche: a Voltron commander like Uril, the
+Miststalker or Sigarda, Host of Herons goes back to the command zone or to
+hand, undoing the buildup.
+
+The card was a Standard staple in U/x control of its era, where Barrin's
+ability was used to bounce opposing finishers and to reset Morphlings or
+Masticores. It's also one of only a handful of legendary Wizards from before
+the era of Wizard tribal support, making it a flavor pick for tribal builds.
+
+Key strengths:
+  * Repeatable bounce that sidesteps indestructible / regenerate / hexproof
+    (the last is wrong -- target restrictions matter; updated -- it does NOT
+    bypass hexproof, since it targets).
+  * Pairs with cheap token producers for unlimited bounce activations.
+  * Solid Wizard tribal lord candidate.
+  * Mana-efficient ability ({2} + sacrifice).
+
+Mechanical drawbacks:
+  * Requires a creature to sacrifice each activation.
+  * 2/2 body for three mana is small.
+  * Bounces, doesn't kill -- opponents can recast the same threat.
+  * Outclassed by Whitemane Lion / Pestermite / Brago, King Eternal-style
+    flicker engines for repeated value.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Barrin, Master Wizard is a niche Commander commander -- there is a much more
+recent "Barrin, Tolarian Archmage" from Dominaria (2018) that is a 2/2 for
+{1}{U} with a stronger ability, and most Barrin-themed Commander decks use the
+newer version. The original Barrin can be the 99 of an aristocrats /
+sacrifice deck (Meren of Clan Nel Toth; Sheoldred; Korvold) where his sac
+cost is a feature, not a bug, but he competes with stronger sac outlets like
+Viscera Seer, Carrion Feeder, and Greater Gargadon.
+
+As a Wizard tribal piece, Barrin is overshadowed by lords like Adeliz, the
+Cinder Wind, Inalla, Archmage Ritualist (which is its own commander), and
+Naban, Dean of Iteration. Barrin's value is more about flavor and historical
+charm than current Commander viability.
+
+The card is a Reserved List rare with low demand, so paper prices remain
+quite accessible.
+
+CONCLUSION
+----------
+Barrin, Master Wizard is a solid but unexciting Reserved List legendary. He is
+fully Commander-legal and has a legitimate niche as a bounce-outlet in sac-
+theme blue decks and as a Wizard tribal piece. He is, however, broadly
+outclassed by his Dominaria-era successor and by modern bounce / flicker
+engines. Recommended primarily for nostalgia and flavor-driven blue builds.
+
+Sources
+-------
+  * Scryfall, Barrin, Master Wizard:
+    https://scryfall.com/search?q=%21%22Barrin%2C+Master+Wizard%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

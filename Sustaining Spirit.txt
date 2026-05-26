@@ -1,0 +1,123 @@
+SUSTAINING SPIRIT
+=================
+
+CARD DETAILS
+------------
+Name:        Sustaining Spirit
+Mana Cost:   {1}{W}
+Type:        Creature — Angel Spirit
+Oracle Text: Cumulative upkeep {1}{W} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Damage that would reduce your life total to less than 1 reduces it to 1 instead.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sustaining Spirit is a two-mana white Angel Spirit (a 2/2 in its
+original Alliances printing) with cumulative upkeep {1}{W} and a
+static ability that prevents damage from reducing your life total
+below 1. The static effect is Worship-on-a-stick (Worship reading
+"if you control a creature, damage that would reduce your life
+total below 1 reduces it to 1 instead") -- functionally the
+Spirit itself acts as a permanent damage shield as long as it
+stays on the battlefield.
+
+The cumulative upkeep mechanic is the price. Each of your upkeeps,
+you put an age counter on Sustaining Spirit and must pay {1}{W}
+for every age counter present, or sacrifice it. Turn 1 of its life
+costs {1}{W}, turn 2 costs {2}{W}{W}, turn 3 costs {3}{W}{W}{W},
+and so on. The mana cost compounds quickly, so on its own the
+Spirit is a 3-4 turn shield at most before the upkeep becomes
+unpayable.
+
+Importantly, Sustaining Spirit only protects against damage. Life
+loss from non-damage sources (Tendrils of Agony's life-loss
+clause is damage; but drain effects like Sanguine Bond,
+Exsanguinate, Sheoldred, the Apocalypse triggers, Necropotence
+payments, commander tax life payments, and Phyrexian mana costs)
+still reduces your life normally. And if Sustaining Spirit dies
+or is sacrificed, the shield falls.
+
+Key strengths:
+  * Prevents damage-based death entirely as long as the Spirit is
+    in play, including burn, combat damage, and commander combat
+    damage above 21 (the 21 commander-damage state-based action
+    is separate from life total -- so even Sustaining Spirit
+    does not stop a commander-damage loss; see drawbacks).
+  * Two-mana cost ({1}{W}) gets it into play turn two.
+  * 2/2 body provides incidental combat value.
+  * Synergy with Solemnity (cumulative upkeep doesn't accumulate
+    age counters, so the upkeep cost stays at zero forever).
+  * In a deck running Worship, Sustaining Spirit is redundancy
+    against opposing creature removal.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {1}{W} per age counter is brutal -- the cost
+    is exponential in mana, draining your resources quickly without
+    Solemnity support.
+  * Only damage, not life loss from drains, sacrifice costs,
+    commander tax, or mill / deck-out alternate losses.
+  * Crucially, the static does NOT prevent commander damage
+    losses: 21 commander damage from a single source is a separate
+    state-based action that triggers on the player having received
+    that much damage, independent of current life total. Sustaining
+    Spirit can keep you at 1 life but a 21-commander-damage
+    commander still kills you.
+  * 2 toughness dies easily to common removal.
+  * If sacrificed to upkeep, the shield disappears and any pending
+    fatal damage from the prior turn would catch up if your life
+    was already kept artificially at 1.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Sustaining Spirit is a Worship variant in creature form. Its real
+Commander home is in white-based "you can't lose" decks alongside
+Worship, Phyrexian Unlife, Solitary Confinement, and similar life-
+preservation effects. The killer pairing is with Solemnity:
+because Solemnity prevents age counters from being placed, the
+cumulative upkeep cost never grows beyond zero, and Sustaining
+Spirit becomes a permanent damage shield at the cost of just its
+initial two-mana investment.
+
+Commanders that want this kind of shield: Heliod, Sun-Crowned;
+Karlov of the Ghost Council; Tymna the Weaver; Sigarda, Host of
+Herons; Daxos the Returned, and any white-based pillowfort /
+control build. Heliod particularly likes it because Heliod can
+give Sustaining Spirit indestructibility (via Heliod's own
++1/+1 counter trigger on lifegain), making the damage-prevention
+loop permanent without needing Solemnity.
+
+The card's main limitations: (1) drain / aristocrat / commander-
+damage payoffs bypass it entirely; (2) without Solemnity, the
+cumulative upkeep ramps out of control within a handful of turns;
+(3) Worship at three mana for an enchantment is harder to remove
+in many pods. In a modern Commander metagame full of drain
+commanders (K'rrik, Yuriko, Marchesa, Edgar Markov) and commander-
+damage Voltron decks, Sustaining Spirit has limited reach against
+the most popular kill methods.
+
+CONCLUSION
+----------
+Sustaining Spirit is a two-mana white creature-form Worship variant
+with cumulative upkeep {1}{W} as its built-in tax. In dedicated
+"you can't lose" white shells with Solemnity support, it becomes a
+permanent damage shield at minimal cost; outside that shell, the
+mana upkeep compounds out of control within a few turns. Limited
+against modern drain-based and commander-damage win conditions, but
+a flavorful and viable piece in the right protection-stack build.
+
+Sources
+-------
+  * Scryfall, Sustaining Spirit:
+    https://scryfall.com/search?q=%21%22Sustaining+Spirit%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,122 @@
+PHANTASMAL SPHERE
+=================
+
+CARD DETAILS
+------------
+Name:        Phantasmal Sphere
+Mana Cost:   {1}{U}
+Type:        Creature — Illusion
+Oracle Text: Flying
+             At the beginning of your upkeep, put a +1/+1 counter on this creature, then sacrifice this creature unless you pay {1} for each +1/+1 counter on it.
+             When this creature leaves the battlefield, target opponent creates an X/X blue Orb creature token with flying, where X is the number of +1/+1 counters on this creature.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phantasmal Sphere is a two-mana ({1}{U}) 0/0 flying Illusion with an
+upkeep-driven growth-and-tax mechanic and a death penalty. On each of your
+upkeeps, a +1/+1 counter is added, then you must pay {1} for EACH counter
+on the Sphere or sacrifice it. When it leaves the battlefield by any means,
+a target opponent gets an X/X blue Orb token with flying where X is the
+number of +1/+1 counters that were on it.
+
+The math is brutally rising. The Sphere enters as a 0/0 -- it survives the
+ETB only because the upkeep tax has not yet fired. On its first upkeep
+under your control it grows to 1/1 and demands {1}; turn two upkeep, 2/2
+demanding {2}; turn three, 3/3 demanding {3}, and so on. Cumulative mana
+paid to keep it alive grows triangularly: 1, then 3, then 6, then 10, then
+15 over the first five upkeeps. By the time it is a 5/5 flier, you have
+already invested 15 mana into the upkeep tax on top of the original {1}{U}
+cast.
+
+The leaves-the-battlefield clause is genuinely punishing. Letting the
+Sphere die to the tax (or removal, or sacrifice, or bounce, or exile)
+hands a target opponent a flying X/X token. You select the opponent, which
+gives political leeway, but you cannot avoid the trigger except by getting
+the Sphere flickered AND somehow not triggering on the way out -- and
+since the trigger is "when this creature leaves the battlefield," flickers
+and bounces will both fire it.
+
+Because the token's power equals the number of counters AT the time the
+Sphere left, the right time to let it die is early, when X is small, and
+the right opponent is whoever benefits you most (a weak player, an
+opponent you owe a favor, or an opponent whose deck cannot use a vanilla
+flier).
+
+Key strengths:
+  * Cheap two-mana flier that scales into a large body over time.
+  * Counter-based scaling pairs with proliferate (Karn's Bastion, Inexorable
+    Tide, Atraxa, Praetors' Voice) -- though proliferate also raises the
+    upkeep tax.
+  * Political angle on the death trigger: you choose which opponent gets
+    the Orb token, useful in multiplayer kingmaking.
+  * Synergizes with +1/+1 counter payoffs (Hardened Scales, Ezuri, Claw of
+    Progress, Branching Evolution) so the Sphere grows faster than the tax
+    climbs.
+
+Mechanical drawbacks:
+  * The upkeep tax scales triangularly -- keeping the Sphere alive for many
+    turns is an enormous mana sink.
+  * On death (by any means), an OPPONENT gets a flying X/X token roughly
+    as large as the Sphere was. Removal effectively transfers the threat
+    sideways instead of eliminating it.
+  * Cannot avoid the leaves trigger by bouncing or flickering -- both
+    forms of "leaves the battlefield" fire it.
+  * Vulnerable to counter-removal, which kills the Sphere outright on
+    the next state-based check (0 toughness) and triggers the token gift.
+  * No protection, no hexproof, no shroud; dies to standard removal,
+    which makes the death-trigger penalty trivial for opponents to inflict.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Phantasmal Sphere has a narrow Commander niche in proliferate or +1/+1
+counter decks that can outpace the upkeep tax. Atraxa, Praetors' Voice;
+Ezuri, Claw of Progress; Hardened Scales-style shells, and Pir, Imaginative
+Rascal / Toothy, Imaginary Friend all add counters in ways that grow the
+body without (necessarily) raising the tax, since the tax rises whether
+counters arrive from the upkeep or from elsewhere -- so the synergy is
+real but two-edged.
+
+Sacrifice outlets and free-bounce effects can mitigate the death penalty
+ONLY by choosing the moment of death; they cannot avoid the X/X gift.
+This means the Sphere works best in decks that plan to feed an opponent
+a token as part of a political or alliance-style game plan (Group Hug
+shells: Phelddagrif, Kynaios and Tiro of Meletis), where giving an
+opponent a creature is a feature rather than a bug.
+
+In any non-proliferate, non-political shell, the Sphere is too fragile
+and too expensive to maintain -- two mana up front plus 1+2+3+... per
+upkeep is a poor rate for a flier that ultimately hands an opponent a
+similar flier. Modern blue two-drops (Ledger Shredder, Subtlety with
+evoke, Aether Channeler) deliver more reliable value.
+
+There is a cute angle in a "blink"-themed deck (Brago, King Eternal;
+Aminatou, the Fateshifter): flickering the Sphere DOES still trigger the
+leaves clause (giving an opponent a token), so blink is not actually a
+solution. The Sphere does NOT play well with blink.
+
+CONCLUSION
+----------
+Phantasmal Sphere is an oddly designed Reserved List Illusion: cheap to
+cast, but expensive to keep, and it leaves a parting gift for an opponent
+on the way out. It rewards proliferate, counter-stacking, and group-hug
+political builds where giving an opponent a flier is acceptable. In
+generic blue decks it is too costly to maintain and too giving on death
+to justify. A flavorful but mechanically punishing curiosity.
+
+Sources
+-------
+  * Scryfall, Phantasmal Sphere:
+    https://scryfall.com/search?q=%21%22Phantasmal+Sphere%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,91 @@
+ASMIRA, HOLY AVENGER
+====================
+
+CARD DETAILS
+------------
+Name:        Asmira, Holy Avenger
+Mana Cost:   {2}{G}{W}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: Flying
+             At the beginning of each end step, put a +1/+1 counter on Asmira for each creature put into your graveyard from the battlefield this turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Asmira is a four-mana Selesnya (G/W) 2/2 flyer with a passive growth
+trigger: at the end of every turn, she gets one +1/+1 counter for every
+creature put into YOUR graveyard from the battlefield this turn. The
+trigger only counts your creatures, not the entire table's, so the card
+rewards self-sacrifice and token-sweeper strategies rather than passively
+benefiting from opponents' losses.
+
+Flying is the quietly important line. A four-mana 2/2 flyer is unimpressive
+on rate, but after a single turn of sacrifice activity or a sweeper that
+kills your own board, Asmira ends the turn as a hard-to-block evasive
+threat that can close games quickly. The trigger is end of turn, so if
+Asmira herself dies during the turn she gets no counters; she has to
+survive the carnage to benefit from it.
+
+Key strengths:
+  * Scales with sacrifice outlets, token sweepers, and your own board
+    wipes.
+  * Flying provides evasion -- once she's a 5/5 or larger, she closes
+    games on her own.
+  * +1/+1 counters synergize with proliferate, Hardened Scales, and the
+    Ozolith.
+  * Only two colors (G/W), making her easy to splash or run as a 99 in
+    any Selesnya, Abzan, Bant, or Naya shell.
+
+Mechanical drawbacks:
+  * Only counts your creatures, not the whole table -- the trigger does
+    nothing on a turn an opponent wraths their own board.
+  * 2/2 body for four mana is fragile to any common removal spell.
+  * Trigger does nothing if Asmira herself was killed during the turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Asmira is a fine niche commander or 99 for Selesnya-based sacrifice or
+token strategies. The natural pairing is with sacrifice outlets (Viscera
+Seer, Phyrexian Altar, Goblin Bombardment) and token generators
+(Bitterblossom in Abzan splashes, Ophiomancer, Pawn of Ulamog, Anointed
+Procession). You spam tokens, sacrifice them for value, and Asmira ends
+each turn fatter than she started -- with flying, she also turns those
+counters into evasive damage.
+
+In the command zone she is overshadowed by stronger Selesnya/Abzan
+options like Ghave, Guru of Spores or Karador, Ghost Chieftain, both of
+which do more than just grow. As a 99 inside a Karador, Meren of Clan
+Nel Toth, or Ghave list she is a board-wipe insurance policy -- after
+you Toxic Deluge or Damnation your own board (creatures going to YOUR
+graveyard), she emerges with a fistful of counters.
+
+Protection is the deciding factor. Without Swiftfoot Boots, Lightning
+Greaves, or counterspell backup, opponents will kill Asmira in response
+to the trigger. With protection, she is a respectable midrange flyer
+that scales with self-sacrifice attrition.
+
+CONCLUSION
+----------
+Asmira, Holy Avenger is a charming Mirage-era Selesnya legend who
+scales with your own graveyard activity and closes games in the air.
+She is a niche commander but a more interesting 99 in sacrifice or
+recursion shells where survival and trigger-protection are baked into
+the strategy. Reserved List status keeps her a flavor pick rather than
+a power-level threat.
+
+Sources
+-------
+  * Scryfall, Asmira, Holy Avenger:
+    https://scryfall.com/search?q=%21%22Asmira%2C+Holy+Avenger%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

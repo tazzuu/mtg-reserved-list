@@ -1,0 +1,95 @@
+TEMPORAL APERTURE
+=================
+
+CARD DETAILS
+------------
+Name:        Temporal Aperture
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {5}, {T}: Shuffle your library, then reveal the top card. Until end of turn, for as long as that card remains on top of your library, play with the top card of your library revealed and you may play that card without paying its mana cost. (If it has X in its mana cost, X is 0.)
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Temporal Aperture is a two-mana artifact with a five-mana activation
+that shuffles your library, reveals the new top card, and -- as long
+as that card remains on top -- lets you play it without paying its
+mana cost for the rest of the turn. Crucially, the play-without-paying
+clause works for ANY card type (including lands), and the "play with
+the top of your library revealed" rider also kicks in for the turn.
+The card explicitly sets X = 0 for spells with X in their costs.
+
+The mechanic is variance-driven: you shuffle, see what's on top, and
+get one shot at casting it for free. In a 100-card Commander deck full
+of high-impact bombs, the upside is huge -- a single activation can hit
+a Cyclonic Rift, an Eldrazi titan, or a Time Stretch and swing the
+game. Lands count too: a free land drop (if you have a land drop
+available) is a small bonus. Cards with X in their costs are
+worthless to flip into, since X resolves as 0.
+
+Note that once you play the revealed card the new top becomes visible
+for the rest of the turn, which can enable additional plays if you can
+generate mana or have other Aperture-like effects -- but the FREE cast
+only applies to the originally revealed card while it remained on top.
+
+Key strengths:
+  * Free spells over time -- effectively a slow Mind's Desire on a
+    repeatable activator.
+  * Cheap to deploy (two mana to put it on the battlefield).
+  * Scales upward with deck mana value -- the more bombs in your deck,
+    the bigger the upside.
+  * "Play" not "cast" means you can drop revealed lands for free, too.
+
+Mechanical drawbacks:
+  * Five-mana activation is expensive ({5}, {T} = 7 mana total to
+    deploy and activate).
+  * Sorcery-speed activation only.
+  * Variance -- often whiffs into a lower-mana card or, worse, into
+    something with X in its cost (where X = 0 makes it useless).
+  * Vulnerable to artifact removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Temporal Aperture has a small but devoted following in Commander as a "free
+spells over time" engine in artifact-heavy and high-curve decks. The card sees
+play in commanders like Jhoira, Weatherlight Captain; Kykar, Wind's Fury;
+and Sisay, Weatherlight Captain as a casual upgrade that hits something
+playable most turns.
+
+The card is also a known piece of certain combo lines. With Strionic Resonator
++ enough mana, you can copy the activated ability for double cast triggers.
+With Magistrate's Scepter or extra-turn effects, you can repeatedly tap and
+untap the Aperture for multiple activations per turn cycle. In a chaos /
+random / "everything is a coin flip" deck, Aperture is a centerpiece.
+
+The biggest competitive limitation is variance and speed. In a competitive
+meta where every card needs to do something specific each turn, "maybe I'll
+hit something good" doesn't compete with reliable card advantage. As a result,
+Aperture is firmly mid-power Commander tech.
+
+The card is a Reserved List artifact with relatively low demand, so prices
+remain modest.
+
+CONCLUSION
+----------
+Temporal Aperture is a quirky and beloved Reserved List artifact -- a
+free-spells engine that turns curve-driven decks into a randomized highlight
+reel. Commander-legal, never broken, but consistently fun in casual and
+mid-power lists. A signature card for chaos-leaning Commander tables.
+
+Sources
+-------
+  * Scryfall, Temporal Aperture:
+    https://scryfall.com/search?q=%21%22Temporal+Aperture%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

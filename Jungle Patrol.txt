@@ -1,0 +1,106 @@
+JUNGLE PATROL
+=============
+
+CARD DETAILS
+------------
+Name:        Jungle Patrol
+Mana Cost:   {3}{G}
+Type:        Creature — Human Soldier
+Oracle Text: {1}{G}, {T}: Create a 0/1 green Wall creature token with defender named Wood.
+             Sacrifice a token named Wood: Add {R}.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Jungle Patrol is a four-mana ({3}{G}) green Human Soldier creature whose
+tap activation produces 0/1 green Wall tokens with defender named Wood,
+each at a cost of {1}{G}, {T}. The named tokens have a secondary use:
+sacrificing a token named Wood adds {R} to your mana pool, giving Jungle
+Patrol a mono-green-to-red color-fixing function.
+
+Each token costs {1}{G} of mana plus a tap of Jungle Patrol itself, and
+because {T} is in the activation cost, it can naturally only be used
+once per turn without an untap effect. The defender-walls aren't combat
+threats but they fill key roles in green: they block, they feed the {R}
+sacrifice ability for color fixing, and they are token bodies for
+token-matters and sacrifice synergies.
+
+In raw token rate, the cost is mediocre -- two mana per 0/1 defender,
+plus a turn's worth of Jungle Patrol's tap. But the dual role (block
++ ramp into red) and the synergy with token-matters payoffs (Skullclamp,
+Phyrexian Altar, Ashnod's Altar, Doubling Season) raise the card's
+ceiling considerably.
+
+Key strengths:
+  * Repeatable token generation -- a Wall token per turn cycle.
+  * Built-in mono-green-to-red color fixing via the Wood sacrifice
+    ability, enabling Gruul-shaped strategies from a single green
+    permanent.
+  * Synergizes with Skullclamp (clamp the 0/1, sacrifice for two
+    cards), sacrifice outlets, and token-matters payoffs.
+  * Creature body (rather than enchantment) -- benefits from
+    creature-side tutors and ETB shenanigans.
+
+Mechanical drawbacks:
+  * 0/1 stats are useless in offensive combat (defender keyword).
+  * Tap-cost on the activation limits it to once per turn without
+    untap support.
+  * Four mana to cast plus {1}{G} per token is slow.
+  * Single-color casting cost ({3}{G}) is easy, but the resulting
+    creature is fragile and a key target for removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Jungle Patrol is a niche but legitimate inclusion in token-matters or
+Gruul-fixing Commander decks. The Skullclamp combo is the obvious value
+play: with Skullclamp on the battlefield, Jungle Patrol becomes a
+draw-two-cards-per-two-mana engine. Skullclamp is legal in Commander.
+
+In a mono-green or Selesnya token deck (Trostani, Selesnya's Voice;
+Marwyn, the Nurturer; Slimefoot, the Stowaway), Jungle Patrol is a
+slow but constant token producer. Combined with Doubling Season (each
+activation creates two tokens), the rate improves dramatically.
+
+The "sacrifice a Wood token: Add {R}" clause is the most distinctive
+piece of the card. In a green deck splashing red (Gruul, Naya, Jund),
+it is a built-in conversion engine: bank Wood tokens during slow turns,
+then on a key turn sacrifice three or four of them to convert into a
+burst of red mana for a Fireball or a red sorcery-speed finisher. The
+color conversion is one-for-one and slow, but it's an unusual capability
+for a green permanent.
+
+The competition is fierce. Mono-green has dozens of token producers --
+Spawning Bed (1/1 Plant tokens for {2}{G}{G}), Garruk's Companion,
+Sprout Swarm with buyback. Most of those produce better tokens (1/1
+or 2/2) at comparable rates without the defender keyword.
+
+Jungle Patrol's identity is its Skullclamp synergy plus its built-in red
+fixing. Outside of those specific applications, it is mostly outclassed.
+Reserved List status keeps it as a flavor pick in green/red-splashing
+token decks.
+
+CONCLUSION
+----------
+Jungle Patrol is a niche token-generator creature whose main appeal is
+Skullclamp synergy plus a unique mono-green-to-red color-fixing
+sacrifice ability. As a standalone token producer it is outclassed by
+modern green options, but its combination of effects -- Walls plus red
+mana conversion -- gives it a real, if small, build-around home.
+Reserved List status preserves it as a specialty combo card.
+
+Sources
+-------
+  * Scryfall, Jungle Patrol:
+    https://scryfall.com/search?q=%21%22Jungle+Patrol%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

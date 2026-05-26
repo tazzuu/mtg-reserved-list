@@ -1,0 +1,100 @@
+HOMARID SHAMAN
+==============
+
+CARD DETAILS
+------------
+Name:        Homarid Shaman
+Mana Cost:   {2}{U}{U}
+Type:        Creature — Homarid Shaman
+Oracle Text: {U}: Tap target green creature.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Homarid Shaman is a four-mana 1/1 blue Homarid Shaman whose activated
+ability taps a target GREEN creature for just {U} -- and importantly, the
+activation does NOT include {T} in its cost, so the Shaman himself stays
+untapped and the ability can be activated multiple times per turn as long
+as you have the blue mana. The catch: the ability only targets green
+creatures. Against non-green decks, the Shaman is a 1/1 with no useful
+text.
+
+The card is explicitly a hoser against green creature decks. In a Legacy
+or Vintage environment with green-based ramp / stompy / Elf decks, the
+Shaman can tap down multiple green creatures per turn for {U} apiece,
+shutting down attackers, mana-producing creatures (Birds of Paradise,
+Llanowar Elves), or blockers. The single-turn lockdown does require
+re-tapping each turn (untapped creatures untap on their controller's
+turn), but the cheap activation makes this manageable.
+
+The card's name and theme tie into Fallen Empires' Homarid (lobster-folk)
+tribe. The "target green" restriction is a hard-coded anti-green
+narrative carried over from Fallen Empires' tribal hate cycle.
+
+Key strengths:
+  * Repeatable creature-tap activated for just {U} per use.
+  * Doesn't tap the Shaman, so multiple activations per turn are possible.
+  * Blue creature for Merfolk/wizard splash (Homarid isn't on most
+    tribal lists but Wizard tribal counts).
+
+Mechanical drawbacks:
+  * 1/1 for four mana is a poor body.
+  * Only single-turn lockdown (creature untaps next turn).
+  * Only targets green creatures -- completely dead against non-green
+    decks.
+  * Sorcery-speed activation in spirit (technically instant since
+    activated, but summoning sickness applies until the turn after he
+    enters).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, single-turn creature tap-lockdown is a weak effect, and the
+"target green only" restriction makes Homarid Shaman strictly worse in
+multicolor pods where you can't reliably hit the most threatening creatures.
+Modern alternatives include:
+  * Icy Manipulator (2-mana artifact, {1} + tap to tap any permanent;
+    broader and cheaper).
+  * Glare of Subdual (3-mana enchantment, tap a creature to tap a
+    creature).
+  * Opposition (4-mana enchantment, tap your creature to tap a permanent).
+  * Sleep / Stasis (mass lockdown).
+
+Icy Manipulator, in particular, is a strict upgrade -- two mana to cast,
+one mana to activate, taps any permanent (not just green creatures). In
+artifact-heavy Commander shells (Urza, Lord High Artificer) Icy Manipulator
+is a tier-1 utility piece while Homarid Shaman has no place.
+
+The only Commander context where Homarid Shaman has any real argument is
+as anti-green sideboard tech in a casual Cube or 60-card environment where
+you expect green-heavy opposition. For a Homarid tribal Commander deck
+(where such a thing exists in casual flavor builds), the creature type
+matters. Outside that extraordinarily narrow context, Homarid Shaman has
+no modern Commander home.
+
+Wizard tribal decks (Inalla, Archmage Ritualist; Naru Meha, Master
+Wizard) might count the Shaman type, but in modern Wizard tribal there
+are vastly better options.
+
+CONCLUSION
+----------
+Homarid Shaman is a flavor-only Fallen Empires creature with a weak,
+green-creature-only tap ability. Strictly outclassed by Icy Manipulator
+and modern creature-tap effects, and crippled by its anti-green color
+hate clause. A collector's piece, not a competitive Commander card.
+
+Sources
+-------
+  * Scryfall, Homarid Shaman:
+    https://scryfall.com/search?q=%21%22Homarid+Shaman%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

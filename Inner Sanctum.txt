@@ -1,0 +1,98 @@
+INNER SANCTUM
+=============
+
+CARD DETAILS
+------------
+Name:        Inner Sanctum
+Mana Cost:   {1}{W}{W}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep—Pay 2 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Prevent all damage that would be dealt to creatures you control.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Inner Sanctum is a global creature-damage prevention enchantment with a
+cumulative upkeep cost paid in life. It prevents ALL damage that would
+be dealt to ANY creatures you control, every turn, from every source --
+combat damage, burn spells, ping abilities, planeswalker hits, all of it.
+That is an enormously powerful blanket of protection.
+
+The cost is the cumulative upkeep -- Pay 2 life. The first upkeep is 2
+life, the second is 4 life, the third 6, the fourth 8, and so on, so the
+total drain is 2+4+6+... = n(n+1) life by turn n. The card is therefore
+a short-window superweapon: for three or four turns it makes your
+creatures completely invulnerable to damage, but the life cost ramps
+geometrically and it self-destructs once you stop paying.
+
+Key strengths:
+  * Total damage prevention to all your creatures -- nothing on the
+    battlefield (or off it) can damage your team while it is in play.
+  * Three-mana enchantment, easy to cast in white.
+  * Pairs spectacularly with cumulative-upkeep-neutralizing effects
+    (Solemnity prevents the age counters from being placed, locking the
+    cost at zero forever).
+
+Mechanical drawbacks:
+  * Cumulative upkeep paid in life ramps geometrically: 2, 4, 6, 8, 10
+    life across the first five turns is 30 life total, devastating in
+    a 40-life Commander game.
+  * Only prevents damage to creatures you control -- doesn't protect you
+    directly, doesn't protect planeswalkers, and doesn't protect
+    creatures that aren't yours.
+  * Doesn't stop "destroy" effects, sacrifice effects, exile effects, or
+    -X/-X effects -- only damage.
+  * Doesn't prevent damage your own creatures deal to themselves or
+    each other (e.g., fight effects, sacrifice-to-damage triggers).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Inner Sanctum is a pillow-fort piece for white-based Commander defense
+decks. Decks like Phelddagrif, Roon of the Hidden Realm, Sigarda, Host
+of Herons, or any "I want to live forever" build with Propaganda,
+Ghostly Prison, Sphere of Safety can use Inner Sanctum to make their
+creatures untouchable for three or four turns at the cost of their life
+total.
+
+The card's natural home is in a Solemnity shell. Solemnity (a 2-mana
+white enchantment) prevents counters from being placed on permanents, so
+Inner Sanctum never accrues age counters, never has an upkeep cost, and
+becomes a permanent global "no damage to my creatures" effect for the
+rest of the game. This is the single most powerful application: a hard
+lock against any damage-based win condition for the rest of the game.
+Other cumulative-upkeep-neutralizers (Mairsil tricks, Hex Parasite to
+remove age counters) work similarly.
+
+Compared to Worship (you can't lose the game while you control a
+creature, but takes you to 1 life), Solitary Confinement (skip draw,
+discard a card, full damage prevention to you), or Circle of Protection
+spells (one source per turn), Inner Sanctum is uniquely a creature-side
+shield -- it protects your board but not your face. In a token-swarm or
+go-wide deck where the team is the win condition, that's the right
+shape of protection.
+
+CONCLUSION
+----------
+Inner Sanctum is a flexible, devastating-when-supported global creature
+damage prevention enchantment that earns slots in white pillow-fort,
+go-wide, and Solemnity-combo Commander decks. The cumulative upkeep paid
+in life caps its raw value at three or four turns of protection, but
+paired with Solemnity it becomes a permanent lock on creature damage.
+A solid, on-theme Reserved List defensive piece with a real combo home.
+
+Sources
+-------
+  * Scryfall, Inner Sanctum:
+    https://scryfall.com/search?q=%21%22Inner+Sanctum%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

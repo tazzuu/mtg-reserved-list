@@ -1,0 +1,102 @@
+TELEKINESIS
+===========
+
+CARD DETAILS
+------------
+Name:        Telekinesis
+Mana Cost:   {U}{U}
+Type:        Instant
+Oracle Text: Tap target creature. Prevent all combat damage that would be dealt by that creature this turn. It doesn't untap during its controller's next two untap steps.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Telekinesis is a two-mana blue instant that does three things at once:
+it taps a target creature, prevents all combat damage that creature
+would deal this turn, and locks it down by skipping its next two untap
+steps. Functionally, this is a fog-and-tap-lock combination on a
+single creature for the cost of two blue mana.
+
+The two-untap-step skip means that if cast on an opposing creature
+during that opponent's combat, the creature taps (dealing no damage),
+then sits tapped through the opponent's NEXT TWO untap steps -- locking
+it down for a full turn cycle of the controller AND the next one. In
+practice that's three turns of being tapped before the creature can
+normally untap (the current turn after tapping, plus two skipped untap
+steps).
+
+The card is a one-shot answer to a key creature, not a permanent. Once
+the two-step lockdown ends, the creature returns to normal play. For
+two mana that's still strong: it's a one-mana-cheaper Time Stop on a
+single creature, useful against Commanders, key utility creatures, or
+the only attacker in a combat phase. It also notably does not destroy
+the creature, so it dodges "dies" triggers and doesn't trigger Aristocrat
+payoffs.
+
+Key strengths:
+  * Cheap ({U}{U}) for a multi-turn creature lockdown.
+  * Instant speed -- can be used reactively during combat or on
+    opponents' turns.
+  * Prevents combat damage that turn -- doubles as a Fog targeted at
+    one creature.
+  * Locks the creature down for two of its controller's untap steps.
+  * Doesn't kill the target, so doesn't trigger death effects (useful
+    against sacrifice-payoff decks).
+
+Mechanical drawbacks:
+  * Doesn't actually remove the creature -- it stays in play.
+  * Effect ends after two missed untap steps -- not permanent.
+  * Doesn't stop the creature's static abilities, ETB effects, or
+    triggered abilities that don't require tapping.
+  * Doesn't stop the creature from being a target for buffs, equipment
+    moves, or being used as fodder for sacrifice triggers.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Telekinesis is a niche control tool. In a Derevi/Brago tap-themed shell,
+in a mono-blue control deck, or in any deck looking for cheap reactive
+answers to commanders and key threats, Telekinesis is a flexible
+single-target answer at instant speed for just {U}{U}.
+
+Modern alternatives include Imprisoned in the Moon ({2}{U} enchantment,
+turns target permanent into a colorless land); Song of the Dryads
+({2}{G}, same effect); Lignify ({1}{G}, turns target into a 0/4
+Treefolk); Pacifism ({1}{W}); Faith's Fetters ({3}{W}); and others.
+These are more permanent than Telekinesis -- they shut down ALL
+abilities indefinitely, not just for two untap steps. Telekinesis's
+advantages are its instant speed and its lower mana cost: the others
+are sorcery-speed or enchantment-speed answers that can't catch a
+commander mid-combat for free.
+
+As a combat trick / removal hybrid, Telekinesis can save the controller
+from a lethal attack by tapping and fogging the main attacker (one
+mana cheaper than a generic Counterspell answer to the prior creature
+cast). Multi-target sweepers like Cyclonic Rift or Curse of the Swine
+remain stronger for board control, but for sniping a single high-impact
+threat at instant speed, Telekinesis is genuinely useful.
+
+CONCLUSION
+----------
+Telekinesis is a flexible two-mana blue instant that combines fog and
+tap-lockdown into a single targeted answer. While less permanent than
+enchantment-based soft removal like Imprisoned in the Moon, its instant
+speed and cheap cost make it a real niche pick for blue control decks
+that want reactive answers to single high-impact creatures. A flavor
+inclusion in many decks, but with legitimate utility in the right shell.
+
+Sources
+-------
+  * Scryfall, Telekinesis:
+    https://scryfall.com/search?q=%21%22Telekinesis%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

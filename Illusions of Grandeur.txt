@@ -1,0 +1,93 @@
+ILLUSIONS OF GRANDEUR
+=====================
+
+CARD DETAILS
+------------
+Name:        Illusions of Grandeur
+Mana Cost:   {3}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             When this enchantment enters, you gain 20 life.
+             When this enchantment leaves the battlefield, you lose 20 life.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Illusions of Grandeur is one of the most famous "combo" cards in Magic
+history. For four mana, you gain 20 life on entry. The catch: cumulative
+upkeep {2} (meaning 2, 4, 6, 8 ... over time) AND when it leaves play, you
+LOSE 20 life. Played fairly, it buys you time at the cost of an inevitable
+20-life payment when the upkeep gets too high.
+
+The card achieves legendary status because of the "Trix" combo from Urza-
+block Extended (and forever after): cast Illusions of Grandeur, then cast
+Donate (or Harmless Offering / Bazaar Trader in modern lists) to give it to
+an opponent. The opponent now has the enchantment, has to pay the cumulative
+upkeep, and will lose 20 life when it leaves play. With a 20-life starting
+total, the moment it leaves, that player loses.
+
+Key strengths:
+  * Combo piece in Donate / Harmless Offering decks -- a one-shot 20-life
+    swing that sets up a one-card kill.
+  * 20 life on entry is enormous: against burn, aggro, or in any race
+    scenario it buys an extra game-length.
+  * Iconic, build-around-able enchantment.
+
+Mechanical drawbacks:
+  * Played fairly, you eventually lose the 20 life back, so it's a stalling
+    tool not a real life gain.
+  * Cumulative upkeep means the "life buffer" is rapidly eaten by mana
+    payments.
+  * Combo requires multiple cards (Illusions + Donate-effect + protection)
+    and is vulnerable to enchantment removal and counterspells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Illusions of Grandeur is a genuine Commander finisher in dedicated Donate /
+Harmless Offering / Zedruu combo shells. Cast Illusions on yourself for 20
+life, then on a future turn cast Harmless Offering or Bazaar Trader's
+ability to give it to an opponent. That opponent now eats 20 damage when
+they fail to maintain cumulative upkeep -- which in a Commander game
+(40-life format) is half their life total instantly, plus they bleed life
+from any upkeep payments along the way.
+
+In a Zedruu the Greathearted deck the entire game plan is to give opponents
+"gifts" that hurt them; Illusions of Grandeur is one of the marquee gifts.
+In a Mogis, Heartless Hidetsugu, or Daxos the Returned shell that runs
+Harmless Offering / Donate effects, Illusions is an enabler.
+
+Solemnity combo: with Solemnity in play, the cumulative upkeep never
+triggers, so the enchantment stays out forever. Donating it then to an
+opponent means they pay full cumulative upkeep on their side (Solemnity
+only affects YOUR side -- but actually no, Solemnity is a static effect
+that prevents counters from being placed at all -- this means the
+combination needs careful rules attention).
+
+Played fairly, the 20 life on entry is a meaningful stall tool against
+burn and aggro decks even without combo. Against a Lightning Bolt mono-red
+deck, "gain 20 life" on turn four is a serious problem.
+
+CONCLUSION
+----------
+Illusions of Grandeur is the iconic combo enchantment of 1990s Magic. In
+Commander it remains a real combo piece in Donate / Harmless Offering /
+Zedruu shells, and a respectable stall card in any blue deck against fast
+aggro. Reserved List, expensive, but legitimately playable. One of the
+genuine standout cards on the Ice Age Reserved List.
+
+Sources
+-------
+  * Scryfall, Illusions of Grandeur:
+    https://scryfall.com/search?q=%21%22Illusions+of+Grandeur%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

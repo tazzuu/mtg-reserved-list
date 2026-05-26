@@ -1,0 +1,84 @@
+CONTRACT FROM BELOW
+===================
+
+CARD DETAILS
+------------
+Name:        Contract from Below
+Mana Cost:   {B}
+Type:        Sorcery
+Oracle Text: Remove this card from your deck before playing if you're not playing for ante.
+             Discard your hand, ante the top card of your library, then draw seven cards.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Contract from Below is one of the so-called "ante cards" -- a small, infamous
+group of cards from Magic's earliest sets that require players to wager an
+actual card from their deck on the outcome of the game. Mechanically, the
+spell does three things in order:
+
+  1. You discard your hand. (Cost.)
+  2. You ante the top card of your library. (In an "ante" game, this means the
+     top card of your deck is set aside; the winner of the game takes the loser's
+     anted cards. In any non-ante game, the rule "remove from your deck before
+     playing if you're not playing for ante" makes this card unplayable.)
+  3. You draw seven cards. (Effect.)
+
+In pure mechanical terms, this is a one-black-mana refresher that resets your
+hand to a fresh seven-card grip. Outside of ante that would be an absurdly
+powerful effect -- a one-mana Wheel of Fortune, drawing only for yourself, at
+sorcery speed -- but the ante requirement is *part of the card's rules text*,
+not an optional rider. You cannot play Contract from Below in any game that
+isn't being played for ante, full stop.
+
+Ante is illegal under DCI tournament rules and explicitly forbidden in
+sanctioned play. Outside of intentionally-organized casual ante games (which
+are vanishingly rare), this card simply cannot be cast.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+  * Casual:    Functionally unusable outside intentional ante play.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Contract from Below is not viable in Commander, and it's not even close. The
+card is on the Commander banned list as part of the format's blanket ban on
+ante cards. In practical terms:
+
+  * Casinos / ante rules are forbidden in DCI play. The DCI banned ante cards
+    in sanctioned play decades ago.
+  * Even if a casual group agreed to play with ante on, players are unlikely
+    to wager genuine Reserved-List cards on the outcome of a Commander game
+    where Contract from Below itself can cost hundreds of dollars.
+  * The card's effect, divorced from its ante cost, would be format-warping at
+    one mana -- a strict upgrade on Wheel of Fortune for the caster. That's
+    exactly why it can't exist at one mana without the ante governor.
+
+If you want the "discard hand, draw seven" effect in Commander, look to:
+  * Wheel of Fortune ({2}{R}): each player discards hand and draws seven. Also
+    Reserved List. Not banned in Commander.
+  * Windfall ({2}{U}): each player discards hand, then each player draws cards
+    equal to the greatest number that was discarded.
+  * Winds of Change ({R}): each player shuffles their hand into their library
+    and draws that many cards.
+
+CONCLUSION
+----------
+Contract from Below is a museum piece, not a playable Commander card. It is
+banned, it requires illegal-by-default ante play to function, and even if
+allowed it would still be format-warping at one mana. Its only real role today
+is as a Reserved-List collectible.
+
+Sources
+-------
+  * Scryfall, Contract from Below (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Contract+from+Below%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

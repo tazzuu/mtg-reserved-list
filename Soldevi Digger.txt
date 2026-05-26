@@ -1,0 +1,76 @@
+SOLDEVI DIGGER
+==============
+
+CARD DETAILS
+------------
+Name:        Soldevi Digger
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {2}: Put the top card of your graveyard on the bottom of your library.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Soldevi Digger is a two-mana artifact with a simple repeatable ability: pay
+{2} to send the top card of your graveyard to the bottom of your library.
+The card was originally designed as anti-mill self-protection -- if an
+opponent is milling you, the Digger recycles cards back into your deck.
+
+In modern Commander the function is twofold. First, anti-mill: against mill
+or library-targeting opponents (Bruvac the Grandiloquent, Phenax, God of
+Deception), the Digger steadily reshuffles your graveyard into your library.
+Second, infinite library recycling: with cheap mana and effects that "draw
+when you draw," the Digger can cycle your library indefinitely, preventing
+deck-out in long games.
+
+Key strengths:
+  * Anti-mill self-protection.
+  * Colorless: any deck can run it.
+  * Combo enabler in infinite-draw decks (prevents deck-out).
+
+Mechanical drawbacks:
+  * {2} per activation is real mana cost.
+  * Sends to BOTTOM of library, not directly to hand or top -- slow.
+  * Two mana to cast plus {2} per use is still rate-poor versus modern
+    reshuffle options.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Soldevi Digger has two niche Commander roles. First, in any deck that wants
+to "go infinite" with card draw -- Niv-Mizzet, Parun + Curiosity; Laboratory
+Maniac / Thassa's Oracle decks; Sliver Overlord storm builds -- the Digger
+prevents deck-out by recycling drawn cards back into the library before they
+mill out. The Digger plus a single creature with "draw a card" on attack /
+ETB can grind a four-player Commander pod into deck-out without losing.
+
+Second, against dedicated mill opponents (Bruvac, Phenax, Maddening Cacophony
+spam), the Digger is real defense. Each opponent's mill turn, you reshuffle
+your graveyard into your library, denying the opponent the win condition.
+
+Outside these niches, the card is too slow and too mana-hungry for general
+inclusion. Cards like Feldon's Cane (one-shot reshuffle), Elixir of
+Immortality (reshuffle + 5 life), and the modern Gaea's Blessing (cantrip +
+reshuffle on mill) all do the same work more efficiently in most builds.
+
+CONCLUSION
+----------
+Soldevi Digger is a specialty Reserved List card for anti-mill defense and
+infinite-draw deck-out prevention. In those niches it is real value;
+elsewhere, modern reshuffle effects outclass it.
+
+Sources
+-------
+  * Scryfall, Soldevi Digger:
+    https://scryfall.com/search?q=%21%22Soldevi+Digger%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

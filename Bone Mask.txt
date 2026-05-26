@@ -1,0 +1,108 @@
+BONE MASK
+=========
+
+CARD DETAILS
+------------
+Name:        Bone Mask
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {2}, {T}: The next time a source of your choice would deal damage to you this turn, prevent that damage. Exile cards from the top of your library equal to the damage prevented this way.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Bone Mask is a four-mana artifact whose tap ability costs {2} to fully
+prevent damage from a single source for the rest of the turn. Crucially,
+it is NOT sacrificed on activation -- Bone Mask taps and can be untapped
+on subsequent turns for repeated use. The hidden cost is that you exile
+cards from the top of your library equal to the damage prevented this
+way, so the more damage you fizzle, the deeper Bone Mask digs into your
+own deck.
+
+The exchange is heavy at first glance -- four mana to cast, then six
+total mana per activation including the tap -- but the value spikes
+against very large single-source damage events: a Vorinclex, Voice of
+Hunger swing, a Banefire for 20, a Comet Storm copy split entirely onto
+your head. Preventing a lethal 20-point Banefire is well worth twenty
+cards off the top of your library if it saves the game.
+
+The "source of your choice" wording matters. You can name a creature
+that has not attacked yet or that may not even be on the battlefield
+when the ability resolves -- it locks in the source, not the damage
+event. This makes it a counter to giant attackers, large burn spells
+(Fireball, Banefire, Comet Storm), and damage-based combos (Heartless
+Hidetsugu pings, Worldfire setups).
+
+The exile-from-library cost scales linearly with damage prevented. Small
+damage events cost few cards, but preventing huge burn fizzles a huge
+chunk of your deck -- a real concern if you are running a graveyard or
+library-dependent strategy, or if you might mill yourself out.
+
+Key strengths:
+  * Prevents ALL damage from one source for the turn -- no cap.
+  * Repeatable each turn; not sacrificed on activation, so it stays around.
+  * Colorless and slots into any deck.
+  * Excellent against single-large-source kill attempts.
+
+Mechanical drawbacks:
+  * Steep total cost: four to cast, two more per activation, plus a tap.
+  * Only protects you, not your creatures or planeswalkers.
+  * Does nothing against multi-source damage (a wide token swing
+    overwhelms it).
+  * Self-exile cost can be painful if many cards leave your library,
+    risking mill-out in long games or weakening graveyard strategies.
+  * Summoning sickness does not apply to artifacts, but the tap requirement
+    still gives you only one activation per turn cycle.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Bone Mask is a niche pillowfort tool in Commander. It is colorless, so
+any deck can run it, and it sits in the same slot as Lightning Greaves
+(protection) or Sphere of Safety (taxation). The main appeal is
+defending against burn-based combo kills -- Heartless Hidetsugu,
+Repercussion + Blasphemous Act, Reverberate-on-a-Banefire -- where
+prevention of the single big source can fizzle the entire combo.
+
+In a more general Commander pod, the card is too narrow and too expensive
+on rate. Most damage comes from multiple sources (combat from several
+creatures, multiple Lightning Bolt-style burns), and Bone Mask prevents
+only one source per turn. Four mana to deploy plus two and a tap each
+activation is a steep ask compared to Lightning Greaves' two-mana
+shroud-and-haste, or to dedicated counterspells.
+
+Where Bone Mask is most attractive is in decks that LIKE exiling cards
+from their own library -- self-exile strategies, cascade-style decks
+where deck size doesn't matter, or graveyard-agnostic builds that can
+absorb the cost. The exile clause may even feel like upside in shells
+that interact with exile (Bolas's Citadel-style, foretell/suspend
+synergies, etc.). Untap effects (Voltaic Key, Manifold Key, Unwinding
+Clock) let you fire Bone Mask multiple times per turn cycle, multiplying
+its value against board-wipe burn or a heavy-attack opponent.
+
+CONCLUSION
+----------
+Bone Mask is a clever but expensive Reserved List artifact: a repeatable
+single-source damage preventer that shines specifically against high-
+damage combos and big swings. The self-exile cost scales with damage
+prevented, which is brutal against giant burn spells but acceptable when
+the alternative is losing the game. Niche in standalone play, much
+stronger when paired with untap effects or in decks that don't mind
+losing cards off the top of the library. A flavor inclusion for
+Commander pillowfort or combo-meta decks.
+
+Sources
+-------
+  * Scryfall, Bone Mask:
+    https://scryfall.com/search?q=%21%22Bone+Mask%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

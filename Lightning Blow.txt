@@ -1,0 +1,84 @@
+LIGHTNING BLOW
+==============
+
+CARD DETAILS
+------------
+Name:        Lightning Blow
+Mana Cost:   {1}{W}
+Type:        Instant
+Oracle Text: Target creature gains first strike until end of turn.
+             Draw a card at the beginning of the next turn's upkeep.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lightning Blow is a two-mana ({1}{W}) white instant that grants a
+target creature first strike until end of turn and replaces itself by
+drawing you a card at the beginning of the next turn's upkeep. The
+combination of a combat trick plus a deferred cantrip makes it
+genuinely card-neutral: you spend a card now to grant first strike,
+but you get a card back next upkeep.
+
+The card's primary use is a combat trick: cast it before damage to win
+a fight you would otherwise lose or trade, then reload your hand on
+the next turn. It also works on a fresh attacker to push damage
+through a blocker that would have traded into your creature otherwise.
+
+Key strengths:
+  * Card-neutral over the next turn cycle thanks to the deferred draw.
+  * Instant speed, so it's a true combat trick.
+  * Cheap two-mana cost makes it easy to leave up alongside other
+    interaction.
+
+Mechanical drawbacks:
+  * The card draw is delayed to next upkeep, not immediate, so it
+    doesn't help you find a follow-up this turn.
+  * Only lasts until end of turn -- non-permanent boost.
+  * No power/toughness boost, so the boost only matters when first
+    strike alone resolves the fight in your favor.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lightning Blow is a niche combat trick. Its competition in white
+includes Brave the Sands (first strike + vigilance to a whole team as
+a static enchantment for {1}{W}), Akroma's Memorial (haste, first
+strike, flying, and more for the whole team), and dedicated first-
+strike anthems like Concerted Effort. As a single-target instant, it
+competes with Valorous Stance, Swords to Plowshares (different role,
+but instant-speed white interaction), and Cathars' Crusade-style
+counter buffs.
+
+The deferred cantrip is the card's distinctive feature -- most white
+combat tricks of similar mana cost don't replace themselves. In
+budget Voltron, Skullbriar, the Walking Grave-style equipment-Voltron
+shells, or aggressive white decks running first-strike commanders,
+Lightning Blow is a serviceable trick that doesn't cost a card slot
+in the long run.
+
+Outside those edge cases, Lightning Blow is outclassed by simpler
+combat tricks (Boros Charm, Heroic Reinforcements, Akroma's Will). It
+remains a flavor pet card for Boros or mono-white aggressive builds.
+
+CONCLUSION
+----------
+Lightning Blow is a cheap white combat trick with a built-in card
+replacement on the next upkeep. It has narrow applications in
+aggressive white and Voltron decks, but is otherwise outclassed by
+broader anthems and tricks. Reserved List, niche use.
+
+Sources
+-------
+  * Scryfall, Lightning Blow:
+    https://scryfall.com/search?q=%21%22Lightning+Blow%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

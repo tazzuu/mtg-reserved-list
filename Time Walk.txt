@@ -1,0 +1,99 @@
+TIME WALK
+=========
+
+CARD DETAILS
+------------
+Name:        Time Walk
+Mana Cost:   {1}{U}
+Type:        Sorcery
+Oracle Text: Take an extra turn after this one.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Time Walk is, by raw rate, the most efficient extra-turn spell ever printed
+in Magic: The Gathering. For two mana ({1}{U}) it gives the caster an
+entire additional turn -- an extra draw step, an extra main phase, an extra
+combat phase, and an extra everything-else. The standard "rate" benchmark
+for extra-turn spells is roughly five-to-seven mana (Temporal Manipulation
+at {3}{U}{U}, Time Warp at {3}{U}{U}, Walk the Aeons at {3}{U}{U}, Capture
+of Jingzhou at {3}{U}{U}, Time Stretch at {8}{U}{U}). Time Walk outpaces all
+of these by three-to-five mana on the same effect, on a fifteen-card-game-
+warping rate.
+
+It is one of the Power Nine. Restricted in Vintage. Banned in Commander.
+Banned in Legacy. There is no other card in Magic's history that grants an
+extra turn for two mana, and the Reserved List guarantees there never will
+be.
+
+Key strengths:
+  * Two mana for a full extra turn -- the most efficient extra-turn spell
+    ever printed.
+  * Sorcery speed is irrelevant in practice because of how powerful the
+    effect is.
+  * Pairs explosively with any draw-an-extra-card, attack-an-extra-time, or
+    cast-an-extra-spell engine -- doubles everything you do that turn.
+
+Mechanical drawbacks:
+  * Banned in Commander, restricted in Vintage, banned in Legacy.
+  * Reserved List, so functionally unreprintable; prices are astronomical.
+  * No legal use-case outside of Vintage.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Time Walk is banned in Commander and has no legal substitute close to its
+rate. The Commander rules committee bans the entire Power Nine, and Time
+Walk -- alongside Ancestral Recall and Black Lotus -- is one of the three
+most-cited cards in those bans because of its raw efficiency. The ban is
+not under reconsideration.
+
+Legal substitutes for "take an extra turn":
+  * Temporal Manipulation ({3}{U}{U}): the cleanest legal "one extra turn"
+    sorcery. Five mana, no Reserved List, $50-ish.
+  * Time Warp ({3}{U}{U}): functional reprint of the effect at five mana.
+  * Capture of Jingzhou: functional reprint at five mana, Asian-language
+    print run, Reserved-List-but-cheap.
+  * Walk the Aeons ({3}{U}{U}, buyback {3}, sacrifice three Islands): adds
+    recursion to the effect at the cost of Islands.
+  * Time Stretch ({8}{U}{U}): two extra turns for ten mana.
+  * Expropriate ({7}{U}{U}{U}): nine mana, vote to take an extra turn AND
+    steal permanents -- the de facto Commander "Time Walk" at high mana.
+  * Nexus of Fate: extra turn, shuffles back into the library; combos with
+    top-deck manipulation (Mystical Tutor + Nexus of Fate is a soft
+    infinite-turn loop).
+  * Beacon of Tomorrows: extra turn, shuffles back.
+
+None of these comes close to Time Walk's two-mana rate. The closest
+"feeling" of casting Time Walk in Commander is Temporal Manipulation, which
+is a high-priced but legal staple in Yennett, Cryptic Sovereign; Narset,
+Enlightened Master; and other extra-turn-themed commanders.
+
+Pricing: Time Walk is among the most expensive Power Nine cards. Played
+Alpha copies routinely sell in the $10,000-$25,000 range, and pristine
+copies clear $50,000.
+
+CONCLUSION
+----------
+Time Walk is the most efficient extra-turn spell ever printed and is
+banned in Commander, restricted in Vintage, banned in Legacy, and on the
+Reserved List. It has no close legal analogue -- Temporal Manipulation and
+Time Warp at five mana are the cleanest substitutes, but they are
+fundamentally different cards on rate. Time Walk exists in 2026 as a
+Power Nine collectible and a Vintage staple, not a Commander card.
+
+Sources
+-------
+  * Scryfall, Time Walk:
+    https://scryfall.com/search?q=%21%22Time+Walk%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

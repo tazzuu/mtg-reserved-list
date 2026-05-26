@@ -1,0 +1,90 @@
+GRAVEBIND
+=========
+
+CARD DETAILS
+------------
+Name:        Gravebind
+Mana Cost:   {B}
+Type:        Instant
+Oracle Text: Target creature can't be regenerated this turn.
+             Draw a card at the beginning of the next turn's upkeep.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gravebind is a one-mana black instant that does two things: shut off
+regeneration on a SINGLE target creature for the turn, and draw you a
+card at the beginning of the NEXT turn's upkeep. The draw is delayed
+-- not immediate -- which limits its tempo value, but the card is
+effectively a one-mana cantrip with an anti-regeneration rider.
+
+In 1995, regeneration was one of the most prevalent forms of creature
+protection. Today, regeneration is much rarer -- modern Magic has
+largely phased it out in favor of indestructibility, hexproof, and
+protection. There are still a handful of regenerating threats in
+Commander, but the metagame is far less regeneration-dense.
+
+The single-target restriction is meaningful: Gravebind cannot shut
+down a whole regeneration-heavy board the way "Creatures can't be
+regenerated this turn" effects (Last Gasp's contemporaries, Slay)
+could. It must be paired with a removal spell aimed at the same
+target.
+
+Key strengths:
+  * One-mana cost makes it efficient as a setup card.
+  * Replaces itself with a delayed card draw, so the cantrip nets you
+    a card the following turn.
+  * Instant speed.
+  * The "no regeneration" clause helps a removal spell against the
+    occasional regenerating creature.
+
+Mechanical drawbacks:
+  * Card draw is delayed until next turn's upkeep -- no immediate
+    information or tempo from the cast.
+  * Single-target only; can't shut off a board full of regenerators.
+  * Regeneration is a niche mechanic in 2026 Commander; the main
+    clause is dead text most games.
+  * No interaction with indestructible, hexproof, or protection --
+    which are the actually dominant protective abilities now.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gravebind is essentially a cantrip in modern Commander -- the
+"no regeneration" clause almost never matters. As a one-mana
+delayed-draw effect, it is more efficient than the original
+three-mana version but still outclassed by Sign in Blood (two mana,
+draw two), Night's Whisper (two mana, draw two, lose 2 life), Read
+the Bones, and Painful Truths for raw card-draw efficiency.
+
+The card has a small niche in Commander decks that lean on -X/-X effects
+or sacrifice triggers and worry about regenerating creatures -- but those
+decks are also rare. As a sideboard tech piece against a known regeneration-
+heavy deck (e.g., a Sek'Kuar, Deathkeeper or Lord of Tresserhorn list with
+heavy regen support), Gravebind earns a slot at best.
+
+Reserved List status preserves its scarcity. Its actual game value is low.
+
+CONCLUSION
+----------
+Gravebind is a 1995 cantrip whose main clause has been rendered nearly
+irrelevant by 30 years of design evolution. Legal everywhere but rarely
+worth playing -- a one-mana delayed-draw with anti-regen rider is fine
+rate, but the rider is dead text in most pods. A Reserved List
+curiosity rather than a Commander staple.
+
+Sources
+-------
+  * Scryfall, Gravebind:
+    https://scryfall.com/search?q=%21%22Gravebind%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

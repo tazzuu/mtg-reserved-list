@@ -1,0 +1,96 @@
+CANOPY DRAGON
+=============
+
+CARD DETAILS
+------------
+Name:        Canopy Dragon
+Mana Cost:   {4}{G}{G}
+Type:        Creature — Dragon
+Oracle Text: Trample
+             {1}{G}: This creature gains flying and loses trample until end of turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Canopy Dragon is a six-mana Dragon with trample as a baseline keyword,
+plus an activated ability for {1}{G} that swaps its trample for flying
+until end of turn. The base body comes with built-in trample, so on a
+ground swing it pushes excess damage through blockers. On a turn where
+evasion matters more than trample, you can pay two mana to convert it
+into a flying threat at the cost of losing trample for that turn.
+
+The activation is notable for being a trade -- it's not "additional"
+flying on top of trample; you give up trample to gain flying for the
+turn. Against an opponent with strong ground blockers, flying is far
+more valuable than trample. Against an opponent with low ground
+defenses but a powerful flier wall, trample is more valuable. Canopy
+Dragon lets you pick the right keyword each combat.
+
+The card's identity is "Dragon in name only." Mirage-era dragons were
+priced higher and statted weaker than modern dragons. By comparison,
+Bogardan Hellkite, Scourge of Valkas, and Hellkite Tyrant all cost six
+or seven mana but deliver much more body and effect.
+
+The mechanical merit is the Dragon subtype itself. In a tribal
+Dragon deck, Canopy Dragon counts as a Dragon for the purposes of
+Crucible of Fire, Dragonlord's Servant, Dragon Tempest, and so on.
+Whether the deck wants a six-mana mid-sized dragon with this kind of
+keyword flexibility is a different question.
+
+Key strengths:
+  * Dragon subtype for tribal builds.
+  * Trample by default plus optional flying makes its evasion flexible.
+  * Cheap activation ({1}{G}) for keyword-swap.
+  * Splashable as a mono-green dragon (rare in the era).
+
+Mechanical drawbacks:
+  * Six mana ({4}{G}{G}) with double-green is a steep deploy cost.
+  * The activation TRADES trample for flying -- you cannot have both at
+    once, which limits damage push in some combats.
+  * Outclassed by virtually every modern green dragon (Old Gnawbone,
+    Ghalta, Stampede Tyrant, Verdant Sun's Avatar, etc.).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Canopy Dragon is a flavor inclusion for Dragon tribal Commander decks.
+The Five-Color Dragon goodstuff deck under The Ur-Dragon or Tiamat
+typically has access to all dragon tribal cards and chooses the best
+ones; Canopy Dragon would not make the cut on rate. Even mono-green
+Ghalta or Selesnya tribal builds (Karametra, God of Harvests with
+dragons?) have better options.
+
+In a strict "Mirage block dragon tribal" theme deck (Canopy Dragon,
+Mist Dragon, Catacomb Dragon, Shauku, Endbringer, Volrath's Dragon),
+Canopy Dragon at least has thematic value. With dragon cost-reducers
+(Dragonlord's Servant, Goldspan Dragon's treasures) the rate becomes
+playable.
+
+For Reserved List collectors, Canopy Dragon is one of the cheaper Mirage
+Reserved List cards because its gameplay value is so low. It is mainly
+remembered for being a dragon at a time when green almost never had
+dragons.
+
+CONCLUSION
+----------
+Canopy Dragon is a slow, expensive, weak green dragon with a Dragon
+subtype that may be worth a flavor slot in Mirage-era nostalgia or
+mono-green Dragon tribal Commander builds. Outclassed by virtually all
+modern green dragons. Reserved List status is its main remaining
+identity.
+
+Sources
+-------
+  * Scryfall, Canopy Dragon:
+    https://scryfall.com/search?q=%21%22Canopy+Dragon%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

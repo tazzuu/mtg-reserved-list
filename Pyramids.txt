@@ -1,0 +1,100 @@
+PYRAMIDS
+========
+
+CARD DETAILS
+------------
+Name:        Pyramids
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: {2}: Choose one —
+             • Destroy target Aura attached to a land.
+             • The next time target land would be destroyed this turn, remove all damage marked on it instead.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Pyramids is a six-mana colorless artifact with a {2} activated ability
+that offers two narrow modes: destroy a target Aura attached to a land,
+or replace the next destruction of a target land this turn with "remove
+all damage marked on it" -- effectively saving that land from being
+destroyed once this turn. The card is one of the most narrow utility
+artifacts ever printed: it exists almost entirely to interact with
+land-targeting Auras and to protect lands from destruction effects.
+
+Mode one (destroy land Aura) is repeatable removal for a specific class
+of permanent. In 1993, when land-targeting enchantments mattered more
+(Lifeforce, "Lure"-style lands, Verduran Enchantress engines), the mode
+had a target pool. Today, modern land Auras (Spreading Seas, Sea's Claim,
+Wild Growth, Utopia Sprawl) are mostly ramp pieces or color-fixing
+pieces that don't threaten enough to merit a dedicated hate slot.
+
+Mode two (replace next destruction with damage removal) is technically
+protection from land destruction, including Strip Mine, Wasteland,
+Tectonic Edge, Sundering Titan triggers, and Armageddon-style sweepers.
+But the wording protects only a single target land from the next
+destruction this turn, so it cannot defend an entire mana base against
+a sweeper. It can save Gaea's Cradle or Cabal Coffers from a single
+Strip Mine activation.
+
+The 6-mana cost up front plus 2-mana activation makes Pyramids genuinely
+expensive. Eight mana for the first use is a lot of mana for "saves one
+land from one destruction" or "destroys one Aura."
+
+Key strengths:
+  * Repeatable land-Aura removal.
+  * Modal: also functions as a one-land protection effect against
+    targeted land destruction (Strip Mine, Wasteland) when timed
+    correctly.
+  * Colorless artifact, slots into any deck.
+  * Reusable across turns.
+
+Mechanical drawbacks:
+  * Hyper-narrow target restriction on mode one (land Auras only).
+  * Mode two saves exactly one land from exactly one destruction this
+    turn -- no help against mass land destruction beyond saving a single
+    key land.
+  * Six-mana deploy cost plus {2} per activation is expensive.
+  * Modern metagame has essentially zero relevant land Aura threats.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Pyramids is one of the most narrow and unplayable hate cards in Magic's
+history when measured by modern metagame applicability. There are
+essentially no Commander decks that lean heavily enough on land Auras to
+merit a dedicated answer card. Spreading Seas, Sea's Claim, and similar
+are flavor inclusions in mostly-defunct prison decks; Wild Growth and
+Utopia Sprawl are ramp pieces that don't threaten enough to need
+hating out.
+
+Generic answers like Disenchant, Naturalize, Return to Dust, Force of
+Vigor, and the swath of modern green / white removal handle land Auras
+along with every other enchantment threat. Pyramids does only this one
+thing, and does it slowly and expensively.
+
+The card has historical and collector value as one of the more unusual
+Arabian Nights artifacts. Price: low-three-figure dollars for played
+copies, collector premium dominating mechanical value.
+
+CONCLUSION
+----------
+Pyramids is a Reserved List Arabian Nights curiosity whose effect is
+real but applies to a near-empty pool of relevant targets in modern
+Magic. Practically unplayable in any tier of Commander; recommended
+only as a flavor / collector inclusion in Arabian Nights tribute decks.
+
+Sources
+-------
+  * Scryfall, Pyramids:
+    https://scryfall.com/search?q=%21%22Pyramids%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

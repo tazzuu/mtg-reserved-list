@@ -1,0 +1,84 @@
+ROGUE SKYCAPTAIN
+================
+
+CARD DETAILS
+------------
+Name:        Rogue Skycaptain
+Mana Cost:   {2}{R}
+Type:        Creature — Human Rogue Mercenary
+Oracle Text: Flying
+             At the beginning of your upkeep, put a wage counter on this creature. You may pay {2} for each wage counter on it. If you don't, remove all wage counters from this creature and an opponent gains control of it.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Rogue Skycaptain is a three-mana 2/2 red human mercenary with flying. Each
+upkeep it gains a wage counter; to keep it, you must pay {2} per wage
+counter, or an opponent steals it. The card represents the flavor of a hired
+mercenary captain who demands payment to stay loyal.
+
+The math is brutal. Turn one Skycaptain enters (just kidding -- turn three
+after casting it). Turn four upkeep: 1 counter, pay {2} or lose it. Turn
+five: 2 counters, pay {4}. Turn six: 3 counters, pay {6}. The cumulative
+cost climbs fast, and within four upkeeps you are paying 8 mana per turn to
+keep a 2/2 flier.
+
+The classic line is to "let it go" intentionally: skip the payment, let the
+opponent take control, and then either remove it (because it's now their
+creature, not yours -- so you can kill it) or, in some clever pods, send it
+to an opponent you politically dislike. With removal in hand, the Skycaptain
+becomes a "give an opponent a counter-stripped 2/2 they can't easily protect."
+
+Key strengths:
+  * 2/2 flier for three mana is decent rate.
+  * Politics: can be intentionally lost to chosen opponent.
+  * Triggers "opponent gains control of a creature" payoffs (rare, but they
+    exist).
+
+Mechanical drawbacks:
+  * Cumulative cost spirals out of control quickly.
+  * Eventually lost to an opponent unless removed first.
+  * No protection, no utility beyond combat.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Rogue Skycaptain is a fringe Commander pick. As a 2/2 flier for three mana
+with a mounting tax, it is well below modern rate. The interesting angle is
+political: in a four-player pod, intentionally "losing" the Skycaptain to a
+chosen opponent is a way to give a single opponent a small benefit while
+denying it to others. In a chaos or politics-themed deck (Zedruu the
+Greathearted, Yusri, Fortune's Flame), this is a real if narrow use case.
+
+Zedruu particularly likes the Skycaptain because giving permanents to
+opponents is on-brand and the Skycaptain "auto-gifts" itself. Pairing
+Zedruu with Skycaptain creates a self-gifting engine: each upkeep, Skycaptain
+becomes an opponent's permanent without Zedruu having to use her activated
+ability.
+
+Outside political shells, modern red has dozens of better three-mana fliers
+(Flametongue Yearling, Goldspan Dragon for slightly more mana, Birgi's
+Spellbomb engines). The Skycaptain is a flavor pick, not a competitive one.
+
+CONCLUSION
+----------
+Rogue Skycaptain is a deeply niche political flier with a punishing wage
+mechanic. Its only real home is in chaos / politics / Zedruu decks where
+"giving an opponent a creature" is a feature. Otherwise, it is below modern
+rate and easily replaceable.
+
+Sources
+-------
+  * Scryfall, Rogue Skycaptain:
+    https://scryfall.com/search?q=%21%22Rogue+Skycaptain%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

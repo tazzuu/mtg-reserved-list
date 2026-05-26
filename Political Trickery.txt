@@ -1,0 +1,78 @@
+POLITICAL TRICKERY
+==================
+
+CARD DETAILS
+------------
+Name:        Political Trickery
+Mana Cost:   {2}{U}
+Type:        Sorcery
+Oracle Text: Exchange control of target land you control and target land an opponent controls. (This effect lasts indefinitely.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Political Trickery is a three-mana sorcery that exchanges control of a land
+you control with a land an opponent controls. Unlike "destroy target land"
+effects, the swap is permanent (the parenthetical "this effect lasts
+indefinitely" makes that explicit), so absent another control-changing
+effect you keep their land forever. The card is notorious in casual circles
+for stealing legendary or unique utility lands cheaply.
+
+Key strengths:
+  * Three mana, permanent land theft -- you swap one of your lands for any
+    one of their lands.
+  * Can swap your worst land for an opponent's best (Gaea's Cradle, Cabal
+    Coffers, Maze of Ith, Cavern of Souls).
+  * No "until end of turn" clause; the swap persists.
+  * Light color commitment -- only one blue pip.
+
+Mechanical drawbacks:
+  * Sorcery speed, so you cannot reactively grab a utility land in response
+    to its activation.
+  * You give up a land, so it is not pure card advantage.
+  * Requires you to control a land to give up -- typically trivial, but
+    relevant against mass land destruction.
+  * Only works on lands; useless if the opponent has nothing valuable, and
+    cannot target two opponents' lands against each other.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Political Trickery is a beloved political card in casual and mid-power
+Commander. Stealing Gaea's Cradle, Cabal Coffers, The Tabernacle at Pendrell
+Vale, Bojuka Bog, or any unique utility land for three mana is enormously
+swingy. The cost is symmetric -- you trade in your weakest land -- but the
+asymmetry of value usually crushes any tempo concern.
+
+Because it's a sorcery, you have to telegraph the play and cannot snap-grab
+a Maze of Ith mid-combat. In a more competitive setting it is a fine one-of
+in blue decks that expect to face strong utility lands. The card does not
+see cEDH play -- three mana sorcery-speed for a single permanent swap is
+too slow when faster interaction exists -- but in 75% and casual it shines.
+
+The main barrier is Reserved List pricing; original Mirage copies are not as
+expensive as some Reserved cards but still command a premium.
+
+CONCLUSION
+----------
+Political Trickery is one of the most fun cards on the Reserved List for
+multiplayer Commander. Three-mana permanent land theft is incredible value
+when an opponent has a real utility land. It earns slots in casual blue
+decks and politics-focused builds, though sorcery speed and a three-mana
+cost keep it out of top-tier competitive lists.
+
+Sources
+-------
+  * Scryfall, Political Trickery:
+    https://scryfall.com/search?q=%21%22Political+Trickery%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

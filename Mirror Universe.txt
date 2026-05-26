@@ -1,0 +1,85 @@
+MIRROR UNIVERSE
+===============
+
+CARD DETAILS
+------------
+Name:        Mirror Universe
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: {T}, Sacrifice this artifact: Exchange life totals with target opponent. Activate only during your upkeep.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mirror Universe is one of the most famous combo pieces in Magic history. For
+six mana up front and a tap-plus-sacrifice on your upkeep, you swap your life
+total with an opponent's. If you can drive your own life total to one (or
+better, zero, exactly without dying), and your opponent is at 40 (or any
+high number), you walk away at 40 and they walk away at one (or zero,
+ending the game).
+
+The classic combo uses Lich (or Lich's Mirror in some modern variants):
+Lich sets your life total to zero, you don't lose because Lich's replacement
+effect intervenes, then on your upkeep you Mirror Universe an opponent and
+hand them a life total of zero -- which kills them outright. The combo has
+been a Vintage and old-format staple for decades. In Commander, Lich's Mastery
+plus Mirror Universe is the modern reincarnation: Lich's Mastery converts
+life loss to draw and you can dump yourself to negative without dying.
+
+Other lines: Wound Reflection or Repercussion to drain yourself; Children of
+Korlis to bank life and then drop, etc. Note that the activation is restricted
+to your upkeep, which slows it down but is rarely a real obstacle.
+
+Key strengths:
+  * Game-ending combo piece with a long history of working combos.
+  * Colorless, fits any deck.
+  * Artifact -- can be tutored by Tinker, Whir of Invention, Planar Bridge,
+    and similar artifact tutors (Trinket Mage doesn't hit at CMC 6).
+
+Mechanical drawbacks:
+  * Six mana plus a turn-cycle delay (must wait until your upkeep).
+  * Single-target: hits one opponent, not the whole table.
+  * Easy to disrupt -- any artifact removal answers it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mirror Universe is a real Commander combo card, most commonly seen in decks
+that abuse Lich's Mastery, Phyrexian Unlife, Solemnity, or other "you don't
+lose at zero" effects. In black-based pain decks (K'rrik, Son of Yawgmoth;
+Vilis, Broker of Blood; Tergrid, God of Fright), pushing yourself to one
+life and swapping with the most-life opponent is a one-shot kill.
+
+Legal substitutes include Soul Conduit (uncommon, swaps any two life totals
+for {6} + {T}, repeatable), Magus of the Mirror (creature version, also
+Reserved-adjacent), and Repay in Kind (5-mana sorcery that sets all life
+totals to the lowest). Soul Conduit in particular does similar work, is not
+on the Reserved List, and is widely available.
+
+The classic Lich + Mirror Universe combo is iconic and absolutely worth
+sleeving up if you own the card. Otherwise Soul Conduit is the budget version
+that does the same job a turn cycle slower.
+
+CONCLUSION
+----------
+Mirror Universe is a high-power Commander combo piece with a deep history of
+abuse. It is legal in Commander, and it remains relevant in dedicated life-
+swap shells -- particularly with Lich's Mastery and Phyrexian Unlife. The
+main barrier to inclusion is Reserved List price; Soul Conduit covers most
+of the same functionality on a budget.
+
+Sources
+-------
+  * Scryfall, Mirror Universe:
+    https://scryfall.com/search?q=%21%22Mirror%20Universe%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

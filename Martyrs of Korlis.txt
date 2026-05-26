@@ -1,0 +1,99 @@
+MARTYRS OF KORLIS
+=================
+
+CARD DETAILS
+------------
+Name:        Martyrs of Korlis
+Mana Cost:   {3}{W}{W}
+Type:        Creature — Human
+Oracle Text: As long as this creature is untapped, all damage that would be dealt to you by artifacts is dealt to this creature instead.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Martyrs of Korlis is a five-mana white Human creature ({3}{W}{W}) that, as
+long as it is untapped, redirects all damage that would be dealt to its
+controller by artifacts to itself instead. The card is a niche damage-
+shifter, designed to absorb artifact-based damage from cards like Cursed
+Scroll, The Rack, Mishra's Factory, Walking Ballista, and similar artifact
+damage sources.
+
+The original printing was a 1/6 body, which gives the Martyrs significant
+durability against artifact damage -- it can absorb a meaningful pile of
+damage before dying. In a meta with artifact-ping decks (in 1994, this was
+a real concern; in 2026 Commander, it's much less common), the Martyrs
+were a meaningful defensive piece.
+
+The key technical details: the redirection only functions while the Martyrs
+is UNTAPPED, so tapping it (to attack, to activate an ability, or via an
+opposing tap effect) shuts the protection off. The "damage from artifacts"
+clause covers damage where the artifact itself is the source -- for example,
+Mishra's Factory's combat damage when it animates, Walking Ballista's
+ping, or The Rack's damage trigger. Damage from a creature equipped with
+an artifact is dealt by the creature, not the artifact, and is not
+redirected.
+
+Key strengths:
+  * Hard counter against artifact-based ping decks.
+  * 1/6 stat line absorbs a hefty amount of damage before dying.
+  * White, so it slots cleanly into mono-white or any white-containing
+    Commander deck.
+
+Mechanical drawbacks:
+  * Five mana including double-white is a real cost for a narrow defensive
+    body.
+  * Redirection only works while the Martyrs is untapped -- tapping it
+    (to attack or via tap effects) disables the protection.
+  * Useless against non-artifact damage sources (creature combat, burn
+    spells, life-loss effects).
+  * Low power makes it a poor attacker, and modern artifact-damage threats
+    are rare in Commander.
+  * Doesn't redirect damage from equipped creatures (the creature is
+    the source).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Martyrs of Korlis is essentially a meta-call card in modern Commander.
+The target pool of artifact-damage sources in Commander is small:
+Walking Ballista, Hangarback Walker, Mishra's Factory (when activated),
+The Rack, Cursed Scroll, and a handful of others. Most decks don't run
+enough artifact-damage to warrant a dedicated Martyrs slot.
+
+Niche use cases:
+- Anti-Hangarback Walker / anti-Walking Ballista meta calls.
+- Mishra's Workshop hate (Mishra's Factory damage redirection).
+- Pure flavor / Antiquities tribute decks.
+
+Compared to alternatives: Spirit Loop, Worship, and Glacial Chasm provide
+broader damage protection. Phyrexian Unlife shifts damage tracking
+entirely. The Martyrs' specific artifact-source redirection is unique
+but narrow.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+dollars for played copies. Accessible compared to most Reserved List
+cards.
+
+CONCLUSION
+----------
+Martyrs of Korlis is a flavor / niche meta-call piece in modern Commander.
+Its artifact-source damage redirection is real but applicable to a small
+target pool. Recommended only for specific anti-artifact-ping metas or
+Antiquities tribute decks. Generic damage prevention (Worship, Glacial
+Chasm) does the job more broadly in most cases.
+
+Sources
+-------
+  * Scryfall, Martyrs of Korlis:
+    https://scryfall.com/search?q=%21%22Martyrs+of+Korlis%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

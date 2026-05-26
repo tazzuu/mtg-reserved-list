@@ -1,0 +1,96 @@
+FARMSTEAD
+=========
+
+CARD DETAILS
+------------
+Name:        Farmstead
+Mana Cost:   {W}{W}{W}
+Type:        Enchantment — Aura
+Oracle Text: Enchant land
+             Enchanted land has "At the beginning of your upkeep, you may pay {W}{W}. If you do, you gain 1 life."
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Farmstead is a three-mana ({W}{W}{W}) white Aura that enchants a land. The
+enchanted land gains an ability that, each upkeep, lets its controller pay
+{W}{W} to gain 1 life. The lifegain is optional and is gated behind an
+ongoing {W}{W} tax every turn -- you must repeatedly invest two white mana
+just to net one life.
+
+The most important thing to understand about Farmstead is the math. Each
+activation gives you 1 life for {W}{W} of mana, on top of the {W}{W}{W} you
+already spent to cast the Aura. Compared to even the most underwhelming modern
+lifegain options -- Soul Warden gains 1 life per creature that enters; Soul's
+Attendant mirrors it; Sun Droplet ticks for free -- Farmstead is anaemic in
+both cost and rate.
+
+Note that the targeting clause attaches the granted ability to the enchanted
+land's controller, so Farmstead can be cast onto any land on the battlefield,
+including an opponent's. Putting it on an opponent's land gives that opponent
+the option to pay {W}{W} for 1 life on their upkeeps -- typically useless
+both to them (they may not even have white mana) and to you. There is a
+vanishingly small political-Commander argument for gifting Farmstead to a
+white-based player whose lifegain you want to feed (Karlov of the Ghost
+Council, Vito, Thorn of the Dusk Rose), but the upside is microscopic.
+
+Key strengths:
+  * Persistent enchantment permanent that can be retargeted onto any land,
+    relevant for enchantress-style decks (Argothian Enchantress, Eidolon of
+    Blossoms, Sythis, Harvest's Hand) that draw cards off any enchantment.
+  * Not restricted to Plains; can enchant any land you (or another player)
+    control.
+  * The granted ability is optional, so it never forces unwanted lifegain.
+
+Mechanical drawbacks:
+  * Three mana up front ({W}{W}{W}) plus an ongoing {W}{W} per upkeep for
+    just 1 life is one of the worst lifegain rates in the game.
+  * Triple-white casting cost is extremely color-restrictive.
+  * Aura on a land, so it dies if the land dies or is bounced -- and it gives
+    opponents two-for-one removal off a single Wasteland or Strip Mine.
+  * The granted upkeep ability belongs to the enchanted land's controller; if
+    Farmstead is on an opponent's land, you get nothing from it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Farmstead is legal but almost entirely non-viable in serious Commander. Decks
+that actually want incremental lifegain pick up Soul Warden, Soul's Attendant,
+Ajani's Welcome, Daxos, Blessed by the Sun, Trelasarra, Moon Dancer, Bishop of
+Wings, or Cleric of Life's Bond -- all of which trigger off events you already
+do (creatures entering) rather than ticking once per upkeep.
+
+The only real homes for the card are enchantress-style decks where the
+"enchantment count" itself matters (Sigil of the Empty Throne, Sythis,
+Harvest's Hand, Setessan Champion, Mesa Enchantress) and where the gameplan
+involves flooding the board with cheap enchantments. Even there, modern three-
+mana-or-less enchantments like Wild Growth, Utopia Sprawl, Sterling Grove,
+Sphere of Safety, and Authority of the Consuls all do dramatically more for
+the same slot, and Farmstead's triple-white cost makes it harder to splash
+than most. As a Reserved List card with modest price, Farmstead exists
+primarily as a curiosity.
+
+CONCLUSION
+----------
+Farmstead is a legal, flavorful, but mechanically obsolete Alpha enchantment.
+Its lifegain is too slow for any modern Commander deck that actually cares
+about gaining life, and the Aura-on-a-land template makes it a card-disadvantage
+trap against common land removal. Reserved List status keeps it from being
+truly cheap, but its near-zero impact also keeps demand low. A curio, not a
+competitive card.
+
+Sources
+-------
+  * Scryfall, Farmstead:
+    https://scryfall.com/search?q=%21%22Farmstead%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

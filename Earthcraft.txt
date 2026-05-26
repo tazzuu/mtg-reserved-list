@@ -1,0 +1,87 @@
+EARTHCRAFT
+==========
+
+CARD DETAILS
+------------
+Name:        Earthcraft
+Mana Cost:   {1}{G}
+Type:        Enchantment
+Oracle Text: Tap an untapped creature you control: Untap target basic land.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Earthcraft is one of the most powerful mana enchantments ever printed.
+For two mana, it lets you tap any untapped creature to untap a basic land --
+effectively converting creatures into mana sources. The key technical detail:
+Earthcraft does not require its activator to have summoning sickness rules
+respected for the *land*, but the creature being tapped must be able to tap
+(so it still respects summoning sickness on the creature side).
+
+Combined with token-generators, Earthcraft becomes obscene. The infamous
+Squirrel Nest combo (Squirrel Nest enchanting a basic Forest) creates
+infinite squirrel tokens: tap a 1/1 squirrel to untap the Forest, use the
+Forest's mana to make another squirrel, tap it to untap the Forest, repeat.
+Earthcraft also feeds infinite mana with creatures that tap for more than {1}
+(Llanowar Elves into multi-color enabling).
+
+Key strengths:
+  * Two-mana enchantment that turns every creature into a mana source.
+  * Combo-defining card with Squirrel Nest and similar token engines.
+  * Excellent in green token decks, elf decks, and creature swarm strategies.
+  * Provides Storm-like burst potential with mana dorks.
+
+Mechanical drawbacks:
+  * Only untaps BASIC lands -- doesn't work with shocks, fetches, or
+    Commander-staple multicolor manabases.
+  * Requires creatures to be untapped -- vulnerable to summoning sickness
+    on the turn you play key threats.
+  * Vulnerable to enchantment removal at every stage of the combo.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Earthcraft is a powerhouse Commander card in any deck that can support it.
+The basic-land-only restriction is the biggest deckbuilding hurdle in modern
+Commander, where multicolor mana bases dominate -- but in mono-green or
+mostly-basic green builds, Earthcraft can be a one-card win condition.
+Squirrel Nest infinite combos are legal and unchanged. Selvala, Heart of the
+Wilds, Marwyn, the Nurturer, and similar mana-doublers turn Earthcraft into
+infinite mana with two creatures.
+
+Commanders that benefit most include Ezuri, Renegade Leader and elfball
+builds; Selvala, Explorer Returned in Selvala combo; Krenko, Mob Boss (in
+mono-red, though Earthcraft is green so this is off-color); and any green
+token-generator commander like Rhys the Redeemed or Marath, Will of the Wild
+that runs basics.
+
+Earthcraft is also one of the more expensive Reserved List cards by dollar
+value because of its Legacy ban history and ongoing Commander demand. Even
+played copies typically run several hundred dollars, which prices it out of
+many budget builds. But the power level is real -- few two-mana enchantments
+in the entire history of Magic generate as much value.
+
+CONCLUSION
+----------
+Earthcraft is a top-tier Reserved List combo enchantment. It is banned in
+Legacy specifically because of the Squirrel Nest combo, remains legal in
+Commander, and is a build-around centerpiece for any mostly-basic green deck.
+The biggest barriers are price and the basic-lands-only restriction. If you
+can support both, Earthcraft is one of the most powerful enablers a green
+Commander deck can run.
+
+Sources
+-------
+  * Scryfall, Earthcraft:
+    https://scryfall.com/search?q=%21%22Earthcraft%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

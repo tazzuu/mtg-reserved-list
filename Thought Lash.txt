@@ -1,0 +1,106 @@
+THOUGHT LASH
+============
+
+CARD DETAILS
+------------
+Name:        Thought Lash
+Mana Cost:   {2}{U}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep—Exile the top card of your library. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             When a player doesn't pay this enchantment's cumulative upkeep, that player exiles all cards from their library.
+             Exile the top card of your library: Prevent the next 1 damage that would be dealt to you this turn.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thought Lash is a four-mana blue enchantment with a cumulative upkeep
+cost of exiling the top card of your library. Two distinct effects
+follow from that upkeep:
+
+  1. If you skip paying the cumulative upkeep cost, you exile your
+     ENTIRE library. (This is the dramatic line: when "a player doesn't
+     pay this enchantment's cumulative upkeep, that player exiles all
+     cards from their library.")
+  2. The activated ability lets you exile the top card of your library
+     to prevent the next 1 damage that would be dealt to you this turn.
+
+The card is a combo piece, but the combo mechanic has shifted from
+older readings. Now the "exile your library" outcome happens by
+DELIBERATELY not paying upkeep, not by sacrificing the enchantment.
+You let the cumulative upkeep tick up until you decide to skip a
+payment, at which point all the cards in your library are exiled
+simultaneously. This is a one-shot, self-deck-out trigger.
+
+Combined with Thassa's Oracle, Laboratory Maniac, or Jace, Wielder of
+Mysteries, this creates a one-card win condition with a four-mana
+enchantment: cast Thought Lash, intentionally fail the upkeep, exile
+the entire library, and win on the next Oracle/Maniac/Jace draw or
+ETB trigger. The activated ability (exile top for 1 damage prevention)
+is essentially a defensive utility while you're setting up.
+
+Key strengths:
+  * Single-card library-emptier when paired with Oracle/Maniac/Jace.
+  * Four-mana enchantment is reasonable.
+  * Damage prevention activation gives a defensive utility while
+    setting up.
+  * One-shot, but the trigger empties your library completely -- no
+    drawn-out grind.
+
+Mechanical drawbacks:
+  * You must DELIBERATELY skip upkeep to exile your library -- so the
+    trigger requires choosing to stop paying, not a passive sacrifice.
+  * Without a "win when library is empty" payoff, exiling your library
+    just loses you the game on the next draw.
+  * Vulnerable to enchantment removal between cast and combo activation.
+  * Cumulative upkeep accelerates each turn; you can hold the
+    enchantment for setup turns, but the upkeep cost ticks up.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thought Lash is a niche combo piece in blue Commander decks. The
+standard modern Thassa's Oracle / Demonic Consultation combo is much
+faster ({U}{U} + {B} = 3 mana, ETB triggers a win), so Thought Lash
+sees little play against that benchmark. However, in decks that lack
+black for Demonic Consultation/Tainted Pact, Thought Lash provides a
+mono-blue or U-base path to the same outcome: an instant library-emptier
+that pairs with Thassa's Oracle for a win.
+
+In a mono-blue or U-base build (Urza, Lord High Artificer; Talrand, Sky
+Summoner; Vela the Night-Clad; Tameshi, Reality Architect), Thought
+Lash gives access to the Oracle win condition without splashing other
+colors. The four-mana cast cost is also lower than several combo
+pieces in those decks.
+
+The damage-prevention activation is a real bonus but minor. As a
+combo-only inclusion the activated ability is mostly irrelevant once
+the trigger fires.
+
+Outside dedicated self-mill / self-exile combo decks, Thought Lash is
+too narrow and slow to include.
+
+CONCLUSION
+----------
+Thought Lash is a Reserved List combo enabler in blue Commander that
+pairs with Thassa's Oracle (or Laboratory Maniac / Jace, Wielder of
+Mysteries) for a one-card library-emptying win. The
+fail-cumulative-upkeep trigger empties your entire library at once,
+unlike Demonic Consultation which only exiles to a named card. A real
+piece for mono-blue or U-base Oracle combo decks that lack the black
+mana for Consultation. A niche but legitimate combo card.
+
+Sources
+-------
+  * Scryfall, Thought Lash:
+    https://scryfall.com/search?q=%21%22Thought+Lash%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,82 @@
+LIFELINE
+========
+
+CARD DETAILS
+------------
+Name:        Lifeline
+Mana Cost:   {5}
+Type:        Artifact
+Oracle Text: Whenever a creature dies, if another creature is on the battlefield, return the first card to the battlefield under its owner's control at the beginning of the next end step.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lifeline is a five-mana symmetric artifact that resurrects every dying
+creature back to the battlefield at the next end step, provided at
+least one other creature is on the battlefield when it dies. It is
+bidirectional -- it works for all players, all the time -- which is
+the central design trade-off of the card.
+
+The strategic play pattern is build-around: pair Lifeline with a one-sided
+sacrifice outlet or board wipe, and you get a powerful asymmetric engine.
+Wipe the board with Wrath of God while Lifeline is out, then sacrifice or
+exile your opponent's creatures before end step (using Bojuka Bog, Anger of
+the Gods exile clause, or Final Parting tutor lines) so only your creatures
+return. Combo with Goblin Bombardment for infinite damage, or with Phyrexian
+Altar for infinite mana plus token generation.
+
+Key strengths:
+  * Symmetric recursion is enormously powerful in a single-player setup.
+  * Goes infinite with sac outlets and any other creature (e.g., Phyrexian
+    Altar + token + Lifeline = repeat death triggers).
+  * Five-mana cost is steep but reasonable for a board-wide recursion
+    effect that can be looped.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents' creatures also return.
+  * Conditional on "another creature on the battlefield" -- one-creature
+    boards don't trigger it.
+  * Vulnerable to artifact removal, which is widespread in Commander.
+  * Returns happen "at the next end step," giving opponents a window to react.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lifeline is a sleeper combo card in Commander. The interaction with sacrifice
+outlets is well-known: Goblin Bombardment + Lifeline + any second creature
+produces unbounded damage. With Phyrexian Altar + an indestructible or
+recursive creature pair, Lifeline produces unbounded mana and ETB/death
+triggers. The card is genuinely powerful in Korvold, Marchesa, the Black Rose
+(an exact home for the death-return engine), and various Reanimator-adjacent
+decks.
+
+The downside in Commander multiplayer is that the symmetry can be brutal. If
+three opponents are running creature decks, Lifeline often does more for them
+than for you unless you specifically build around exploiting it -- Marchesa is
+the cleanest case because she steals returning creatures with +1/+1 counters.
+
+The card is a Reserved List artifact with modest demand and modest supply, so
+it remains relatively accessible compared to powerhouses like Mox Diamond.
+
+CONCLUSION
+----------
+Lifeline is a deceptive Reserved List artifact: looks symmetric and clunky on
+read, but a deep combo enabler in the right shell. It is fully Commander-legal
+and a genuine sleeper in Marchesa, Korvold, Mayhem Devil aristocrats, and any
+sacrifice-themed black/red deck. Worth a slot in the right list.
+
+Sources
+-------
+  * Scryfall, Lifeline:
+    https://scryfall.com/search?q=%21%22Lifeline%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

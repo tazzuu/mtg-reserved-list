@@ -1,0 +1,106 @@
+COMMANDER GREVEN IL-VEC
+=======================
+
+CARD DETAILS
+------------
+Name:        Commander Greven il-Vec
+Mana Cost:   {3}{B}{B}{B}
+Type:        Legendary Creature — Phyrexian Human Warrior
+Oracle Text: Fear (This creature can't be blocked except by artifact creatures and/or black creatures.)
+             When Commander Greven il-Vec enters, sacrifice a creature.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Commander Greven il-Vec is a six-mana 7/5 legendary creature with fear and a
+mandatory enters-the-battlefield sacrifice trigger. Fear is the precursor to
+modern "menace" evasion -- it restricts blockers to artifact and black
+creatures, which in many metagames is nearly unblockable. The 7/5 stat line
+is excellent for the era: a body that two-shots a 20-life opponent and
+three-shots a 40-life Commander player.
+
+The defining drawback is the ETB tax. When Greven enters the battlefield --
+whether cast, reanimated, or copied -- you must sacrifice a creature. This is
+not optional and it is not a cost paid on cast; it is a triggered ability that
+goes on the stack and resolves regardless of whether you want it to. In a deck
+without a steady stream of expendable bodies, this means Greven cannibalizes
+your own board on arrival.
+
+There is real tension between Greven's color identity and the typical mono-black
+beater archetype. Mono-black gets plenty of mana acceleration (Cabal Coffers,
+Crypt Ghast) but also tends to invest its creatures heavily; pairing Greven
+with a deck full of small recursive sac-fodder (Bloodghast, Reassembling
+Skeleton, Gravecrawler, tokens) makes the ETB cost trivial and often outright
+beneficial as a sacrifice trigger.
+
+Key strengths:
+  * 7/5 with fear for six mana is a powerful attacker -- two hits kill a
+    20-life opponent and the body is hard to block in most pods.
+  * The ETB sacrifice is a positive in aristocrats / sacrifice shells, where
+    it pairs with payoffs like Blood Artist, Zulaport Cutthroat, Grave Pact,
+    and Dictate of Erebos.
+  * Strong reanimation target -- bringing Greven back with Reanimate, Animate
+    Dead, or Exhume still costs you a creature on ETB, but you saved the six
+    mana of hard-casting.
+
+Mechanical drawbacks:
+  * Mandatory ETB sacrifice -- you must sacrifice a creature even if it
+    leaves you with no board, and there is no way to skip the trigger.
+  * Fear is dodged by artifact creatures and black creatures, both very
+    common in Commander pods.
+  * Six mana, triple-black, is steep and mono-black-locked, so he is
+    unsplashable outside of B-heavy color identities.
+  * No protection or built-in recursion -- dies to any normal removal spell
+    after costing you a creature on entry.
+  * As a commander, the ETB cost triggers every time he is re-cast from the
+    command zone, compounding the cost across a game.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a commander, the Tempest Greven is an outdated but functional mono-black
+aggressive option. He is largely overshadowed by the Commander 2018 reprint
+"Commander Greven il-Vec" with the "deal damage equal to a creature's power"
+trigger, which is a strictly different card with a much more explosive
+play pattern. The Tempest version is the Reserved List original and is the
+focus of this analysis.
+
+In the 99, the Tempest Greven fits naturally into aristocrats and sacrifice
+shells. The mandatory ETB sacrifice converts cleanly into value with Blood
+Artist effects, Grave Pact, Dictate of Erebos, and Pitiless Plunderer. He
+also slots in well as a reanimation target: a turn-three Animate Dead or
+Reanimate lets you sacrifice a token and put a 7/5 fear creature into play
+ahead of curve. Pairing him with token producers (Bitterblossom, Ophiomancer,
+Endrek Sahr) ensures the ETB cost is always a token rather than a real card.
+
+In modern (2026) Commander metagames, however, Greven competes for the
+"mono-black sacrifice payoff" slot with substantially newer and stronger
+cards like Yawgmoth, Thran Physician; Sheoldred, the Apocalypse; and
+Massacre Wurm. The Tempest Greven rarely makes the cut on power alone,
+though he remains a flavorful inclusion for Tempest-era nostalgia builds and
+93/94 / Old School / Premodern formats where his stat line shines.
+
+CONCLUSION
+----------
+Commander Greven il-Vec (Tempest) is a flavorful evasive beater with a
+mandatory ETB sacrifice that punishes go-wide and aristocrats shells turn
+into a positive. He is functional in mono-black sacrifice and reanimator
+strategies but is overshadowed both by his own Commander 2018 namesake and
+by the modern generation of mono-black payoffs. Reserved-List-iconic and
+affordable; pick him for flavor and old-school appeal rather than raw power.
+
+Sources
+-------
+  * Scryfall, Commander Greven il-Vec:
+    https://scryfall.com/search?q=%21%22Commander+Greven+il-Vec%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

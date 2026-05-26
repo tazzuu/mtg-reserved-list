@@ -1,0 +1,94 @@
+OGRE ENFORCER
+=============
+
+CARD DETAILS
+------------
+Name:        Ogre Enforcer
+Mana Cost:   {3}{R}{R}
+Type:        Creature — Ogre
+Oracle Text: This creature can't be destroyed by lethal damage unless lethal damage dealt by a single source is marked on it.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ogre Enforcer is a five-mana 4/4 (red-heavy {3}{R}{R}) with an unusual
+damage-survival clause: it cannot be destroyed by lethal damage unless ALL
+of the lethal damage marked on it comes from a single source. Multiple
+sources stacking up to lethal collectively will not kill it; only a single
+source dealing 4 or more damage to it in one event will.
+
+In practice this means: a Lightning Bolt (3 damage) plus a Shock (2 damage)
+total 5, but neither single source has dealt lethal, so the Ogre survives
+state-based actions even though 5 damage is marked on it -- damage simply
+sits there until it's removed at end of turn. A single Lightning Bolt for
+3 is not lethal on its own, so the Ogre survives. A single 4-power
+attacker hitting in combat IS dealing lethal damage from one source, so
+the Ogre dies. A single Fireball for 4 kills it; two Fireballs for 2 each
+do not.
+
+Critically, the Ogre is NOT protected from non-damage destroy effects,
+exile, sacrifice edicts, -X/-X removal, or counter-removal. It is only
+protected from "death by a thousand cuts" -- stacked small damage.
+
+Key strengths:
+  * Immune to damage-pile-up kills (small burn spell + chump block + ping
+    cumulative damage all fail to destroy it).
+  * 4/4 body for five mana with a defensive upside.
+  * Particularly strong against go-wide aggro or pinger-heavy decks that
+    rely on multiple small damage instances.
+
+Mechanical drawbacks:
+  * Five mana, with double red, is a steep, color-restrictive cost for a
+    vanilla 4/4 body.
+  * Single-source lethal damage still kills it -- one Lightning Bolt is
+    fine, but one Earthquake for 4 is not, and any 4+ power attacker kills
+    it in combat.
+  * No protection from destroy, exile, -X/-X, or sacrifice effects.
+  * Vanilla in every other respect -- no evasion, no triggered ability, no
+    utility.
+  * Red traditionally has many better five-mana creatures.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ogre Enforcer is a casual-tier Reserved List Ogre that has been thoroughly
+outclassed. In Ogre tribal (Mogis, God of Slaughter; Ogre-themed builds) it
+earns a tribal slot. The damage-pile-up immunity is a flavorful and
+sometimes meaningful interaction in metas with lots of small-damage
+sources -- Pyrohemia, Pestilence, Manabarbs, AEther Flash, Sulfuric
+Vortex, or pinger creatures like Prodigal Pyromancer -- but Commander's
+removal slate (Swords to Plowshares, Path to Exile, Generous Gift, Beast
+Within, Anguished Unmaking, Cyclonic Rift) doesn't care about damage
+caps.
+
+The card's flavor and Reserved List status are its main appeal. Modern red
+five-drops -- Stormbreath Dragon, Glorybringer, Bedlam Reveler, Goldspan
+Dragon, Inferno Titan -- all do meaningfully more on the same or lower
+cost.
+
+In cEDH the card has no role.
+
+CONCLUSION
+----------
+Ogre Enforcer is a casual Ogre tribal pick with a unique anti-pile-up
+clause that protects it from stacked small damage but not single-source
+lethal. The protection has aged poorly against modern removal, and a
+five-mana {3}{R}{R} vanilla 4/4 is hard to justify. Reserved List status
+gives it collector value but no real Commander home outside dedicated Ogre
+tribal.
+
+Sources
+-------
+  * Scryfall, Ogre Enforcer:
+    https://scryfall.com/search?q=%21%22Ogre%20Enforcer%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

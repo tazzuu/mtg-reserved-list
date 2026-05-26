@@ -1,0 +1,101 @@
+RAZOR PENDULUM
+==============
+
+CARD DETAILS
+------------
+Name:        Razor Pendulum
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: At the beginning of each player's end step, if that player has 5 or less life, this artifact deals 2 damage to that player.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Razor Pendulum is a four-mana colorless artifact that functions as a
+"finisher" effect: at the beginning of each player's end step, if that
+player has 5 or less life, Razor Pendulum deals 2 damage to that player.
+There is no activation cost and no tap requirement -- the trigger fires
+automatically whenever the life-total condition is met.
+
+Critically, the threshold is checked at the beginning of each end step,
+which means once an opponent drops to 5 life, the Pendulum begins ticking
+them down by 2 each turn cycle (and 2 on their own end step as well).
+Because the threshold is on the end step, a player at exactly 5 life is
+in lethal range over three turn cycles (5 -> 3 -> 1 -> -1) absent
+lifegain or removal.
+
+The card is symmetrical: it triggers on every player's end step,
+including the controller's. A Razor Pendulum player who themselves drops
+to 5 or less life will also take 2 each end step. This is significant in
+multiplayer Commander, where the controller cannot simply ignore their
+own life total.
+
+Key strengths:
+  * No activation cost -- the effect is purely a triggered ability that
+    fires automatically once the threshold is met.
+  * Colorless, plays in any deck.
+  * Synergizes naturally with strategies that push opponents below 5
+    life (burn, big-swing aggro, life-loss subthemes).
+  * Hits all opponents simultaneously in multiplayer once they hit the
+    threshold -- a true multi-opponent closer.
+
+Mechanical drawbacks:
+  * Does literally nothing unless a player has 5 or less life --
+    completely dormant in long Commander life-total ranges (40 starting,
+    often padded by lifegain).
+  * Symmetrical -- triggers on the controller too if their life falls
+    low, accelerating their own loss.
+  * Only 2 damage per trigger; slow as a closer once it does turn on.
+  * Vulnerable to artifact removal at any point.
+  * No interaction with planeswalkers; it only damages players.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Razor Pendulum is essentially a "kill-shot insurance" card. In a 40-life
+Commander game, the threshold of 5 life is reached only in the late game,
+and by that point most decks have access to more direct closers --
+Approach of the Second Sun, Aetherflux Reservoir, Torment of Hailfire,
+or simply a lethal creature swing. Razor Pendulum is too slow and too
+conditional to compete with these on its own.
+
+Where it has a niche is in burn-style or "bleed them out" mono-red or
+mardu shells that already push opponents to low life via Pyrohemia,
+Sulfuric Vortex, Manabarbs, and similar group-slug effects. In such a
+deck, multiple opponents simultaneously below 5 life will each take 2 a
+turn from Razor Pendulum, while the controller's own life loss is
+mitigated by lifegain or simply not being the lowest at the table.
+
+It also pairs reasonably with Wound Reflection or Gisela, Blade of
+Goldnight -- effects that compound or double damage to opponents -- but
+neither pairing rises above casual or theme-deck territory.
+
+Compared to other "punisher" artifacts (Manabarbs, Sulfuric Vortex,
+Sulfurous Blast, Ankh of Mishra), Razor Pendulum's threshold-gated
+trigger makes it strictly the slowest of the bunch. It earns a slot only
+in dedicated low-life-total or pingers themed decks.
+
+CONCLUSION
+----------
+Razor Pendulum is a niche finisher artifact that activates once any
+player is brought to 5 or less life, then ticks 2 damage per end step.
+Symmetrical and slow, it is essentially a closer for burn/bleed shells
+that have already done the heavy lifting. Legal in Commander, but
+strictly outclassed in most builds by faster and more flexible damage
+sources.
+
+Sources
+-------
+  * Scryfall, Razor Pendulum:
+    https://scryfall.com/search?q=%21%22Razor+Pendulum%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

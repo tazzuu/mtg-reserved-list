@@ -1,0 +1,85 @@
+PREFERRED SELECTION
+===================
+
+CARD DETAILS
+------------
+Name:        Preferred Selection
+Mana Cost:   {2}{G}{G}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, look at the top two cards of your library. You may sacrifice this enchantment and pay {2}{G}{G}. If you do, put one of those cards into your hand. If you don't, put one of those cards on the bottom of your library.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Preferred Selection is a four-mana green enchantment that effectively
+front-loads a one-shot impulse selection. Each upkeep you look at the top
+two cards of your library and choose: sacrifice the enchantment plus pay
+{2}{G}{G} to put one card into your hand, or pay nothing and bury one of
+those cards on the bottom of your library. Either way the OTHER card stays
+on top of your library to be drawn for that turn's draw step.
+
+In practice the enchantment is a {2}{G}{G} upfront investment for a single
+deferred effect: on a later upkeep you pay another {2}{G}{G} to sacrifice
+it and pick one of two cards. Total mana cost is eight, output is "see two
+cards, pick one for your hand, the other for the top of your library on
+the off-pay turn." That's a high price for what amounts to a one-shot tutor
+from your top two cards.
+
+Key strengths:
+  * Selection is asymmetric -- only you trigger off your own upkeep, no help
+    to opponents.
+  * Choosing not to pay still smooths your draws (bottom an unwanted card,
+    keep the better one on top to draw next).
+  * Green enchantments are easy to recur with Replenish, Sun Titan-style
+    effects, or Eerie Ultimatum-style mass returns.
+
+Mechanical drawbacks:
+  * Total effective cost is {2}{G}{G} to deploy plus {2}{G}{G} to cash in --
+    eight mana for a selection between the top two cards.
+  * Requires the enchantment to survive at least one upkeep to be sacrificed
+    for the hand-add mode.
+  * No card advantage -- you trade the enchantment plus four mana for one
+    new card.
+  * Earliest payoff is the turn after it enters; opponents can remove it
+    before that with any enchantment hate.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Green has access to vastly better selection in modern Commander. Sylvan
+Library is a one-time {1}{G} that lets you see three extra cards per turn
+forever. Sylvan Tutor finds any card for {G}. Worldly Tutor, Eladamri's
+Call, Green Sun's Zenith, and Chord of Calling all outclass Preferred
+Selection's "pick one of two" effect at lower mana cost. Even basic green
+card draw (Beast Whisperer, Guardian Project, Harmonize) generates more
+absolute card advantage per mana spent.
+
+The card has no real Commander home. Its one mild upside is the bottoming
+mode -- you can scry-2-bottom-1 for free on each of your upkeeps without
+paying the sacrifice cost -- but that is a slow, low-impact effect for a
+four-mana enchantment slot. Even Sensei's Divining Top, Crystal Ball, or
+Soothsaying do the job better.
+
+CONCLUSION
+----------
+Preferred Selection is a flavorful but underpowered green card-selection
+enchantment that has been thoroughly outclassed by thirty years of design
+progress. Charging eight total mana for "pick one of the top two of your
+library" is far below modern green's selection rate. It remains a curiosity
+for retro Mirage-block decks or nostalgia builds.
+
+Sources
+-------
+  * Scryfall, Preferred Selection:
+    https://scryfall.com/search?q=%21%22Preferred+Selection%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

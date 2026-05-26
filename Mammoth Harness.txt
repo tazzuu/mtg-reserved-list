@@ -1,0 +1,93 @@
+MAMMOTH HARNESS
+===============
+
+CARD DETAILS
+------------
+Name:        Mammoth Harness
+Mana Cost:   {3}{G}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             Enchanted creature loses flying.
+             Whenever enchanted creature blocks or becomes blocked by a creature, the other creature gains first strike until end of turn.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mammoth Harness is a four-mana Aura that does two distinct things to the
+enchanted creature. First, it strips flying -- effectively forcing a flier
+to the ground where green's larger creatures can interact with it. Second,
+whenever the enchanted creature blocks or becomes blocked by another
+creature, that OTHER creature gains first strike until end of turn.
+
+Both clauses point in the same direction: punish whatever creature gets
+harnessed. The flying-removal is rare and welcome in mono-green, which
+historically has had limited answers to fliers. Stapling first strike onto
+whatever combats the harnessed creature means the Harness's victim is at a
+real disadvantage in any block exchange -- the opposing combatant deals
+damage first and may kill the harnessed creature before it deals damage
+back.
+
+The result is an Aura that is both anti-flying tech and a combat-trick
+generator. In green, four mana for "ground this flier and make our blocks
+into first-strike trades" is a real piece of removal-by-combat.
+
+Key strengths:
+  * Strips flying -- a meaningful anti-air tool in green.
+  * Grants first strike to any creature that combats the enchanted
+    creature, biasing block exchanges in your favor.
+  * Persistent: the first-strike trigger fires every combat the enchanted
+    creature is in.
+  * Four-mana cost is reasonable in green for an Aura with two effects.
+
+Mechanical drawbacks:
+  * Doesn't tap, exile, or destroy the enchanted creature -- it remains a
+    threat between combats.
+  * The first-strike clause benefits whoever is fighting the enchanted
+    creature, including its controller's other creatures if they block
+    each other (unlikely but worth noting).
+  * Card disadvantage: one card to debuff one creature.
+  * Vulnerable to enchantment removal and to bouncing the creature.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mammoth Harness has essentially no modern Commander home. Green has access
+to dedicated anti-flying answers (Plummet, Hurricane, Bow of Nylea's
+reach-granting) and to combat-trick first-strike effects (Brave the
+Sands, Berserkers' Onslaught) that do not require enchanting an opposing
+creature. Lignify, Imprisoned in the Moon (blue), Song of the Dryads --
+all turn a creature into something useless and are stronger as removal.
+
+The closest niche is a deck that wants to ground a specific flier (Avacyn,
+Angel of Hope; The Ur-Dragon; Vorinclex, Voice of Hunger) AND use first-
+strike combat math to kill it -- but in nearly every case, a hard removal
+spell (Beast Within, Path to Exile, even Reality Shift) accomplishes the
+job more cleanly.
+
+A pure-flavor mono-green Homelands tribute deck might run Mammoth Harness
+for nostalgia. Reserved List preservation is the main reason this card
+remains in collections.
+
+CONCLUSION
+----------
+Mammoth Harness is a four-mana green Aura that grounds a flier and grants
+first strike to its combatants. It is mechanically interesting -- two
+distinct effects on one card -- but strictly outclassed by modern green
+anti-flying and combat-trick effects. A curio piece for Homelands or
+mono-green nostalgia builds.
+
+Sources
+-------
+  * Scryfall, Mammoth Harness:
+    https://scryfall.com/search?q=%21%22Mammoth%20Harness%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

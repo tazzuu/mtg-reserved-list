@@ -1,0 +1,112 @@
+SPOILS OF EVIL
+==============
+
+CARD DETAILS
+------------
+Name:        Spoils of Evil
+Mana Cost:   {2}{B}
+Type:        Instant
+Oracle Text: For each artifact or creature card in target opponent's graveyard, add {C} and you gain 1 life.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Spoils of Evil is a three-mana black instant that produces both
+mana and life proportional to the artifact-and-creature contents of
+a single target opponent's graveyard. Specifically, for each artifact
+card or creature card in that opponent's graveyard, you add one
+colorless mana ({C}) AND gain 1 life. The two effects are combined,
+not modal -- you get both for every qualifying card.
+
+The card scales with the size and composition of the opponent's
+graveyard. Instants, sorceries, planeswalkers, enchantments, and
+land cards are ignored: only artifact and creature cards count.
+Against a non-graveyard-focused deck this can still produce
+meaningful output mid-to-late game (5-10 creatures dying over the
+course of a game is normal), and against a graveyard-leveraging
+opponent (Reanimator, Dredge, Muldrotha, Karador, Meren) the
+output can be enormous.
+
+Because the mana produced is colorless, it cannot pay colored
+costs without color-fixing rocks, but it feeds X-cost finishers
+and Eldrazi / Tron payoffs cleanly. The simultaneous lifegain
+keeps you afloat while you assemble a finishing combo.
+
+Key strengths:
+  * Scales with opponent's graveyard size, specifically artifact
+    and creature cards.
+  * Mana AND life from every qualifying card -- both effects fire
+    together, not modal.
+  * Instant speed for sneaky combat / endgame burst.
+  * Targets a single opponent's graveyard, so politically aimed at
+    the most graveyard-heavy player at the table.
+  * Powerful against Reanimator, Dredge, Muldrotha, and other
+    graveyard decks that pile up creatures and artifacts.
+
+Mechanical drawbacks:
+  * Useless early when graveyards are small.
+  * Ignores instants, sorceries, enchantments, planeswalkers, and
+    lands -- against a spell-heavy graveyard (Kess, Mizzix) the
+    yield is much smaller than the raw card count suggests.
+  * Produces only colorless mana, so it cannot directly pay
+    colored costs without help from rocks like Chromatic Lantern
+    or filtering effects.
+  * One-shot effect that doesn't repeat -- a single ritual rather
+    than an engine.
+  * Doesn't interact with opponents directly; pure resource
+    generation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Spoils of Evil is a niche but powerful tech card in metas with
+graveyard-heavy opponents who load up on creatures and artifacts.
+In a pod with a Reanimator, Dredge, Muldrotha, Karador, or Meren
+player, Spoils of Evil can produce a double-digit mana burst plus
+matching life. Combined with X-cost finishers that accept
+colorless (Walking Ballista, Hangarback Walker as a body grower,
+Comet Storm via mana, Banefire) or with Eldrazi / Tron-style
+finishers (Ulamog, Kozilek), it becomes a one-card explosive turn.
+
+For a Storm / combo black deck (Yawgmoth, Thran Physician;
+Tinybones, Trinket Thief; K'rrik, Son of Yawgmoth), Spoils of Evil
+is a sleeper inclusion -- the lifegain rider matters in K'rrik
+specifically, where Phyrexian-mana life payments need replenishing.
+
+The card is also a partial graveyard hate piece in spirit: it
+rewards you for opponents having large graveyards rather than
+denying them their graveyard. Note that the cards stay in the
+opponent's graveyard -- Spoils of Evil does not exile or remove
+them.
+
+The main weakness is variance: against a graveyard-light opponent
+or a spell-heavy graveyard, Spoils of Evil is a near-dead card. In
+a pod with mixed strategies, it's a tech slot rather than a
+staple.
+
+CONCLUSION
+----------
+Spoils of Evil is a three-mana black instant that converts an
+opponent's graveyard of artifacts and creatures into colorless
+mana and life, one of each per qualifying card. It is a legitimately
+powerful mana-burst card against graveyard-heavy opponents and a
+real Storm / X-cost enabler in dedicated combo black shells.
+Reserved List, scarce, with genuine play value in the right meta
+and deck -- one of the more underrated cards on the Ice Age
+Reserved List.
+
+Sources
+-------
+  * Scryfall, Spoils of Evil:
+    https://scryfall.com/search?q=%21%22Spoils+of+Evil%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

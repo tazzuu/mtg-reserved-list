@@ -1,0 +1,82 @@
+GAEA'S CRADLE
+=============
+
+CARD DETAILS
+------------
+Name:        Gaea's Cradle
+Mana Cost:   --
+Type:        Legendary Land
+Oracle Text: {T}: Add {G} for each creature you control.
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gaea's Cradle is one of the most powerful nonbasic lands ever printed. It enters
+untapped, costs nothing, and taps for an arbitrarily large amount of green mana
+scaling with your board of creatures. In any deck capable of putting two or more
+creatures onto the battlefield by turn three, Cradle starts producing more mana
+than a Forest; in any deck that goes wide -- elves, tokens, Craterhoof finishes
+-- it quickly produces double-digit mana from a single land drop.
+
+Because the mana is generated all at once on activation, Cradle plays beautifully
+with mana sinks: X-spells like Hurricane and Genesis Wave, activated abilities
+like Staff of Domination or Walking Ballista, and combo lines that need a single
+huge burst of green to chain into the win.
+
+Key strengths:
+  * Free, untapped legendary land producing scaling green mana.
+  * Snowballs explosively in any go-wide green strategy.
+  * Enables combo finishes (Craterhoof, Genesis Wave, Finale of Devastation)
+    that would otherwise be unreachable.
+  * Legendary, but only one is needed to swing a game.
+
+Mechanical drawbacks:
+  * Produces no mana if you control no creatures (a dead draw on turn one
+    in a creature-light hand).
+  * Legendary, so multiples are dead.
+  * Vulnerable to Wasteland, Strip Mine, Field of Ruin, and similar.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Gaea's Cradle is the single best land a green creature deck can
+play. It is a near-auto-include in any green deck whose game plan involves
+casting creatures: elf tribal (Ezuri, Marwyn), Selvala Brostorm, Yisan, Yeva
+flash decks, Captain Sisay toolboxes, and essentially every green cEDH list
+where it's affordable. The card scales perfectly with the format -- 40 starting
+life means longer games, more creatures hit the board, and Cradle's output
+grows accordingly.
+
+Cradle is also a key piece of several combo lines. With Wirewood Lodge or
+Quirion Ranger you can untap it multiple times per turn for true infinite mana
+in elf shells. With Itlimoc, Cradle of the Sun (its functional mythic cousin
+from Ixalan), green decks now have effectively two copies of the effect.
+
+The only real downside in Commander is price -- legitimate copies run several
+hundred to over a thousand dollars. The Reserved List blocks a paper reprint,
+so the supply is fixed forever. Many casual players use proxies, and the card
+is available on Magic Online via Tempest Remastered-era treatments.
+
+CONCLUSION
+----------
+Gaea's Cradle is one of the strongest cards on the Reserved List that is still
+legal in a major format. In Commander it is a defining green-deck staple, a
+combo enabler, and a tempo monster all in one. The only real barriers are
+financial: it is legal, it is powerful, and it is desirable -- and the Reserved
+List ensures it will stay scarce and expensive for the foreseeable future.
+
+Sources
+-------
+  * Scryfall, Gaea's Cradle:
+    https://scryfall.com/search?q=%21%22Gaea%27s+Cradle%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

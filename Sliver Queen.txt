@@ -1,0 +1,88 @@
+SLIVER QUEEN
+============
+
+CARD DETAILS
+------------
+Name:        Sliver Queen
+Mana Cost:   {W}{U}{B}{R}{G}
+Type:        Legendary Creature — Sliver
+Oracle Text: {2}: Create a 1/1 colorless Sliver creature token.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Sliver Queen is the original five-color Sliver legend and the first of the
+"Sliver lord" cycle that culminated in Sliver Overlord, Sliver Legion, and
+The First Sliver. As a 7/7 for one of each color she is a respectable body in
+her own right, and her activated ability -- "{2}: create a 1/1 colorless
+Sliver token" -- gives her a permanent late-game mana sink that produces
+creatures that benefit from every Sliver lord effect on the battlefield.
+
+Because the tokens she creates are themselves Slivers, every "Slivers you
+control get/have X" effect immediately scales them. A board with Predatory
+Sliver and Sinew Sliver alongside the Queen turns each 2-mana token into a 3/3,
+and stacking enough lords turns each activation into a real threat. She is also
+a sacrifice outlet in disguise for token-fodder strategies and a chump-blocker
+factory against decks that want to swing through with a single big creature.
+
+Key strengths:
+  * Five-color legendary identity unlocks the full Commander Sliver toolbox.
+  * Built-in repeatable token engine that scales with Sliver lords.
+  * 7/7 body is large enough to attack, block, or threaten commander damage.
+  * Tokens are Slivers, so they feed every tribal payoff in the deck.
+
+Mechanical drawbacks:
+  * {W}{U}{B}{R}{G} casting cost demands a five-color manabase, though that is
+    expected for any Sliver commander.
+  * Tokens are vanilla 1/1s in the absence of lords -- the ability is slow on
+    an empty board.
+  * No protection, no evasion, no built-in hexproof.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Sliver Queen is one of several viable five-color Sliver
+commanders. She competes for the command zone with Sliver Overlord (which
+tutors Slivers from the library), The First Sliver (which gives every Sliver
+spell cascade), and Sliver Hivelord (which grants the entire team indestructible).
+Of these, Queen is generally regarded as the most "fair" of the five-color
+Sliver options: she does not tutor and she does not cascade, but she does
+produce a steady stream of bodies once your mana opens up.
+
+Her best slot is in token-focused or sacrifice-focused Sliver builds. She pairs
+well with Intruder Alarm (untap every time you summon a creature, which combined
+with a mana-Sliver like Manaweft Sliver or Gemhide Sliver creates infinite mana
+and infinite tokens), with Ashnod's Altar/Phyrexian Altar for infinite-mana
+combos off the tokens, and with anthem effects like Sliver Hive's Slivers'
+support pieces. In a casual or mid-power Sliver pod, she is a fine choice for
+players who like a slower, grindier tribal game.
+
+She is also the most expensive of the Sliver legends on the secondary market
+because of her Reserved List status: typically $200-$400. Sliver Overlord and
+Sliver Legion (both from Time Spiral / Future Sight, off the Reserved List)
+have been reprinted, which makes them substantially more accessible.
+
+CONCLUSION
+----------
+Sliver Queen is a perfectly playable Commander option for the Sliver tribe, and
+her token-making ability gives her a unique angle compared to her competitors.
+She is not the most powerful five-color Sliver commander -- that title belongs
+to The First Sliver in most cEDH and high-power pods -- but she is a flavorful,
+mechanically distinct choice with real combo potential. Reserved List pricing
+is the main practical hurdle to including her in a real-paper deck.
+
+Sources
+-------
+  * Scryfall, Sliver Queen:
+    https://scryfall.com/search?q=%21%22Sliver%20Queen%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

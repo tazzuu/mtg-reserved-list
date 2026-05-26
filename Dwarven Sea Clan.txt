@@ -1,0 +1,95 @@
+DWARVEN SEA CLAN
+================
+
+CARD DETAILS
+------------
+Name:        Dwarven Sea Clan
+Mana Cost:   {2}{R}
+Type:        Creature — Dwarf
+Oracle Text: {T}: Choose target attacking or blocking creature whose controller controls an Island. This creature deals 2 damage to that creature at end of combat. Activate only before the end of combat step.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Dwarven Sea Clan is a three-mana red Dwarf with an anti-blue combat
+ability. The tap ability has two restrictions: the target must be an
+attacking or blocking creature, AND that creature's controller must
+control an Island. If both conditions are met, the Sea Clan deals 2
+damage to the target at end of combat. The activation must occur before
+the end-of-combat step, so the controller has to tap the Sea Clan during
+or after attackers/blockers are declared but before combat damage
+resolves into end of combat.
+
+The card is a hateful color-pie design from Homelands -- a red creature
+that specifically punishes blue mages. The 2 damage at end of combat
+means the Sea Clan is best used to finish off creatures that have already
+taken combat damage during the combat step. Pinging a 3-toughness
+creature that has just been blocked by a 1-toughness friendly attacker
+can kill the blocker after first-strike damage resolves but before normal
+damage, for example, or kill an attacker that took 1 damage in combat.
+
+Key strengths:
+  * Repeatable conditional removal at no additional mana cost (just tap).
+  * Anti-blue color hate -- punishes Island-based decks.
+  * Counts as a Dwarf for tribal payoffs.
+  * "Damage at end of combat" timing can finish off creatures already
+    damaged in combat, effectively giving the Sea Clan a Cunning Sparkmage
+    -like role in combat-step removal.
+
+Mechanical drawbacks:
+  * Activation requires summoning sickness to have passed (tap ability).
+  * Target must be attacking OR blocking -- non-combatants are immune.
+  * Target's controller must control an Island -- against any non-blue
+    deck, the ability is completely blank.
+  * Damage triggers only at end of combat, so the target must survive
+    other damage to receive the Sea Clan's hit.
+  * Cannot be activated outside the combat step's window.
+  * Three-mana 2/2 (vanilla stats) is below curve.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Dwarven Sea Clan is one of the most color-hate-restricted cards on the
+Reserved List, and that restriction makes it almost unplayable in modern
+Commander. The condition "target's controller controls an Island" means
+the ability is live against fewer than half of Commander pods on average
+(only against decks running blue, which is roughly 30-40% of decks).
+Against the rest, the Sea Clan does nothing -- its only contribution is
+being a 2/2 Dwarf body.
+
+In a Dwarf tribal Commander deck (Depala, Pilot Exemplar; Magda, Brazen
+Outlaw), the card might earn a slot for the tribal type alone, but Magda
+in particular cares about tapping Dwarves for treasure, and the Sea
+Clan's tap ability does not produce treasure -- it competes for the tap
+with Magda's own trigger.
+
+Compared to general-purpose red combat removal -- Chaos Warp, Lightning
+Bolt, Searing Spear -- the Sea Clan's conditional 2 damage is wildly
+inefficient. Its only real niche is a hateful mono-red sideboard role
+in a casual multiplayer pod with reliable blue presence, where a
+repeatable 2-damage-at-end-of-combat ping can chip away at blue fliers
+or anti-fish removal.
+
+CONCLUSION
+----------
+Dwarven Sea Clan is a deeply niche color-hate creature that requires
+both a combat scenario and a blue opponent to function. It is a flavor
+piece for the most committed Dwarf tribal pilots and an anti-blue
+sideboard footnote elsewhere. Reserved List status preserves the card's
+collector value but it sees essentially no competitive play.
+
+Sources
+-------
+  * Scryfall, Dwarven Sea Clan:
+    https://scryfall.com/search?q=%21%22Dwarven%20Sea%20Clan%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

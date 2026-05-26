@@ -1,0 +1,83 @@
+COVETOUS DRAGON
+===============
+
+CARD DETAILS
+------------
+Name:        Covetous Dragon
+Mana Cost:   {4}{R}
+Type:        Creature — Dragon
+Oracle Text: Flying
+             When you control no artifacts, sacrifice this creature.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Covetous Dragon was a clear push by R&D: at five mana it offered a 6/5 flier
+when fair red dragons of the era were usually 4/4 or 5/5 at the same cost
+(compare Shivan Dragon at {4}{R}{R} for a 5/5 with optional firebreathing).
+The drawback -- sacrifice the dragon if you control no artifacts -- was an
+intentional Urza's-block synergy hook, since the block was saturated with
+artifacts and the card was effectively drawback-free in Standard at the time.
+
+In hindsight the stat line is still respectable but no longer remarkable. Five
+mana for a 6/5 flier is roughly on rate by 2026 standards (Stormbreath Dragon
+is 4/4 flier with haste and protection for {2}{R}{R}; Glorybringer is 4/4 flier
+with haste and burn for the same cost). The drawback is also more biting outside
+artifact decks: an opponent can wipe your board of artifacts (Vandalblast,
+Bane of Progress, By Force) to make the dragon sacrifice itself.
+
+Key strengths:
+  * Above-rate body for the era; still a respectable beater.
+  * Evasive (flying) and pressurizes life totals quickly.
+  * Trivially "free of drawback" in any deck running a moderate artifact suite.
+
+Mechanical drawbacks:
+  * Drawback is conditional and can be exploited by artifact hate.
+  * No keyword beyond flying -- no haste, no trample, no protection.
+  * Five mana for a vanilla-ish flier is no longer competitive at high tables.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Covetous Dragon is the weakest of the seven Reserved List cards in this batch
+for modern Commander play. The format has moved well past five-mana 6/5 fliers
+as a serious threat -- a typical Commander game features ramp, mass removal,
+and commanders that simply outclass a vanilla dragon. The drawback also matters
+more in multi-opponent games, where some form of artifact disruption is almost
+guaranteed across four players.
+
+It does have homes. Tribal Dragon decks (The Ur-Dragon, Miirym, Sliver Hivelord
+style "all my creatures are dragons" lists) will run it as a curve filler,
+especially in Karrthus, Tyrant of Jund or Tiamat builds where the dragon type
+itself is the payoff. Artifact-heavy red decks (Daretti, Bosh, Slobad) ignore
+the drawback entirely. But it is competing with Dragonlord Atarka, Hellkite
+Tyrant, Balefire Dragon, and many others, and usually loses the cut.
+
+The Reserved List status also means it will never be functionally reprinted,
+so any future power creep cannot retroactively rescue it. Practically, copies
+are inexpensive compared to the marquee Reserved List cards, so a casual dragon
+player can pick one up without difficulty.
+
+CONCLUSION
+----------
+Covetous Dragon is a piece of Urza's Destiny history more than a present-day
+staple. It is legal in Commander and slots into dragon tribal lists, but it is
+outclassed by virtually every dragon printed in the past decade. Reserved List
+status freezes it at its 1999 power level while the rest of the format moves
+on.
+
+Sources
+-------
+  * Scryfall, Covetous Dragon:
+    https://scryfall.com/search?q=%21%22Covetous+Dragon%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

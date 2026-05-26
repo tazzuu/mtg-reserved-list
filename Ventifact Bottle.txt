@@ -1,0 +1,102 @@
+VENTIFACT BOTTLE
+================
+
+CARD DETAILS
+------------
+Name:        Ventifact Bottle
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: {X}{1}, {T}: Put X charge counters on this artifact. Activate only as a sorcery.
+             At the beginning of your first main phase, if this artifact has a charge counter on it, tap it and remove all charge counters from it. Add {C} for each charge counter removed this way.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ventifact Bottle is a three-mana colorless artifact that you pre-pay
+into for later mana. Its activated ability, {X}{1}, {T}: put X charge
+counters on it, can only be activated as a sorcery -- so on your own
+turn you spend X+1 mana plus a tap of the Bottle itself to stockpile
+X counters on it. Then at the beginning of your first main phase, if
+the Bottle has any charge counters on it, it taps itself and removes
+ALL charge counters, adding {C} for each one removed.
+
+Because the discharge trigger fires at the beginning of your first
+main phase, mana you "store" on one turn is released to you the
+following turn (you cannot charge and discharge on the same turn --
+the trigger needs the Bottle to enter the main phase already holding
+counters, which means you must have added them on a previous turn).
+At that point the Bottle taps itself for the discharge, then sits
+untapped only after your next untap step. Each charge cycle yields
+X colorless mana on the discharge turn.
+
+The net rate is poor: to recover the {1} fixed portion of the
+activation, you need at least one charge counter; to actually GENERATE
+mana relative to what you spent, you need to invest a large X on a
+turn where you have spare mana, and you only get it back on a future
+turn. It's a way of "banking" surplus mana from one turn for use on
+a later turn, at a small mana tax.
+
+Key strengths:
+  * Lets you convert surplus mana from one turn into a single big
+    burst of {C} on a later turn.
+  * Charge counters synergize with proliferate effects (Atraxa, Karn's
+    Bastion, Inexorable Tide), letting you add to the stockpile for
+    free.
+  * Colorless artifact, plays in any deck.
+
+Mechanical drawbacks:
+  * Cannot charge and discharge on the same turn -- there is always at
+    least a one-turn delay between investment and payoff.
+  * Charging is sorcery-speed only, so you cannot reactively stockpile
+    on opponents' turns.
+  * Discharging removes ALL counters at once; it cannot drip-feed mana.
+  * Costs {1} above the X portion to charge, so small charges are
+    mana-losing.
+  * Vulnerable to artifact removal between charging and discharging.
+  * Produces colorless mana only, not useful for color-intensive spells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Ventifact Bottle is a niche mana-banking tool best in
+big-mana colorless decks (Eldrazi tribal led by Kozilek, Ulamog, or
+Emrakul) and in proliferate shells where free counter additions make
+the Bottle's stockpile grow without paying the X cost again.
+Atraxa, Praetors' Voice; Roalesk, Apex Hybrid; Vorinclex, Monstrous
+Raider; and counter-doubling enchantments (Doubling Season, Hardened
+Scales) all interact favorably with the charge counters.
+
+Compared to standard ramp artifacts (Worn Powerstone, Hedron Archive,
+Thran Dynamo, Gilded Lotus), Ventifact Bottle is slower and more
+awkward -- those produce mana every turn while the Bottle requires a
+charge investment followed by a delayed discharge. The proliferate
+interaction is the main reason to consider it.
+
+For most decks, faster ramp like Sol Ring, Arcane Signet, or Mana
+Vault is preferable. The Bottle is a flavor / proliferate-synergy
+pick.
+
+CONCLUSION
+----------
+Ventifact Bottle is a slow mana-banking artifact best suited to big-
+mana colorless or proliferate-themed Commander decks. The sorcery-
+speed charging and one-turn-delayed discharge make it awkward
+compared to standard ramp artifacts, but the charge counters interact
+favorably with proliferate and counter-doubling effects. A niche pick
+rather than a generalist ramp staple.
+
+Sources
+-------
+  * Scryfall, Ventifact Bottle:
+    https://scryfall.com/search?q=%21%22Ventifact+Bottle%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

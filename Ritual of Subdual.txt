@@ -1,0 +1,110 @@
+RITUAL OF SUBDUAL
+=================
+
+CARD DETAILS
+------------
+Name:        Ritual of Subdual
+Mana Cost:   {4}{G}{G}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             If a land is tapped for mana, it produces colorless mana instead of any other type.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ritual of Subdual is a six-mana ({4}{G}{G}) green enchantment with
+cumulative upkeep {2} that strips color from all land-based mana
+production. Whenever ANY land is tapped for mana -- yours or any
+opponent's -- it produces colorless mana instead of any other type.
+
+This is a brutal mana-base lockdown. Decks dependent on colored mana
+from their lands (every two- or more-color deck, every mono-color deck
+running colored utility lands) suddenly cannot cast colored spells using
+their land mana. Mana rocks, dorks, treasure tokens, and other non-land
+mana sources still produce colored mana normally, but the land base is
+neutralized.
+
+For Ritual of Subdual's controller, the effect is symmetrical -- you
+also produce only colorless mana from your lands. But green has unique
+access to Elf-based mana production (Llanowar Elves, Birds of Paradise,
+Bloom Tender, Selvala) which is uninhibited by Ritual of Subdual, and
+green's ramp suite naturally bypasses the lockdown. A dedicated green
+shell can keep casting colored spells from dorks, treasures, and rocks
+while opponents struggle to find castable plays.
+
+The cumulative upkeep is severe: {2}, {4}, {6}, {8}, scaling each turn.
+Without Solemnity (which prevents age counters) or counter-removal,
+Ritual of Subdual will typically be sacrificed within three or four
+upkeeps.
+
+Key strengths:
+  * Global colored-mana lockdown on land-based production -- one of the
+    most punishing stax effects in the game against multicolor decks.
+  * Green's unique access to creature- and rock-based mana lets the
+    controller bypass the effect with ease.
+  * Combos with Solemnity for permanent lockdown.
+  * Combos with snow-covered lands, since snow mana production is
+    still affected -- snow {S} costs cannot be paid via lands.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {2} ramps quickly -- the third upkeep costs {6}
+    on top of all other commitments.
+  * Six mana ({4}{G}{G}) is a steep deploy cost.
+  * Useless against decks already running primarily colorless mana
+    (Eldrazi shells, Tron, mono-colorless builds).
+  * Vulnerable to enchantment removal at any point.
+  * Does NOT stop non-land mana sources (rocks, dorks, treasures,
+    rituals).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ritual of Subdual is a real (if niche) stax / mana-disruption piece in
+mono-green Commander shells. The classic combo is with Solemnity, which
+prevents age counters from accumulating, turning Ritual of Subdual into
+a permanent fixture for {4}{G}{G}. In a Solemnity shell built around
+mana-dork mana production, the result is a one-sided global colored-
+mana lockdown.
+
+Commanders that fit the shell include Karametra, God of Harvests; Azusa,
+Lost but Seeking; Selvala, Heart of the Wilds; or even Yisan, the
+Wanderer Bard. Each can produce colored mana through Elves and rocks
+while denying opponents the same.
+
+Outside the Solemnity build, the upkeep schedule limits Ritual of
+Subdual to a three- or four-turn window. Against opponents with no
+non-land mana sources -- a less common configuration in Commander given
+the format's emphasis on mana rocks -- those few turns can be game-
+defining. Against typical Commander tables stuffed with Sol Ring,
+Arcane Signet, and Cultivate-style ramp, the disruption is partial at
+best.
+
+Compared to alternatives like Blood Moon (mono-color blanket but limited
+to red), Magus of the Moon, Back to Basics (Islands only for the
+exception), and Carpet of Flowers (controller-only), Ritual of Subdual
+is the strongest LAND-based colored-mana denial green has access to.
+
+CONCLUSION
+----------
+Ritual of Subdual is a unique green mana-fixing-denial enchantment that
+strips color from all land mana production. Combined with Solemnity it
+becomes a permanent global stax piece, and combined with green's
+non-land mana production it is effectively one-sided. Reserved List,
+niche, with real play value in dedicated mono-green stax shells. A
+flavor + power pick for the right brew.
+
+Sources
+-------
+  * Scryfall, Ritual of Subdual:
+    https://scryfall.com/search?q=%21%22Ritual+of+Subdual%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,107 @@
+TIME VAULT
+==========
+
+CARD DETAILS
+------------
+Name:        Time Vault
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: This artifact enters tapped.
+             This artifact doesn't untap during your untap step.
+             If you would begin your turn while this artifact is tapped, you may skip that turn instead. If you do, untap this artifact.
+             {T}: Take an extra turn after this one.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Time Vault is a two-mana artifact that taps to take an extra turn, but with
+a downside: it enters tapped, it does not untap during your untap step, and
+the only way to untap it is to skip your entire turn. As a single-card
+mechanic, the trade -- skip a turn to take a turn -- is symmetric and
+useless. The card's notoriety comes from the combos that let you untap Time
+Vault without skipping a turn.
+
+The classic combo is Time Vault + Voltaic Key. Voltaic Key ({1}, {2}: Untap
+target artifact) untaps Time Vault on demand for {2}, letting you take an
+extra turn, untap with Voltaic Key, take another extra turn, untap with
+Voltaic Key, take another extra turn, ad infinitum -- effectively winning
+the game as soon as both pieces are on the battlefield with enough mana
+(typically {2} per loop, but with infinite mana via Mana Vault, Mana Crypt,
+or other engines, the combo is one-card-from-victory once assembled).
+
+Other untap enablers work just as well: Manifold Key (Voltaic Key's modern
+replacement), Tezzeret the Seeker (-1 ability untaps), Clock of Omens (tap
+two artifacts to untap one), Gilded Lotus + Voltaic Servant, Time Sieve's
+spiritual cousins. In Legacy, the Time Vault combo was banned for years
+because of how trivial it was to assemble.
+
+Key strengths:
+  * Free extra turns once assembled with any untap engine.
+  * Compact two-card combo (Time Vault + Voltaic Key / Manifold Key) wins
+    on the spot.
+  * Artifact-based combo, so all the artifact tutors (Tezzeret, Whir of
+    Invention, Trinket Mage, etc.) hit it.
+
+Mechanical drawbacks:
+  * Restricted in Vintage and banned in Commander.
+  * Reserved List, so prices are very high.
+  * Without the untap combo, the card is functionally dead (skip a turn to
+    take a turn is a wash).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Time Vault is banned in Commander, alongside the Power Nine and other
+format-warping cards. The ban is policy and not under reconsideration. The
+Commander rules committee has consistently held that infinite-turn combos
+that win the game from two cards are not acceptable in the format, and Time
+Vault is the most efficient such combo ever printed.
+
+Legal substitutes that approximate "extra turns" effects:
+  * Time Stretch ({8}{U}{U}, two extra turns): the closest legal big-mana
+    analogue; still a powerful Commander card.
+  * Temporal Manipulation ({3}{U}{U}, one extra turn): the cleanest legal
+    "take an extra turn" sorcery.
+  * Time Warp ({3}{U}{U}, one extra turn): same effect, different name and
+    Reserved List status differs (Time Warp is reprintable).
+  * Walk the Aeons ({3}{U}{U}, one extra turn, buyback {3}, sacrifice three
+    Islands): buyback gives recursion in lands-and-Islands shells.
+  * Capture of Jingzhou: functional reprint of Time Walk-style instant.
+  * Expropriate ({7}{U}{U}{U}): vote to take an extra turn AND steal
+    permanents, a board-defining late-game spell.
+  * Nexus of Fate: extra turn that shuffles back into the library; combos
+    with top-deck manipulation.
+  * Beacon of Tomorrows: extra turn, shuffles back.
+
+None of these enable a two-card infinite-turn combo with one-mana untap
+artifacts the way Time Vault does. The Commander format's "extra turn"
+options are deliberately spread out, one-shot, or expensive-to-loop.
+
+Time Vault's Reserved List status puts it in the low-five-figure range for
+played copies, and pristine Alpha copies clear $20,000+.
+
+CONCLUSION
+----------
+Time Vault is banned in Commander and restricted in Vintage because of its
+trivial infinite-turn combo with cheap artifact untap effects. It is on the
+Reserved List, unobtainable for typical players, and unplayable in
+Commander regardless of price. Legal extra-turn alternatives (Temporal
+Manipulation, Time Warp, Expropriate, Nexus of Fate) cover the spirit of
+the effect at significantly higher mana costs and without the combo
+trivialization.
+
+Sources
+-------
+  * Scryfall, Time Vault:
+    https://scryfall.com/search?q=%21%22Time+Vault%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

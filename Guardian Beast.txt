@@ -1,0 +1,100 @@
+GUARDIAN BEAST
+==============
+
+CARD DETAILS
+------------
+Name:        Guardian Beast
+Mana Cost:   {3}{B}
+Type:        Creature — Beast
+Oracle Text: As long as this creature is untapped, noncreature artifacts you control can't be enchanted, they have indestructible, and other players can't gain control of them. This effect doesn't remove Auras already attached to those artifacts.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Guardian Beast is a four-mana ({3}{B}) creature that grants a focused
+protection package to your noncreature artifacts: while Guardian Beast
+is UNTAPPED, those artifacts can't be enchanted, have indestructible,
+and other players can't gain control of them. Notably, the modern
+oracle does NOT grant hexproof or "can't be targeted" -- opponents can
+still target your artifacts with destroy effects (which fail due to
+indestructible), pacify effects, or other targeting spells, but they
+can't steal them, enchant them, or destroy them outright.
+
+Mechanically, this creature is a fortress in formats with old Mox
+cards. The most famous use is in old-school 93/94 magic: with
+Guardian Beast on the battlefield (and untapped), your Moxes, Sol
+Ring, Black Lotus, and other artifact mana sources cannot be
+destroyed by Disenchant or stolen by Steal Artifact / Control Magic-
+style effects. The "as long as Guardian Beast is untapped" clause
+means attacking with it temporarily turns off the protection -- the
+Beast is most useful kept back as a defender.
+
+Key strengths:
+  * Indestructible + can't-be-enchanted + can't-be-stolen on every
+    noncreature artifact you control.
+  * Effective Beast body for four mana.
+  * Foundation of "Mox protection" strategies in old-school formats.
+  * Synergizes with artifact-heavy commanders (Urza, Lord High
+    Artificer; Sydri, Galvanic Genius; Breya, Etherium Shaper).
+
+Mechanical drawbacks:
+  * Becomes useless if tapped (attacking turns off the protection).
+  * Does NOT grant hexproof / shroud -- opponents can still target
+    your artifacts with abilities like pacify or counter their
+    activations.
+  * Doesn't protect itself -- the Beast can be killed by any removal,
+    and once it dies the artifacts lose all protection.
+  * Doesn't protect creature artifacts (Walking Ballista, etc.).
+  * Existing Auras attached to your artifacts before Guardian Beast
+    entered are NOT removed -- the protection only prevents new
+    Auras going forward.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Guardian Beast is a genuinely interesting card in modern Commander. In
+any artifact-heavy deck -- Urza, Breya, Sydri, Padeem, Jhoira -- the
+Beast provides a layer of protection that few single cards match.
+Indestructible + can't-be-enchanted + can't-be-stolen on every
+noncreature artifact you control turns the deck into a fortress
+against board wipes like Vandalblast, Bane of Progress, and Austere
+Command (note: Bane of Progress's "destroy" is blunted by
+indestructible, but a Cyclonic Rift bounce or a Beast Within still
+gets through).
+
+Comparisons: Padeem, Consul of Innovation gives your artifacts
+hexproof but not indestructible -- the two cards complement each
+other since Guardian Beast doesn't grant hexproof. Sphere of
+Resistance and Damping Sphere slow opponents but don't protect.
+Welding Jar is one-shot. Guardian Beast's specific package
+(indestructible + anti-steal + anti-Aura) is unique.
+
+The price tag is steep -- Reserved List Arabian Nights black rare, several
+hundred dollars for played copies, low four figures for clean ones. For
+budget players, no clean substitute exists; running Padeem and Welding Jar
+together is the closest you can come.
+
+CONCLUSION
+----------
+Guardian Beast is one of the more powerful "playable in real Commander
+games" Reserved List cards from Arabian Nights. It earns a slot in any
+artifact-themed Commander deck that can afford it, providing a unique
+protection package that is genuinely difficult to replicate. The tap-off
+clause and self-vulnerability are real but manageable. Highly recommended
+for artifact decks with the budget to support it.
+
+Sources
+-------
+  * Scryfall, Guardian Beast:
+    https://scryfall.com/search?q=%21%22Guardian+Beast%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

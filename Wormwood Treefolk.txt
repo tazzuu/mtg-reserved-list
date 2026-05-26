@@ -1,0 +1,116 @@
+WORMWOOD TREEFOLK
+=================
+
+CARD DETAILS
+------------
+Name:        Wormwood Treefolk
+Mana Cost:   {3}{G}{G}
+Type:        Creature — Treefolk
+Oracle Text: {G}{G}: This creature gains forestwalk until end of turn and deals 2 damage to you. (It can't be blocked as long as defending player controls a Forest.)
+             {B}{B}: This creature gains swampwalk until end of turn and deals 2 damage to you. (It can't be blocked as long as defending player controls a Swamp.)
+First Set:   The Dark (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wormwood Treefolk is a five-mana ({3}{G}{G}) Treefolk creature with a
+pair of self-damaging landwalk activations. For {G}{G} it gains
+forestwalk until end of turn and deals 2 damage to its controller; for
+{B}{B} it gains swampwalk until end of turn and deals 2 damage to its
+controller. Either activation grants an evasion ability that bypasses
+blockers if the defending player controls the relevant basic land
+type, in exchange for a small life payment paid through damage rather
+than as a payment cost.
+
+Mechanically the card is a Treefolk attacker tuned for combat against
+green or black opponents -- almost a "flavor-inversion" of normal
+landwalk creatures, since the green/black color identity of its
+activations matches the lands it sneaks past. It is unusual in that
+the activation cost is paid in mana and the rider is dealt as damage
+to YOU, not to a target, so it interacts with damage-prevention
+effects, damage replacements (Stuffy Doll-style redirects), and
+lifegain triggers (Soul Warden, Boon Reflection) on your own side.
+
+Key strengths:
+  * Two-color flexibility in evasion: forestwalk for green opponents,
+    swampwalk for black opponents.
+  * Activations can be used in combination across multiple attacks if
+    you have the mana, since each lasts only until end of turn.
+  * Damage-to-you can be turned into upside via Stuffy Doll-style
+    redirection, lifegain triggers, or "whenever you lose life" cards.
+  * Treefolk creature type for Doran the Siege Tower and Treefolk
+    tribal synergy.
+  * Cost activations are colored, so the card slots smoothly into
+    Golgari or BUG shells with both colors available.
+
+Mechanical drawbacks:
+  * Five mana for the body is poor by modern standards.
+  * Evasion only matters when defending player controls Forests
+    (resp. Swamps), so the activations are dead against many decks.
+  * Each activation deals 2 damage to YOU -- in a Commander
+    starting at 40 life that is small, but it stacks if you fire it
+    every turn.
+  * Multiple combat steps and pumps are required to convert evasion
+    into real pressure; the body itself is unremarkable.
+  * No native trample, deathtouch, first strike, or built-in
+    statline boost.
+  * Outclassed by modern Treefolk and by general green beaters.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+  * cEDH:      Not played.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wormwood Treefolk is a flavorful, niche Treefolk that earns slots
+primarily in Treefolk tribal builds (Doran, the Siege Tower; Lathril
+is Elves, not Treefolk) or in self-damage / pain-payoff shells where
+the "deals 2 damage to you" rider becomes an upside rather than a
+cost. Decks built around Stuffy Doll, Boros Reckoner-style
+redirection, or "whenever you lose life" triggers (K'rrik, Son of
+Yawgmoth-adjacent builds in BG colors) can repurpose the self-damage
+clause as a trigger source.
+
+In a Doran tribal deck with a Forest- and Swamp-heavy meta, the
+Treefolk's dual landwalk activations are at their best -- evading
+green and black opponents reliably for the price of a small amount of
+life per swing. In a non-green, non-black pod the activations do
+nothing useful and you're left with a vanilla five-mana body.
+
+Better legal alternatives for general Treefolk or green beatdown
+work:
+
+  * Doran, the Siege Tower: Treefolk tribal anchor that makes all
+    creatures fight by toughness.
+  * Bosk Banneret: Treefolk and Shaman cost reducer.
+  * Timber Protector: anthem and indestructibility for Treefolk and
+    Forests.
+  * Yavimaya, Cradle of Growth: makes all lands Forests in
+    addition, lighting up forestwalk attackers across the whole
+    board.
+
+Against a Forest- or Swamp-flooded opponent, Wormwood Treefolk can
+swing in unblockable for a small life payment per combat. In a pod
+without those land types in play, it is a vanilla body.
+
+CONCLUSION
+----------
+Wormwood Treefolk is a flavorful, niche five-mana Treefolk whose
+forestwalk and swampwalk activations each cost two colored mana and 2
+life to fire. Best deployed in Treefolk tribal lists or in self-
+damage payoff shells where the rider becomes a benefit; outclassed
+elsewhere by modern Treefolk and green beaters. A Reserved List
+flavor pick rather than a competitive Commander tool.
+
+Sources
+-------
+  * Scryfall, Wormwood Treefolk (The Dark):
+    https://scryfall.com/search?q=%21%22Wormwood+Treefolk%22+s%3Adrk
+  * Wizards of the Coast, Official Reprint Policy (Reserved List):
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,90 @@
+ABEYANCE
+========
+
+CARD DETAILS
+------------
+Name:        Abeyance
+Mana Cost:   {1}{W}
+Type:        Instant
+Oracle Text: Until end of turn, target player can't cast instant or sorcery spells, and that player can't activate abilities that aren't mana abilities.
+             Draw a card.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Abeyance is a narrow, surgical "Silence" effect bolted onto a cantrip. For two
+mana you replace the card in your hand and shut one opponent out of casting
+spells or activating non-mana abilities for the remainder of the turn. The
+cantrip is what makes the card interesting: most "your opponents can't cast"
+effects (Silence, Orim's Chant) replace themselves only via additional cost or
+flashback, while Abeyance just draws you a card on resolution.
+
+Mechanically, Abeyance is narrower than people remember: it only stops the
+targeted player from casting instant or sorcery spells (creatures, artifacts,
+enchantments, planeswalkers, and lands all still flow), and it stops the
+activation of non-mana abilities. Mana abilities still work, so the locked
+opponent can still tap for mana and play permanents. Against a combo player
+trying to chain rituals and tutors, that is still a hard wall for the rest
+of the turn, which is what made it a tournament staple in old Type 1.5 and
+Extended hate decks against combo.
+
+Key strengths:
+  * Cantrips, so it is never truly a dead card.
+  * Stops a key turn from a single opponent -- great against a combo player
+    trying to go off, or against a planned overloaded turn from a control
+    deck.
+  * Cheap to cast off any white source.
+
+Mechanical drawbacks:
+  * Only locks one opponent in a multiplayer format -- the other two players
+    are unaffected.
+  * Does not stop creature, artifact, enchantment, planeswalker, or land
+    spells, so a combo player who can finish on a permanent (Thassa's Oracle,
+    Approach of the Second Sun's first cast, an Aetherflux Reservoir storm
+    line) is unimpeded.
+  * Does not stop triggered abilities, so most "death trigger" or
+    "ETB-based" combos sneak around it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Abeyance occupies a strange middle ground. Silence and Grand
+Abolisher exist as more flexible answers to "stop combo turns," and Silence
+in particular trades the cantrip for instant speed and a multiplayer-wide
+effect -- a much stronger trade in a four-player game. Abeyance's targeted,
+one-opponent scope makes it considerably weaker in Commander than it was in
+its original 60-card-duel context.
+
+That said, it is still a legal Reserved List cantrip with a real effect. In
+a heavily white control or stax build that already runs the Silence package,
+Abeyance is a perfectly reasonable seventh or eighth "shut down their turn"
+card. Its biggest niche is decks built around drawing cards off of one-mana
+effects, or builds that want a cantrip that doubles as a 1v1 lock when the
+table goes archenemy.
+
+In cEDH, Silence and Grand Abolisher remain strictly better as combo
+disruption / protection. Abeyance is largely outclassed in that meta.
+
+CONCLUSION
+----------
+Abeyance is a piece of Reserved List history that is still playable but
+clearly outclassed by Silence and Grand Abolisher for the role it wants to
+fill. Its one-mana cantripping nature gives it a small home in dedicated
+white prison or "protect the combo turn" lists in Commander, but it is not
+an auto-include in any modern deck.
+
+Sources
+-------
+  * Scryfall, Abeyance:
+    https://scryfall.com/search?q=%21%22Abeyance%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

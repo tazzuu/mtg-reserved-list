@@ -1,0 +1,110 @@
+CROVAX THE CURSED
+=================
+
+CARD DETAILS
+------------
+Name:        Crovax the Cursed
+Mana Cost:   {2}{B}{B}
+Type:        Legendary Creature — Vampire Noble
+Oracle Text: Crovax enters with four +1/+1 counters on it.
+             At the beginning of your upkeep, you may sacrifice a creature. If you do, put a +1/+1 counter on Crovax. If you don't, remove a +1/+1 counter from Crovax.
+             {B}: Crovax gains flying until end of turn.
+First Set:   Stronghold (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Crovax the Cursed is a four-mana legendary vampire that arrives as a 4/4
+(a 0/0 with four +1/+1 counters) and grows or shrinks each upkeep based on
+whether you feed him a creature. The design is a flavor callback to
+Crovax's story in the Weatherlight saga -- a vampiric scion who feeds on
+death -- and mechanically it pairs an upkeep sacrifice payoff with a cheap
+evasion activation.
+
+The upkeep choice is the central mechanic: if you sacrifice a creature,
+Crovax gains another +1/+1 counter, growing arbitrarily large over time.
+If you don't (or can't), he loses a counter. Left alone with no creatures
+to feed him, Crovax shrinks one counter per turn and dies on the fifth
+upkeep when the last counter is removed (he becomes a 0/0). The {B}:
+gain flying activation provides on-demand evasion in any black mana base,
+turning Crovax into a recurring aerial threat as long as you can sustain
+the sacrifice fodder.
+
+This loop strongly rewards aristocrats-style decks. A steady stream of
+tokens, Bloodghasts, Reassembling Skeletons, or any recursive small body
+keeps Crovax fed and growing while triggering whatever death-payoff
+package the deck runs (Blood Artist, Zulaport Cutthroat, Grave Pact,
+Dictate of Erebos). Each sacrifice does double duty: it grows Crovax and
+fires the death triggers.
+
+Key strengths:
+  * Enters as a 4/4 for {2}{B}{B} -- a fine rate on stats alone.
+  * Grows indefinitely as long as you have creatures to sacrifice; pairs
+    naturally with token producers and recursive bodies.
+  * The sacrifice trigger is "may," so feeding Crovax is always optional
+    when you have the fodder, never forced.
+  * {B}: gain flying gives him on-demand evasion in any black-heavy
+    mana base.
+  * Vampire creature type slots him into vampire-tribal lists for
+    Edgar Markov, Olivia Voldaren, and similar commanders.
+
+Mechanical drawbacks:
+  * Without creatures to sacrifice, Crovax shrinks each upkeep and will
+    die within four turns of his last meal.
+  * The upkeep trigger occurs every upkeep, so you must always have
+    fodder ready -- a flooded board with no cheap sacrifices is a real
+    failure mode.
+  * No protection or built-in trample/lifelink/deathtouch -- he is a
+    vanilla beater with conditional evasion.
+  * The sacrifice cost gives up your own creatures, which can be a real
+    tempo loss without aristocrats payoffs to make the deaths worthwhile.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Crovax the Cursed is a viable but mid-tier option for
+aristocrats and vampire-flavored sacrifice builds. As a four-mana
+mono-black commander he sits in the same shelf as Yawgmoth, Thran
+Physician (significantly more powerful), Sheoldred, Whispering One (much
+harder to deal with), and Toxrill, the Corrosive (a more recent and more
+impactful design). His unique appeal is twofold: he is a vampire (eligible
+for vampire-tribal lists), and his cheap {B}-activated flying makes him a
+reliable closer once he has grown large.
+
+As a 99 in another deck, Crovax is rarely worth the slot unless the deck
+is specifically built around constant creature sacrifices. In an Edgar
+Markov vampire-tribal list he provides a growing flier with tribal
+synergy. In a Meren of Clan Nel Toth or Grismold the Dreadsower
+aristocrats build, he scales alongside the deck's existing sacrifice
+engine. Outside those niches, his shrink-when-unfed clause makes him
+fragile, and he is generally outclassed by newer black designs.
+
+The card is on the Reserved List, but unlike Mox Diamond or Volrath's
+Stronghold its price has remained modest (typically under $20) because
+demand is limited. There is no functional reprint and there will not be
+one, but there is also no real competitive pressure for one.
+
+CONCLUSION
+----------
+Crovax the Cursed is a flavorful piece of Weatherlight-era design that
+has aged into a niche Commander option. He is a legitimate vampire
+aristocrats payoff -- a growing legendary flier in mono-black -- but he
+is outclassed by newer designs in the same color and role and depends on
+a steady sacrifice engine to keep from withering away. Casual vampire and
+aristocrats players who like his lore will get plenty of mileage out of
+him; competitive pods will pass.
+
+Sources
+-------
+  * Scryfall, Crovax the Cursed:
+    https://scryfall.com/search?q=%21%22Crovax%20the%20Cursed%22+s%3Asth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,81 @@
+AMULET OF QUOZ
+==============
+
+CARD DETAILS
+------------
+Name:        Amulet of Quoz
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: Remove this card from your deck before playing if you're not playing for ante.
+             {T}, Sacrifice this artifact: Target opponent may ante the top card of their library. If they don't, you flip a coin. If you win the flip, that player loses the game. If you lose the flip, you lose the game. Activate only during your upkeep.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Amulet of Quoz is an ante card -- one of the small set of cards from Magic's
+earliest years that uses the now-forbidden "ante" rules where players wager
+real cards out of their decks. It is also a coin-flip "you lose" effect:
+either an opponent gives up the top card of their library (their ante), or
+both players gamble their entire game on a single coin flip.
+
+The card was designed for a wagering format that no longer exists. The ante
+mechanic was abandoned in the late 1990s, and Wizards of the Coast has
+explicitly removed ante from all sanctioned play. As a result Amulet of Quoz
+is banned in essentially every format.
+
+Key strengths:
+  * Historically a "you lose the game" effect on a coin flip from a single
+    artifact, with the ante alternative letting you mill the top of an
+    opponent's library if they refuse the gamble.
+  * Flavorful relic of Magic's earliest design.
+
+Mechanical drawbacks:
+  * Banned in every constructed format due to ante.
+  * Six mana to cast plus a tap activation only during your upkeep is a
+    glacial setup window before you even get to the coin flip.
+  * Coin flip risk is symmetric -- you lose the game half the time on a
+    successful activation, and the opponent can always refuse the ante.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+None. Amulet of Quoz is on the official banned list for every sanctioned
+constructed format and for Commander. The Commander Rules Committee bans all
+ante cards as a category, alongside Bronze Tablet, Contract from Below,
+Darkpact, Demonic Attorney, Jeweled Bird, Rebirth, Tempest Efreet, Timmerian
+Fiends, and the Conspiracies "dexterity" subset of cards. There is no way to
+build a legal Commander or competitive deck that runs this card.
+
+Casual playgroups that voluntarily play for "non-ante" stakes occasionally
+discuss Amulet of Quoz as a curio, but even then the symmetric coin flip
+makes it a strictly worse "you lose" effect than legal alternatives such as
+Approach of the Second Sun or Coalition Victory (also banned, but for other
+reasons).
+
+Mechanical drawbacks:
+  * Universally banned.
+  * Symmetric risk on the flip.
+
+CONCLUSION
+----------
+Amulet of Quoz is essentially a collector's piece. It is banned in every
+format including Commander, it requires a play environment with ante rules
+that no sanctioned event will provide, and even setting aside legality the
+coin-flip risk is symmetric. It exists today as a Reserved List historical
+oddity. If you own a copy, it's worth more on the wall than in a deck.
+
+Sources
+-------
+  * Scryfall, Amulet of Quoz:
+    https://scryfall.com/search?q=%21%22Amulet+of+Quoz%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

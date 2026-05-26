@@ -1,0 +1,93 @@
+CARNIVAL OF SOULS
+=================
+
+CARD DETAILS
+------------
+Name:        Carnival of Souls
+Mana Cost:   {1}{B}
+Type:        Enchantment
+Oracle Text: Whenever a creature enters, you lose 1 life and add {B}.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Carnival of Souls converts creature ETBs into black mana at the cost of one
+life each, mandatorily. The trigger "you lose 1 life and add {B}" fires
+whenever any creature enters under any controller's control -- you have no
+choice. This is the dangerous side of the card: token-heavy boards, a wide
+opponent swing, or your own combo lines all pile life loss onto you whether
+you want the mana or not.
+
+The card is a ritual that scales with creature count, so it pairs with token
+makers, free-spell creatures (Squee, Memnite, Ornithopter, Phyrexian Walker),
+and any "creatures enter the battlefield" engine. Three or four creatures from a
+single spell -- e.g., Empty the Warrens, Krenko's tap ability, a Bitterblossom
+turn -- dump four or more black mana into your pool at the price of equal
+life. With infinite-creature-ETB loops, the trigger is also infinitely
+lethal to its controller without a life-gain or life-protection backstop.
+
+Cost-wise, at two mana ({1}{B}), Carnival of Souls is among the cheapest
+ritual enchantments in black and deploys early enough to chain off the
+same turn's creature plays.
+
+Key strengths:
+  * Generates explosive black mana on creature-heavy boards.
+  * Black is the color most able to convert life into resources (Necropotence,
+    Bargain, Bolas's Citadel), so the life cost is often a feature not a bug.
+  * Very cheap to deploy at {1}{B}.
+
+Mechanical drawbacks:
+  * Trigger is MANDATORY -- every creature ETB costs you 1 life and gives
+    you a black mana whether you want it or not, including opponent ETBs.
+  * Does nothing without creatures entering -- pure enabler, no standalone use.
+  * Opponent's wide creature plays drain YOUR life total each ETB.
+  * Vulnerable to enchantment removal, and offers no defense if removed.
+  * Floating mana empties at the end of each phase/step unless used, so
+    you may "gain" mana you cannot spend before it disappears.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Carnival of Souls is a niche but powerful combo piece. Its best
+home is in token-heavy black decks -- Krenko (in Rakdos), Prossh, Korvold, or
+any aristocrats shell -- where each token equals one black mana. With a token
+doubler (Anointed Procession-equivalents in black are rare, but Mondrak in white,
+or Parallel Lives in green) it scales further.
+
+The most explosive applications combine it with infinite-creature-ETB lines.
+Norin the Wary, Squee the Immortal recursion, or Bitterblossom-style trickle
+engines all become mana engines. With life-gain protection (Aetherflux Reservoir,
+Children of Korlis) the life cost is irrelevant.
+
+It is also a strong fit for Yawgmoth, Thran Physician or Toxrill-style attrition
+decks that already want to convert life into cards and tempo. Its main
+competition in Commander is Phyrexian Altar, which sacrifices the creature for
+any color of mana -- Altar usually wins on flexibility, but Carnival generates
+mana WITHOUT sacrificing the body, so the two are complementary rather than
+redundant.
+
+CONCLUSION
+----------
+Carnival of Souls is a high-risk, high-reward Reserved List combo enabler.
+The mandatory trigger means it punishes you on opponent's creature plays
+as well as your own, so it lives or dies on careful deck construction
+around life-as-resource themes and life-gain backstops. It is fully legal
+in Commander and remains a centerpiece of token-and-mana combo decks in
+black. Slot it where you can control the trigger volume and stay alive
+through the life payments.
+
+Sources
+-------
+  * Scryfall, Carnival of Souls:
+    https://scryfall.com/search?q=%21%22Carnival+of+Souls%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

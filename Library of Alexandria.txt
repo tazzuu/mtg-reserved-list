@@ -1,0 +1,94 @@
+LIBRARY OF ALEXANDRIA
+=====================
+
+CARD DETAILS
+------------
+Name:        Library of Alexandria
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add {C}.
+             {T}: Draw a card. Activate only if you have exactly seven cards in hand.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Library of Alexandria is one of the most powerful lands ever printed. It
+is a legendary colorless land that taps for {C} like any basic, AND has
+a second tap ability that draws a card -- conditional on you having
+exactly seven cards in hand at the time of activation.
+
+The "exactly seven" clause is the key constraint, and it interlocks
+perfectly with the seven-card maximum hand size. Each turn, if you have
+seven cards in hand at the start of your turn, you can tap the Library
+to draw an eighth card. Then next turn, your draw step brings you back
+to seven (after the eighth was retained from the previous), and you can
+activate again. In practice this means: as long as you don't spend your
+seventh card, the Library produces an extra card every turn, indefinitely.
+
+In Vintage, this is so powerful that Library is RESTRICTED -- a one-of
+limit on copies per deck. In old multiplayer-Commander style formats,
+the Rules Committee determined the card is too oppressive to allow,
+particularly because a turn-1 Library in a one-mulligan-to-seven scenario
+yields a free card per turn from turn 1 onward, snowballing into massive
+card advantage.
+
+Key strengths:
+  * Free card per turn, indefinitely, with no mana cost.
+  * Taps for {C} when not drawing -- doesn't cost a mana slot in the deck.
+  * Land slot, so doesn't compete with spells.
+  * Activation is repeatable across turns.
+
+Mechanical drawbacks:
+  * Vulnerable to land destruction (Wasteland, Strip Mine, Field of Ruin).
+  * "Exactly seven" condition requires hand management.
+  * Banned in Commander, so its application in EDH is theoretical.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+"Is it viable?" splits into two questions, much like Ancestral Recall:
+
+1) Is the card powerful enough to see play if it were legal?
+   Overwhelmingly yes. In Commander, a free card per turn at no mana cost
+   on a land slot is approximately the most efficient card draw available.
+   It would be an auto-include in every deck of every color, and would
+   dominate competitive cEDH metagames the way Mana Crypt and Sol Ring
+   already do.
+
+2) Is it legal / available to actually play with?
+   No. Library of Alexandria is on the Commander Rules Committee's banlist
+   -- one of a small number of cards (along with Time Vault, Channel,
+   Karakas-was-historical, and others) explicitly removed from the format.
+   The ban is justified by the format's design philosophy: long, multiplayer
+   games where uncontestable card-advantage engines compound to oppressive
+   levels. The card is also on the Reserved List, so no functional reprint
+   will ever exist.
+
+Price: Library of Alexandria is among the most expensive non-Power-Nine
+Reserved List cards. Played copies sit at low-five-figure dollars; clean
+copies at high-five-figure dollars.
+
+CONCLUSION
+----------
+Library of Alexandria is, by raw power, one of the strongest lands ever
+printed -- a free card per turn at no mana cost. It is banned in
+Commander, banned in Legacy, restricted in Vintage, and on the Reserved
+List. It is unavailable for Commander play both legally and practically.
+A defining card of Magic's history; an unattainable card for modern
+Commander purposes.
+
+Sources
+-------
+  * Scryfall, Library of Alexandria:
+    https://scryfall.com/search?q=%21%22Library+of+Alexandria%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

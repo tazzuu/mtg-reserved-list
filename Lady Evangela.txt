@@ -1,0 +1,82 @@
+LADY EVANGELA
+=============
+
+CARD DETAILS
+------------
+Name:        Lady Evangela
+Mana Cost:   {W}{U}{B}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: {W}{B}, {T}: Prevent all combat damage that would be dealt by target creature this turn.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lady Evangela is a three-mana ({W}{U}{B}) Esper-colored legendary
+Human Cleric with a tap ability that prevents all combat damage that
+would be dealt by a single target creature this turn. The activation
+itself adds {W}{B}, so each use costs that plus the tap.
+
+The effect is a one-creature-only fog: pick a single creature, and
+that creature deals no combat damage that turn. Use cases include:
+neutralize the biggest attacker; spare your blocker from a lethal
+hit; silence an opposing Voltron commander on its swing turn.
+
+Key strengths:
+  * Esper color identity for Commander -- three-color access opens
+    blue-based draw, white removal, and black tutors.
+  * Repeatable each turn -- one creature shut off per activation.
+  * Inexpensive cast at three mana with one of each color.
+  * Political tool in multiplayer Commander -- choose whose attacker
+    or blocker becomes inert.
+  * Legendary, eligible as Commander.
+
+Mechanical drawbacks:
+  * Only one creature at a time -- doesn't stop a multi-creature alpha
+    strike.
+  * Fragile body for the era.
+  * Requires {W}{B} (plus the tap) to activate, so an activation needs
+    two more mana on top of casting cost.
+  * Targeted ability -- hexproof/shroud creatures can't be chosen.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lady Evangela is an interesting political tool in Esper Commander. The
+"prevent combat damage from a target creature" ability is unique and
+can be used to broker deals at the table -- "I'll shut off your big
+attacker if you don't swing at me next turn." This kind of deal-making
+is a real Commander dimension.
+
+As a Commander, Lady Evangela competes with deep Esper rosters --
+Sen Triplets, Zur the Enchanter, Raffine, Scheming Seer, Aminatou the
+Fateshifter, and others -- almost all of which offer broader value
+than Lady Evangela's narrow combat-damage prevention.
+
+Her unique angle as a political diplomacy tool can make her a fun and
+flavorful pick for casual Commander or theme decks. In serious play,
+she's outclassed by modern Esper goodstuff and political commanders
+like Marchesa, the Black Rose or Phelddagrif (Bant).
+
+CONCLUSION
+----------
+Lady Evangela is a charming, political Esper legendary cleric with a
+unique single-creature combat-damage prevention ability. Her flavor and
+Commander viability are real for casual play, especially in political-
+themed pods. For raw power, modern Esper commanders are stronger.
+Reserved-List status preserves the card's collector appeal.
+
+Sources
+-------
+  * Scryfall, Lady Evangela:
+    https://scryfall.com/search?q=%21%22Lady+Evangela%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

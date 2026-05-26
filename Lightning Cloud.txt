@@ -1,0 +1,87 @@
+LIGHTNING CLOUD
+===============
+
+CARD DETAILS
+------------
+Name:        Lightning Cloud
+Mana Cost:   {3}{R}
+Type:        Enchantment
+Oracle Text: Whenever a player casts a red spell, you may pay {R}. If you do, this enchantment deals 1 damage to any target.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Lightning Cloud is a four-mana red enchantment that, while in play, hands the
+controller a steady stream of "pay {R} to deal 1" pings. The trigger fires
+whenever ANY player casts a red spell -- including the controller's own --
+and is optional. Each red spell cast at the table is, in effect, a {R}-for-1-
+damage offer, with the damage going to any target (creature, planeswalker,
+or player).
+
+The card scales with how red-heavy the game is. In a mono-red mirror, in a
+Mardu/Jund-style multi-red pod, or in storm/Past-in-Flames-style red ritual
+turns, Lightning Cloud generates several pings per turn cycle. Against
+non-red decks, the trigger never fires.
+
+The combination of low-cost activations (a single {R}) and the very flexible
+"any target" damage makes Lightning Cloud a slow but real win condition or
+removal tool in the right meta. It is one of the only red enchantments that
+turns opposing red activity into a resource for the Cloud controller.
+
+Key strengths:
+  * Pings any target for 1 per red spell -- removes mana dorks, X/1s, or
+    chips opponents over time.
+  * "Any target" includes planeswalkers and players.
+  * The trigger fires on red spells from any player, so it benefits from
+    opposing red activity as well as your own.
+  * Stacks with your own red rituals, cantrips, and burn for chained pings.
+
+Mechanical drawbacks:
+  * Four mana up front for an effect that only triggers on red spells.
+  * Dead against pods with no red decks.
+  * Each ping costs {R}, so it is mana-hungry to actually use.
+  * Enchantment, so vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Lightning Cloud is a curiosity more than a competitive piece. In red-heavy
+pods or in self-synergy red decks that cast many cheap red spells per turn
+(Krenko, Mob Boss; Birgi, God of Storytelling; Prosper, Tome-Bound) the
+Cloud can produce real damage output over a game. In storm-style red shells
+that chain rituals and cantrips, every red spell cast becomes a potential
+ping, which can add up to lethal damage on a single big turn.
+
+Compared to dedicated red ping engines -- Pyrohemia, Pestilence (in black),
+Hidetsugu's Second Rite combos, or Walking Ballista -- Lightning Cloud's
+output is conditional on red spell density rather than mana investment. It
+is generally weaker than purpose-built ping effects but unique in that it
+piggybacks on opposing red activity.
+
+In a chaos / multiplayer / flavor red deck it has charm. In any focused
+Commander deck the slot is usually better spent elsewhere. cEDH does not
+use it.
+
+CONCLUSION
+----------
+Lightning Cloud is a Reserved List oddity -- a red enchantment that turns
+red spellcasting into a stream of 1-damage pings to any target. It is mostly
+a collector piece and a casual pod toy, with real if niche utility in red-
+heavy or storm-style red shells where the trigger fires repeatedly. Unique
+flavor and effect; outclassed in raw power by purpose-built ping engines.
+
+Sources
+-------
+  * Scryfall, Lightning Cloud:
+    https://scryfall.com/search?q=%21%22Lightning%20Cloud%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

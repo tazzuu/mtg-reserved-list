@@ -1,0 +1,89 @@
+RIVER MERFOLK
+=============
+
+CARD DETAILS
+------------
+Name:        River Merfolk
+Mana Cost:   {U}{U}
+Type:        Creature — Merfolk
+Oracle Text: {U}: This creature gains mountainwalk until end of turn. (It can't be blocked as long as defending player controls a Mountain.)
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+River Merfolk is a two-mana ({U}{U}) blue Merfolk creature with an
+activated ability that grants it mountainwalk until end of turn for
+{U}. The mountainwalk is not innate -- it must be paid for each turn it
+matters. In a metagame full of red-based decks running Mountains, the
+card is essentially unblockable as long as you can spend a blue mana
+per attack. In a metagame without Mountains, the ability is dead and
+River Merfolk is just a creature for two mana with no usable abilities.
+
+The card is part of Fallen Empires' Merfolk subtheme alongside Tidal
+Flats, Vodalian Mage, and others. Like most landwalk-based color hosers
+from the era, River Merfolk is binary: either it walks past every
+Mountain-controlling opponent for a small mana commitment, or it does
+nothing.
+
+Key strengths:
+  * Cheap to cast ({U}{U}, two mana).
+  * Conditional unblockability against Mountain-controlling opponents
+    for one blue mana per attack.
+  * Merfolk tribal type for Lord of Atlantis / Master of the Pearl
+    Trident synergies.
+
+Mechanical drawbacks:
+  * Mountainwalk is activated, not innate -- requires {U} per turn to
+    use.
+  * Useless against non-Mountain opponents.
+  * Double blue ({U}{U}) restricts inclusion to mono-blue or heavy-blue
+    shells.
+  * Modern blue Merfolk (Merfolk Trickster; Lord of Atlantis) provide
+    better effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a Merfolk tribal Commander deck (Kumena, Tyrant of Orazca; Tatyova,
+Benthic Druid -- not Merfolk strictly but blue/green; Sygg, River
+Guide), River Merfolk adds creature type and activated conditional
+evasion at a cheap mana cost. Modern Merfolk have much better options:
+
+  * Lord of Atlantis ({U}{U} 2/2 with Merfolk pump and islandwalk for
+    Merfolk).
+  * Master of the Pearl Trident (similar to Lord of Atlantis).
+  * Merrow Reejerey ({1}{U}{U} 2/2 with Merfolk untap on cast).
+  * Coralhelm Commander ({1}{U} 2/2 with level-up pump).
+  * Cosi's Trickster ({U} 1/1 with land-search punishment).
+
+Lord of Atlantis grants islandwalk to your whole team -- against blue
+opponents that is enormously better than River Merfolk's individual
+mountainwalk. Master of the Pearl Trident does the same. Modern Merfolk
+tribal is dominated by these lord effects, with River Merfolk in the
+"flavor depth" tier at best.
+
+For an old-school Merfolk Commander build, River Merfolk earns a slot
+for the creature type and flavor. Outside flavor, no competitive home.
+
+CONCLUSION
+----------
+River Merfolk is a flavorful Fallen Empires Merfolk with activated
+mountainwalk for {U} per turn. Outclassed by modern Merfolk tribal
+lords (Lord of Atlantis, Master of the Pearl Trident). Flavor pick for
+old-school Merfolk Commander; not competitive.
+
+Sources
+-------
+  * Scryfall, River Merfolk:
+    https://scryfall.com/search?q=%21%22River+Merfolk%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

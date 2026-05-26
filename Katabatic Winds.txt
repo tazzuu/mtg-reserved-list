@@ -1,0 +1,96 @@
+KATABATIC WINDS
+===============
+
+CARD DETAILS
+------------
+Name:        Katabatic Winds
+Mana Cost:   {2}{G}
+Type:        Enchantment
+Oracle Text: Phasing (This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.)
+             Creatures with flying can't attack or block, and their activated abilities with {T} in their costs can't be activated.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Katabatic Winds is a hard hoser of flying creatures. For three mana
+({2}{G}) it benches every flying creature on the battlefield: they
+retain flying, but they can't attack, can't block, and can't activate
+abilities that have {T} in their costs (so no Llanowar Elves-style tap
+mana from a Birds of Paradise, no tap-to-activate utility from a flying
+creature). The enchantment also has phasing, so it phases out at the
+beginning of each of your untap steps and phases back in at the next.
+While it's phased out, it's treated as though it doesn't exist.
+
+The combination of "can't attack or block" plus "can't use {T} abilities"
+is severe against most flying-based strategies. A Dragon, an Angel, a
+Sphinx -- all are benched in combat. Birds of Paradise still flies but
+can't tap for mana. The card is far stronger than typical anti-flyer
+effects like Plummet, because it not only takes fliers out of combat but
+also kills their utility.
+
+The phasing clause is the major drawback: every other turn cycle (during
+your untap step), Katabatic Winds is effectively off the battlefield,
+giving your fliers-having opponents a free turn to attack, block, and
+activate tap abilities.
+
+Key strengths:
+  * Three-mana global anti-flier lock when phased in.
+  * "Can't attack or block" plus "can't activate {T}-cost abilities"
+    makes fliers nearly dead cards on phased-in turns.
+  * Asymmetric in green/ground-based decks vs. flying-based opponents.
+  * Hard counter to Dragon, Angel, Sphinx tribal decks during the turns
+    it's active.
+
+Mechanical drawbacks:
+  * Symmetric -- the controller's own fliers are also benched.
+  * Phases out every other turn cycle, leaving opponents an off-turn to
+    untap and attack with their fliers freely.
+  * Useless against ground-based decks.
+  * Enchantment, so vulnerable to enchantment removal (when it's phased
+    in, at least).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Katabatic Winds is a meta-call card with a built-in pacing weakness due to
+phasing. In a pod with multiple flying-based decks (Dragons, Angels,
+Sphinxes, Faerie tribal, Bird tribal), it can lock down half the table
+on the turns it is phased in. Green stompy decks (Omnath, Locus of Mana;
+Marwyn, the Nurturer; Ghalta, Primal Hunger) that play ground-based
+creatures get a near-one-sided effect when active.
+
+It is especially nasty against decks built around a single legendary
+flying threat (Niv-Mizzet, Parun; Atarka, World Render; Sephara, Sky's
+Blade) because the commander is benched on phased-in turns. However, the
+phasing rhythm means those commanders get every other turn cycle freely.
+
+Outside of dedicated anti-flier metagame plays, the card is dead. In green
+ramp/stompy where flying is rare on your own side, it leans asymmetric. Most
+green decks should consider whether a more universal hoser (Crawlspace,
+Ghostly Prison, Propaganda for any combat) would serve better.
+
+cEDH does not use it.
+
+CONCLUSION
+----------
+Katabatic Winds is a niche but powerful anti-flier hoser. In flyer-heavy
+metas with green ground-based decks, it can be a one-card lock against
+multiple opponents. Outside that, it is dead. Reserved List collectability
+is the main barrier; the effect itself remains genuinely strong against the
+right targets.
+
+Sources
+-------
+  * Scryfall, Katabatic Winds:
+    https://scryfall.com/search?q=%21%22Katabatic%20Winds%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

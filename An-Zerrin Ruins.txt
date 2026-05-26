@@ -1,0 +1,77 @@
+AN-ZERRIN RUINS
+===============
+
+CARD DETAILS
+------------
+Name:        An-Zerrin Ruins
+Mana Cost:   {2}{R}{R}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose a creature type.
+             Creatures of the chosen type don't untap during their controllers' untap steps.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+An-Zerrin Ruins is a four-mana red enchantment that names a creature type on
+entry and then prevents all creatures of that type from untapping. In a vacuum
+this is a hard lock against a single tribe: tap any threat once and it stays
+tapped forever, effectively reading "destroy all creatures of this type that
+ever attack or activate a tap ability."
+
+The big problem is the conditional nature of the effect. You have to guess (or
+already know) what tribe your opponent is fielding when this comes down. In a
+60-card constructed environment that information is rarely reliable; in
+Commander it is more useful because creature types are concentrated by
+commander choice, but tribal decks are also exactly the decks that pack tribal
+protection and enchantment removal. Four mana for a "maybe stops half their
+board" effect is not a great rate.
+
+Key strengths:
+  * Color-of-creature-hate from red, a color that historically gets very little
+    of this style of effect.
+  * Hard, recurring lock on tapped creatures of the named type with no upkeep
+    cost.
+  * Cheap mana value relative to similar lock pieces.
+
+Mechanical drawbacks:
+  * Requires correct guessing of the opponent's tribe.
+  * Dead card against any non-tribal or multi-tribal deck.
+  * Does not stop the chosen creatures from blocking on the opponent's turn.
+  * Red has poor enchantment recursion if this gets destroyed.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, An-Zerrin Ruins is a sideboard-style card masquerading as a
+maindeck. If you build a deck explicitly to fight a known tribal meta -- say,
+your pod is full of Edgar Markov, Krenko, and Slivers -- naming the right type
+turns this into a one-card stax piece against one opponent. But Commander is a
+multiplayer format, and a card that does nothing against two of the three
+opponents at the table is hard to justify slot-wise.
+
+Better tribal-hate options exist even in red: Engineered Plague (sadly white in
+spirit, but Cursed Totem-style effects, Torpor Orb-style effects, and even
+Blood Moon swing more games at a comparable cost). For pure flavor or for a
+themed "deny tribes" deck, this is a fun inclusion.
+
+CONCLUSION
+----------
+An-Zerrin Ruins is a niche, conditional hate card whose ceiling is "soft lock
+on one opponent's tribe" and whose floor is "blank cardboard." It is legal in
+Commander but only worth running in heavily metagamed pods.
+
+Sources
+-------
+  * Scryfall, An-Zerrin Ruins:
+    https://scryfall.com/search?q=%21%22An-Zerrin%20Ruins%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

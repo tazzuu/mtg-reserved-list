@@ -1,0 +1,92 @@
+HALL OF GEMSTONE
+================
+
+CARD DETAILS
+------------
+Name:        Hall of Gemstone
+Mana Cost:   {1}{G}{G}
+Type:        World Enchantment
+Oracle Text: At the beginning of each player's upkeep, that player chooses a color. Until end of turn, lands tapped for mana produce mana of the chosen color instead of any other color.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hall of Gemstone is a three-mana World Enchantment that fundamentally
+distorts mana production for everyone. At each player's upkeep, that
+player picks a color, and for that turn lands tapped for mana produce
+mana of only that color, regardless of what they normally produce.
+
+The effect is symmetric -- each player gets to choose their own color
+each turn -- but the practical implications are asymmetric depending on
+how mono-color a deck is. A mono-green deck is largely unaffected: it
+chooses green every turn and its Forests still produce green. A
+five-color deck is devastated: it must commit to one color per turn,
+breaking complex mana bases.
+
+The card is essentially a "color screw" piece. Filter lands, dual lands,
+and rainbow lands lose their flexibility entirely. Mana-fixing strategies
+based on tap-for-multiple-colors (Birds of Paradise, Sol Ring? -- no, Sol
+Ring produces colorless which is separate) are partially neutralized.
+
+The World Enchantment supertype means only one can be in play at a
+time across all players. Any World permanent replaces it.
+
+Key strengths:
+  * Cripples multicolor decks while leaving mono-color decks intact.
+  * Reasonable at three mana with a double-green pip.
+  * Doesn't directly target opponents, so harder to interact with via
+    counterspells (it just enters and works).
+
+Mechanical drawbacks:
+  * World Enchantment -- replaced by any other World permanent.
+  * Symmetric (in theory; asymmetric in practice).
+  * Doesn't affect mana-producing artifacts like Sol Ring or Mana Vault
+    (those produce colorless or specific colors regardless).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hall of Gemstone is a sharp meta-hate card for mono-color or two-color
+Commander decks playing against multicolor opponents. In a mono-green
+Selvala, Heart of the Wilds or Yeva, Nature's Herald deck, the Hall
+forces opponents into mono-color-per-turn mana while leaving your own
+Forests intact (you just always choose green).
+
+The card is particularly devastating against five-color goodstuff
+commanders (Sisay, Weatherlight Captain; The Ur-Dragon; Najeela, the
+Blade-Blossom) where the entire mana base is shocklands, fetches, and
+triomes. After Hall of Gemstone resolves, those mana bases lock up
+into one color per turn -- a massive tempo hit.
+
+In a casual Commander pod with two-color decks, the impact is smaller
+but still real. Each player chooses their preferred color per turn,
+and decks that splash for utility cards (a Bant deck with a single
+black splash) struggle.
+
+The World Enchantment vulnerability is the catch. Any opponent playing
+another World permanent (Tropical Storm, Eureka, Mana Vortex) will
+remove the Hall. Few decks play World cards in modern Commander, but
+the risk exists.
+
+CONCLUSION
+----------
+Hall of Gemstone is a cheap, powerful color-screw enchantment that
+shines in mono-color Commander decks against multicolor opponents.
+World Enchantment status is the main drawback. One of the more
+playable and meta-relevant Reserved List cards from Mirage.
+
+Sources
+-------
+  * Scryfall, Hall of Gemstone:
+    https://scryfall.com/search?q=%21%22Hall+of+Gemstone%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

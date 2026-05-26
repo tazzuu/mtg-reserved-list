@@ -1,0 +1,72 @@
+PHYREXIAN TRIBUTE
+=================
+
+CARD DETAILS
+------------
+Name:        Phyrexian Tribute
+Mana Cost:   {2}{B}
+Type:        Sorcery
+Oracle Text: As an additional cost to cast this spell, sacrifice two creatures.
+             Destroy target artifact.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Tribute is a three-mana ({2}{B}) black sorcery that destroys a
+target artifact but charges TWO creature sacrifices as an additional cost.
+Black does not get many artifact answers, so on color identity grounds it
+is a notable historical piece, but three mana plus two creatures is a
+genuinely heavy price for what is now a commodity effect.
+
+Key strengths:
+  * Gives black access to artifact removal, which is a tight color hole.
+  * Synergizes with sacrifice payoffs (Blood Artist, Zulaport Cutthroat,
+    Grave Pact).
+  * Hits big artifacts unconditionally.
+
+Mechanical drawbacks:
+  * Three mana plus TWO creatures for one artifact is dramatically below
+    modern rates.
+  * Requires you to control at least two creatures even to cast the spell.
+  * Sorcery speed.
+  * Strictly worse than many modern black artifact removal options.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Black's color pie has expanded enormously since 1996. Feed the Swarm, Pharika's
+Libation, Gate to Phyrexia, and especially universal options like Vandalblast,
+Nature's Claim, and Disenchant in other colors make Phyrexian Tribute redundant
+in most builds.
+
+In a heavy sacrifice deck where the additional cost of feeding TWO creatures
+to the spell is itself a benefit (Yahenni, Korvold, Meren, Teysa Karlov),
+Phyrexian Tribute can fit as a one-of: two sacrifice triggers plus an
+artifact answer in one card is genuine value in a Blood Artist /
+Zulaport Cutthroat shell. Even so, it competes with cleaner sac-outlet
+removal like Smothering Abomination or the strictly better Feed the
+Swarm. Outside of dedicated sacrifice or nostalgia / theme builds it will
+rarely make a cut.
+
+CONCLUSION
+----------
+Phyrexian Tribute is an outdated piece of black artifact removal that costs
+three mana and demands a two-creature sacrifice on top. Modern black has
+cheaper and better options, and most Commander decks should leave this one
+in the binder.
+
+Sources
+-------
+  * Scryfall, Phyrexian Tribute:
+    https://scryfall.com/search?q=%21%22Phyrexian+Tribute%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,97 @@
+ELADAMRI, LORD OF LEAVES
+========================
+
+CARD DETAILS
+------------
+Name:        Eladamri, Lord of Leaves
+Mana Cost:   {G}{G}
+Type:        Legendary Creature — Elf Warrior
+Oracle Text: Other Elf creatures have forestwalk. (They can't be blocked as long as defending player controls a Forest.)
+             Other Elves have shroud. (They can't be the targets of spells or abilities.)
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Eladamri, Lord of Leaves is a two-mana 2/2 elf lord with a pair of
+anthem-style abilities: he grants other Elf CREATURES forestwalk and
+grants other Elves (creature or non-creature) shroud. Note that Eladamri
+himself does NOT get either ability -- only the rest of your Elves. The
+double-green cost makes him essentially mono-green, but the rate of a
+two-mana lord is excellent for any green elf deck.
+
+Shroud is the older, more restrictive precursor to modern "hexproof" --
+shroud prohibits ALL targeting, including by the controller. This is
+mechanically important: under Eladamri, you can't target your own elves
+with Equipments, with auras, with pump spells, or with targeted abilities.
+Hexproof would only block opposing targeting; shroud blocks both. This
+makes Eladamri a double-edged sword in modern Commander, where many
+strategies rely on targeting your own creatures. Note that the shroud
+clause grants the ability to all "Other Elves" -- not just Elf creatures
+-- so any non-creature Elf permanents (such as Elf-typed planeswalkers)
+also gain shroud.
+
+Forestwalk is the niche of the pair -- relevant only against opponents
+running Forests, but devastating in green mirrors. Combined with shroud,
+opposing players cannot stop your elves with targeted removal, and if they
+play Forests, your elves are unblockable.
+
+Key strengths:
+  * Grants shroud to your entire elf board -- enormous removal protection.
+  * Forestwalk gives unblockability against green opponents.
+  * Two-mana lord is an excellent rate for elf decks.
+
+Mechanical drawbacks:
+  * Double-green is mono-green-only-friendly.
+  * Shroud prevents YOU from targeting your elves too -- breaks equipment,
+    aura, and "target your creature" interactions.
+  * Eladamri himself doesn't get shroud or forestwalk -- he's a 2/2 with no
+    protection.
+  * Forestwalk is irrelevant in most metas.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Eladamri is a solid inclusion in elf tribal Commander decks, but he's
+overshadowed by newer elf lords with more relevant abilities. As a commander
+himself, Eladamri leads a fine mono-green elf tribal deck, though Marwyn,
+the Nurturer; Ezuri, Renegade Leader; and Lathril, Blade of the Elves are
+generally preferred as elf commanders for their direct synergy with elf
+tokens or counters.
+
+In the 99 of an elf deck (Ezuri, Marwyn, Lathril, Freyalise, etc.), Eladamri
+provides one of the better elf-removal-protection effects in the game.
+Shroud is harder to play around than hexproof; opponents can't even sneak
+in a targeted Damnation or Toxic Deluge will still hit, but single-target
+removal is essentially turned off. The downside is that you also can't
+buff your elves with targeted effects, which limits Equipment and Aura
+strategies.
+
+Eladamri's relative obscurity (compared to, say, Earthcraft or Aluren) means
+he's one of the more affordable Reserved List cards. For elf tribal players
+who want a flavorful, mostly-effective protective lord, he's a fine pickup.
+He pairs naturally with Wirewood Symbiote-style elf engines and Priest of
+Titania ramp packages.
+
+CONCLUSION
+----------
+Eladamri, Lord of Leaves is a flavorful, mid-power elf lord with a genuinely
+strong shroud-granting ability that protects your entire elf board. He fits
+well in mono-green elf tribal Commander as either a commander or in the 99.
+The shroud drawback (no self-targeting) and lack of self-protection are real
+limitations, but the protective ceiling is high in the right shell.
+
+Sources
+-------
+  * Scryfall, Eladamri, Lord of Leaves:
+    https://scryfall.com/search?q=%21%22Eladamri%2C+Lord+of+Leaves%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

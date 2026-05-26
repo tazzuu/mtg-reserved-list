@@ -1,0 +1,87 @@
+TOLARIAN SERPENT
+================
+
+CARD DETAILS
+------------
+Name:        Tolarian Serpent
+Mana Cost:   {5}{U}{U}
+Type:        Creature — Serpent
+Oracle Text: At the beginning of your upkeep, mill seven cards.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Tolarian Serpent is a seven-mana blue Serpent whose upkeep trigger mills seven
+cards from its controller's library each turn. The stat-line on a seven-mana
+({5}{U}{U}) creature is reasonable for the era but unimpressive compared to
+modern top-end blue threats. The defining feature is the recurring self-mill
+clause, which is a steady seven-cards-per-turn off the top of your library.
+
+In a 99-card Commander deck, seven cards a turn is significant -- after three
+upkeep triggers you have milled 21 cards, roughly a fifth of your library.
+That can be a hard liability in a deck that wants to cast its top cards
+normally, but it can be a powerful enabler in a self-mill / graveyard
+strategy where putting cards into the graveyard is exactly the point.
+
+Compared to the original printed cumulative-upkeep design, the current Oracle
+wording is a flat "mill seven" trigger -- no age counters, no escalating cost,
+just a constant fixed mill each upkeep.
+
+Key strengths:
+  * Steady, predictable seven-card self-mill each upkeep.
+  * Fuel for reanimator, dredge-style payoffs, and graveyard-matter decks.
+  * Itself a 7/7 reanimation target -- big body off Reanimate, Animate Dead,
+    or Necromancy.
+
+Mechanical drawbacks:
+  * Seven mana ({5}{U}{U}) is a steep cost to hard-cast.
+  * Mill is a liability in non-graveyard decks -- you can mill yourself out
+    in 10+ upkeeps with no protection.
+  * No evasion -- gets chump-blocked.
+  * The mill is mandatory; no off switch.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Tolarian Serpent finds homes in blue self-mill / graveyard Commander
+decks. The Mimeoplasm; Sidisi, Brood Tyrant; Tasigur, the Golden Fang;
+Anowon, the Ruin Thief; or any Muldrotha-adjacent shell where milling
+yourself is a resource generator.
+
+In a deck with Reanimate / Animate Dead / Necromancy / Living Death, the
+Serpent serves both as a self-mill engine and as a reanimation target
+(seven-power body off a one-mana Reanimate is excellent rate). With
+Phyrexian Reclamation or Eternal Witness lines, the cards milled return
+to value.
+
+In a non-graveyard deck, the Serpent's seven-cards-per-turn mill is
+purely a downside, and the seven-mana investment doesn't compete with
+modern big-blue threats (Consecrated Sphinx, Sphinx of the Final Word,
+Ætherling, etc.).
+
+In cEDH, no role -- the body is too slow at seven mana and the mill is
+unfocused.
+
+CONCLUSION
+----------
+Tolarian Serpent is a flavorful, self-fueling Reserved List Serpent that
+shines in blue self-mill and graveyard recursion Commander decks. The
+steady seven-card-per-upkeep mill is a feature in the right shell -- and
+a serious liability elsewhere. Seven mana is a real cost, but Reanimator
+shells can cheat it into play. A solid niche pick.
+
+Sources
+-------
+  * Scryfall, Tolarian Serpent:
+    https://scryfall.com/search?q=%21%22Tolarian+Serpent%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

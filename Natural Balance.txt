@@ -1,0 +1,108 @@
+NATURAL BALANCE
+===============
+
+CARD DETAILS
+------------
+Name:        Natural Balance
+Mana Cost:   {2}{G}{G}
+Type:        Sorcery
+Oracle Text: Each player who controls six or more lands chooses five lands they control and sacrifices the rest. Each player who controls four or fewer lands may search their library for up to X basic land cards and put them onto the battlefield, where X is five minus the number of lands they control. Then each player who searched their library this way shuffles.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Natural Balance is a four-mana ({2}{G}{G}) green sorcery that
+"rebalances" the land totals across the table. Players with 6+ lands
+choose five lands they control and sacrifice the rest. Players with 4
+or fewer lands may search their library for up to X basic land cards
+(where X is five minus their land count) and put them onto the
+battlefield, then shuffle.
+
+The effect normalizes everyone toward exactly 5 lands. In a typical
+Commander game by turn five or six, players have 5-7 lands in play.
+After Natural Balance, a player with 7 lands sacrifices 2 down to 5; a
+player with 4 lands searches for 1 basic to climb to 5; a player with
+3 lands searches for 2 basics; a player already at 5 is unaffected
+(neither sacrifices nor searches, since they are neither at 6+ nor at
+4-).
+
+The mana-base destruction targets greedy multicolor mana bases (shocks,
+fetches, triomes), which sit at high land counts. The ramp side
+benefits poor mana developers (mulliganed players, early game-state
+laggards). Crucially, the ramp side is BASIC LANDS ONLY -- no shocks,
+fetches, or triomes -- so the rebalancing flattens color-fixing in
+addition to land count.
+
+For a green deck running Natural Balance, the spell is asymmetric in
+your favor if you keep your own land count low until casting it -- you
+ramp toward 5 basic lands while opponents sacrifice down to 5 nonbasic-
+plus-basic, losing critical color-fixing in the process. The card was
+historically used in "Land destruction" green decks and as a tempo /
+mana-fixing swing.
+
+Key strengths:
+  * Targets greedy nonbasic mana bases by forcing sacrifice down to 5.
+  * Ramps you up to 5 basic lands from a low-land starting position.
+  * Asymmetric color-fixing disruption: opponents may lose all their
+    nonbasic lands; you replace yours with basics that always tap for
+    green.
+
+Mechanical drawbacks:
+  * Symmetric -- if you yourself are at 6+ lands, you also sacrifice
+    down to 5.
+  * Sorcery speed.
+  * Four mana ({2}{G}{G}) up front, requires double-green.
+  * Specific land counts make the effect inconsistent across pods.
+  * Players already at exactly 5 lands are unaffected by either clause.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Natural Balance is a niche but powerful "anti-greedy-mana" Commander
+card. In a meta with multiple five-color decks (Sisay, The Ur-Dragon,
+Najeela) running massive shocklands-and-fetches mana bases, Natural
+Balance can dismantle those mana bases in one cast while simultaneously
+ramping you up.
+
+The card is a flavorful inclusion in green ramp decks that already run
+land destruction effects (Strip Mine, Wasteland, Bramblewood Paragon
+adjacent). Combined with Sundering Titan or other land-destruction
+plays, Natural Balance accelerates land-base disruption.
+
+The key competitive limitation is the timing. By the time you can
+cast Natural Balance on turn 4, opponents may not have 6+ lands yet --
+the spell only ramps you up to 5 if you are below that, but does not
+sacrifice opponents' lands unless they are at 6+. You typically hold
+it for turn 5+ when opponents have established mana bases.
+
+Compared to Armageddon ({3}{W}, destroy all lands), Natural Balance is
+more targeted -- it leaves all players with at least 5 lands. The
+Armageddon-lock-style "everyone resets to 0" doesn't apply. Natural
+Balance is a softer reset.
+
+For competitive green ramp Commander, Natural Balance is a flex slot
+worth considering. Reserved List status keeps it niche but the
+gameplay value in specific metas is real.
+
+CONCLUSION
+----------
+Natural Balance is a niche but powerful green sorcery that targets
+greedy multicolor mana bases while ramping low-land-count players.
+Best in meta-aware green Commander decks against five-color goodstuff
+opponents. Reserved List status preserves it as a specialty pick.
+
+Sources
+-------
+  * Scryfall, Natural Balance:
+    https://scryfall.com/search?q=%21%22Natural+Balance%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

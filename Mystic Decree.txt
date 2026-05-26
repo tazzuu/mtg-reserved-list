@@ -1,0 +1,92 @@
+MYSTIC DECREE
+=============
+
+CARD DETAILS
+------------
+Name:        Mystic Decree
+Mana Cost:   {2}{U}{U}
+Type:        World Enchantment
+Oracle Text: All creatures lose flying and islandwalk.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mystic Decree is a four-mana ({2}{U}{U}) blue World Enchantment with no
+upkeep cost in its current Oracle text. While it is on the battlefield,
+all creatures lose flying and islandwalk -- permanently and globally,
+for as long as the Decree remains in play.
+
+The World subtype is the card's defining mechanical wrinkle: under modern
+rules, only one World enchantment can exist on the battlefield at a time.
+When a second World enchantment enters play, all previously-existing
+World enchantments are put into their owners' graveyards as a state-based
+action. That means the Decree replaces any opposing World enchantment
+on entry (a small upside), but also that an opponent's own World
+enchantment (or a second copy of Mystic Decree) automatically removes
+yours.
+
+The effect is a global anti-flying hate piece: completely shuts down any
+flying-based strategy, including your own. In a Commander game with even
+one heavy flyer deck (Dragon tribal, Bird tribal, angel decks, demonic
+flyers), the Decree single-handedly nullifies their flight evasion. The
+islandwalk part is a minor secondary effect that mostly hits other older
+cards.
+
+Key strengths:
+  * Permanent global anti-flying lock with no recurring cost.
+  * Four-mana cost is reasonable for a one-card answer to entire flyer
+    archetypes.
+  * One of the few mono-blue mass-anti-flying tools, in a color where
+    natural anti-air is rare.
+  * World subtype lets it remove any opposing World enchantment on entry.
+
+Mechanical drawbacks:
+  * Symmetric -- removes your own creatures' flying too.
+  * World subtype means any opponent's World enchantment knocks yours
+    out of play, and a single copy is the maximum on the battlefield.
+  * Does nothing against ground threats, reach creatures, or non-creature
+    win conditions.
+  * Vulnerable to standard enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mystic Decree has a niche home in stax-style or anti-flying meta-call
+Commander decks. As one of the only mass-flying-removal pieces in mono-
+blue, it has uses in a deck running anti-air strategies (ground-creature
+swarm decks, or builds that themselves have no flyers). It can also be a
+"silver bullet" include in builds that expect to face Kaalia of the Vast,
+Sephara, Sky's Blade, or other angel/dragon/demon tribal commanders.
+
+With the cumulative upkeep removed from the modern Oracle text, the
+Decree is a one-and-done four-mana investment that stays on the table
+indefinitely until removed, which is a significant upgrade over its
+original "self-destructing in 3-4 turns" templating. Commander games
+are long, but a permanent global anti-flying lock for {2}{U}{U} is real
+value in the right meta. Competing options include Hurricane (green, one-
+shot, also damages players), targeted removal on individual flyers, and
+board wipes, but Mystic Decree is uniquely a passive, ongoing answer.
+
+CONCLUSION
+----------
+Mystic Decree is one of the few mass anti-flying tools in blue, a
+permanent four-mana lock with no recurring cost. World enchantment status
+complicates multiples and lets opponents knock it out by playing their
+own World enchantment. A niche hate piece in flyer-heavy metas. Reserved
+List preservation maintains its uniqueness.
+
+Sources
+-------
+  * Scryfall, Mystic Decree:
+    https://scryfall.com/search?q=%21%22Mystic%20Decree%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

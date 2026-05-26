@@ -1,0 +1,95 @@
+HAZEZON TAMAR
+=============
+
+CARD DETAILS
+------------
+Name:        Hazezon Tamar
+Mana Cost:   {4}{R}{G}{W}
+Type:        Legendary Creature — Human Warrior
+Oracle Text: When Hazezon enters, create X 1/1 Sand Warrior creature tokens that are red, green, and white at the beginning of your next upkeep, where X is the number of lands you control at that time.
+             When Hazezon leaves the battlefield, exile all Sand Warriors.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Hazezon Tamar is a seven-mana 2/4 Naya (red-green-white) legendary with a
+delayed token-generation ability. He enters the battlefield, and then on
+your next upkeep, you create a number of 1/1 red/green/white Sand Warrior
+tokens equal to your land count at that time. With 8-10 lands on the
+battlefield (typical for a seven-mana commander), that's 8-10 free 1/1
+creatures, which is an enormous swing.
+
+There's a critical drawback: when Hazezon leaves the battlefield, all Sand
+Warriors are exiled. So if Hazezon dies or is bounced or exiled, you lose
+the entire token army. The modern oracle no longer requires that Hazezon be
+cast from hand -- the enters-the-battlefield trigger fires whenever he
+enters, so reanimator, flicker, and blink effects all generate the tokens.
+This is a significant improvement over older templating.
+
+Key strengths:
+  * Enormous board swing -- 8-12 tokens for a seven-mana cast.
+  * Tokens are tri-colored (RGW) and benefit from anthem effects.
+  * Legendary, eligible as Commander.
+  * Naya is loaded with anthem effects (Glorious Anthem, Crusade, Honor of
+    the Pure, Beastmaster Ascension).
+  * Works with reanimator and flicker effects -- ETB triggers without the
+    "cast from hand" rider.
+
+Mechanical drawbacks:
+  * Delayed -- tokens come the turn after Hazezon arrives, giving opponents
+    a window to remove him before the upkeep payoff.
+  * If Hazezon leaves the battlefield, tokens are exiled -- removal answers
+    the whole army, not just the commander.
+  * 2/4 body is fragile.
+  * Seven mana is a steep cost; ramp is essential.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Hazezon Tamar is a legitimately powerful and beloved Naya Commander. As a
+seven-mana commander who produces a swarm of tokens that grow with your
+land count, he scales perfectly with the format. Anthem effects (Cathars'
+Crusade, Beastmaster Ascension, Coat of Arms, Door of Destinies for Warriors)
+multiply the token output. With 10+ lands in play, Hazezon's delayed trigger
+produces a 10+ Sand Warrior army that, with Beastmaster Ascension active,
+becomes 10+ 6/6 creatures swinging in for lethal.
+
+The Hazezon Tamar Commander archetype is one of the original "token
+generator commander" decks and remains a fan favorite. The key support
+includes: heavy ramp to hit seven mana ahead of curve (Cultivate, Three
+Visits, Farseek, Skyshroud Claim, Nature's Lore), anthem effects,
+protection for Hazezon (Heroic Intervention, Tamiyo's Safekeeping,
+Lightning Greaves), and recursion (Sun Titan, Reveillark). Reanimation and
+blink effects (Reanimate, Animate Dead, Conjurer's Closet) are also viable
+under modern oracle text, since the ETB trigger no longer requires a
+hard-cast.
+
+Compared to modern Naya token commanders (Marisi, Breaker of the Coil;
+Atla Palani, Nest Tender; Trostani, Selesnya's Voice [Selesnya]; Rhys the
+Redeemed), Hazezon's unique angle is the burst of land-count tokens. His
+weaknesses are the steep seven-mana cost, the delayed payoff, and the
+exile-on-death clause.
+
+CONCLUSION
+----------
+Hazezon Tamar is a beloved and powerful Naya commander whose ETB token
+explosion remains one of the most flavorful big plays in the format. With
+modern support (anthems, recursion, protection), he is a real Tier-2 or
+Tier-3 commander capable of winning games on the spot. A genuine include
+for any Naya token brew; Reserved-List pricing reflects his cult status.
+
+Sources
+-------
+  * Scryfall, Hazezon Tamar:
+    https://scryfall.com/search?q=%21%22Hazezon+Tamar%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

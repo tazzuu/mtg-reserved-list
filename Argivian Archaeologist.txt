@@ -1,0 +1,94 @@
+ARGIVIAN ARCHAEOLOGIST
+======================
+
+CARD DETAILS
+------------
+Name:        Argivian Archaeologist
+Mana Cost:   {1}{W}{W}
+Type:        Creature — Human Artificer
+Oracle Text: {W}{W}, {T}: Return target artifact card from your graveyard to your hand.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Argivian Archaeologist is a 1/1 Human Artificer for {1}{W}{W} (three mana)
+with a repeatable activated ability that returns an artifact card from the
+graveyard to the hand for {W}{W} and a tap. The activation is two-white,
+making the engine free of generic mana but locked behind a double-white
+color requirement.
+
+Mechanically, this is one of the earliest "artifact recursion engine" cards
+in Magic, predating Auriok Salvagers, Sun Titan, and other modern
+recursion staples. As a 1/1 body for three mana, it's fragile, but as a
+repeatable artifact-graveyard engine in mono-white or Bant artifact
+decks, it provides genuine value.
+
+The cost structure is unusual: {W}{W} per activation is cheap for a
+repeatable recursion engine but requires a deck capable of producing
+double-white reliably on consecutive turns. In any white-heavy artifact
+deck, the Archaeologist is one of the cleanest recursion options
+available without splashing.
+
+Key strengths:
+  * Repeatable artifact recursion in white -- color-pie unique role.
+  * Activation cost is just two white mana, no colorless filler.
+  * Pairs naturally with artifact sacrifice (Krark-Clan Ironworks,
+    Goblin Welder targets, Daretti, Scrap Savant).
+  * Combos with cheap utility artifacts (Sensei's Divining Top, Mox-style
+    cards) for repeatable card velocity.
+
+Mechanical drawbacks:
+  * 1/1 body for three mana is fragile -- dies to any removal.
+  * Double-white activation forces mono-white or near-mono-white mana bases.
+  * Summoning sickness on entry delays first activation by a turn.
+  * Has the "return to hand" rather than "to battlefield" mode, so the
+    artifact must be re-cast.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Argivian Archaeologist is a quietly playable Reserved List Commander card
+in artifact-heavy white-color decks. Notable homes include Sram, Senior
+Edificer; Akiri, Fearless Voyager; Sigarda's Splendor-style lifegain
+decks; and any Bant or Esper artifact deck with white access. The
+Archaeologist provides a recurring "second copy" of any sacrificed
+artifact, which is especially powerful in decks running Sol Ring, Mana
+Vault, or Black Lotus (where applicable).
+
+Compared to modern alternatives, Auriok Salvagers (1/3 for {2}{W}, returns
+artifacts with mana value 0 to the battlefield) is better for cheap-
+artifact recursion specifically. Sun Titan (6/6 for {4}{W}{W}, returns
+permanents with mana value 3 or less to the battlefield) is a more
+powerful late-game piece. The Archaeologist's edge is being unrestricted
+by mana value, providing hand-recursion (relevant for cards that need to
+be cast from hand for re-cast triggers), and having an activation cost
+that scales purely with white-mana production rather than total mana.
+
+Price: Reserved List Antiquities rare, typically mid-three-figure dollars
+for played copies. Reasonable for a functional artifact recursion piece.
+
+CONCLUSION
+----------
+Argivian Archaeologist is one of the more genuinely playable Reserved
+List Antiquities cards in modern Commander. The repeatable artifact-
+graveyard-to-hand recursion is mechanically clean, color-pie unique to
+white, and earns its slot in artifact-themed decks. Auriok Salvagers and
+Sun Titan provide stronger options in specific cases, but the
+Archaeologist's unrestricted CMC pool gives it flexibility. A solid
+mid-tier pick for white artifact builds.
+
+Sources
+-------
+  * Scryfall, Argivian Archaeologist:
+    https://scryfall.com/search?q=%21%22Argivian+Archaeologist%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

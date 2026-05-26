@@ -1,0 +1,95 @@
+BALDUVIAN TRADING POST
+======================
+
+CARD DETAILS
+------------
+Name:        Balduvian Trading Post
+Mana Cost:   --
+Type:        Land
+Oracle Text: If this land would enter, sacrifice an untapped Mountain instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.
+             {T}: Add {C}{R}.
+             {1}, {T}: This land deals 1 damage to target attacking creature.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Balduvian Trading Post is one of the five Alliances utility lands in the
+"sacrifice a basic to enter" cycle (Lake of the Dead, Heart of Yavimaya,
+Kjeldoran Outpost, Soldevi Excavations, and this). The entry cost is the
+big tax: if it would enter the battlefield, you must sacrifice an untapped
+Mountain or else the Trading Post goes straight to the graveyard. There
+is no on-entry life payment in the current oracle.
+
+Once in play, it taps for {C}{R} -- effectively replacing the Mountain you
+gave up with a slightly better tapland that produces one colorless and one
+red. The defensive activated ability ({1}, {T}: 1 damage to target attacking
+creature) is a small ping that can pick off X/1 attackers, ward off chip
+damage, or supplement Stuffy Doll / pinger setups.
+
+Mechanically the card is a Mountain-for-Mountain "upgrade" that you can
+only run if you can spare a Mountain on the turn you play it. Net mana is
+roughly neutral on entry (you trade a Mountain for a {C}{R} land), but the
+defensive activation and the colorless flexibility add real utility over
+many turns.
+
+Key strengths:
+  * Replaces a Mountain with a land that produces {C}{R}, giving access to
+    generic mana for artifact/colorless costs while still producing red.
+  * The {1}, {T}: 1 damage activation provides a slow but repeatable
+    defensive ping against early aggressors.
+  * Synergizes with land-recursion (Crucible of Worlds, Ramunap Excavator,
+    Lord Windgrace), letting you re-deploy it after each sac-on-entry.
+
+Mechanical drawbacks:
+  * Sac-an-untapped-Mountain entry cost means it can never come in on a
+    turn you need to deploy mana to cast a spell, and it does nothing in
+    decks without enough basic Mountains.
+  * If you can't sac a Mountain, the Trading Post is destroyed outright --
+    it doesn't sit in your hand for later.
+  * Damage ability costs mana to use and only deals 1 damage, so it scales
+    poorly into the late game.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, the natural homes for Balduvian Trading Post are mono-red
+and red-heavy lands-matter decks. Lord Windgrace, Yasharn's-hating
+landfall builds, and Korvold-style sacrifice decks can use the entry cost
+as a feature: sacrificing your own Mountain triggers landfall on Avenger
+of Zendikar tokens, Lotus Cobra, or Omnath, lines that turn the "lose a
+Mountain" cost into a value engine. Crucible of Worlds and Ramunap
+Excavator let you re-cast the Trading Post repeatedly, paying with a
+recurred Mountain each time.
+
+Outside those niches, the card is slow and clunky. Trading one Mountain
+for a {C}{R} tapland and a small ping is rarely worth a slot when modern
+Commander mana fixing is so deep -- Sulfur Falls, Smoldering Marsh,
+Cinder Glade, signets, and Talismans all do more for fewer commitments.
+The defensive ping is cute but pales against creature removal in any
+color.
+
+CONCLUSION
+----------
+Balduvian Trading Post is a flavorful, niche utility land for red lands-
+matter decks that want to repeatedly sacrifice Mountains for landfall
+or graveyard payoffs. The current oracle is a "trade a Mountain to enter"
+land that taps for {C}{R} with a small defensive ping -- a modest effect
+that rarely earns a slot outside of dedicated synergy builds. Reserved
+List status keeps it from reprint, but most modern decks will reach for
+cheaper, more reliable alternatives.
+
+Sources
+-------
+  * Scryfall, Balduvian Trading Post:
+    https://scryfall.com/search?q=%21%22Balduvian+Trading+Post%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

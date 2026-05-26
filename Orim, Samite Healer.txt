@@ -1,0 +1,96 @@
+ORIM, SAMITE HEALER
+===================
+
+CARD DETAILS
+------------
+Name:        Orim, Samite Healer
+Mana Cost:   {1}{W}{W}
+Type:        Legendary Creature — Human Cleric
+Oracle Text: {T}: Prevent the next 3 damage that would be dealt to any target this turn.
+First Set:   Tempest (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Orim, Samite Healer is a three-mana legendary cleric with a flexible damage-
+prevention ability. For one tap action, Orim prevents the next 3 damage that
+would be dealt to any target this turn -- an ongoing, repeatable, mid-volume
+damage shield that can target a creature, a player, a planeswalker, or a
+battle. The Tempest Samite-tribe theme makes Orim part of a small subset of
+Samite Healer-style clerics (Samite Healer itself, Samite Ministration,
+etc.).
+
+The 3-damage shield per activation is a meaningful rate -- enough to absorb
+a Lightning Bolt, neutralize a Shock plus a follow-up burn spell, or
+reduce a key combat hit. By comparison, the common Samite Healer prevents
+only 1 damage. Orim's higher activation throughput, combined with his
+legendary status, makes him the most efficient Samite Healer-tribe target
+in the cycle.
+
+That said, "any target" damage prevention is increasingly fringe in modern
+Commander, where most efficient removal is destroy- or exile-based rather
+than damage-based. Modern lifegain / damage prevention cards (Heliod,
+Sun-Crowned; Soul Warden; Soul's Attendant) provide both prevention or
+lifegain and combo potential. Orim's main appeal is being a legendary
+creature with the Samite Healer ability, which makes him viable as a
+budget commander for a damage-prevention-themed deck.
+
+Key strengths:
+  * Repeatable damage prevention -- 3 damage per activation, any target,
+    including players and planeswalkers.
+  * Legendary, so usable as a commander.
+  * Can shield key combo creatures from damage-based removal like
+    Lightning Bolt and small ping effects.
+
+Mechanical drawbacks:
+  * Three-damage prevention is solid against burn but does nothing against
+    destroy- or exile-based removal, which is more common in modern
+    Commander.
+  * Small-bodied creature for three mana is fragile and below curve in
+    pure stats.
+  * No protection -- Orim dies to virtually any removal.
+  * Only prevents damage; cannot stop sacrifice edicts, counter removal,
+    or -X/-X effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Orim as a commander leads a mono-white pillowfort / Samite tribal deck. The
+deck pairs Orim with other damage-prevention staples (True Believer, Story
+Circle, Circle of Protection effects), lifegain enablers, and noncreature
+wincons like Approach of the Second Sun or Test of Endurance. The 3-damage
+shield is enough to stop a wide range of burn spells and pings, giving the
+deck a real defensive engine.
+
+In the 99 of a white deck, Orim is rarely worth a slot. The rate is
+reasonable in isolation but not impactful compared to modern alternatives.
+Spike Feeder, Karametra's Acolyte, Soul's Attendant, and Heliod, Sun-Crowned
+all bring more impact per mana through lifegain payoffs or combo lines.
+
+Orim is one of the most affordable Reserved List cards because of his low
+power level. For a budget mono-white nostalgia deck or a flavor-themed
+Samite tribal build, he's a fine and inexpensive pickup. For competitive
+Commander, however, modern alternatives are essentially always superior.
+
+CONCLUSION
+----------
+Orim, Samite Healer is a low-power, flavorful Reserved List cleric most
+useful as a budget commander for damage-prevention / pillowfort tribal
+builds. Outclassed in the 99 by virtually every modern white lifegain or
+prevention creature, but legal, affordable, and unique as a legendary Samite
+healer. A flavor pick, not a power pick.
+
+Sources
+-------
+  * Scryfall, Orim, Samite Healer:
+    https://scryfall.com/search?q=%21%22Orim%2C+Samite+Healer%22+s%3Atmp
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

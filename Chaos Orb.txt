@@ -1,0 +1,98 @@
+CHAOS ORB
+=========
+
+CARD DETAILS
+------------
+Name:        Chaos Orb
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}: If this artifact is on the battlefield, flip it onto the battlefield from a height of at least one foot. If this artifact turns over completely at least once during the flip, destroy all nontoken permanents it touches. Then destroy this artifact.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chaos Orb is the most famous "dexterity card" in Magic: The Gathering. Its
+function isn't mechanical at all in the usual sense -- you tap it, pay one mana,
+and *physically flip the card* from at least one foot above the table. Any
+nontoken permanent the card touches when it comes to rest is destroyed. Then
+Chaos Orb itself is destroyed.
+
+The card is a relic of Magic's earliest design era, when dexterity (Chaos Orb,
+Falling Star) and out-of-game elements (Shahrazad's subgames, Mindslaver-style
+control) were all on the table. Wizards has explicitly disavowed dexterity
+mechanics for tournament play; cards like Chaos Orb cannot function in any
+digital or tournament context where physical card manipulation isn't possible.
+
+What it actually does, mechanically:
+  * Targeted removal scaling with player skill. A practiced flipper can land
+    Chaos Orb on a single specific permanent reliably.
+  * Multi-target removal in pile-up situations. If multiple permanents are
+    clustered (deliberately by the opponent, or by accident), one flip can
+    destroy several at once.
+  * The card is self-sacrificing: Chaos Orb destroys itself after the effect,
+    so it is one-shot unless recurred.
+
+Key strengths:
+  * Destroys any nontoken permanent type (creature, artifact, enchantment,
+    planeswalker, land) with no targeting restriction.
+  * Cheap to cast: {2} for an artifact body, then {1} to activate.
+  * Iconic and very rare; an Alpha copy is a museum piece more than a game
+    piece.
+
+Mechanical drawbacks:
+  * Requires physical execution. Banned or unenforceable in every digital
+    format and most modern tournaments.
+  * One-shot: destroys itself when activated.
+  * The "touches" rule is famously subject to dispute, with the most infamous
+    historical play being a player tearing Chaos Orb into pieces and dropping
+    each piece -- a play that has since been ruled out.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+  * Casual:    "Legal" with table consent; impossible online.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chaos Orb is not viable for Commander in any tournament-style sense. It is on
+the Commander banned list along with Falling Star (the other classic dexterity
+card) precisely because gameplay cannot resolve fairly across all play
+environments. The Rules Committee has historically described these cards as
+"unfun" relics that don't fit the format.
+
+Even in entirely casual home games where the table agrees to allow it, the
+practical problems are severe:
+  * Real Alpha copies are typically too valuable (~$5,000+) to risk physical
+    damage from flipping.
+  * The play degenerates into either trivial single-target removal (a skilled
+    flipper just hits whatever they want) or unpredictable variance (if the
+    rules require the flipper to spin or use a non-dominant hand, etc.).
+  * Online play (Magic Online, Magic Arena, SpellTable, Cockatrice, Untap):
+    cannot be implemented.
+
+For the *feel* of "destroy any permanent at instant-cost mana," Commander has
+literally hundreds of better options: Vandalblast for artifacts, Generous Gift
+for any-permanent, Beast Within for any-permanent, Anguished Unmaking for any
+nonland, and so on.
+
+CONCLUSION
+----------
+Chaos Orb is a piece of Magic history more than a Commander card. It is banned
+in Commander, banned in every sanctioned format, and almost impossible to use
+in any digital play environment. Its value is purely collectible. Don't expect
+to play with it at any modern table without explicit pre-game agreement, and
+even then, almost any non-Reserved-List replacement does the same job more
+fairly.
+
+Sources
+-------
+  * Scryfall, Chaos Orb (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Chaos+Orb%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

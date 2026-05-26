@@ -1,0 +1,108 @@
+TIMETWISTER
+===========
+
+CARD DETAILS
+------------
+Name:        Timetwister
+Mana Cost:   {2}{U}
+Type:        Sorcery
+Oracle Text: Each player shuffles their hand and graveyard into their library, then draws seven cards. (Then put Timetwister into its owner's graveyard.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Timetwister is a three-mana blue sorcery that resets the game state: every
+player shuffles their hand and graveyard back into their library, then
+draws a fresh seven. It is one of the Power Nine and the blue half of the
+"wheel" effect cycle, with Wheel of Fortune as the red counterpart.
+
+The strategic implications are enormous. Timetwister is a one-card "draw
+seven" effect for the controller, refilling an empty hand to a full grip,
+and it simultaneously refills opponents' hands -- which is symmetric only
+in cards-in-hand. In practice, the controller of Timetwister has typically
+just emptied their hand into the board (Storm-style combo, mass-creature
+deploy, Necropotence-fueled hand-drain), so a fresh seven is dramatically
+more valuable to them than to opponents who still have full hands.
+
+In Vintage, Timetwister sits in the same role as Wheel of Fortune and Time
+Spiral -- the "draw seven" cycle that powers explosive turns by combining
+with mana acceleration (Lotus, Moxen) to create twenty-mana, fifty-card-
+seen explosions in a single turn. In Commander it is currently legal but
+its Reserved List status and four-figure-plus price tag mean it rarely
+sees actual play outside of high-end cEDH tables.
+
+Key strengths:
+  * Three mana for a full hand refresh -- effectively a 4-7 card swing
+    depending on hand state.
+  * Returns graveyard to library, which can be useful for shuffling away
+    spent resources or denying opposing graveyard strategies.
+  * Pairs with Storm, with Necropotence (refill the empty hand after a
+    Necropotence-draw bonanza), and with Yawgmoth's Will style recursion.
+
+Mechanical drawbacks:
+  * Symmetric -- opponents also draw seven, which can hand them a fresh
+    game.
+  * Restricted in Vintage, banned in Legacy.
+  * Reserved List, so unreprintable; prices are extreme.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Restricted.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Timetwister is legal in Commander -- unusually for a Power Nine card --
+but its Reserved List status and resulting price tag mean it is almost
+never played outside of well-funded cEDH lists. The Reserved List
+guarantees no functional reprint at a cheaper price point, so accessible
+substitutes are the norm.
+
+Legal substitutes for the "draw seven, hand reset" effect:
+  * Wheel of Fortune ({2}{R}, also Reserved List, legal in Commander): the
+    red wheel, identical core effect (each player discards their hand and
+    draws seven). The closest legal analogue mechanically, though it
+    discards rather than shuffles back.
+  * Time Reversal ({3}{U}{U}): a five-mana functional reprint -- shuffle
+    hand and graveyard back, draw seven. Mechanically the closest legal
+    blue version of Timetwister.
+  * Time Spiral: similar effect with extra mana refunding via untapped
+    lands; legal-ish (banned in some formats).
+  * Day's Undoing ({2}{U}): three-mana wheel that ends your turn after
+    drawing. Not as good as Timetwister but the closest cheap legal blue
+    wheel.
+  * Reforge the Soul, Wheel of Misfortune, Magus of the Wheel, Jace's
+    Archivist, Whispering Madness, Windfall: legal wheel-style options in
+    blue/red.
+
+For a Commander deck that wants Timetwister's effect, Time Reversal and
+Day's Undoing are the cleanest legal blue substitutes; in red, Wheel of
+Fortune itself is the gold standard.
+
+Pricing: Timetwister is among the lower-priced Power Nine cards (relative
+to Black Lotus, Mox Sapphire, and Mox Jet), but played Alpha copies still
+clear the multi-thousand-dollar range and pristine copies are well into
+five figures.
+
+CONCLUSION
+----------
+Timetwister is one of the original Power Nine and is restricted in
+Vintage, banned in Legacy, legal in Commander, and Reserved List. While
+Commander-legal, its multi-thousand-dollar price tag keeps it out of the
+hands of all but the wealthiest cEDH players. The closest accessible
+substitutes are Time Reversal in blue and Wheel of Fortune in red -- both
+of which are reasonable Commander includes for the wheel-effect strategy.
+Timetwister itself is, in practice, a collectible and a Vintage staple
+more than a played Commander card.
+
+Sources
+-------
+  * Scryfall, Timetwister:
+    https://scryfall.com/search?q=%21%22Timetwister%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

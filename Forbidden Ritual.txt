@@ -1,0 +1,106 @@
+FORBIDDEN RITUAL
+================
+
+CARD DETAILS
+------------
+Name:        Forbidden Ritual
+Mana Cost:   {2}{B}{B}
+Type:        Sorcery
+Oracle Text: Sacrifice a nontoken permanent. If you do, target opponent loses 2 life unless that player sacrifices a permanent of their choice or discards a card. You may repeat this process any number of times.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Forbidden Ritual is a four-mana black sorcery with one of the strangest
+"trade your stuff for their stuff" templates in the game. Each iteration,
+the controller sacrifices one of their own nontoken permanents. If they do,
+target opponent must either lose 2 life, sacrifice a permanent of their
+choice, or discard a card. The controller can then choose to repeat the
+process any number of times, each time feeding another nontoken permanent
+of theirs and forcing another choice from the opponent.
+
+Because the opponent picks their response, they will always pick the least
+painful option for them at that moment. Against a flooded opponent with no
+hand and a low life total, this becomes an effective edict-and-bleed. Against
+an opponent with a full hand and a healthy life total, they will tend to
+take 2 life per iteration, turning Forbidden Ritual into an expensive way to
+trade your permanents for 2 damage each.
+
+The controller's side of the cost is also significant. Every iteration costs
+a nontoken permanent of yours. Used naively, you simply trade your worst
+permanents for an opponent's choice of response; used cleverly, you sacrifice
+permanents you wanted to sacrifice anyway (tokens? -- no, must be nontoken;
+expendable creatures, mana rocks you no longer need, Auras, etc.) to extract
+value from death-triggers (Solemn Simulacrum, Sakura-Tribe Elder, Reassembling
+Skeleton in a Yawgmoth/aristocrats shell).
+
+Key strengths:
+  * Repeatable, single-card pressure that can chain as many times as the
+    controller has nontoken permanents to feed.
+  * Bypasses hexproof, indestructible, and ward on the opponent's side --
+    they must choose to sacrifice, discard, or lose life regardless.
+  * Synergizes with aristocrat / sacrifice payoffs that trigger when the
+    controller's own nontoken permanents die.
+  * Forces hard choices on opponents with weak hands or low life.
+
+Mechanical drawbacks:
+  * Controller must sacrifice their own nontoken permanents -- tokens cannot
+    be fed to the ritual, so token-go-wide decks cannot abuse it.
+  * Opponent always picks the cheapest response for them.
+  * Four-mana sorcery -- slow and clunky.
+  * Each "round" only targets one opponent, so in multiplayer the other
+    players are unaffected by any given iteration.
+  * In any board state where opponents are not low on resources, opponents
+    simply lose 2 life per round, turning the spell into an expensive
+    Lava Spike that costs you permanents.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Forbidden Ritual has a niche home in aristocrat / sacrifice-payoff shells
+that already want to feed nontoken permanents to triggered abilities.
+Yawgmoth, Thran Physician decks; Korvold, Fae-Cursed King decks (in Jund
+colors); Meren of Clan Nel Toth; and Teysa, Orzhov Scion-style aristocrat
+builds can all use Forbidden Ritual to extract bonus value out of permanents
+they were already going to sacrifice. In those shells, the "you sacrifice a
+nontoken permanent" clause is effectively a free death trigger per
+iteration, and the opponent's response is a bonus on top.
+
+It is dramatically outclassed by modern edict effects with extra value:
+Liliana's Triumph, Liliana of the Veil minus-2, Geth's Verdict, and
+Plaguecrafter all force a sacrifice without asking the controller to feed
+their own permanents. The repeatable "any number of times" clause is
+interesting but slow at four mana sorcery speed.
+
+In a Yidris, Maelstrom Wielder deck with cascade triggers, it has a
+memorable use case (cascading into a chained ritual is delightful and you
+can grind several permanents off a single tap), but that is the rare
+exception.
+
+cEDH does not use this card.
+
+CONCLUSION
+----------
+Forbidden Ritual is a flavorful "trade your nontokens for hard choices"
+sorcery that has aged into a niche, mostly casual role. The new oracle text
+makes it strongest in aristocrat shells where the controller wants to
+sacrifice their own nontoken permanents anyway. Outside that build, opponents
+will typically just absorb 2 life per iteration and let the ritual fizzle
+expensively. A flavorful Reserved List inclusion rather than a competitive
+staple.
+
+Sources
+-------
+  * Scryfall, Forbidden Ritual:
+    https://scryfall.com/search?q=%21%22Forbidden%20Ritual%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

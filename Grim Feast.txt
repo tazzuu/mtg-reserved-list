@@ -1,0 +1,102 @@
+GRIM FEAST
+==========
+
+CARD DETAILS
+------------
+Name:        Grim Feast
+Mana Cost:   {1}{B}{G}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, this enchantment deals 1 damage to you.
+             Whenever a creature is put into an opponent's graveyard from the battlefield, you gain life equal to its toughness.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Grim Feast is a three-mana Golgari enchantment with a 1-damage-per-
+upkeep maintenance tax that gains you life equal to the toughness of
+every creature that goes from the battlefield to an OPPONENT's
+graveyard. The trigger is asymmetric in your favor: only opponents'
+creature deaths feed it, so your own sacrifice fodder and creature
+deaths don't gain you life from this source.
+
+In a creature-heavy Commander pod, the lifegain compounds nicely off
+of opposing board interactions. A Wrath of God killing four opponents'
+creatures with average toughness 3 gains you 12 life. Targeted removal
+spells you cast on opposing creatures still trigger. Aggressive
+sacrifice decks across the table -- Korvold, token decks, aristocrats
+-- trigger Grim Feast on every sacrifice opponents make.
+
+The 1-damage-per-upkeep tax is steady but small. Over a normal game it
+will cost you 5-10 life total, which the lifegain typically more than
+covers. There is no cumulative escalation; the cost stays at exactly
+1 damage per turn.
+
+Key strengths:
+  * Triggers on every creature death going to OPPONENT's graveyards
+    -- a one-way lifegain effect.
+  * Toughness-based lifegain scales with the size of dying creatures.
+  * Two-color cost (Golgari) gives access to a wide range of removal
+    and graveyard-interaction strategies.
+  * Three-mana cost is affordable.
+  * Maintenance is a fixed 1 damage per upkeep -- no escalating cost.
+
+Mechanical drawbacks:
+  * 1 damage per upkeep is small but constant; an enchantment that
+    sits in play for ten turns costs you 10 life.
+  * Pure lifegain doesn't directly threaten opponents.
+  * Doesn't trigger on YOUR creatures dying -- aristocrats/sacrifice
+    builds get nothing from your own sac outlets.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Grim Feast is a real, playable Commander card in Golgari and Sultai
+removal-heavy or board-wipe shells. In a deck that runs lots of
+targeted creature removal or a wrath sub-theme, Grim Feast turns each
+opposing creature death into life, building a buffer over the course
+of the game. It is less effective in pure self-sacrifice or
+aristocrats builds, since only opponents' creature deaths feed it.
+
+Combined with lifegain payoffs (Aetherflux Reservoir, Defiant
+Ironworks, Marauding Blight-Priest), the lifegain converts into
+damage. Combined with Drogskol Reaver or similar lifegain-card-draw
+engines, it converts to draw.
+
+The 1-damage-per-upkeep tax is small but real. Over a long Commander
+game it represents a steady drain that the lifegain typically more
+than offsets, but in a stalled board state where no opposing
+creatures are dying, Grim Feast turns into pure damage to its
+controller. You can mitigate this by removing Grim Feast yourself
+(Auratog, Greater Auramancy interactions) once it has stopped paying
+out, or by leaning on Stifle / Sundial of the Infinite to skip the
+upkeep trigger.
+
+For Reserved List Commander brewers, Grim Feast is a defensible
+inclusion in removal-heavy Golgari/Sultai decks. It is not a
+tournament card but it has real gameplay value.
+
+CONCLUSION
+----------
+Grim Feast is a charming, playable Golgari lifegain enchantment with a
+real role in board-wipe-heavy or removal-focused Commander decks. The
+1-damage-per-upkeep tax is a small but constant cost that the lifegain
+typically offsets in active games. The asymmetric "only opponents'
+creature deaths" trigger makes it stronger than the older symmetric
+versions of similar effects. One of the more playable Mirage Reserved
+List enchantments.
+
+Sources
+-------
+  * Scryfall, Grim Feast:
+    https://scryfall.com/search?q=%21%22Grim+Feast%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

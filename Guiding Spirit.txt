@@ -1,0 +1,105 @@
+GUIDING SPIRIT
+==============
+
+CARD DETAILS
+------------
+Name:        Guiding Spirit
+Mana Cost:   {1}{W}{U}
+Type:        Creature — Angel Spirit
+Oracle Text: Flying
+             {T}: If the top card of target player's graveyard is a creature card, put that card on top of that player's library.
+First Set:   Visions (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Guiding Spirit is a three-mana Azorius (white-blue) Angel Spirit with
+flying and an unusual tap ability: if the TOP card of a target
+player's graveyard is a creature card, put that card on top of that
+player's library. The ability is narrow -- it only works if a creature
+card happens to be on top of a graveyard at that moment, and it can
+only affect one card per activation.
+
+Used on yourself, this is graveyard-to-library recursion: get a
+creature card back to draw next turn (or to tutor with Scroll Rack /
+Brainstorm interactions). Used on an opponent, it's a soft tempo
+attack: instead of drawing whatever sits on top of their library next
+turn, they draw the creature you've placed there -- which can be a
+"manipulation" tool if you know their library or just an annoyance if
+they expected card advantage.
+
+The ability requires precise timing: it cares about the TOP card of
+the graveyard at the moment of activation. If an opponent's most
+recent graveyard card is a noncreature, Guiding Spirit does nothing
+that turn. If you control mill effects or sacrifice outlets that put
+specific creatures into graveyards last, you can manipulate which
+creature gets pulled back.
+
+Key strengths:
+  * Repeatable creature-recursion for yourself or library-stocking
+    sabotage for opponents.
+  * Flying body is a relevant blocker against opposing fliers.
+  * Two-color identity (Azorius) gives access to white tutors and
+    blue card draw.
+  * Synergizes with self-mill and graveyard-stacking strategies.
+
+Mechanical drawbacks:
+  * Only the top card of the graveyard counts -- if it's not a
+    creature, the ability fizzles.
+  * Activation only manipulates one card per turn.
+  * Small body, fragile to most removal.
+  * The "put on top of target player's library" effect is symmetric
+    in scope -- you can use it on any player, but it can never put
+    a card directly into play.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Guiding Spirit is a casual-tier graveyard manipulation creature in
+Azorius color identity. In a deck that self-mills (Sidisi-like, but
+Azorius is an unusual self-mill color combination) or that wants
+recurring creature retrieval, Guiding Spirit becomes a slow but
+repeatable engine: each turn, return one creature card from your
+graveyard to the top of your library to draw next turn.
+
+The main competition for the "graveyard creature recursion" slot in
+Azorius is far more efficient: Sun Titan brings creatures directly
+back to play (mana cost 3 or less); Brago, King Eternal flickers
+permanents; Karmic Guide reanimates directly; Reveillark sets up
+finisher returns. Guiding Spirit's library-top return is slower than
+all of these because the creature must still be drawn next turn
+before you can cast it.
+
+Using it on opponents to slow their card draw is novel but rarely
+impactful -- you replace whatever they were about to draw with a
+creature card, which most decks are happy to receive.
+
+In Spirit or Angel tribal it earns a slot for tribal reasons (Giada,
+Font of Hope; Aurelia, Exemplar of Justice; Sigarda's Aid lists). In
+graveyard-recursion shells it's outclassed by direct reanimators.
+
+cEDH does not use it -- too slow, too narrow.
+
+CONCLUSION
+----------
+Guiding Spirit is a niche Azorius graveyard manipulator with Spirit
+and Angel typing. It serves as a slow creature-recursion engine for
+its controller or as a mild library-stocking annoyance for opponents.
+Outclassed by direct reanimation tools, but valuable for tribal
+inclusion or library-manipulation themed decks. Reserved List status
+keeps it expensive for what it does.
+
+Sources
+-------
+  * Scryfall, Guiding Spirit:
+    https://scryfall.com/search?q=%21%22Guiding%20Spirit%22+s%3Avis
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

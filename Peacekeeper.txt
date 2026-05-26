@@ -1,0 +1,89 @@
+PEACEKEEPER
+===========
+
+CARD DETAILS
+------------
+Name:        Peacekeeper
+Mana Cost:   {2}{W}
+Type:        Creature — Human
+Oracle Text: At the beginning of your upkeep, sacrifice this creature unless you pay {1}{W}.
+             Creatures can't attack.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Peacekeeper is a Human creature for three mana with a global no-attack
+clause. As long as Peacekeeper is on the battlefield, NO creature can
+attack -- yours or your opponents'. Maintenance is {1}{W} per upkeep, paid
+in mana, so a steady stream of white mana keeps the lock active.
+
+The card is a near-perfect pillow-fort piece: it doesn't restrict
+spells, it doesn't tax casting, it simply makes combat damage impossible.
+Opponents can still cast spells, activate abilities, and develop their
+board, but they can't swing.
+
+Note: "Creatures can't attack" is global -- so YOU also can't attack.
+Peacekeeper is a deck that has alternative win conditions (mill, infinite
+combo, alt-wincon enchantments, planeswalker ultimates) and just wants to
+buy time.
+
+Key strengths:
+  * Symmetric global no-attack -- the strongest possible attack
+    prevention.
+  * Three-mana cost is fast.
+  * Maintenance cost in mana (not life or cards) is sustainable in
+    white-heavy decks.
+
+Mechanical drawbacks:
+  * Symmetric -- shuts down YOUR attacks too.
+  * {1}{W} per upkeep is a recurring mana tax that adds up across turns.
+  * Small body dies to most removal.
+  * Doesn't stop activated abilities, triggers, or burn spells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Peacekeeper is a centerpiece for white pillow-fort and stax-leaning
+Commander decks that don't need to attack. Decks like Phelddagrif, Roon
+of the Hidden Realm, Sigarda, Heron's Grace, or any
+Approach-of-the-Second-Sun control list love Peacekeeper. It pairs with
+Propaganda, Ghostly Prison, Sphere of Safety, and No Mercy for a complete
+"opponents can't beat me down" lock.
+
+The trick in Commander is that "creatures can't attack" hits everyone --
+which means the table can't deal with a single problematic opponent via
+combat. Politically, it can be quite asymmetric: if you're going to win
+via mill or combo, Peacekeeper turns off the only kill condition the
+others might have had.
+
+Compared to Ghostly Prison / Propaganda (tax-on-attack), Peacekeeper is
+a hard lock instead of a soft tax. Compared to Crawlspace, it's
+symmetric but absolute.
+
+In cEDH it has some role in slow control decks that want to buy time
+for combo turns -- though it's slower than direct disruption (Drannith
+Magistrate, Grand Abolisher).
+
+CONCLUSION
+----------
+Peacekeeper is a powerful, symmetric Reserved List no-attack lock that
+anchors white pillow-fort Commander decks. Its mana-only upkeep keeps it
+reliable and its global effect is among the most absolute combat-stopper
+effects ever printed. A staple in dedicated control / pillow-fort
+lists.
+
+Sources
+-------
+  * Scryfall, Peacekeeper:
+    https://scryfall.com/search?q=%21%22Peacekeeper%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

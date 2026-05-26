@@ -1,0 +1,100 @@
+BEAST WALKERS
+=============
+
+CARD DETAILS
+------------
+Name:        Beast Walkers
+Mana Cost:   {1}{W}{W}
+Type:        Creature — Human Beast Soldier
+Oracle Text: {G}: This creature gains banding until end of turn. (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Beast Walkers is a Human Beast Soldier for three mana ({1}{W}{W}) with a
+Selesnya splash ability: pay one green mana to grant it banding until end
+of turn. Banding is one of the most complex (and most parodied) keywords
+in Magic's history -- it lets creatures attack and block in coordinated
+groups, and crucially lets the BANDING creature's controller divide
+combat damage from blockers/attackers rather than the opposing player.
+
+The combat-damage redirection is the real value. With banding active,
+when Beast Walkers and another attacker are blocked together, YOU choose
+how the blocker's damage is distributed -- meaning you can shield a key
+creature by forcing all damage onto Beast Walkers, or vice versa. The
+banding clause also forces blocks to be assigned to the entire band as
+a group. The ability needs to be activated each turn for {G}, so it is
+also a soft mana drain.
+
+The body itself is unremarkable for three mana, and banding rarely
+appears in modern card design, but the ability has surprising depth in
+combat-heavy stalls.
+
+Key strengths:
+  * Banding-on-demand creates real combat math advantages: damage
+    assignment control lets you save important attackers/blockers.
+  * Banding allows up to one non-banding creature to attack in a band
+    with Beast Walkers, granting the entire band coordinated blocking
+    behavior.
+  * Cheap activation cost ({G}) means you can buff it during multiple
+    combats per turn.
+
+Mechanical drawbacks:
+  * Banding is poorly understood by most opponents and rarely appears
+    in modern Magic, leading to confusion and rules judging at casual
+    tables.
+  * Color identity is white/green for Commander purposes (because of
+    the {G} activation), so it cannot go in mono-white or mono-green
+    decks despite the printed cost being mono-white.
+  * Modern Magic prints far stronger 3-mana creatures with built-in
+    keyword evasion or value triggers.
+  * Banding does not grant evasion, lifelink, or any first-strike
+    benefit -- the upside is purely damage-assignment manipulation.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+There is very little competitive use for Beast Walkers in modern
+Commander, but it has a genuine niche home: banding-themed Selesnya
+decks led by Cadira, Caller of the Small (Rabbit tribal) or, more
+appropriately, decks specifically built around the banding keyword
+itself (the rare "Old School" or "banding tribal" builds). Cards like
+Cathedral of Serra and Master of the Hunt give banding to multiple
+attackers and turn the keyword into a real combat strategy; Beast
+Walkers fits naturally into that shell.
+
+Outside dedicated banding builds, it competes with hundreds of better
+Selesnya three-drops -- Knight of the Reliquary, Selfless Spirit,
+Sythis, Harvest's Hand -- and loses on every axis except flavor. Its
+multiclass typeline (Human / Beast / Soldier) is also unusually rare,
+giving it some niche value in tribal decks that count Beast subtypes.
+
+Its primary home is a flavor-driven, Reserved-List-themed Selesnya
+banding deck or a "Homelands at the table" gimmick build. Reserved
+List status keeps it out of reprint pipelines, but the card has near-
+zero collector demand and copies are extremely cheap.
+
+CONCLUSION
+----------
+Beast Walkers is one of the more forgettable Homelands designs in
+isolation, but the banding-on-demand ability gives it a real (if
+extremely narrow) niche in banding-themed Selesnya builds. Legal in
+Commander but not worth a slot in any serious build outside of banding
+or Old School theme decks. A collector or completionist piece for most
+players.
+
+Sources
+-------
+  * Scryfall, Beast Walkers:
+    https://scryfall.com/search?q=%21%22Beast%20Walkers%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

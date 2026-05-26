@@ -1,0 +1,103 @@
+PLANAR GATE
+===========
+
+CARD DETAILS
+------------
+Name:        Planar Gate
+Mana Cost:   {6}
+Type:        Artifact
+Oracle Text: Creature spells you cast cost {2} less to cast.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Planar Gate is a six-mana colorless artifact whose only function is a
+static cost reduction: every creature spell you cast costs {2} less. This
+discount applies to the generic component of the mana cost; it cannot
+reduce a creature spell below its colored requirements, and it cannot
+reduce the total cost below {0}.
+
+The discount stacks with itself and with other cost-reducers (Urza's
+Incubator, Herald's Horn, Krark-Clan Ironworks-style ramp), so in a deck
+running multiple Planar Gates or several reducers, large creature spells
+become enormously cheap. Importantly, the reduction applies to "creature
+spells you cast" only -- it does not reduce noncreature spells, and it
+does not help abilities that put creatures onto the battlefield without
+casting them.
+
+The six-mana upfront cost is a steep tempo investment. By the turn you
+cast Planar Gate you have already spent six mana, and you typically need
+to land two or more discounted creature spells just to break even on
+mana. The card is therefore at its best in long games and in decks with
+many high-cost creatures it expects to play across multiple turns.
+
+Key strengths:
+  * Permanent, repeated cost reduction on every creature spell you cast.
+  * Colorless, so it fits any deck regardless of color identity.
+  * Stacks with other cost reducers for compounding discounts.
+  * Particularly strong in decks with multiple expensive creature spells
+    (Eldrazi, Dragons, large Angels, big Beasts).
+
+Mechanical drawbacks:
+  * Six mana up front is a significant tempo cost -- you need several
+    discounted creature spells to recoup.
+  * Reduces only the generic portion of cost; cannot reduce colored mana
+    requirements.
+  * Affects only creature spells you cast -- nothing for noncreature
+    spells, and nothing for creatures put onto the battlefield by other
+    effects.
+  * Vulnerable to artifact removal, after which the discount disappears.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Planar Gate sits inside a deep family of creature-spell cost reducers.
+Its closest comparisons are Urza's Incubator (which costs {3} and reduces
+costs of a chosen creature type by {2}), Semblance Anvil (which can
+imprint a creature card and reduce shared types by {2}), Herald's Horn
+({3}, tribal-only {1} reduction with a draw-from-top trigger), and the
+"creatures cost less" effects on commanders like Animar, Soul of Elements
+and Krenko, Tin Street Kingpin auras. Compared to those alternatives,
+Planar Gate is both more expensive to deploy ({6}) and broader (every
+creature you cast, not just one tribe).
+
+The card's natural home is a creature-heavy Commander deck with a
+top-heavy curve -- Eldrazi titans, big Dragons, large Beasts, or any
+ramp-into-fatties strategy. In those decks the {2} discount per spell
+adds up over a game; if you cast three large creatures after deploying
+Planar Gate, you net six mana of discounts plus whatever subsequent
+turns produce. In a deck running creature spells that cost {7} or more,
+even a single discounted cast is significant.
+
+Planar Gate is not played in cEDH (six-mana setup is too slow) and is
+rarely an auto-include even in slower Commander decks because of its
+high deploy cost and the existence of cheaper, more focused reducers
+like Urza's Incubator. It is a reasonable inclusion in colorless or
+artifact-heavy big-creature shells (Kozilek, Butcher of Truth; Ulamog,
+the Infinite Gyre commanders; tron-style decks) where ramp into {6} is
+trivial and the long-term discount is more valuable than the upfront cost.
+
+CONCLUSION
+----------
+Planar Gate is a fair, generally useful colorless cost reducer for
+creature-heavy Commander decks. Its six-mana deploy cost makes it slower
+than the format's premier reducers (Urza's Incubator chief among them),
+but its color-agnostic, type-agnostic discount gives it a real role in
+top-heavy creature decks where every {2} saved per spell adds up. A
+serviceable Reserved List artifact rather than a powerhouse.
+
+Sources
+-------
+  * Scryfall, Planar Gate:
+    https://scryfall.com/search?q=%21%22Planar%20Gate%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

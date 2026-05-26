@@ -1,0 +1,97 @@
+ROYAL DECREE
+============
+
+CARD DETAILS
+------------
+Name:        Royal Decree
+Mana Cost:   {2}{W}{W}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {W} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Whenever a Swamp, Mountain, black permanent, or red permanent becomes tapped, this enchantment deals 1 damage to that permanent's controller.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Royal Decree is a four-mana white enchantment with cumulative upkeep {W}.
+Whenever a Swamp, Mountain, black permanent, or red permanent becomes
+tapped, the Decree deals 1 damage to that permanent's controller. The
+cumulative upkeep means you pay {W}, then {W}{W}, then {W}{W}{W} per
+upkeep to maintain it -- a self-limiting white-mana tax.
+
+Like Dystopia (its black sibling that hits green and white), Royal Decree
+is a color-hosed hate piece, this time aimed at red and black opponents.
+The damage scales with tapping -- not with land count alone -- so it
+punishes any activity from a B/R deck: every land tapped for mana, every
+creature attacking, every red or black artifact activated. A mono-red
+opponent tapping six Mountains and attacking with three creatures takes 9
+damage on that turn alone.
+
+The trigger fires on each individual tap event, so the Decree is essentially
+a death-by-a-thousand-cuts effect against players whose colors and lands
+match the hosed types. Note the trigger is "becomes tapped" -- creatures
+entering tapped, lands tapping for mana, and any tap activation all qualify.
+
+Key strengths:
+  * Brutal against mono-red and mono-black opponents (every land tap and
+    every attack triggers damage).
+  * Multiplayer scaling: hits all opponents whose permanents tap.
+  * Bypasses creature removal / counterspells once it resolves.
+
+Mechanical drawbacks:
+  * Color-hosed: dead against opponents not running Swamps, Mountains, or
+    black/red permanents.
+  * Cumulative upkeep limits the duration to about three or four turns
+    before {W} costs become unsustainable.
+  * Each tap is a separate trigger, which can pile up on the stack and
+    create bookkeeping friction.
+  * Lands with the Swamp or Mountain subtype (including nonbasics like
+    Badlands or Volcanic Island) and any black/red permanent count, so
+    multicolor decks are hit too.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Royal Decree is a tech card in Commander. Against pods with heavy red or
+black presence (Rakdos decks, mono-black, Mardu Voltron), it is brutally
+effective. Because the trigger fires on every tap of a Swamp, Mountain,
+black permanent, or red permanent, a single Royal Decree can produce
+double-digit damage across a multiplayer turn cycle just from mana taps,
+attacks, and tap-activated abilities.
+
+In modern Commander shells with global pingers and "incidental damage"
+themes -- Heliod, Sun-Crowned; Citadel of Pain; Manabarbs -- Royal Decree
+adds another layer of tap-based damage that opponents struggle to remove
+(it's an enchantment, mostly removed by green or white enchantment hate).
+With Solemnity (no age counters accumulate), the cumulative-upkeep tax is
+bypassed, and Royal Decree becomes a permanent fixture. Static "punish
+tapping" pieces such as Citadel of Pain and Manabarbs share the same
+design space and pair naturally with it.
+
+Outside dedicated tap-punishment shells, Royal Decree is narrow. Against
+green or white opponents with no black/red permanents and no Swamps or
+Mountains, it does literally nothing. Against multicolor decks it does
+partial damage. As a general inclusion it is poor; as a targeted answer
+against B/R-heavy tables it is excellent.
+
+CONCLUSION
+----------
+Royal Decree is a color-hosed tap-trigger enchantment that punishes
+opponents with Swamps, Mountains, or black/red permanents. With Solemnity
+or in dedicated tap-punishment themed decks it is a real finisher. As a
+generalist Commander inclusion it is too narrow.
+
+Sources
+-------
+  * Scryfall, Royal Decree:
+    https://scryfall.com/search?q=%21%22Royal+Decree%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

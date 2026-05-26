@@ -1,0 +1,93 @@
+IMPLEMENTS OF SACRIFICE
+=======================
+
+CARD DETAILS
+------------
+Name:        Implements of Sacrifice
+Mana Cost:   {2}
+Type:        Artifact
+Oracle Text: {1}, {T}, Sacrifice this artifact: Add two mana of any one color.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Implements of Sacrifice is a colorless two-mana artifact that taps and
+sacrifices itself, with an additional {1} activation cost, to produce two
+mana of any one color. The total transaction: pay three mana over the life
+of the artifact (two to cast, one to activate), get two mana of any single
+color back. In strictly mana-counting terms it is a one-mana net loss, but
+the value is in color conversion: any source of {1} can be turned into two
+mana of any chosen color.
+
+The card's actual function is color fixing for a multi-pip spell. In a deck
+where the controller has the generic mana to cast it and activate it but
+lacks the colored sources to cast a {C}{C} cost in a specific color,
+Implements of Sacrifice converts generic mana into doubled-up colored mana.
+It is roughly in the lineage of Lotus Petal (1-mana artifact, tap-sac for
+one mana of any color) but slower and one-shot.
+
+Key strengths:
+  * Produces two mana of any single color in one burst -- useful color
+    fixing for off-color {C}{C} pips.
+  * Color-flexible (any color), unlike single-color rituals such as Dark
+    Ritual.
+  * Artifact body for tribal counts and artifact synergies.
+
+Mechanical drawbacks:
+  * Net mana loss (3 in, 2 out).
+  * One-shot sacrifice.
+  * Doesn't produce three or more mana, so it cannot ritual into anything
+    larger than a two-pip spell.
+  * Both casting and activating cost mana, so the artifact requires two
+    turns of mana investment minimum to actually fix.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Implements of Sacrifice is dramatically outclassed by every modern mana
+rock and color-fixer. Lotus Petal (a colorless 1-mana artifact that
+taps and sacrifices for one mana of any color) costs less to enter play,
+activates at instant speed at no further mana cost, and is a strict
+upgrade in every dimension except producing one extra pip in one color
+at a time. The card has no real home in modern Commander.
+
+Compared to legal alternatives:
+  * Lotus Petal ({0} artifact, sac for one of any color -- the
+    standard).
+  * Chrome Mox / Mox Diamond / Mox Opal (one-shot or recurring 1-pip
+    fixers).
+  * Coalition Relic, Chromatic Lantern, Cultivator's Caravan (recurring
+    rainbow fixers).
+  * Springleaf Drum, Paradise Mantle (creature-based fixers).
+  * Dark Ritual / Pyretic Ritual / Rite of Flame (mono-color rituals
+    that net mana).
+
+Every one of these is faster, produces more total mana, or fixes more
+flexibly. The only edge Implements of Sacrifice has -- two pips of one
+color in a single activation -- is duplicated by Birds of Paradise,
+Bloom Tender, and similar one-mana fixers that aren't sacrificed.
+
+Pure flavor pick for Fallen Empires-themed Thrull sacrifice decks. No
+competitive home.
+
+CONCLUSION
+----------
+Implements of Sacrifice is a mana-negative color-fixer on a one-shot
+artifact body, strictly outclassed by Lotus Petal and every modern
+mana rock. A collector's piece, not a playable card.
+
+Sources
+-------
+  * Scryfall, Implements of Sacrifice:
+    https://scryfall.com/search?q=%21%22Implements+of+Sacrifice%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

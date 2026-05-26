@@ -1,0 +1,102 @@
+SNOWBLIND
+=========
+
+CARD DETAILS
+------------
+Name:        Snowblind
+Mana Cost:   {3}{G}
+Type:        Enchantment — Aura
+Oracle Text: Enchant creature
+             Enchanted creature gets -X/-Y. If that creature is attacking, X is the number of snow lands defending player controls. Otherwise, X is the number of snow lands its controller controls. Y is equal to X or to enchanted creature's toughness minus 1, whichever is smaller.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Snowblind is a four-mana green Aura that shrinks the enchanted creature
+based on snow lands. The penalty is -X/-Y, where X scales with snow
+lands controlled by either the defending player (if the creature is
+attacking) or the creature's controller (otherwise). Y is capped at the
+creature's toughness minus 1, so Snowblind alone cannot kill the
+creature -- it leaves the target at 1 toughness at minimum.
+
+The card is a punisher aimed at the original Ice Age snow-permanent
+subtheme. Against decks running snow-covered basics (or modern snow
+manabases such as those built around Dead of Winter, Marit Lage, or
+Arcum's Astrolabe), the -X/-Y can be enormous. Against non-snow decks
+it does nothing -- X is zero and the Aura is a dead enchantment on the
+battlefield. Because Snowblind targets a creature your opponent
+controls, it functions as removal-shrink rather than a buff.
+
+Key strengths:
+  * Power reduction can be massive against a snow-heavy opponent --
+    a creature attacking into a board of five snow lands becomes -5/-5
+    (or capped at -5 / -(tough-1)).
+  * Can functionally neutralize a large attacker by zeroing or
+    negativing its power, even though it can't kill the creature
+    outright.
+  * Asymmetric switch: attacking vs. not attacking changes whose snow
+    lands matter, letting the Aura punish the creature whether it
+    stays back or swings.
+
+Mechanical drawbacks:
+  * Y is capped at toughness minus 1, so Snowblind on its own never
+    kills the enchanted creature -- you always need a second effect
+    or combat to finish it.
+  * Completely blank against opponents without snow lands; modern
+    metas outside dedicated snow decks rarely supply any.
+  * Auras suffer 2-for-1 risk: if the targeted creature is bounced,
+    sacrificed, or flickered, Snowblind is lost.
+  * Four mana ({3}{G}) is steep for a conditional, non-lethal debuff
+    Aura at sorcery speed.
+  * Doesn't shrink toughness below 1, so it does not enable lethal
+    combat tricks the way -X/-X removal does.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Snowblind is a deeply metagame-dependent card. In a pod with a snow-
+matters opponent -- Marit Lage / Dark Depths shells, Rime-themed
+builds, or any deck using snow-covered basics as fixing -- the Aura
+can functionally remove a large creature from combat by reducing
+its power to zero or below. Outside that narrow window it is a dead
+enchantment.
+
+Because the Y cap leaves the creature at 1 toughness, Snowblind
+pairs better with ping effects (Goblin Sharpshooter, Walking
+Ballista) or with -1/-1 sources rather than as standalone removal.
+Even then, four mana for a conditional pseudo-removal is well behind
+modern options.
+
+Comparable green creature debuff or removal includes Lignify (3 mana,
+turns a creature into a 0/4 with no abilities), Song of the Dryads
+(turns it into a Forest), and Beast Within (3 mana unconditional
+permanent removal). All three are vastly more reliable than
+Snowblind in non-snow metas.
+
+Reserved List status preserves Snowblind's scarcity, but its play
+value is essentially limited to nostalgia, snow-tribal pet builds,
+and Old School formats.
+
+CONCLUSION
+----------
+Snowblind is a Reserved List Aura that imposes a snow-land-scaled
+-X/-Y on an opposing creature, capped so it cannot kill the target
+on its own. It is powerful against snow-heavy opponents and a dead
+card against everyone else, leaving it as a flavor and pet inclusion
+rather than a competitive Commander tool.
+
+Sources
+-------
+  * Scryfall, Snowblind:
+    https://scryfall.com/search?q=%21%22Snowblind%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

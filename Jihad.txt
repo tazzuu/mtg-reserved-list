@@ -1,0 +1,105 @@
+JIHAD
+=====
+
+CARD DETAILS
+------------
+Name:        Jihad
+Mana Cost:   {W}{W}{W}
+Type:        Enchantment
+Oracle Text: As this enchantment enters, choose a color and an opponent.
+             White creatures get +2/+1 as long as the chosen player controls a nontoken permanent of the chosen color.
+             When the chosen player controls no nontoken permanents of the chosen color, sacrifice this enchantment.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Jihad is a triple-white ({W}{W}{W}) enchantment that grants a sweeping
++2/+1 anthem to ALL white creatures on the battlefield (not just yours)
+as long as a chosen opponent controls a nontoken permanent of a chosen
+color. As it enters, you choose both an opponent and a color; if at any
+point that opponent has no nontoken permanents of the chosen color, the
+enchantment is sacrificed.
+
+The card has not been reprinted since its original 1993 printing and was
+intentionally retired by Wizards because of its name's religious and
+political connotations. It appears on Wizards' restricted/avoided list
+for reprints and is one of the few cards officially flagged as unsuitable
+for tournament-promotional use. It remains legal where Reserved List
+status permits, but Wizards has effectively quarantined the card.
+
+Mechanically: the trigger condition is now any color, any nontoken
+permanent (not just creatures), so against a deck with even one nonland
+permanent of a chosen color -- which is essentially every deck -- the
+condition is trivially satisfied. +2/+1 across all white creatures on
+the battlefield is enormous, but the global nature of the buff means
+opposing white creatures also benefit, which can backfire in a white-on-
+white matchup.
+
+Key strengths:
+  * +2/+1 anthem applies to every white creature on the battlefield, so
+    a wide white board gets a huge buff for three mana.
+  * The chosen-color condition is now almost always satisfied because
+    any nontoken permanent of any color qualifies.
+  * Strong in white-weenie / tribal go-wide builds where you out-density
+    any opposing white creatures.
+
+Mechanical drawbacks:
+  * Triple-white cost locks the card to mono- or near-mono-white
+    builds.
+  * Buff is symmetric -- opposing white creatures also receive +2/+1,
+    so a white mirror match becomes complicated.
+  * Self-sacrifices when the chosen opponent stops controlling nontoken
+    permanents of the chosen color (rare, but possible after a wrath
+    or focused removal).
+  * Doesn't affect non-white creatures.
+  * Wizards has effectively retired the card from official promotion due
+    to its name.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Banned.
+  * Legacy:    Banned.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Banned.
+               and groups choose to avoid the card by social convention.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Jihad is mechanically a strong but symmetric anthem Reserved List card
+from Arabian Nights. In a mono-white go-wide deck (Heliod, Sun-Crowned
+token build, Adeline, Resplendent Cathar, or Light-Paws, Emperor's
+Voice), the card would slot in conceptually -- a three-mana +2/+1 anthem
+on every white creature is above-rate compared to Glorious Anthem (two
+mana for +1/+1) once you have three or more white creatures in play,
+though the triple-white casting cost is more demanding.
+
+In practice, three factors limit its play:
+1. The Reserved List price (low four figures for played copies).
+2. Wizards' tacit retirement -- the card has not been reprinted and is
+   unlikely ever to be.
+3. The social convention that many players avoid the card outright due to
+   its name and imagery.
+
+Crusade is the closest mechanical analog (two mana, symmetric +1/+1 to
+all white creatures), and was itself avoided after Reserved List status
+and similar imagery concerns affected it. Modern legal alternatives that
+provide single-sided buffs: Glorious Anthem, Honor of the Pure, Path of
+Bravery, Benalish Marshal.
+
+CONCLUSION
+----------
+Jihad is mechanically strong but socially and practically retired. Its
+Reserved List status, its name, and the rise of Crusade-style alternatives
+mean the card sees essentially no play in modern Commander outside of
+deep old-school collector contexts. Players seeking a similar effect in
+white weenie should use Glorious Anthem or Honor of the Pure.
+
+Sources
+-------
+  * Scryfall, Jihad:
+    https://scryfall.com/search?q=%21%22Jihad%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

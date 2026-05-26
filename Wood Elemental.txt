@@ -1,0 +1,89 @@
+WOOD ELEMENTAL
+==============
+
+CARD DETAILS
+------------
+Name:        Wood Elemental
+Mana Cost:   {3}{G}
+Type:        Creature — Elemental
+Oracle Text: As this creature enters, sacrifice any number of untapped Forests.
+             Wood Elemental's power and toughness are each equal to the number of Forests sacrificed as it entered.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Wood Elemental is one of the most notoriously underpowered cards in Magic
+history. It's a four-mana ({3}{G}) creature whose power and toughness are
+each equal to the number of untapped Forests its controller sacrifices as
+it enters the battlefield. With no Forests sacrificed, it enters as a 0/0
+and immediately dies as a state-based action.
+
+The math is brutal. To produce a 3/3 Wood Elemental, you sacrifice three
+UNTAPPED Forests AND pay {3}{G} -- seven mana sources committed to a 3/3
+vanilla creature with no abilities. Compared to Grizzly Bears (2/2 for
+{1}{G}, two mana), Wood Elemental is wildly inefficient. For a 5/5 you'd
+sacrifice five Forests plus four mana -- effectively committing nine mana
+sources to one body.
+
+The card has a small redeeming niche: in a deck with Crucible of Worlds
+plus fetchlands, plus landfall payoffs (Lotus Cobra, Avenger of Zendikar,
+Tatyova, Benthic Druid), the "sacrifice forests" cost can be ABUSED as a
+landfall enabler. Sacrifice three Forests, replay them via Crucible,
+trigger three landfalls. But even there, far better landfall enablers
+exist (Knight of the Reliquary, Constant Mists, Cycle of Life, Squandered
+Resources).
+
+Key strengths:
+  * Possible landfall enabler in dedicated land-recursion shells.
+  * Reserved List collectibility.
+
+Mechanical drawbacks:
+  * One of the worst rates in the game by mana-spent-per-power.
+  * Four-mana cost on top of sacrificing untapped Forests.
+  * P/T are set on entry, not built from counters -- no anthems,
+    +1/+1 counter payoffs, or post-ETB pumps interact with the
+    sacrifice cost.
+  * Dies as a 0/0 if no Forests are sacrificed.
+  * No abilities, no protection, no utility beyond the body.
+  * Vulnerable to all standard removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Wood Elemental is essentially unplayable in modern Commander. As a beater,
+he is dramatically outclassed by every comparable green creature: Lord of
+Extinction, Multani Yavimaya's Avatar, Primeval Titan, Avenger of Zendikar,
+Mossbridge Troll. As a "lands matter" enabler, Knight of the Reliquary,
+Crop Rotation, Splendid Reclamation, and Scapeshift all do better work.
+
+The closest "sacrifice Forests for benefit" mechanic in modern Magic is
+Tatyova/landfall recursion shells, where the cost is upside; in those decks,
+Wood Elemental's specific ETB cost-of-sacrificing-untapped-Forests doesn't
+provide enough payoff to justify the slot.
+
+The card's value comes entirely from Reserved List status and its reputation
+as a famously bad Magic card. It is sometimes included in "worst card in
+Magic" jokes and in nostalgia builds.
+
+CONCLUSION
+----------
+Wood Elemental is one of the most famously underpowered cards in Magic
+history. Legal in Commander but essentially never played outside of joke
+decks or Reserved List flavor builds. A historical curiosity rather than a
+real Commander tool.
+
+Sources
+-------
+  * Scryfall, Wood Elemental:
+    https://scryfall.com/search?q=%21%22Wood%20Elemental%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

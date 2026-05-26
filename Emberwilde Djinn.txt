@@ -1,0 +1,112 @@
+EMBERWILDE DJINN
+================
+
+CARD DETAILS
+------------
+Name:        Emberwilde Djinn
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Djinn
+Oracle Text: Flying
+             At the beginning of each player's upkeep, that player may pay {R}{R} or 2 life. If the player does, they gain control of this creature.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Emberwilde Djinn is a four-mana 5/4 mono-red flier with a dangerous
+"runaway" control clause. At the beginning of EACH player's upkeep
+(including the controller's own), that player may pay either {R}{R} or
+2 life. If they do, they take control of the Djinn. Because the trigger
+fires for every player, control of the Djinn cycles around the table
+every turn unless somebody chooses not to pay.
+
+The body is excellent rate: a 5/4 flier for four mana is well above curve
+for mono-red. But the trigger is genuinely punishing for whoever has the
+Djinn in play. On the controller's upkeep, the controller can keep
+control by paying {R}{R} or 2 life. On each opponent's upkeep, that
+opponent can steal it for the same price. In a multiplayer Commander pod,
+the opponents collectively almost always have the resources to keep
+stealing the Djinn for the lifegain-equivalent cost of 2 life or four
+turns of two red mana.
+
+The trade-off: in mono-red mirrors or against red-heavy opponents, the
+{R}{R} cost is trivial, and the Djinn essentially becomes a
+free-floating flier that everyone fights over. Against non-red opponents
+in a multiplayer pod, the 2-life price is cheap given Commander's 40-life
+starting total -- 2 life per turn cycle to control a 5/4 flier is a
+bargain. Whoever holds the Djinn on their turn can swing for 5 in the
+air.
+
+Key strengths:
+  * 5/4 flier for four mana is an excellent rate body.
+  * If opponents decline to pay, the controller keeps a strong flier on
+    the cheap.
+  * Mono-red flying is a relatively rare effect, and the body is
+    immediately game-relevant.
+
+Mechanical drawbacks:
+  * Every player can steal the Djinn on their upkeep for {R}{R} or 2
+    life -- the cost is cheap enough that opponents will usually take
+    control.
+  * The controller must pay {R}{R} or 2 life on their own upkeep just to
+    keep the Djinn, on top of any other turn costs.
+  * The Djinn is essentially a multi-player chase target -- it bounces
+    around the table to whoever wants to pay.
+  * Cannot be used as a reliable threat for the controller because it
+    will often be on someone else's side by the time combat arrives.
+  * Sacrificing the Djinn to a sacrifice outlet is the only way to
+    permanently lock down the body, but doing so before swinging defeats
+    the purpose.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Emberwilde Djinn is a fundamentally niche card in Commander, used either
+as a flavorful chaos piece or as part of a "give it away" build that
+exploits the upkeep transfer. Specific plays:
+
+  * Combine with sacrifice outlets (Goblin Bombardment, Phyrexian Altar,
+    Greater Gargadon) so that when an opponent steals the Djinn on their
+    upkeep, you immediately sacrifice it -- a free creature kill at the
+    cost of letting the opponent pay {R}{R} or 2 life.
+  * Use it in a Group Hug / Group Slug chaos build (Norin the Wary,
+    Mogis, God of Slaughter) where the political churn of "everyone
+    fights over the flier" is the point.
+  * Pair with damage doublers (Furnace of Rath, Gisela) to make the
+    self-attack of the Djinn matter when you do connect.
+
+Because Emberwilde Djinn does not deal damage to opponents on its trigger
+(unlike its old templating), it offers no political punish-an-opponent
+mode. It is purely a "give-and-take" creature whose body is the
+attraction and whose control clause is the cost.
+
+Compared with other four-mana mono-red fliers in Commander -- Bogardan
+Hellkite (six mana, much bigger), Furystoke Giant, Combustible Gearhulk
+-- the Djinn's body is comparable but its drawback is far more punishing.
+In dedicated chaos or sacrifice-based shells the Djinn earns a slot. In
+generic mono-red Commander it is outclassed.
+
+CONCLUSION
+----------
+Emberwilde Djinn is a 5/4 flier for four mana with a control-transfer
+clause that makes it more of a political chaos piece than a reliable
+threat. The body is great, but the cheap steal cost means opponents
+routinely take it, leaving the controller with a great spell that
+benefits the table at large. Best in sacrifice or chaos-flavored
+mono-red Commander shells; outclassed in straightforward beatdown.
+Reserved List status keeps it niche and collector-priced.
+
+Sources
+-------
+  * Scryfall, Emberwilde Djinn:
+    https://scryfall.com/search?q=%21%22Emberwilde+Djinn%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

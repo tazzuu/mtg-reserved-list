@@ -1,0 +1,104 @@
+CHAOSPHERE
+==========
+
+CARD DETAILS
+------------
+Name:        Chaosphere
+Mana Cost:   {2}{R}
+Type:        World Enchantment
+Oracle Text: Creatures with flying can block only creatures with flying.
+             Creatures without flying have reach. (They can block creatures with flying.)
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Chaosphere is a three-mana ({2}{R}) World Enchantment that fundamentally
+rewrites the rules of flying interaction. Two effects in tandem:
+creatures with flying can ONLY block other flying creatures (they lose
+the option to block ground creatures), and creatures without flying gain
+reach (so they can block flying creatures themselves).
+
+In effect, Chaosphere flips the standard air/ground dichotomy. Flying is
+no longer evasive against the ground -- every non-flying creature can
+block flyers via reach -- and flying defenders are restricted to
+mirror-blocking against other flyers only. This is a huge nerf to flying
+strategies and a huge boost to wide ground armies that previously
+couldn't interact with the sky.
+
+The World Enchantment supertype is the catch. Only one World permanent
+can be in play at a time across all players. If anyone plays another
+World card (or another Chaosphere), the older one goes to the graveyard.
+This makes Chaosphere a fragile enchantment in a multiplayer setting,
+since any World card from any opponent (Concordant Crossroads, Mana
+Vortex, Nether Void) will wipe it.
+
+Key strengths:
+  * Universal reach -- every ground creature can block flyers, neutralizing
+    flying-based finishers (Dragonlord Ojutai, Avacyn, Angel of Hope,
+    Niv-Mizzet, Parun, etc.).
+  * Punishes flying-focused decks (UWx control finishers, Dragon tribal,
+    Angel tribal, Sephara/Linvala-style angel armies).
+  * Cheap at three mana.
+  * Symmetric in setup but asymmetric in payoff if your deck plays few
+    fliers and opponents lean on them.
+
+Mechanical drawbacks:
+  * World Enchantment -- gets replaced by any other World permanent.
+  * Symmetric -- if you ARE the flyer-heavy player, your own evasion is
+    blunted.
+  * Doesn't give YOUR flyers any combat advantage; it actually restricts
+    them defensively (your fliers can only block other fliers).
+  * Doesn't address other forms of evasion (unblockable, menace, trample,
+    fear, intimidate).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Chaosphere is a fascinating anti-flying tool for ground-heavy red
+Commander decks. In a mono-red goblin swarm, Rakdos aristocrats, or
+Gruul stompy build, the flying threats at the table (Dragon tribal
+commanders, Angel pilots, Niv-Mizzet, Parun and other UR flying
+finishers) are suddenly held in check by every ground creature acting
+as a blocker.
+
+The key matchup is decks that win in the air. Against a Dragon Tribal
+opponent under The Ur-Dragon, Chaosphere turns your ground army into
+a wall of effective reach blockers, neutralizing the dragon swing plan.
+Against an Edric-style flying-evasion strategy, it shuts down the whole
+combat plan.
+
+The symmetric clause is real, though. If YOU are the flying-heavy player
+(Talrand, Sky Summoner; Galea, Kindler of Hope with fliers; Niv-Mizzet,
+Reborn), this card is hostile to your own gameplan. World Enchantment
+vulnerability is the other major risk -- any opponent running a World
+permanent (rare but real) auto-removes Chaosphere.
+
+The card's closest analogues in modern Commander are Spidersilk Armor
+(your creatures get reach, plus +0/+1) and Sandwurm Convergence (your
+flying-blocking matters). Chaosphere is unique in being symmetric reach
+across the entire table.
+
+CONCLUSION
+----------
+Chaosphere is a sharp three-mana enchantment that universally hands out
+reach to ground creatures, severely restricting flying as a form of
+evasion. Best in ground-heavy red decks facing flying-centric metas,
+with the symmetric clause and World Enchantment supertype as the
+drawbacks. A flavorful Reserved List inclusion with real gameplay value
+in the right pod.
+
+Sources
+-------
+  * Scryfall, Chaosphere:
+    https://scryfall.com/search?q=%21%22Chaosphere%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

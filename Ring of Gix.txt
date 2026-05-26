@@ -1,0 +1,105 @@
+RING OF GIX
+===========
+
+CARD DETAILS
+------------
+Name:        Ring of Gix
+Mana Cost:   {3}
+Type:        Artifact
+Oracle Text: Echo {3} (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)
+             {1}, {T}: Tap target artifact, creature, or land.
+First Set:   Urza's Legacy (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ring of Gix is a three-mana colorless artifact that gives you a
+repeatable one-mana, tap "tap target artifact, creature, or land"
+ability, but saddles you with an echo cost of {3} on your next upkeep.
+The activated ability is flexible across three permanent types: it can
+shut off a mana rock, a Gaea's Cradle, an opposing Sol Ring on the
+upkeep, or simply prevent a blocker. Notably, it does NOT target
+planeswalkers or enchantments, so opposing 'walkers and stax
+enchantments are immune. It does NOT untap things (this is not a
+Voltaic Key) and has no "doesn't untap" rider, so by default the tapped
+permanent will untap on its controller's next untap step.
+
+The echo tax is real. The full investment to keep Ring of Gix around for
+two turns is {3} + {3} echo = six mana, on top of {1} every time you
+actually use the tap ability. Practically, most decks either (a) use it
+for one big turn and let it die, (b) blink/sacrifice it for value before
+the echo trigger, or (c) build around making tapping permanents into a
+win condition (Winter Orb / Static Orb / Tangle Wire lock pieces,
+Smokestack, Stasis, etc., where tapping the lock piece on your turn
+matters).
+
+Key strengths:
+  * Targets artifacts, creatures, OR lands -- broader than most
+    creature-only tap effects.
+  * Colorless cost; fits any deck.
+  * Pairs with permanents you WANT tapped (Stasis, Winter Orb, Static Orb,
+    Smokestack), and with untap effects (Voltaic Key, Clock of Omens) to
+    create soft locks.
+  * Cheap activation ({1}, tap) makes repeated taps practical.
+  * Synergizes with blink/recursion to dodge echo.
+
+Mechanical drawbacks:
+  * Echo {3} is meaningful -- effective cost is 3+3=6 mana over two
+    turns for a tapper.
+  * Tapping a permanent is a temporary effect; the target untaps next
+    turn.
+  * Does not target planeswalkers or enchantments, so stax enchantments
+    and opposing 'walker ultimates can't be denied.
+  * Does not bypass shroud or hexproof (it still targets).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ring of Gix is a niche role-player in Commander. Most generic "tap a
+creature" effects (Icy Manipulator, Meekstone, Sleep, Cryptic Command) do
+the job more cheaply or more permanently, and in singleton multiplayer
+tapping one permanent per turn at {1} is rarely game-warping by itself.
+
+Where it earns a slot is in dedicated soft-lock or stax shells. In a deck
+running Winter Orb, Static Orb, or Stasis, being able to tap the lock piece
+during YOUR turn so that only opponents suffer is a real upgrade -- the
+classic Stasis lock with Ring of Gix, Howling Mine, and a Black Vise was
+a known Type 2 archetype in 1999, and the same skeleton survives in
+Commander stax. In a Voltaic Key / Clock of Omens / Paradox Engine-style
+artifact shell, the Ring can also be untapped repeatedly in a turn, turning
+it into a one-sided Stasis for a turn cycle.
+
+The echo cost is the main reason it doesn't see broader play. Six mana
+over two turns to keep the Ring online is meaningful, and modern
+Commander has many cheaper, untapper-friendly artifacts. The artifact/
+creature/land targeting restriction also means it cannot answer
+planeswalkers or stax enchantments. Reserved-List status keeps the price
+up relative to what is, mechanically, a fringe card. If you already own
+a copy, it's a fun toolbox piece for an Urza, Lord High Artificer deck
+or a dedicated Stasis pilot; it is not a card to chase financially.
+
+CONCLUSION
+----------
+Ring of Gix is a flavorful, niche stax/tap-engine artifact. The
+artifact/creature/land targeting keeps it interesting -- particularly
+in soft-lock and untap-trick artifact decks -- but the {3} echo, the
+exclusion of planeswalkers and enchantments from its targeting, and
+modern Commander's emphasis on broader effects keep it from premier
+status. It is legal in Commander and Legacy/Vintage, but is essentially
+a build-around: bring it when your deck specifically wants to tap a
+Winter Orb on your upkeep, and leave it home otherwise.
+
+Sources
+-------
+  * Scryfall, Ring of Gix:
+    https://scryfall.com/search?q=%21%22Ring%20of%20Gix%22+s%3Aulg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

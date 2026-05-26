@@ -1,0 +1,89 @@
+BARRELING ATTACK
+================
+
+CARD DETAILS
+------------
+Name:        Barreling Attack
+Mana Cost:   {2}{R}{R}
+Type:        Instant
+Oracle Text: Target creature gains trample until end of turn. When that creature becomes blocked this turn, it gets +1/+1 until end of turn for each creature blocking it.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Barreling Attack is a four-mana ({2}{R}{R}) red instant that gives target
+creature trample until end of turn, and then -- if that creature becomes
+blocked this turn -- pumps it by +1/+1 for each creature blocking it.
+The pump triggers on the "becomes blocked" event, so the bonus is locked
+in at the moment of blocking and trample lets excess damage through.
+
+The math rewards being blocked by multiple creatures. A 4/4 facing two
+blockers becomes a 6/6 trampler -- enough to power through both chumps
+and still deliver damage to the defending player. Against a single
+blocker the pump is only +1/+1, which is a weak return on four mana.
+Cast at instant speed during the declare-attackers step or in response
+to blocks, the spell punishes opponents who try to mass-chump a big
+attacker.
+
+Key strengths:
+  * Instant speed -- can be held up as a combat trick or interaction.
+  * Scales with multi-block decisions; against gang-blocks, the +N/+N
+    plus trample can wreck an entire chump line.
+  * Pairs cleanly with go-wide-against-Voltron matchups, where opponents
+    are forced to gang-block a single threat.
+  * Trample bypass means at least some damage gets through even if the
+    pump is small.
+
+Mechanical drawbacks:
+  * Four mana is steep for a single-turn buff.
+  * Pump is contingent on being blocked -- if the opponent lets the
+    creature through (or it is unblockable), the spell does nothing
+    beyond the trample grant.
+  * Against a single blocker, the +1/+1 is negligible.
+  * Doesn't help against removal in response, since the creature must
+    survive long enough to be blocked.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Barreling Attack has very little home in modern Commander. Red has many
+cheaper combat tricks (Brute Force, Reckless Charge, Temur Battle Rage)
+and trample granters (Rancor for green splashes, Garruk's Uprising for
+static trample). Four mana for a contingent buff is hard to justify when
+two-mana red instants do strictly more.
+
+The one niche where it earns consideration is a Voltron-against-multiple-
+blockers shell -- decks like Wyleth, Soul of Steel or Tahngarth, First
+Mate that swing in with a fat threat that opponents are forced to
+gang-block. There the +N/+N can convert a single blocked attacker into
+lethal trample damage. But even those decks have Berserk, Embercleave,
+and Temur Battle Rage available, all of which produce more damage for
+less mana.
+
+Reserved List status of Barreling Attack is purely a historical accident
+-- functional replacements at strictly better rates have existed for
+decades.
+
+CONCLUSION
+----------
+Barreling Attack is one of the weaker red Reserved List instants from
+Mirage -- a contingent trample-and-pump combat trick that needs the
+opponent to gang-block to deliver real value, priced at four mana when
+much cheaper, more reliable combat tricks exist. Purely a curiosity for
+nostalgia or theme decks.
+
+Sources
+-------
+  * Scryfall, Barreling Attack:
+    https://scryfall.com/search?q=%21%22Barreling+Attack%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

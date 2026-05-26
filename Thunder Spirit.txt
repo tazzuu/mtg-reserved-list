@@ -1,0 +1,88 @@
+THUNDER SPIRIT
+==============
+
+CARD DETAILS
+------------
+Name:        Thunder Spirit
+Mana Cost:   {1}{W}{W}
+Type:        Creature — Elemental Spirit
+Oracle Text: Flying, first strike
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Thunder Spirit is a three-mana 2/2 white Spirit with flying and first
+strike. The combination of flying + first strike on a small body is
+genuinely strong combat math: a 2/2 with first strike trades up against
+larger creatures (a 3/3 attacker without first strike dies before
+damaging the Spirit), and flying provides evasion.
+
+In Legends-era Magic this was a premium creature -- compare contemporary
+white flyers like Serra Angel (5 mana, 4/4 flying vigilance) and you see
+that Thunder Spirit is meaningfully cheaper. At three mana for a 2/2
+flying first strike, the modern oracle puts it surprisingly close to
+playable rates -- compare Mirran Crusader (3 mana, 2/2 double strike
+protection), Tine Shrike, Skyknight Legionnaire, or other small flying
+combat creatures. Still below the very best three-drop flyers
+(Spectral Sailor, Lavinia, Azorius Renegade), but no longer egregiously
+below curve.
+
+The creature has no further utility -- no ETB, no activated ability, no
+triggers. It's a vanilla combat-stat creature.
+
+Key strengths:
+  * Flying + first strike at three mana is a strong combat keyword
+    combination at a competitive cost.
+  * Spirit tribal (relevant for Esper Spirits, Tallowisp, Geist of
+    Saint Traft tribal).
+  * Two white pips makes it a real mono-white or W-base tribal piece.
+
+Mechanical drawbacks:
+  * 2/2 body, while now appropriately costed, is still small.
+  * No utility beyond combat.
+  * No protection from removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Thunder Spirit is primarily a Spirit-tribal flavor card in modern
+Commander. As a Spirit tribal piece (Geist of Saint Traft Commander,
+Tallowisp Spirits, Spell Queller themes), the tribe has access to
+dramatically better creatures: Drogskol Captain, Geist-Honored Monk,
+Spectral Procession, Lingering Souls, Spell Queller itself. At three
+mana, however, Thunder Spirit is genuinely competitive on rate with
+several of the modern alternatives -- it's not strictly outclassed,
+just narrower in utility.
+
+For "flying + first strike" specifically at low cost, Skyknight
+Legionnaire ({R}{W}{1}), Mantis Rider ({U}{R}{W}), and Tine Shrike
+({2}{W}) are close cousins. Thunder Spirit's mono-white pip
+requirement and small footprint make it the easiest to splash.
+
+The card's value comes from a mix of Reserved List collectibility and
+genuine combat utility in mono-white Spirit / Knight / Soldier builds.
+It's not a staple, but it earns slots in dedicated tribal lists.
+
+CONCLUSION
+----------
+Thunder Spirit is a Reserved List Spirit with flying and first strike
+at three mana -- a now-reasonably-costed combat creature. Legal in
+Commander, modestly playable in mono-white Spirit tribal, primarily a
+collector's piece. Better than its "old vanilla" reputation suggests,
+though still below the top tier.
+
+Sources
+-------
+  * Scryfall, Thunder Spirit:
+    https://scryfall.com/search?q=%21%22Thunder%20Spirit%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

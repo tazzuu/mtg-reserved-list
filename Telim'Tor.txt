@@ -1,0 +1,95 @@
+TELIM'TOR
+=========
+
+CARD DETAILS
+------------
+Name:        Telim'Tor
+Mana Cost:   {4}{R}
+Type:        Legendary Creature — Human Knight
+Oracle Text: Flanking (Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.)
+             Whenever Telim'Tor attacks, all attacking creatures with flanking get +1/+1 until end of turn.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Telim'Tor is a five-mana legendary Human Knight with two flanking-themed
+abilities. The first is the flanking keyword itself: whenever a creature
+without flanking blocks Telim'Tor, that blocker gets -1/-1 until end of
+turn. The second is an attack trigger that pumps every attacking creature
+with flanking by +1/+1 until end of turn.
+
+This is a tribal flanking lord. In a deck full of flanking creatures
+(Mirage and Visions had a Knight-tribal flanking subtheme: Mtenda Lion,
+Cadaverous Knight, Suq'Ata Lancer, Vanguard Strider, Zhalfirin
+Crusader, etc.), Telim'Tor turns every attack into a board-wide pump
+for the flanking team. Each blocker without flanking also gets -1/-1
+from each flanking creature blocking it -- so a swarm of small flanking
+attackers becomes a hard-to-block, hard-to-trade-with army.
+
+The body (printed 3/3 with two abilities for five mana) is below modern
+rates, but the pump and flanking combine to make every flanking
+attacker functionally larger and more efficient on offense.
+
+Key strengths:
+  * Tribal flanking lord -- the central payoff card for a flanking
+    Knight tribal deck.
+  * Flanking himself, so his own keyword shrinks blockers.
+  * Attack trigger pumps EVERY flanking attacker, not just himself.
+  * Legendary, eligible as a commander.
+  * Mono-red Knight commander identity is rare.
+
+Mechanical drawbacks:
+  * Five mana for a 3/3 is below modern rates.
+  * Pump and flanking are only relevant in flanking-heavy builds.
+  * Outside flanking tribal, both abilities are weak.
+  * Mono-red has stronger Knight options (Kellan, the Fae-Blooded;
+    Adeline, Resplendent Cathar in red/white).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+As a commander, Telim'Tor leads a flanking-tribal mono-red Knight deck
+-- a thematic and historical build referencing the Mirage/Visions
+Zhalfir lore. The deck is a creature-heavy aggressive shell that wants
+to attack with multiple flanking creatures every turn, leveraging
+Telim'Tor's pump and the flanking keyword's blocker-shrinking effect.
+Other commanders in the same archetype include Sidar Jabari (white
+flanking) or Sidar Kondo of Jamuraa (white/green flanking).
+
+The flanking creature pool is small -- roughly two dozen creatures
+total across all sets, mostly in red and white. In mono-red the pool
+shrinks further, including Crimson Hellkite, Suq'Ata Lancer, Wall of
+Diffusion-style cards, and a handful of others. Building a mono-red
+flanking deck is a real challenge of card pool depth.
+
+As a 99 in a Knight-tribal deck (mono-red Knights, or red/white Knights
+under a different commander), Telim'Tor is a payoff for flanking
+inclusions but does little outside that theme.
+
+In modern Commander, mono-red has much stronger five-mana legendaries:
+Krenko, Mob Boss; Purphoros, God of the Forge; Etali, Primal Storm;
+etc. Telim'Tor's appeal is purely tribal flanking flavor.
+
+CONCLUSION
+----------
+Telim'Tor is a tribal flanking lord for a niche mono-red Knight build,
+combining the flanking keyword with a global attack-pump. Outside
+flanking-tribal builds his abilities have minimal application. A
+flavorful Reserved List commander pick for dedicated builds; otherwise
+a curiosity.
+
+Sources
+-------
+  * Scryfall, Telim'Tor:
+    https://scryfall.com/search?q=%21%22Telim%27Tor%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

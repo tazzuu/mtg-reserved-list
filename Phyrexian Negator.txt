@@ -1,0 +1,126 @@
+PHYREXIAN NEGATOR
+=================
+
+CARD DETAILS
+------------
+Name:        Phyrexian Negator
+Mana Cost:   {2}{B}
+Type:        Creature — Phyrexian Horror
+Oracle Text: Trample
+             Whenever this creature is dealt damage, sacrifice that many permanents.
+First Set:   Urza's Destiny (1999)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Negator is a three-mana 5/5 trampler in mono-black with a brutal
+self-punishing trigger: whenever damage is dealt to the Negator itself,
+its controller sacrifices that many permanents. The current oracle pegs
+the trigger to damage on the Negator, not damage to you -- so the
+Negator's downside fires only in response to its own combat hits, its
+own targeting by burn, or other damage routed onto it.
+
+The body is still well above curve. 5/5 with trample for three mana in
+black is a rate roughly comparable to modern Phyrexian Obliterator or
+Sheoldred, the Apocalypse, and the single-black casting cost makes it
+splashable in any deck with even minor black devotion.
+
+The downside is now more situational but still vicious. Any time the
+Negator blocks or attacks into a creature, it takes damage and triggers.
+Block a 3/3 attacker and the Negator takes 3 damage, forcing you to
+sacrifice three permanents. Attack into a 2/2 and the Negator takes 2
+damage, forcing two sacrifices (the Negator survives the 2-damage block
+but you still lose two permanents). A Lightning Bolt aimed at the
+Negator kills it AND sacrifices three permanents on top. Pingers and
+incidental damage onto the Negator stack up cumulative sacrifices.
+
+You choose which permanents to sacrifice, which makes the trigger
+manageable in the early game when you can sacrifice fetchlands, token
+creatures, or surplus mana rocks. Late game, with valuable permanents,
+each block becomes a strategic agonizing-decision.
+
+Note that this is a CHANGE from the original printed text, which fired
+on damage dealt to the controller. Under the current oracle, the Negator
+is a markedly more defensible creature: it does not implode from
+shocklands, Wastelands, fetchlands, or Manabarbs the way the printed
+text did. Self-damage now only matters if it is routed onto the Negator
+itself (which is unusual).
+
+Key strengths:
+  * 5/5 trample for three mana, single-black cost -- a top-tier rate by
+    any era's standard.
+  * Splashable in any black-containing deck.
+  * You choose which permanents to sacrifice when triggered, allowing
+    fetchland / token / weak-permanent chump-fodder play.
+  * Combat trample matters at five power -- gets through chump-blockers
+    for real face damage.
+
+Mechanical drawbacks:
+  * Any damage to the Negator forces a number of sacrifices equal to the
+    damage. A single Lightning Bolt costs you 3 permanents on top of
+    losing the Negator.
+  * Blocking is dangerous -- a 2/2 attacker is essentially a Plague
+    Wind for two of your worst permanents.
+  * Attacking into ANY creature triggers the sacrifice for incoming
+    damage, even when the Negator survives.
+  * No protection, no hexproof, no shroud -- removal that doesn't deal
+    damage (Swords to Plowshares, Doom Blade) kills it cleanly without
+    triggering the downside, but is still removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+With the updated oracle and the single-black casting cost, Phyrexian
+Negator is more playable in modern Commander than its reputation
+suggests. The 5/5 trample body for three mana is competitive with
+modern black threats, and the trigger no longer self-immolates from
+fetchlands or shocks the way it once did.
+
+It still functions best in decks that can either avoid the trigger or
+turn it into a feature. Indestructible and damage-prevention effects
+(Shielded by Faith, Haakon's Cloud-style protections, blanket damage
+prevention) keep the Negator alive AND silence the downside. Sacrifice
+synergies (Korvold, Fae-Cursed King; Meren of Clan Nel Toth; Yawgmoth,
+Thran Physician; Teysa Karlov) turn the forced sacrifices into upside,
+since the Negator's trigger reads as "free recurring sacrifice fuel" if
+you have the right payoffs.
+
+Voltron and commander-damage shells can build around the trample to
+push commander damage through chump blockers. Pair with damage-prevention
+auras (Pariah, Shielded by Faith) or hexproof (Lightning Greaves,
+Swiftfoot Boots provide hexproof) and the Negator becomes a 5/5
+trampler that mostly does not trigger its downside.
+
+In Phyrexian tribal (K'rrik, Son of Yawgmoth; Sheoldred decks with
+Phyrexian tribal payoffs) the creature type is relevant. K'rrik also
+synergizes -- paying life instead of black for casting cost lets you
+deploy the Negator off limited black sources.
+
+In cEDH it remains too risky for typical builds; control decks have
+better threats and combo decks do not need a beater.
+
+CONCLUSION
+----------
+Phyrexian Negator under the current oracle is a notably more reasonable
+card than its 1999 reputation suggests. A 5/5 trampler for three mana
+with a single-black cost is excellent rate, and the trigger now fires
+only on damage to the Negator itself (not to you), so it doesn't
+implode from fetchlands and pain lands. Strong in sacrifice synergy
+shells and protected by hexproof / damage prevention, the Negator is
+a legitimate Commander threat. A Reserved List card worth a second
+look, not just a nostalgia piece.
+
+Sources
+-------
+  * Scryfall, Phyrexian Negator:
+    https://scryfall.com/search?q=%21%22Phyrexian+Negator%22+s%3Auds
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

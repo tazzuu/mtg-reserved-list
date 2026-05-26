@@ -1,0 +1,84 @@
+WINDING CANYONS
+===============
+
+CARD DETAILS
+------------
+Name:        Winding Canyons
+Mana Cost:   --
+Type:        Land
+Oracle Text: {T}: Add {C}.
+             {2}, {T}: You may cast creature spells this turn as though they had flash.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Winding Canyons is a colorless utility land that grants you the ability
+to flash in creatures on any opponent's turn. For two mana and a tap,
+all your creature spells gain "you may cast as though they had flash"
+for the turn. So you can ambush block, surprise-deploy a wrath-targeted
+creature in response to a sweeper, drop a Craterhoof Behemoth on your
+attack step... wait, it's a flash grant on YOUR cards, so you can cast
+during opponent turns.
+
+The classic line: opponent is about to attack lethally with a small
+army. You hold up {2} + {T} on Winding Canyons plus an artifact / creature
+spell mana. They declare attackers. You activate Winding Canyons. You
+flash in a Craterhoof Behemoth or a Massacre Wurm or a Reveillark to
+disrupt the attack. It's a tempo-defining ambush enabler.
+
+Key strengths:
+  * Universal creature-flash effect for any deck.
+  * Land slot, so it costs no card slot vs. spell-flash effects.
+  * Repeatable each turn.
+  * Combos with ETB-heavy creatures and reactive creature plays.
+
+Mechanical drawbacks:
+  * {2} + tap is a real mana investment per use.
+  * Only grants flash; doesn't reduce cost or untap.
+  * Produces only colorless mana, contributing nothing to color
+    requirements.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Winding Canyons is a hidden gem in many Commander decks. ETB-heavy
+decks (Roon of the Hidden Realm, Brago, King Eternal, Yarok, the
+Desecrated, Aminatou, the Fateshifter) love flashing in creatures at end
+of turn for instant value. Stax decks with creature-based locks (Hokori,
+Dust Drinker, Grand Arbiter) use Winding Canyons to ambush-deploy lock
+pieces.
+
+It's especially powerful with cards like Craterhoof Behemoth, Avenger of
+Zendikar, or Tooth and Nail targets where deploying as instant speed
+shifts combat math entirely. In a Yarok deck, flashing in a creature on
+end step doubles all ETB triggers.
+
+Compared to other "creatures have flash" effects -- Vedalken Orrery
+(all spells), Leyline of Anticipation (free, all spells), Emergence Zone
+(land slot, one turn), Yeva, Nature's Herald (green creatures only) --
+Winding Canyons is a land slot with single-turn duration. It's
+competitive in decks that can spare the {2} per activation and have
+ETB payoff.
+
+CONCLUSION
+----------
+Winding Canyons is an underrated Reserved List utility land that grants
+universal creature flash. In ETB-heavy and reactive Commander decks
+it's a real tempo-shifting tool. Costs nothing in card slots and is
+repeatable. A flavorful Weatherlight inclusion with genuine power.
+
+Sources
+-------
+  * Scryfall, Winding Canyons:
+    https://scryfall.com/search?q=%21%22Winding+Canyons%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

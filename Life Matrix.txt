@@ -1,0 +1,87 @@
+LIFE MATRIX
+===========
+
+CARD DETAILS
+------------
+Name:        Life Matrix
+Mana Cost:   {4}
+Type:        Artifact
+Oracle Text: {4}, {T}: Put a matrix counter on target creature and that creature gains "Remove a matrix counter from this creature: Regenerate this creature." Activate only during your upkeep.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Life Matrix loads creatures with "matrix counters," each of which can
+later be spent for a free regeneration of that creature. The grant is
+"Remove a matrix counter from this creature: Regenerate this creature,"
+which has no mana cost beyond removing the counter -- so once a creature
+has counters stacked, each saves is essentially free.
+
+In practice the card is slow and expensive to set up. It costs four
+mana to deploy and another four-mana-and-a-tap per turn to add a single
+counter, and the stocking activation is restricted to your own upkeep,
+so you can't load up at instant speed or as a response to a removal
+spell. Against most modern removal -- exile, sacrifice, -X/-X, bounce --
+regeneration does nothing. Regeneration only saves creatures from
+"destroy" effects and lethal combat damage, so a Swords to Plowshares,
+Path to Exile, Anguished Unmaking, Doomblade variants that exile, or
+any -X/-X effect bypasses Life Matrix entirely.
+
+Key strengths:
+  * Once counters are stocked, every "destroy" event or lethal combat
+    hit can be answered for free.
+  * Colorless -- fits any deck.
+  * Synergistic with proliferate or counter-doubling effects to ramp
+    the counter supply faster.
+
+Mechanical drawbacks:
+  * Four-mana cost plus four-mana-per-upkeep investment is glacially
+    slow.
+  * Upkeep-only activation locks setup into your own turn.
+  * Useless against the dominant modern removal types (exile, sacrifice,
+    bounce, -X/-X).
+  * Single target at a time -- no way to protect a board.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Life Matrix is a curio in Commander. There are far better protection options:
+Lightning Greaves and Swiftfoot Boots give haste and hexproof/shroud for two
+mana; Darksteel Plate makes a creature indestructible; Asceticism protects a
+whole board with regeneration AND hexproof for {3}{G}{G}. Any of those out-
+classes Life Matrix on rate.
+
+A niche home might be a +1/+1 counters or proliferate deck (Atraxa, Praetors'
+Voice) that wants to abuse the "matrix counter" wording with proliferate to
+stockpile free regenerations, though even there the slow setup is a hard sell.
+Decks built around regeneration tribal (Sek'Kuar, Deathkeeper-style graveyard
+shells) might find a flavor home.
+
+Realistically, Life Matrix is a Reserved List collectible whose mechanical
+relevance has been completely powercrept. The card's high price tag is driven
+by Reserved List scarcity rather than gameplay desirability.
+
+CONCLUSION
+----------
+Life Matrix is legal in Commander, but it is one of the weaker Reserved List
+Legends artifacts in pure mechanical terms. Regeneration as a keyword has been
+heavily devalued by modern removal trends, and the card's high mana investment
+makes it strictly worse than Darksteel Plate, Lightning Greaves, or Asceticism
+for almost any deck. Include it only for nostalgia or for a counters-themed
+brew that specifically wants the wording.
+
+Sources
+-------
+  * Scryfall, Life Matrix:
+    https://scryfall.com/search?q=%21%22Life%20Matrix%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

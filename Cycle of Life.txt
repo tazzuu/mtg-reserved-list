@@ -1,0 +1,115 @@
+CYCLE OF LIFE
+=============
+
+CARD DETAILS
+------------
+Name:        Cycle of Life
+Mana Cost:   {1}{G}{G}
+Type:        Enchantment
+Oracle Text: Return this enchantment to its owner's hand: Target creature you cast this turn has base power and toughness 0/1 until your next upkeep. At the beginning of your next upkeep, put a +1/+1 counter on that creature.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Cycle of Life is a three-mana green enchantment with a single activated
+ability whose cost is bouncing itself to its owner's hand. The activation
+targets a creature you cast this turn and sets its base power and toughness
+to 0/1 until your next upkeep; then, at the beginning of your next upkeep,
+that creature receives a +1/+1 counter.
+
+The effect is unusual and worth unpacking. "Base power and toughness 0/1"
+overwrites the creature's printed stats and is a continuous effect (layer
+7b), so other static buffs and +1/+1 counters can still apply on top once
+the effect ends. While the creature is 0/1, it is small enough to dodge
+toughness-based removal (Lightning Bolt no longer kills a fresh 5/5 if you
+shrink it to 0/1 in response, though most damage-based removal would still
+deal lethal to a 0/1 toughness). Critically, "until your next upkeep" means
+the shrink persists across the entire opponents' turn rotation in
+multiplayer -- a long time during which the creature is essentially a
+chump-blocker -- before snapping back to full size with an extra +1/+1
+counter at your next upkeep.
+
+The targeting clause "creature you cast this turn" limits Cycle of Life to
+turns where you have already cast a creature spell. You cannot use it to
+protect creatures already on the battlefield from prior turns. This makes
+the card a follow-up to a creature spell rather than a standalone
+protection piece.
+
+The self-bounce cost is also significant: every activation puts the
+enchantment back in your hand, requiring you to recast it for {1}{G}{G}
+each time. Repeated use is therefore expensive (3 mana per recast plus 0
+mana per activation, so 3 mana total per cycle).
+
+Key strengths:
+  * Acts as a soft "protection" piece for a creature you cast this turn --
+    shrinking to 0/1 dodges some toughness-based removal triggers and lets
+    a creature survive certain damage-based effects.
+  * Returns a +1/+1 counter to the creature on your next upkeep, leaving
+    it slightly larger than printed when the dust settles.
+  * Self-bounce means the enchantment is never permanently committed; it
+    dodges enchantment wipes (Back to Nature, Tranquility) by returning to
+    hand on demand.
+  * Cheap to cast at three mana, with no recurring upkeep tax.
+
+Mechanical drawbacks:
+  * Restricted to creatures you cast this turn -- not flexible enough to
+    save existing threats.
+  * Shrinking to 0/1 means the creature is a chump blocker for the entire
+    opponents' turn rotation -- if your opponents have evasive attackers,
+    you simply lose the would-be blocker for a full cycle.
+  * Repeated use is mana-expensive: 3 mana to recast each time you want
+    the effect, with no in-built mana acceleration or cost reduction.
+  * The "+1/+1 counter on your next upkeep" reward is small for a
+    three-mana enchantment slot.
+  * No protection from the wide range of removal that doesn't care about
+    toughness (exile, sacrifice, -X/-X effects, edict effects).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Cycle of Life is a deeply niche Commander card. The combination of "creature
+you cast this turn," "base 0/1 until your next upkeep," and the +1/+1
+counter on the next upkeep is a strange protection-plus-counter package
+that doesn't slot cleanly into any modern archetype. Most green decks that
+want creature protection use Heroic Intervention, Veil of Summer, Tamiyo's
+Safekeeping, or Inspiring Call, all of which protect creatures already on
+the battlefield without the cast-this-turn limitation.
+
+The card has potential in +1/+1 counter shells (Marath, Will of the Wild;
+Ghave, Guru of Spores; Hardened Scales decks). The recurring +1/+1 counter
+from each cycle stacks with Hardened Scales, Doubling Season, and similar
+counter multipliers, turning each three-mana recast into a 2+ counter
+boost on a recently cast creature. But even there, more efficient counter
+generators exist (Inspiring Call to draw cards, The Ozolith to preserve
+counters, Branching Evolution to double them).
+
+The narrow targeting clause and the "0/1 base" downside that lingers across
+opponents' turns make Cycle of Life an awkward fit in most decks. Reserved
+List status keeps it visible as a curiosity, but it is rarely a serious
+inclusion.
+
+CONCLUSION
+----------
+Cycle of Life is one of the stranger Reserved List enchantments -- a
+three-mana self-bouncing piece that briefly shrinks a recently cast
+creature in exchange for a delayed +1/+1 counter. It has marginal
+applications in +1/+1 counter decks that can stack the reward with
+multipliers, but the cast-this-turn limitation and the long stretch of
+0/1 toughness make it impractical in most builds. A curiosity from
+Mirage rather than a playable staple.
+
+Sources
+-------
+  * Scryfall, Cycle of Life:
+    https://scryfall.com/search?q=%21%22Cycle+of+Life%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

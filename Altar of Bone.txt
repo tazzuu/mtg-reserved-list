@@ -1,0 +1,86 @@
+ALTAR OF BONE
+=============
+
+CARD DETAILS
+------------
+Name:        Altar of Bone
+Mana Cost:   {G}{W}
+Type:        Sorcery
+Oracle Text: As an additional cost to cast this spell, sacrifice a creature.
+             Search your library for a creature card, reveal it, put it into your hand, then shuffle.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Altar of Bone is a two-mana sorcery in green-white. For {G}{W} plus a
+creature sacrifice you find any creature in your library and put it in
+hand. The rate is excellent on its face -- two mana, any creature, no
+restrictions on what you find -- and it is competitive with the best
+creature tutors ever printed in terms of raw cost.
+
+The drawback is the sacrifice cost, which is a real two-card investment.
+Unless the creature being sacrificed is a Birds of Paradise that has
+already paid for itself, a token, or a creature with a strong death
+trigger (Solemn Simulacrum, Sakura-Tribe Elder, Eternal Witness), Altar
+of Bone is effectively asking for two-for-one card disadvantage in
+exchange for a tutor.
+
+Key strengths:
+  * Two-mana unconditional creature tutor.
+  * One of the cheapest creature tutors that finds ANY creature, type-
+    agnostic and CMC-agnostic.
+  * Sacrifice cost turns on with tokens, aristocrats-style death triggers,
+    or creatures that have already generated value.
+
+Mechanical drawbacks:
+  * Sorcery speed -- has to be cast on your own turn, no surprise tutor.
+  * Sacrificing a creature is a meaningful tempo and card cost.
+  * Puts the card in hand rather than directly into play, so you still need
+    to cast the fetched creature.
+  * Two-color cost ({G}{W}) restricts it to decks that can produce both
+    green and white mana, ruling out mono-green sacrifice shells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Altar of Bone is genuinely playable in Commander, especially in any
+green-white sacrifice or tokens deck that wants to find a specific
+creature. Compared with the gold-standard creature tutors -- Worldly
+Tutor (one mana sorcery, top of library), Eldritch Evolution, Natural
+Order, Green Sun's Zenith, Chord of Calling, Survival of the Fittest --
+Altar of Bone offers a unique combination: it puts the creature directly
+in your hand (not on top of the library) at only two mana, and its cost
+includes a sacrifice rather than a higher mana cost.
+
+The shift from mono-green to GW means the natural homes are Selesnya-
+coded sacrifice or toolbox commanders -- Karador, Ghost Chieftain; Sidar
+Kondo; Mazirek and other Abzan sacrifice shells that include white;
+Trostani Discordant token aristocrats. In any of those the sacrifice
+cost is upside rather than drawback. The card has not seen widespread
+play because green and white together open access to numerous competing
+tutors, but it remains a legitimate budget pick.
+
+CONCLUSION
+----------
+Altar of Bone is a perfectly reasonable Commander tutor, particularly in
+green-white sacrifice or tokens strategies. It's cheap, unconditional,
+and the sacrifice "drawback" is a feature in the right shell. It's not
+first-pick in the GW tutor lineup, but it's an honest sleeper for budget
+or aristocrats builds. Reserved List status keeps the price elevated; if
+you own a copy, it's worth sleeving up in the right deck.
+
+Sources
+-------
+  * Scryfall, Altar of Bone:
+    https://scryfall.com/search?q=%21%22Altar+of+Bone%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

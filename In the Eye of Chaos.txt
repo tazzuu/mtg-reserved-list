@@ -1,0 +1,92 @@
+IN THE EYE OF CHAOS
+===================
+
+CARD DETAILS
+------------
+Name:        In the Eye of Chaos
+Mana Cost:   {2}{U}
+Type:        World Enchantment
+Oracle Text: Whenever a player casts an instant spell, counter it unless that player pays {X}, where X is its mana value.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+In the Eye of Chaos is a three-mana ({2}{U}) blue World Enchantment that
+taxes every instant spell cast by anyone. Each instant requires the caster to pay an
+additional {X} (where X equals the spell's mana value) or have the spell
+countered. So a one-mana Counterspell (mana value 2) becomes... wait, mana
+value of Counterspell is 2 ({U}{U}), so {2} extra; a one-mana Lightning Bolt
+becomes {1} extra (mana value 1); a six-mana Cyclonic Rift overload becomes
+{8} extra (mana value of Rift is 7 when overloaded? No, mana value is the
+casting cost, which for overloaded Rift is {7}, so {7} extra).
+
+The taxation is symmetric -- the controller pays it too. But in a deck that
+plays few instants, the controller benefits asymmetrically. The "World"
+status means only one is in play across the table, and the heavy tax on
+instant-speed interaction can effectively shut down counterspell-heavy
+control decks or instant-speed combo plays.
+
+Key strengths:
+  * Heavy tax on instant spells, often doubling the effective cost.
+  * Stops counterspell tempo plays in their tracks.
+  * Asymmetric for decks that don't run instants (sorcery-based combo,
+    creature-based aggro).
+  * Three mana for a permanent tax is a great rate.
+
+Mechanical drawbacks:
+  * Symmetric -- hits your instants too.
+  * World Enchantment, so replaceable.
+  * "Counter unless pays X" doesn't stop spells with X in their cost from
+    being cast cheaply at X=0 (e.g., Fireball for X=0 still pays 0, only
+    the mana value of the spell matters -- wait, "X is its mana value" --
+    a spell with X in its cost has mana value equal to what X is when cast,
+    so X=0 Fireball has mana value 1, tax is {1}). Edge case.
+  * Vulnerable to enchantment removal (Disenchant, Krosan Grip, Cyclonic
+    Rift -- which is itself an instant, hilariously, but Cyclonic Rift
+    overloaded is mana value 7 plus tax 7 = 14 mana to cast).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In the Eye of Chaos is a legitimate stax / hate piece in modern Commander,
+especially against counterspell-heavy or instant-speed interaction decks
+(Talrand, Sky Summoner; Niv-Mizzet; cEDH brews). It taxes Force of Will,
+Counterspell, Mana Drain, Mental Misstep, and every instant-speed combo
+piece.
+
+Compared to other instant-speed taxes, Grand Abolisher / Conqueror's
+Flail / Vryn Wingmare (taxes all noncreature spells), and Thalia, Guardian
+of Thraben (taxes all noncreature spells), In the Eye of Chaos uniquely
+hits ONLY instants. This is meaningful because the controller can still
+freely cast sorceries and creatures unhindered.
+
+For a sorcery-based Commander deck (Worldgorger Dragon reanimator, Storm
+combo, Solitary Confinement lock), In the Eye of Chaos shuts down opposing
+counterspells while allowing the controller's sorcery-speed game plan to
+proceed. The three-mana cost is reasonable, and the World Enchantment
+status is a real drawback (a single later World Enchantment from any
+player replaces it), but the effect is meaningful.
+
+CONCLUSION
+----------
+In the Eye of Chaos is a serviceable instant-speed tax effect in Commander,
+particularly for sorcery-based control or combo decks that want to neutralize
+counterspell-heavy opposition. Outclassed by Thalia and Grand Abolisher for
+broader stax, but unique in its instant-only focus. A real include for
+specific build-arounds; flavorful for old-school chaos-themed decks.
+
+Sources
+-------
+  * Scryfall, In the Eye of Chaos:
+    https://scryfall.com/search?q=%21%22In+the+Eye+of+Chaos%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

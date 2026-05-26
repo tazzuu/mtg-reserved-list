@@ -1,0 +1,113 @@
+TAIGA
+=====
+
+CARD DETAILS
+------------
+Name:        Taiga
+Mana Cost:   --
+Type:        Land — Mountain Forest
+Oracle Text: ({T}: Add {R} or {G}.)
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Taiga is one of the ten original "dual lands" from Alpha. Because it carries
+the basic land types Mountain and Forest, it inherits the intrinsic mana
+abilities of those basic types -- it can be tapped for {R} or {G} -- without
+itself being a basic land. Critically, it has no other text: it enters the
+battlefield untapped, it does not deal damage to its controller, it does not
+require a condition to produce colored mana, and it has no activation cost
+beyond {T}.
+
+The "land type" aspect is the deeply important piece in modern Magic.
+Because Taiga has the subtypes Mountain and Forest, it is a legal target for
+every "search your library for a Mountain" effect and every "search your
+library for a Forest" effect. That makes Taiga fetchable by every Gruul-pair
+fetch land (Wooded Foothills primarily, plus Verdant Catacombs, Misty
+Rainforest, Arid Mesa), as well as by ramp pieces like Cultivate, Farseek,
+Nature's Lore, Skyshroud Claim, Three Visits, and Wood Elves -- all of which
+look for basic types.
+
+Key strengths:
+  * Two colors of mana on an untapped land with no payment, no condition,
+    and no drawback -- the cleanest possible "good dual land."
+  * Fetchable. Gruul fetch lands grab it at instant speed, enable landfall,
+    and dodge shuffle effects.
+  * Nature's Lore and Three Visits can put it onto the battlefield untapped
+    for {1}{G}, which is one of the most efficient ramp interactions in
+    Commander.
+  * Multiple basic land subtypes interact positively with Mountain-matters
+    cards (Valakut, the Molten Pinnacle; Koth of the Hammer) and Forest-
+    matters cards (Yavimaya, Cradle of Growth).
+
+Mechanical drawbacks:
+  * Vulnerable to Blood Moon -- ironically, becoming a Mountain on Blood
+    Moon is less catastrophic for Taiga than for other duals because at
+    least one of its colors (red) remains accessible. Still loses the green.
+  * Vulnerable to Back to Basics, Magus of the Moon, and nonbasic-land
+    hate generally.
+  * Provides only colored mana; no utility ability.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+               are on the Reserved List and will not be reprinted into
+               Modern).
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Taiga is one of the single best Gruul (red/green) mana fixers ever printed,
+and it is the gold standard for two-color manabases in Commander. Compared
+to the legal alternatives, the trade-offs look like this:
+
+  * Stomping Ground (shock land): comes in tapped unless you pay 2 life.
+    Reprintable, market price floats around $10. Mechanically a strict
+    downgrade because of the 2-life cost and tapped-by-default mode.
+  * Rootbound Crag (check land): enters tapped unless you control a
+    Mountain or Forest. Fine on turn 2+, awkward on turn 1.
+  * Copperline Gorge (fast land): comes in untapped on turns 1-2 only.
+  * Karplusan Forest (pain land): untapped, but {R} or {G} costs 1 life and
+    it only taps for colorless without paying.
+  * Cragcrown Pathway (modal dual): enters untapped as Mountain or Forest;
+    flexible but commits you to one color choice per game.
+
+Taiga is strictly better than every one of those on rate -- untapped, no
+life cost, no condition. The reason it isn't an auto-include in every Gruul
+deck is price, not power: even moderately-played copies are several
+hundred dollars and pristine Alpha copies run into five figures.
+
+In Commander specifically, Taiga's Forest subtype is enormously valuable
+because Nature's Lore ({1}{G}) and Three Visits ({1}{G}) treat Taiga as a
+"Forest" for ramp purposes and put it onto the battlefield untapped --
+effectively a {1}{G} two-mana ramp for green/red color fixing in one shot.
+That interaction makes Taiga one of the highest-value duals in green-based
+Commander manabases.
+
+Verdict: Maximally viable. If price weren't a barrier, every Gruul Commander
+deck would play Taiga. Players who cannot source one should default to the
+Revised reprint (also Reserved List, but typically cheaper than Alpha/Beta)
+or fall back to Stomping Ground + Rootbound Crag + Copperline Gorge +
+Karplusan Forest.
+
+CONCLUSION
+----------
+Taiga is among the most playable Reserved List cards in Commander -- legal,
+unbanned, and a strict upgrade over every Gruul dual that has been printed
+since. Its only "drawback" is its market price, which exists precisely
+because the Reserved List guarantees it will never receive a functional
+reprint.
+
+Sources
+-------
+  * Scryfall, Taiga (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Taiga%22+s%3Alea
+  * Scryfall, Taiga (Revised):
+    https://scryfall.com/search?q=%21%22Taiga%22+s%3A3ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

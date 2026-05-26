@@ -1,0 +1,106 @@
+BLAZE OF GLORY
+==============
+
+CARD DETAILS
+------------
+Name:        Blaze of Glory
+Mana Cost:   {W}
+Type:        Instant
+Oracle Text: Cast this spell only during combat before blockers are declared.
+             Target creature defending player controls can block any number of creatures this turn. It blocks each attacking creature this turn if able.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Blaze of Glory is a one-mana white instant from Alpha with two effects on
+one of the defending player's creatures: that creature can block any number
+of attackers, and it must block every attacking creature it can. Crucially,
+the target must be a creature DEFENDING PLAYER controls -- meaning the
+creature is controlled by the player being attacked. The spell can only be
+cast during combat before blockers are declared.
+
+There are two natural use patterns. On your own combat -- when you are the
+defending player -- you target one of your own creatures to gang-block an
+incoming attack. On someone else's combat -- when an opponent is being
+attacked -- you target one of THAT opponent's creatures to force them to
+block every attacker, potentially crashing their board. Either way you are
+manipulating who blocks what, often with the goal of trading down or wiping
+out a board through forced multi-block.
+
+Cast timing is restricted to "during combat before blockers are declared,"
+which means the beginning-of-combat step or the declare attackers step. You
+cannot wait until blocks are declared and then redirect them.
+
+Key uses:
+  * Defensive blowout: against a wide token swarm or "Craterhoof Behemoth
+    into twenty attackers" turn, one untapped tough creature you control
+    can chump-block every non-flying attacker while you take no damage.
+  * Political combat: when an opponent is being attacked, target their best
+    blocker to force it into a suicidal multi-block -- a kingmaker move
+    that can swing multi-player combats.
+  * Pairs with indestructible or regenerating creatures (your own or a
+    target opponent's) for a one-sided combat wipe.
+
+Mechanical drawbacks:
+  * The targeted creature usually dies. Forced blocking against multiple
+    attackers means it takes combined damage from every legal attacker it
+    can block.
+  * Strictly a combat trick. Provides no card advantage and no value if
+    no one is attacking the targeted defending player.
+  * Cannot block flyers unless the target has flying or reach.
+  * Requires being IN combat (as defender or as a third party watching one)
+    before blockers are declared.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Blaze of Glory is an obscure and largely unplayed card. In Commander
+specifically, it has a few niche applications but is not competitive in any
+serious deck:
+
+  * Pillow-fort decks: A deck running Ghostly Prison, Propaganda, and Sphere of
+    Safety might appreciate a one-mana "I survive this big swing" answer, but
+    Settle the Wreckage, Comeuppance, Repel the Abominable, Holy Day, and Fog
+    all do this job more comprehensively for one or two mana.
+  * Pump-block politics: in a multiplayer game, Blaze of Glory targeting your
+    own creature can save you from a kingmaker swing. The card's text is unusual
+    enough that opponents may miss it -- but "surprise" is not a competitive
+    edge.
+  * Combat puzzles with indestructible / regenerating creatures: Pairing Blaze
+    of Glory with a creature that can survive the combined damage (an Avacyn,
+    Angel of Hope under your control, for instance, makes the targeted creature
+    indestructible) yields a one-sided board wipe of the attacking team. Even
+    so, you'd usually rather just cast Settle the Wreckage.
+
+Comparable legal cards:
+  * Settle the Wreckage ({2}{W}{W}, exile all attacking creatures, the attacking
+    player searches for that many lands) is more decisive and exiles, not just
+    chumps.
+  * Comeuppance ({1}{W}{W}) redirects all combat and noncombat damage from a
+    single attacker to others.
+  * Cumulative Vengeance / Selfless Squire / Reverse the Sands -- all more
+    impactful "I survive a big turn" white cards.
+
+CONCLUSION
+----------
+Blaze of Glory is a Reserved List card whose primary value is collectible, not
+competitive. As an Alpha-only one-mana white instant it has scarcity and nostalgia
+in its favor, but in modern Commander it is outclassed by literally a dozen
+white combat-trick / defensive spells printed in the last decade. Including it
+in a deck is a flavor choice rather than a power choice.
+
+Sources
+-------
+  * Scryfall, Blaze of Glory (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Blaze+of+Glory%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

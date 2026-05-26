@@ -1,0 +1,93 @@
+EXALTED DRAGON
+==============
+
+CARD DETAILS
+------------
+Name:        Exalted Dragon
+Mana Cost:   {4}{W}{W}
+Type:        Creature — Dragon
+Oracle Text: Flying
+             This creature can't attack unless you sacrifice a land. (This cost is paid as attackers are declared.)
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Exalted Dragon is a 5/5 flyer for six mana in mono-white. By raw stats it
+compares favorably to many older dragons of its era -- a five-power evasive
+creature that pressures the air. The catch is the punishing attack tax: every
+combat, you must sacrifice a land just to swing. Across three attacks, that is
+three lands -- a deeply painful tempo cost in any deck that wants to keep
+casting spells. Because the cost is paid as attackers are declared, it is a
+mandatory cost in order to attack -- if you cannot or will not sacrifice a
+land, the Dragon simply does not attack that turn.
+
+In a vacuum the card is unplayable in any competitive sense. But the drawback
+becomes an upside in decks specifically designed to sacrifice lands as a
+resource: landfall decks that want to retrigger Felidar Retreat or Emeria
+Angel, decks running Crucible of Worlds or Ramunap Excavator that can replay
+the sacrificed lands from the graveyard, or graveyard-recursion shells running
+Life from the Loam. With recursion in place, "sacrifice a land" effectively
+reads "trigger landfall."
+
+Key strengths:
+  * 5/5 evasive body for six mana.
+  * Sacrifice trigger enables landfall, graveyard recursion, and lands-matter
+    synergies in white or white-based color combinations.
+  * Old-frame Dragon for Dragon tribal collectors and casual flavor builds,
+    and one of very few mono-white Dragons in Magic's history.
+
+Mechanical drawbacks:
+  * Sacrificing a land per attack is a huge tempo loss without recursion.
+  * Six mana is steep for a vanilla-ish flyer.
+  * White is the worst color for ramping or recurring lands on its own, so
+    the synergy upside generally requires splashing green or black.
+  * Comparable six-mana white flyers (Serra Angel costs less; Reya Dawnbringer,
+    Angel of Serenity offer far stronger effects at similar rates).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-----------------------------------------
+Exalted Dragon has effectively no place in Vintage or Legacy -- the formats
+have far better threats at six mana. In Commander, the card is a fringe
+inclusion in a few specific archetypes.
+
+The most reasonable home is a white-based landfall / lands-matter deck that
+splashes additional colors -- for example a Naya or Bant Omnath / Lord
+Windgrace-style shell that happens to include white, or a Selesnya lands deck
+under Titania-adjacent commanders that can play white. In those shells,
+sacrificing a land each attack triggers landfall and feeds Crucible-style
+recursion. Still, even there, the Dragon is competing for slots against
+Avenger of Zendikar, Rampaging Baloths, and Scute Swarm, which all provide
+more raw power per mana.
+
+For casual Dragon tribal decks (The Ur-Dragon, Tiamat) Exalted Dragon is a
+flavorful Reserved List inclusion and a rare mono-white Dragon, but is
+mechanically the weakest dragon in the deck. Reserved List status keeps it
+from reprint, but secondary-market prices are very low because demand is
+minimal.
+
+CONCLUSION
+----------
+Exalted Dragon is a card whose Reserved List status is its most notable
+feature. Mechanically it is a below-rate white flyer with a punishing drawback
+that only specific lands-matter or Dragon-tribal Commander decks can
+profitably accommodate. It is a fun, flavorful piece of old Magic history --
+notable as one of Magic's earliest mono-white Dragons -- that you might play
+once or twice in a casual deck, but it is not a card to seek out for
+competitive or even high-power Commander reasons.
+
+Sources
+-------
+  * Scryfall, Exalted Dragon:
+    https://scryfall.com/search?q=%21%22Exalted+Dragon%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

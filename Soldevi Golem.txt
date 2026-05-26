@@ -1,0 +1,98 @@
+SOLDEVI GOLEM
+=============
+
+CARD DETAILS
+------------
+Name:        Soldevi Golem
+Mana Cost:   {4}
+Type:        Artifact Creature — Golem
+Oracle Text: This creature doesn't untap during your untap step.
+             At the beginning of your upkeep, you may untap target tapped creature an opponent controls. If you do, untap this creature.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Soldevi Golem is a four-mana colorless artifact creature (5/3 in its
+original printing) with an unusual untap clause. It doesn't untap
+during your untap step. Instead, at the beginning of your upkeep,
+you may untap a tapped creature an opponent controls; if you do, you
+untap the Golem.
+
+The cost is paid in opportunity rather than mana -- you have to find
+a tapped creature an opponent controls and willingly hand them back
+their attacker or utility blocker in order to swing with the Golem.
+That makes it a genuinely awkward design: against an opponent with no
+tapped creatures, the Golem stays tapped and effectively offline.
+
+Key strengths:
+  * Aggressive 5/3 body for four mana is above the historical
+    Reserved-List curve and respectable even today.
+  * Colorless, so any deck can run it.
+  * Artifact, so it benefits from artifact-matters effects (Tempered
+    Steel, Affinity payoffs, Metalcraft).
+  * Asymmetric synergy: politically, you can use the upkeep ability
+    to untap a tapped utility creature for a chosen opponent (a
+    mana dork, a tap-ability creature on their side) in exchange
+    for keeping your Golem online -- this can swing alliances at the
+    table.
+
+Mechanical drawbacks:
+  * Untaps only when an opponent has a tapped creature to target;
+    against a board with no tapped opposing creatures, the Golem
+    sits tapped and useless.
+  * Giving an opponent's creature back to them is a real cost --
+    they get a fresh blocker, attacker, or activation.
+  * No evasion or keyword abilities; a 5/3 vanilla on a four-mana
+    artifact body.
+  * Vulnerable to both artifact removal and creature removal.
+  * Untaps only once per upkeep, so the Golem can attack at most
+    every other turn (it enters tapped from the prior combat and
+    needs an opposing tapped creature next upkeep to untap).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Soldevi Golem is heavily outclassed by modern four-mana artifact
+creatures. Wurmcoil Engine (six-mana but enormous value), Solemn
+Simulacrum (three-mana with ETB and death triggers), Phyrexian
+Revoker, Lodestone Golem, Hangarback Walker, and many others provide
+better rate or utility.
+
+The "untap an opposing creature" clause does have a political dimension
+in multiplayer Commander -- you can target a tapped creature belonging
+to a chosen opponent, effectively making a deal: I keep my Golem
+online, you get your attacker back. In niche political builds (Marchesa,
+the Black Rose; Queen Marchesa; Edric, Spymaster of Trest), that small
+political lever has flavor value, but it does not approach the power
+level expected of a Commander inclusion.
+
+In a dedicated Golem tribal deck (Karn, Silver Golem; Bosh, Iron
+Golem), the Golem is a tribal body, but it competes with stronger
+options like Bosh, Steel Hellkite, Triskelion, and Phyrexian Triniform.
+
+The card is best understood as a flavor and collector piece. Reserved
+List status preserves scarcity; play value is modest at best.
+
+CONCLUSION
+----------
+Soldevi Golem is a four-mana colorless 5/3 with a self-locking untap
+clause that depends on opponents having tapped creatures. The
+political-untap mechanic is flavorful but unreliable, and the body is
+generic. A Reserved List flavor pick for Golem tribal or Ice Age
+nostalgia builds rather than a serious Commander contender.
+
+Sources
+-------
+  * Scryfall, Soldevi Golem:
+    https://scryfall.com/search?q=%21%22Soldevi+Golem%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

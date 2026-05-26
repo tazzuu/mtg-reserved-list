@@ -1,0 +1,81 @@
+LAND EQUILIBRIUM
+================
+
+CARD DETAILS
+------------
+Name:        Land Equilibrium
+Mana Cost:   {2}{U}{U}
+Type:        Enchantment
+Oracle Text: If an opponent who controls at least as many lands as you do would put a land onto the battlefield, that player instead puts that land onto the battlefield then sacrifices a land of their choice.
+First Set:   Legends (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Land Equilibrium is a symmetric-looking but in practice deeply asymmetric stax
+piece. Once it resolves, any opponent who is tied with or ahead of you in land
+count cannot grow their mana base -- every land they drop is immediately
+followed by sacrificing a land, leaving them flat. Meanwhile, you (and any
+opponent who has fallen behind) can develop freely until you catch up.
+
+The card rewards landing it early, before opponents have flooded the battle-
+field with lands, and pairs spectacularly with land-ramp effects like Exploration,
+Burgeoning, or Azusa, Lost but Seeking. Each extra land you drop pulls you
+further ahead while keeping opponents pinned at their current count. It also
+combines viciously with mass land destruction (Armageddon, Ravages of War):
+after a wipe, opponents struggle to rebuild while you keep ramping.
+
+Key strengths:
+  * Hard lock on opposing mana development once you have a lead.
+  * Scales across a multiplayer table -- it punishes every opponent at once.
+  * Asymmetric in practice when paired with ramp or land-recursion effects.
+
+Mechanical drawbacks:
+  * {2}{U}{U} is a real cost on a card that does nothing the turn it resolves.
+  * Does nothing against opponents already ahead unless you can wipe lands.
+  * Hated out fast in casual pods -- it visibly stops other players from
+    playing the game.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Land Equilibrium is a real but narrow tool. It is a centerpiece
+of dedicated land-stax decks -- often paired with Strip Mine effects, Crucible
+of Worlds, and mass land destruction -- where pinning opponents at three or
+four lands while you ramp past ten is a legitimate win condition. Decks like
+Sol'kanar or various mono-blue stax shells can lean on it.
+
+Legal alternatives that approximate the effect include Stasis (different angle,
+locks untap), Back to Basics (in heavy nonbasic metas), and Ruination/Blood
+Moon effects. None of them have quite the same "hard cap on land count"
+behavior. As an artifact-free, blue-only effect it is unusually flexible in
+color identity.
+
+That said, the social cost is severe. Many tables consider Land Equilibrium
+roughly equivalent to mass land destruction in how oppressive it feels, and
+it will get archenemy-targeted in casual pods. It is best in pods that have
+opted into a stax meta.
+
+CONCLUSION
+----------
+Land Equilibrium is a powerful, high-ceiling stax enchantment that genuinely
+wins games in dedicated decks. It is legal in Commander and Legacy, but its
+practical use is limited by Reserved List scarcity, price, and the social
+friction of locking opponents out of their mana. For a stax pilot who already
+runs Armageddon and Crucible of Worlds, it slots in naturally; for everyone
+else, there are gentler ways to slow opponents down.
+
+Sources
+-------
+  * Scryfall, Land Equilibrium:
+    https://scryfall.com/search?q=%21%22Land%20Equilibrium%22+s%3Aleg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

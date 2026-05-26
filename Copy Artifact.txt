@@ -1,0 +1,120 @@
+COPY ARTIFACT
+=============
+
+CARD DETAILS
+------------
+Name:        Copy Artifact
+Mana Cost:   {1}{U}
+Type:        Enchantment
+Oracle Text: You may have this enchantment enter as a copy of any artifact on the battlefield, except it's an enchantment in addition to its other types.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Copy Artifact is the prototype for Magic's "copy a permanent" archetype. For
+two mana, you replicate any artifact on the battlefield -- yours or an
+opponent's -- with the unique wrinkle that the resulting copy is *also* an
+enchantment in addition to its copied types. The reading is now standardized
+under the modern copy rules: at the time Copy Artifact enters the battlefield,
+you choose whether to copy an existing artifact; if so, the copy is created and
+gains the enchantment supertype on top of whatever it copied.
+
+What that combination unlocks in modern Magic:
+
+  1. Mana-rock cloning: Copy Mox Diamond, Mana Crypt, Sol Ring, Mana Vault,
+     Mana Drain (no -- Mana Drain isn't an artifact), or any mana-producing
+     artifact. The copy is a permanent artifact that taps for the same mana.
+  2. Toolbox cloning: Copy Sword of Feast and Famine, Skullclamp, Sensei's
+     Divining Top, or any utility artifact you (or an opponent) controls.
+  3. The "enchantment in addition" rider matters: enchantment-removal will hit
+     Copy Artifact (e.g., Disenchant, Naturalize), but Copy Artifact is also
+     immune to some artifact-only protection effects (it cares about
+     enchantment hate).
+
+Modern templating note: under the rules of the late 1990s and early 2000s, the
+card was templated as "as long as Copy Artifact is in play, it is the
+chosen artifact" -- meaning if the original was destroyed, Copy Artifact would
+also fall off. That's no longer how it works. Modern oracle uses the snapshot
+rule of clone effects: Copy Artifact takes a copy of the chosen artifact's
+*printed characteristics* at the moment it ETBs, and it persists independently
+afterward.
+
+Key strengths:
+  * Two-mana clone of a *permanent* artifact in any artifact-heavy meta.
+  * Lets you double down on your own best artifact (Sol Ring, Skullclamp, Sword
+    of Whatever) or steal-the-best-toy from an opponent (theirs stays, yours
+    is also on board).
+  * The enchantment supertype means it can be tutored by Enlightened Tutor
+    in addition to Mystical / Muddle the Mixture style tutors that hit artifacts.
+
+Mechanical drawbacks:
+  * Strict requirement that an artifact already be on the battlefield. Dead card
+    in an artifact-light pod.
+  * Cannot copy tokens (it copies the artifact's *printed* characteristics).
+  * Cannot copy a face-down morph or a manifested card.
+  * Vulnerable to artifact-hate AND enchantment-hate -- twice as many removal
+    options apply to it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Copy Artifact is genuinely playable in the right Commander deck. Direct
+comparisons:
+
+  * Sculpting Steel ({3}, artifact): "Becomes a copy of target artifact." Costs
+    one more mana, doesn't gain enchantment supertype, but doesn't have
+    enchantment hate as a downside.
+  * Phyrexian Metamorph ({3}{U/P}, artifact creature): Copies an artifact or
+    creature, ETBs as 0/0 with the copied stats; the artifact-or-creature
+    flexibility plus Phyrexian mana makes it a more flexible card.
+  * Mirage Mirror ({3}, artifact): Tap to become a copy until end of turn.
+    Repeated use but only temporary.
+  * Spark Double ({1}{U}{U}, creature): Copies creatures and planeswalkers, not
+    artifacts.
+
+Copy Artifact undercuts Sculpting Steel and Phyrexian Metamorph by one mana,
+which is meaningful in cEDH contexts where you're trying to chain artifacts
+quickly. In casual Commander, the format is rife with strong artifact targets
+(Sol Ring on turn one in any deck, Mana Crypt where allowed, signets, etc.) so
+Copy Artifact reliably has a target.
+
+The "enchantment in addition" clause is interesting in a Constellation
+(Theros-block) or "enchantments matter" deck, where the copied artifact also
+triggers Constellation effects. This is a real niche payoff.
+
+Best decks for Copy Artifact:
+  * Mono-blue artifact-heavy lists (Urza, Lord High Artificer; Sai, Master
+    Thopterist; Emry, Lurker of the Loch) where stacking copies of utility
+    artifacts is the deck's primary engine.
+  * Enchantment-tutor decks (Heliod, Sun-Crowned with Sterling Grove / Plea for
+    Guidance available) appreciate that Enlightened Tutor can fetch this.
+  * Memnarch or Karn, Silver Golem control decks that want extra copies of
+    win-con artifacts on the table.
+
+Verdict: Solid Commander role-player; not auto-include, but a real card. Often
+shows up in artifact-tribal lists where mana-rock cloning is meaningful.
+
+CONCLUSION
+----------
+Copy Artifact is one of the most genuinely *playable* Reserved List cards in
+Commander. It is on-rate compared to its legal alternatives, has unique
+deckbuilding flexibility from the enchantment-supertype rider, and rewards
+artifact-heavy strategies. Its Reserved-List status keeps its price up, but
+unlike most of the LEA Reserved List entries, this one would see legitimate
+play in tournament-style Legacy and casual Commander even if it were a $1 card.
+
+Sources
+-------
+  * Scryfall, Copy Artifact (Limited Edition Alpha):
+    https://scryfall.com/search?q=%21%22Copy+Artifact%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,93 @@
+FORMATION
+=========
+
+CARD DETAILS
+------------
+Name:        Formation
+Mana Cost:   {1}{W}
+Type:        Instant
+Oracle Text: Target creature gains banding until end of turn. (Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding a player controls are blocking or being blocked by a creature, that player divides that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.)
+             Draw a card at the beginning of the next turn's upkeep.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Formation is a two-mana white instant that grants banding to a single target
+creature until end of turn, and replaces itself with a card draw at the
+beginning of the next turn's upkeep. Banding is the iconic, complicated
+Magic mechanic from Alpha/Ice Age that allows a player to: (1) declare
+banded attackers as a single block-assignment unit (with up to one
+non-banded creature attached), and (2) when banded creatures are blocking
+or blocked, the controller of those banded creatures divides the opposing
+creature's combat damage.
+
+In practical Commander terms, granting banding to one of your creatures
+either lets it lead a band of other banding creatures or, when defending,
+lets you assign incoming combat damage favorably across a group of blockers.
+Because only one target gets banding per cast, Formation is more limited
+than its older "any number of creatures" wording suggested -- but the new
+delayed-cantrip clause means the spell never costs you a card on net.
+
+Key strengths:
+  * Two-mana instant that effectively cycles itself the next turn (draw a
+    card on the next upkeep), so it is card-neutral even when used purely
+    as a combat trick.
+  * Adds banding to your largest or most strategic creature, enabling
+    favorable damage assignment when banded with allies.
+  * Combo-friendly in decks running other banding creatures -- pairing
+    Formation with even one resident bander lets the pair attack as a band.
+
+Mechanical drawbacks:
+  * Single-target only -- not the mass banding grant the older templating
+    implied.
+  * Banding rules are notoriously complex and most players have to look up
+    the interactions; the spell still slows down combat.
+  * Only relevant in combat with at least one other banding creature to band
+    with, otherwise the effect is a stat-line of no consequence on a lone
+    creature.
+  * The card-draw payoff is delayed to the next upkeep, so Formation does
+    not replace itself in hand until your following turn.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Formation is a pet card in dedicated banding-themed decks (Kongming,
+"Sleeping Tiger"; Sidar Kondo of Jamuraa; Adriana, Captain of the Guard
+variants). It is one of very few instant-speed banding grants in the game,
+and the built-in delayed cantrip means it is essentially free if you wait a
+turn for the draw.
+
+For a casual Commander table, Formation is more often a "this card exists?"
+revelation than a tournament-grade pick. The complexity tax of explaining
+banding to opponents every time you swing makes it a tough sell unless
+everyone already knows the rules.
+
+There is one specific environment where Formation shines: dedicated banding
+tribal decks and Old School / 93-94 format communities, where banding is a
+known and respected mechanic. The single-target restriction does limit its
+upside compared to a hypothetical "mass banding" version, but the cantrip
+makes the loss bearable.
+
+CONCLUSION
+----------
+Formation is a niche but mechanically interesting card: a two-mana instant-
+speed banding grant on a single creature, with a delayed cantrip attached.
+In a dedicated banding deck it is a real combat-math tool that pays for
+itself. Outside that, it's a flavor or pet pick. Reserved List keeps it
+scarce.
+
+Sources
+-------
+  * Scryfall, Formation:
+    https://scryfall.com/search?q=%21%22Formation%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

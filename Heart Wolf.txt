@@ -1,0 +1,103 @@
+HEART WOLF
+==========
+
+CARD DETAILS
+------------
+Name:        Heart Wolf
+Mana Cost:   {3}{R}
+Type:        Creature — Wolf
+Oracle Text: First strike
+             {T}: Target Dwarf creature gets +2/+0 and gains first strike until end of turn. When that creature leaves the battlefield this turn, sacrifice this creature. Activate only during combat.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Heart Wolf is a four-mana first-striking Wolf with a tap-activated combat
+trick that buffs a Dwarf and binds Heart Wolf's fate to that Dwarf for the
+rest of the turn. The activation grants the target Dwarf +2/+0 and first
+strike until end of turn -- a meaningful combat boost on its own. The
+catch is the delayed trigger: if the empowered Dwarf leaves the battlefield
+that turn, Heart Wolf is sacrificed in response. The activation is also
+restricted to combat (a "combat-only" activation window), narrowing the
+trick to actual fights.
+
+The card is a "loaner sword for Dwarves" -- Heart Wolf risks itself to make
+a Dwarf bigger and more dangerous in combat. If the Dwarf survives the
+turn, Heart Wolf survives too. If the Dwarf dies (combat damage, removal,
+sacrifice), Heart Wolf dies along with it. This is a notable departure
+from the older Homelands templating, which destroyed the Dwarf at end of
+turn -- under modern oracle, the Dwarf gets to keep living if it survives
+combat, and Heart Wolf is the one on the chopping block.
+
+In a Dwarf tribal context, the +2/+0 first strike on a key Dwarf attacker
+is a real combat trick, especially during attack phases against larger
+defenders. The combat-only restriction prevents using the buff on
+defenders pre-combat as well as setting up sacrifice triggers at sorcery
+speed.
+
+Key strengths:
+  * Built-in first strike on Heart Wolf itself.
+  * +2/+0 and first strike on a target Dwarf is a meaningful combat boost.
+  * Repeatable buff (tap once per combat).
+  * If the buffed Dwarf survives combat, Heart Wolf survives too -- under
+    modern oracle, the death is conditional, not automatic.
+
+Mechanical drawbacks:
+  * If the buffed Dwarf dies in combat or to removal, Heart Wolf is
+    sacrificed -- a real two-for-one risk.
+  * Activation is combat-only, so you can't use it to set up out-of-combat
+    sacrifice triggers.
+  * Only buffs Dwarves -- requires Dwarf tribal commitment.
+  * Four mana for a 2/2 first strike Wolf is poor rate as a standalone
+    creature.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Heart Wolf has a unique niche in Dwarf tribal Commander, particularly in
+Magda, Brazen Outlaw lists. The +2/+0 first strike on a Magda or another
+key Dwarf attacker can push commander damage through, and the
+"sacrifice Heart Wolf if the Dwarf leaves" clause provides a soft self-
+sacrifice trigger for Magda's Treasure-on-tap engine (Heart Wolf tapping
+isn't itself a Treasure trigger, but a sacrificed Wolf can feed downstream
+death triggers). Depala, Pilot Exemplar lists can also lean on the buff
+to push damage with Dwarves and Vehicles.
+
+The combat-only activation is a real limiter. It means Heart Wolf is
+strictly a combat-trick tool, not a way to fish creatures into a sacrifice
+outlet at instant speed off-combat. In a Magda deck, the most natural use
+is during your own attack step to push a Dwarf through a blocker, or
+during opposing combat to give a Dwarf defender first strike and an extra
+point of power.
+
+In any non-Dwarf deck, Heart Wolf is just a 2/2 first strike for four
+mana, which is well below the Commander curve. The combination of self-
+first-strike, repeatable Dwarf buff, and conditional self-sacrifice makes
+it a flavorful and defensible Dwarf tribal piece. Reserved List status
+preserves its unique combination.
+
+CONCLUSION
+----------
+Heart Wolf is one of the more interesting Homelands designs under modern
+oracle: a small first-strike body that doubles as a combat-only Dwarf buff
+with a conditional self-sacrifice rider. A defensible inclusion in
+dedicated Dwarf Commander decks (Magda, Depala) and a flavor pick anywhere
+else. The "combat only" and "sacrifice yourself if your target dies"
+clauses keep it from being broken; the unique tribal interaction keeps it
+interesting.
+
+Sources
+-------
+  * Scryfall, Heart Wolf:
+    https://scryfall.com/search?q=%21%22Heart%20Wolf%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

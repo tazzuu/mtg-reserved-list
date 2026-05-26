@@ -1,0 +1,91 @@
+BRAINGEYSER
+===========
+
+CARD DETAILS
+------------
+Name:        Braingeyser
+Mana Cost:   {X}{U}{U}
+Type:        Sorcery
+Oracle Text: Target player draws X cards.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Braingeyser is the prototype of the "X-cost draw spell," a category that became
+one of the most enduring archetypes in blue Magic. For two blue mana plus
+however much you want to invest in X, target player draws X cards. The classic
+play pattern is to ramp into a turn where you can spend 7-10 mana to draw 5-8
+cards, but Braingeyser is more flexible than later versions because:
+
+  1. It targets "target player," not "you." That makes it usable as a forced
+     mill (deck-out) effect against a single opponent in late-game stalemates,
+     or as a politics tool (give the player on your right four cards to keep
+     them friendly).
+  2. {U}{U} in the cost means it only takes two specific blue sources, no extra
+     hoops; compare to Stroke of Genius ({X}{2}{U}) which costs an extra
+     colorless but does the same thing.
+
+Key strengths:
+  * Scales to arbitrary card draw given enough mana.
+  * "Target player" enables milling and political plays.
+  * Sorcery speed is the main rate restriction, but in Commander this matters
+    less than in tighter formats.
+
+Mechanical drawbacks:
+  * Sorcery speed: cannot be held up as a flash threat.
+  * Five-color identity is mono-blue, so any blue deck can run it.
+  * Strictly worse than Blue Sun's Zenith ({X}{U}{U}, instant, shuffles itself
+    back into library) for repeated use.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Braingeyser is playable but eclipsed. Direct comparisons among legal,
+Commander-format X-cost draw spells:
+
+  * Stroke of Genius ({X}{2}{U}, instant): One more mana, instant speed. Often
+    preferable for the surprise factor.
+  * Blue Sun's Zenith ({X}{U}{U}, instant): Same cost in colored pips, but
+    instant and shuffles itself back into the deck on resolution -- a much
+    higher ceiling in long Commander games. Generally considered strictly
+    better than Braingeyser.
+  * Pull from Tomorrow ({X}{2}{U}, instant): Instant speed but you discard 1.
+    Usually preferred over Braingeyser in 99-card decks.
+  * Mind Spring ({X}{2}{U}, sorcery): One extra generic mana for the same
+    effect on "you," not "target player." Eight-edition reprintable.
+
+Where Braingeyser still has a niche:
+  * Mill / deck-out builds: "Target player" enables Braingeyser-for-30 to force
+    a single opponent to draw out of an empty library, which Blue Sun's Zenith
+    can also do but Mind Spring cannot.
+  * Politics: feeding an opponent two cards while you draw five is the kind of
+    "deal" maneuver that occasionally pays off in casual multiplayer.
+
+Verdict: Playable in casual Commander, especially in mill or politics-themed
+decks, but never the first-pick X-draw spell in a 99-card deck. Blue Sun's
+Zenith is the gold standard; Braingeyser is one rank below it.
+
+CONCLUSION
+----------
+Braingeyser is a fine but outclassed Reserved List card. It does a real thing,
+it does it on-curve, and it has a useful "target player" wrinkle, but Blue Sun's
+Zenith is the same effect with strict upside (instant speed, recursive). It is
+not banworthy, not format-warping, and not worth its Reserved-List price
+premium for competitive play. Strictly a flavor / collection / nostalgia
+include for most Commander tables.
+
+Sources
+-------
+  * Scryfall, Braingeyser (Unlimited):
+    https://scryfall.com/search?q=%21%22Braingeyser%22+s%3A2ed
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

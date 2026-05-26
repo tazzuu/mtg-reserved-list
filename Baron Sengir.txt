@@ -1,0 +1,93 @@
+BARON SENGIR
+============
+
+CARD DETAILS
+------------
+Name:        Baron Sengir
+Mana Cost:   {5}{B}{B}{B}
+Type:        Legendary Creature — Vampire Noble
+Oracle Text: Flying
+             Whenever a creature dealt damage by Baron Sengir this turn dies, put a +2/+2 counter on Baron Sengir.
+             {T}: Regenerate another target Vampire.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Baron Sengir is the eight-mana ({5}{B}{B}{B}) flagship Vampire legend of
+Homelands. The body is 5/5 with flying -- respectable but not aggressive
+for eight mana. He has two abilities: a triggered grow-on-kill ability
+that puts a +2/+2 counter on him whenever a creature he dealt damage to
+that turn dies, and an activated tap ability that regenerates another
+target Vampire. Note that the regeneration targets OTHER Vampires, not
+the Baron himself.
+
+The grow trigger is unusual because it does not just check combat damage
+-- it checks any creature dealt damage by Baron Sengir, including non-
+combat damage if granted by an ability (Lure-style effects, etc.). The
+trigger is also "this turn," so if Baron deals damage to a creature, the
+creature lives, and is later killed via another source the same turn, he
+still grows. Each trigger gives a full +2/+2 counter, so a single kill
+turn turns him into a 7/7 flyer.
+
+Key strengths:
+  * Flying, 5/5 base body that quickly becomes 7/7, 9/9, or larger with
+    +2/+2 counters from combat kills.
+  * Counters are +2/+2 (not +1/+1), so even one trigger meaningfully
+    scales him.
+  * Acts as a tribal regeneration anchor for the Vampires on your team.
+  * Legendary, mono-black -- viable as a Vampire tribal commander.
+
+Mechanical drawbacks:
+  * Eight mana is very slow even by Commander standards.
+  * Cannot regenerate himself -- the ability targets "another" Vampire,
+    so his own survival depends on other protection.
+  * Regeneration doesn't help against exile (Swords to Plowshares, Path
+    to Exile, Anguished Unmaking).
+  * Trigger only fires if a creature he damaged dies; opponents with
+    untapped removal or instant-speed blink can play around it by saving
+    their damaged creature.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Baron Sengir is one of the most playable Homelands cards in modern
+Commander, primarily as a budget mono-black Vampire commander. He
+competes with Edgar Markov (Mardu, dramatically more powerful), Olivia
+Voldaren, Sorin Markov, and Anje Falkenrath. Against those names he is
+undertuned, but he remains the only mono-black flying Vampire legend
+with built-in tribal regeneration support, which is a unique niche.
+
+Build around the +2/+2 trigger and the tribal regen: deathtouch Vampires
+like Vampire Nighthawk become repeatable kill engines (deathtouch makes
+any combat damage lethal, triggering the grow), while Stromkirk Captain
+and Vampire Nocturnus build a wide threat base that benefits from
+Sengir's regeneration during sweepers. Equipment that grants double
+strike, deathtouch, or trample on Sengir himself dramatically accelerates
+his growth. He is a famous "Reserved List legendary" inclusion, which
+adds collector pull alongside playability. He is not a competitive
+commander, but he is a real one.
+
+CONCLUSION
+----------
+Baron Sengir is the standout Homelands legend and the strongest argument
+for the set's modern relevance. He is too slow and too expensive to
+dominate, but he is a legitimate budget Vampire commander whose +2/+2
+grow trigger and tribal regeneration support a coherent, if mid-tier,
+gameplan. Among Reserved List Homelands cards, he carries by far the
+most actual deckbuilding value.
+
+Sources
+-------
+  * Scryfall, Baron Sengir:
+    https://scryfall.com/search?q=%21%22Baron%20Sengir%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,93 @@
+ANCESTRAL KNOWLEDGE
+===================
+
+CARD DETAILS
+------------
+Name:        Ancestral Knowledge
+Mana Cost:   {1}{U}
+Type:        Enchantment
+Oracle Text: Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             When this enchantment enters, look at the top ten cards of your library, then exile any number of them and put the rest back on top of your library in any order.
+             When this enchantment leaves the battlefield, shuffle your library.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ancestral Knowledge is a two-mana library-sculpting enchantment. On entry
+you look at the top ten cards, exile any number of them, and stack the
+rest on top of your library in any order. That is a very deep dig that
+both removes unwanted cards from your deck and arranges the next several
+draws exactly how you want them.
+
+The catch is the maintenance cost. Cumulative upkeep {1} means you pay
+{1} for each age counter on it on each of your upkeeps -- so {1} on the
+first upkeep, {2} on the second, {3} on the third, escalating until you
+choose not to pay and sacrifice it. The "leaves the battlefield, shuffle
+your library" rider triggers on that sacrifice and undoes the careful
+stack you set up on entry. To get value, you either need to draw through
+the stack quickly while the enchantment is still in play, or you need a
+way to put the relevant cards into hand or play before the shuffle fires.
+
+Key strengths:
+  * Two-mana enchantment is a cheap entry point for a ten-deep look.
+  * Exile clause lets you remove cards from your deck entirely -- useful
+    for thinning out duds or removing combo pieces an opponent might
+    Thoughtseize away later.
+  * Sculpts the top of your library: useful for setting up Sensei's
+    Divining Top loops, Brainstorm, Scroll Rack, or top-of-deck triggers
+    like Aminatou the Fateshifter.
+
+Mechanical drawbacks:
+  * Cumulative upkeep is paid in mana, not self-mill, so it competes with
+    other plays each turn.
+  * "When this enchantment leaves the battlefield, shuffle your library"
+    means letting it die undoes your sequencing work.
+  * The on-entry trigger is the only one that re-sculpts; flickering
+    Ancestral Knowledge does not give a second free look unless you
+    actually keep it on the battlefield to pay upkeep.
+  * No card actually goes to hand -- this is a setup tool, not a tutor.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Ancestral Knowledge's natural home is a blue top-of-library matters
+Commander deck. Aminatou the Fateshifter, Yusri Fortune's Flame, Jhoira of
+the Ghitu (suspend setup), or any list running Sensei's Divining Top,
+Scroll Rack, or Mystic Forge can leverage the on-entry sculpting heavily.
+The exile clause is genuinely useful in 100-card singleton: you can dig
+ten cards and trim out the dead ones rather than burying them.
+
+In a non-graveyard, non-topdeck-matters deck the rate is weaker. Two mana
+for "look at ten, stack and exile, then start paying escalating upkeep"
+asks more sequencing work than just casting Brainstorm, Ponder, or
+Preordain for a smaller but cheaper look. The shuffle-on-leave trigger
+also means careless removal -- or your own choice to stop paying upkeep
+-- erases the setup.
+
+In cEDH it sees no play. Two-mana sorcery-speed setup enchantments with
+cumulative upkeep are several power levels below the bar set by Mystical
+Tutor, Vampiric Tutor, Imperial Seal, or Demonic Consultation.
+
+CONCLUSION
+----------
+Ancestral Knowledge is a legitimately interesting library-sculpting
+enchantment, best in decks that explicitly care about the top of the
+library. Outside of those shells, more efficient blue card-selection
+options crowd it out. A flavorful Reserved List inclusion for the right
+list, not a generic staple.
+
+Sources
+-------
+  * Scryfall, Ancestral Knowledge:
+    https://scryfall.com/search?q=%21%22Ancestral+Knowledge%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

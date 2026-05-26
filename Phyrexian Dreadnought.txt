@@ -1,0 +1,82 @@
+PHYREXIAN DREADNOUGHT
+=====================
+
+CARD DETAILS
+------------
+Name:        Phyrexian Dreadnought
+Mana Cost:   {1}
+Type:        Artifact Creature — Phyrexian Dreadnought
+Oracle Text: Trample
+             When this creature enters, sacrifice it unless you sacrifice any number of creatures with total power 12 or greater.
+First Set:   Mirage (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Phyrexian Dreadnought is one of Mirage's most infamous cards: a 12/12 trampler
+for a single colorless mana, with an enter-the-battlefield "tax" requiring you
+to sacrifice creatures totaling at least 12 power or lose the Dreadnought. On
+its face, the trigger is prohibitive in a fair game; in practice, players have
+spent thirty years finding ways to dodge or exploit it.
+
+The classic interaction is "Stiflenought": cast the Dreadnought, then Stifle
+or Trickbind the sacrifice trigger, keeping a 12/12 trampler in play for
+{1} plus the Stifle. Similar tricks include Disrupting Shoal, Illusionary
+Mask (in older formats), Vision Charm phasing, and various "if a permanent
+would leave, instead..." replacement effects. In Commander, Sundial of the
+Infinite during the upkeep before the trigger resolves used to be a trick, and
+modern stack-removal effects like Tale's End cleanly preserve the body.
+
+Key strengths:
+  * 12/12 trample for one mana -- the best stats-per-mana body ever printed.
+  * Wide range of well-known combo enablers across formats.
+  * Colorless, so any deck can run it.
+
+Mechanical drawbacks:
+  * Without a trick to remove the sacrifice clause, the card does nothing.
+  * Stifle effects are narrow cards outside of dedicated shells.
+  * Vulnerable to removal once it sticks; not protected by hexproof or
+    indestructible on its own.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In Commander, Phyrexian Dreadnought has a real niche as a combo enabler in
+decks that abuse Stifle effects, copy effects, or sacrifice payoffs. With
+Tale's End, Disallow, or Trickbind in hand, a turn-one or turn-two 12/12
+trampler can pressure life totals and serve as commander damage outlet for
+voltron strategies. Decks like Sygg, River Cutthroat, Yuriko, the Tiger's
+Shadow (as a cheap unblockable threat target, though it lacks evasion outside
+trample), or any blue-based voltron list can build around it.
+
+It is also legal as a sacrifice fodder: in decks that want a high-power
+creature to sacrifice to effects like Greater Gargadon, Birthing Pod, or to
+fuel Phyrexian Altar, even resolving and dying gives access to a 12-power body
+for an instant in the graveyard for reanimator follow-ups.
+
+Pricing is the main barrier; original Mirage copies command Reserved-List
+premiums, and there is no Commander-legal functional reprint.
+
+CONCLUSION
+----------
+Phyrexian Dreadnought is the rare Reserved List card with genuine competitive
+relevance. As a one-mana 12/12, it is a centerpiece of Stiflenought-style
+strategies in Legacy and a flavorful combo include in Commander decks running
+counterspell or replacement-effect trickery. Without the dodge, it is a
+build-around card that does nothing; with the dodge, it is one of the most
+efficient threats in the game.
+
+Sources
+-------
+  * Scryfall, Phyrexian Dreadnought:
+    https://scryfall.com/search?q=%21%22Phyrexian+Dreadnought%22+s%3Amir
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

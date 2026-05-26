@@ -1,0 +1,112 @@
+MIND OVER MATTER
+================
+
+CARD DETAILS
+------------
+Name:        Mind Over Matter
+Mana Cost:   {2}{U}{U}{U}{U}
+Type:        Enchantment
+Oracle Text: Discard a card: You may tap or untap target artifact, creature, or land.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mind Over Matter is a six-mana (heavy-blue, {2}{U}{U}{U}{U}) enchantment whose
+activated ability discards a card to either tap OR untap a single target
+artifact, creature, or land. The activation has no mana cost -- only the card
+discard -- so it can be activated as often as you have cards in hand. Note
+this ability is symmetric in two important ways: it can target ANY player's
+permanent, and it can be used either offensively (tapping an opponent's
+blocker or mana source) or defensively/comboically (untapping your own
+permanent).
+
+The card's defining feature is combo potential. Pairing Mind Over Matter
+with Temple Bell (or any other "draws a card and taps" engine) produces an
+arbitrarily large number of card draws and untaps: tap Temple Bell to make
+each player draw, then discard a card to untap Temple Bell, repeat. Because
+Mind Over Matter targets one permanent per activation, the classic "untap
+all your lands at once" line no longer applies -- you must activate
+multiple times to untap several permanents, and each activation costs a
+card. That makes the combo line dependent on a draw engine that nets you
+cards faster than you discard.
+
+Even outside the combo, Mind Over Matter functions as a repeatable, flexible
+tap effect: it can lock down a single problem permanent each turn (a key
+mana rock, a defender, a commander) by tapping it on the upkeep and then
+again when it would untap, although it cannot keep something tapped past
+the controller's untap step on its own. As a discard outlet, every
+activation feeds madness, reanimator, and delirium strategies.
+
+Key strengths:
+  * No-mana activation cost (only a card) makes the ability spammable
+    when paired with any draw engine.
+  * Tap-OR-untap flexibility: offense and defense in one card.
+  * Combos with Temple Bell (and similar "everyone draws" engines that
+    tap) for arbitrarily large draw / untap loops in mono-blue.
+  * Doubles as a repeatable discard outlet for madness, reanimator, and
+    delirium shells.
+
+Mechanical drawbacks:
+  * Six mana with quadruple-blue is a steep, mono-blue-only cost.
+  * Single-target -- untapping multiple permanents requires multiple
+    discards, so net resource gain depends on a strong draw engine.
+  * Vulnerable to enchantment removal before the combo turn.
+  * Discarding a card per activation is real card loss outside combo
+    or graveyard-payoff lines.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mind Over Matter is a powerful Commander combo piece in blue-heavy shells
+that can both reliably reach six mana and produce a steady stream of card
+draw. The flagship combo is Mind Over Matter + Temple Bell: tap the Bell,
+each player draws a card, discard a card to untap the Bell, repeat. Each
+loop draws you (and your opponents) a card, so you only break even on
+cards but you can draw your entire library, after which Laboratory
+Maniac, Thassa's Oracle, or Jace, Wielder of Mysteries closes the game.
+Crucially, every other player also draws their library, so the kill must
+include a "win on empty library" effect or you risk decking yourself
+without a payoff.
+
+Outside the explicit combo, Mind Over Matter is a strong value
+enchantment in any blue deck that draws a lot of cards. Decks with
+Consecrated Sphinx, Rhystic Study, or Mystic Remora can convert extra
+draws into tapping or untapping a permanent each turn -- locking a
+mana rock, repeatedly untapping a key creature for activation chains,
+or filling the graveyard.
+
+In cEDH, Mind Over Matter is generally too slow and too mana-intensive
+(six mana, quadruple blue) to compete with cheaper two-card combos like
+Thassa's Oracle + Demonic Consultation or Dramatic Reversal + Isochron
+Scepter. At high-power and mid-power Commander tables, however, it
+remains a classic, well-recognized win condition.
+
+Reserved List status and Temple Bell synergy keep demand moderate; the
+card typically sits in the $30-$60 range.
+
+CONCLUSION
+----------
+Mind Over Matter is a premier blue combo enchantment and a hallmark
+Reserved List Commander card. The Temple Bell loop alone justifies its
+inclusion in any blue deck that can support a six-mana, mono-blue-
+intensive enchantment, and its flexibility as a tap-or-untap effect
+makes it useful even when not comboing. For high-power Commander it
+remains a defining card; for casual tables it is a powerful, well-
+recognized win condition. Reserved List status guarantees no functional
+reprint, but the card remains accessible at moderate prices.
+
+Sources
+-------
+  * Scryfall, Mind Over Matter:
+    https://scryfall.com/search?q=%21%22Mind+Over+Matter%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

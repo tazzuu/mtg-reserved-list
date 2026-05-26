@@ -1,0 +1,85 @@
+ALI FROM CAIRO
+==============
+
+CARD DETAILS
+------------
+Name:        Ali from Cairo
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Human
+Oracle Text: Damage that would reduce your life total to less than 1 reduces it to 1 instead.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Ali from Cairo is a 0/1 creature for four mana with double-red in its cost,
+whose body is essentially irrelevant; the whole card is the static "you
+cannot lose to damage" effect.
+While Ali is on the battlefield, no damage source -- combat, burn, life-loss
+triggers from damage, infect-style damage from older rules, etc. -- can bring
+your life total below 1. He effectively makes you immune to lethal damage.
+
+The crucial limitation is the word "damage." Ali does NOT stop life loss from
+non-damage sources: pay-life costs (Phyrexian mana, fetch lands, Bitterblossom
+upkeep), drain effects worded as "lose life" (Blood Artist, Zulaport Cutthroat),
+mill into Thassa's Oracle, commander damage as a separate state-based action,
+or Door to Nothingness-style "you lose the game" effects. He also obviously
+falls to any creature removal -- Lightning Bolt, Swords to Plowshares, Doom
+Blade -- so a 0/1 body for four mana with no protection is fragile.
+
+Key strengths:
+  * Hard shutoff against burn decks, Ball Lightning-style finishers, and any
+    pure-damage win condition.
+  * Stacks well with lifegain and other prevention effects.
+  * Iconic flavor as the "carpet-flying" hero.
+
+Mechanical drawbacks:
+  * 0/1 body for {2}{R}{R} dies to literally any removal, and the double-red
+    requirement locks it to dedicated red decks.
+  * Doesn't stop "lose life" effects, only damage.
+  * Doesn't stop commander damage as a separate 21-damage check (the player
+    still loses to 21 commander damage regardless of life total -- and Ali
+    only stops the damage from dropping life to 0, not the commander damage
+    state-based rule).
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In modern Commander, Ali from Cairo is a curiosity rather than a serious card.
+The strict damage-prevention shell is largely obsolete: most Commander losses
+come from commander damage, infect/toxic, mill, or "you lose the game"
+triggers, none of which Ali interacts with cleanly. A four-mana 0/1 with no
+evasion and no protection has poor rate, and decks that want this kind of
+effect have stronger options -- Worship (no damage can reduce your life total
+below 1 as long as you control a creature), Platinum Angel (you can't lose
+the game and your opponents can't win), Phyrexian Unlife, or Solitary
+Confinement.
+
+The card sees occasional inclusion in mono-red lifegain or "stay alive"
+themed Commander decks for flavor, and in Arabian-Nights-themed tribal builds.
+It is not a competitive choice. Price-wise, as a Reserved List Arabian Nights
+rare it sits in the low-to-mid three figures for played copies, well above
+its mechanical value.
+
+CONCLUSION
+----------
+Ali from Cairo is a flavorful, historically significant Reserved List card
+whose effect is genuinely strong against pure-damage strategies but
+narrowly applicable in modern Commander. Worship and Platinum Angel do the
+same job better at comparable mana cost and with more relevant text.
+Recommended only for flavor builds or Arabian-Nights tribute decks.
+
+Sources
+-------
+  * Scryfall, Ali from Cairo:
+    https://scryfall.com/search?q=%21%22Ali+from+Cairo%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

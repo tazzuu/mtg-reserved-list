@@ -1,0 +1,85 @@
+LAND CAP
+========
+
+CARD DETAILS
+------------
+Name:        Land Cap
+Mana Cost:   --
+Type:        Land
+Oracle Text: This land doesn't untap during your untap step if it has a depletion counter on it.
+             At the beginning of your upkeep, remove a depletion counter from this land.
+             {T}: Add {W} or {U}. Put a depletion counter on this land.
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Land Cap is one of the Ice Age "depletion land" cycle (Land Cap, Lava
+Tubes, River Delta, Timberline Ridge, Veldt) -- five dual lands that
+tap for one of two colors but enforce a rest cycle via depletion
+counters. The current oracle wording works like this: tap to add {W}
+or {U} and put a depletion counter on the land; the land does not
+untap during your untap step while a counter is on it; at the
+beginning of your upkeep, remove one depletion counter. The net effect
+is "tap on turn N, skip turn N+1's untap, recover and tap again on
+turn N+2."
+
+The cycle represents an early attempt at dual-color mana fixing in
+Magic. Unlike the Alpha original duals, depletion lands enter untapped
+on their first appearance but produce mana only on every other turn
+thereafter.
+
+Key strengths:
+  * Two-color mana fixing in a single land slot.
+  * In Ice Age era, one of the few options for fixing Azorius mana.
+  * Enters untapped on the turn it's played, so the first tap is
+    immediate.
+  * Reserved List collectible status.
+
+Mechanical drawbacks:
+  * Only produces mana every other turn -- effectively half a land's
+    worth of mana output across the game.
+  * Massively outclassed by every modern dual land cycle: shock lands,
+    pain lands, fast lands, check lands, fetch lands, original duals.
+  * No basic land type, so it doesn't synergize with fetch lands or
+    basic-search effects.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Land Cap is essentially unplayable in modern Commander. Two-color WU
+fixing has dozens of vastly superior options: Tundra (original dual),
+Hallowed Fountain (shock), Adarkar Wastes (pain), Seachrome Coast (fast),
+Glacial Fortress (check), Prairie Stream (Battle), Port Town, Mystic Gate,
+Celestial Colonnade (man-land), and any number of fetches. Even
+Azorius Chancery (Ravnica bounce land) provides more sustained value.
+
+The depletion counter mechanic also limits utility in any deck that
+wants sustained per-turn mana, since the land sits idle every other
+turn. Cards that untap lands (e.g. Voyaging Satyr, Argothian Elder)
+can mitigate the off-turn, but at that point a normal dual is simpler.
+
+Reserved List status keeps Land Cap commanding a small premium among
+collectors, especially in Foil or pristine condition. As a playable
+Commander land, it has no real home.
+
+CONCLUSION
+----------
+Land Cap is a Reserved List collector's piece with no meaningful Commander
+play value. The depletion-land cycle has been comprehensively replaced by
+every subsequent dual land cycle. Keep it in the binder; don't sleeve it.
+
+Sources
+-------
+  * Scryfall, Land Cap:
+    https://scryfall.com/search?q=%21%22Land+Cap%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

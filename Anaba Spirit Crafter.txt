@@ -1,0 +1,81 @@
+ANABA SPIRIT CRAFTER
+====================
+
+CARD DETAILS
+------------
+Name:        Anaba Spirit Crafter
+Mana Cost:   {2}{R}{R}
+Type:        Creature — Minotaur Shaman
+Oracle Text: Minotaur creatures get +1/+0.
+First Set:   Homelands (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Anaba Spirit Crafter is a 1/3 Minotaur Shaman that hands out a static +1/+0
+anthem to every Minotaur on the battlefield, INCLUDING itself. The Crafter
+effectively swings as a 2/3 once it loses summoning sickness, and every
+other Minotaur in play gets +1/+0 as well. As a static effect it works the
+turn it enters (the anthem applies immediately even though the Crafter is
+summoning-sick). For a tribal lord it is unusually durable thanks to a
+three-toughness body, but the rate -- four mana, double-red, for a 2/3 with
+an anthem -- is still well below modern standards.
+
+This is the playable Minotaur lord of the Homelands cycle. Unlike Anaba
+Ancestor, the buff is permanent while the Crafter is in play, and it
+requires no activation. Stacked with other lords, it forms part of the
+only legitimate red Minotaur tribal payoff plan in older formats.
+
+Key strengths:
+  * Static, no-cost anthem -- no tap, no mana, just put it down.
+  * Buffs itself ("Minotaur creatures get +1/+0," not "other Minotaur
+    creatures"), so a lone Crafter still attacks as a 2/3.
+  * Three toughness blanks Lightning Bolt, Galvanic Blast, and most red removal
+    of the era.
+  * Stacks multiplicatively with other Minotaur lords (Didgeridoo can chain
+    these into play).
+
+Mechanical drawbacks:
+  * Four mana with double-red for a 2/3 anthem-on-a-stick is a poor rate
+    compared to Lord of Atlantis or other earlier two- and three-mana lords.
+  * Only buffs power, not toughness, so it does not save your team from
+    sweepers or pinger damage.
+  * Double-red color requirement locks it to mono-red or red-heavy shells.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+For a Neheb, the Worthy or Neheb, the Eternal commander, Anaba Spirit Crafter
+is a perfectly defensible inclusion. Minotaur tribal in Commander is a thin
+strategy, and the format rewards stacking every available lord. Kragma
+Warcaller, Rageblood Shaman, Ragemonger, Didgeridoo, and the Anaba Spirit
+Crafter together produce a respectable anthem stack. Among those, Rageblood
+Shaman (+1/+1 and trample) is strictly more powerful, but the Crafter is the
+second-best red-only Minotaur lord ever printed.
+
+In a casual setting it slots in cleanly. In any kind of optimized pod, it
+falls off in favor of more efficient generic anthems and tribal payoffs.
+Reserved List status keeps it from being reprinted, but copies are nearly free
+on the secondary market.
+
+CONCLUSION
+----------
+Anaba Spirit Crafter is the best of the three Anaba cards from Homelands and
+the only one with a real home in modern play -- specifically, in dedicated
+Minotaur tribal Commander decks. It is a flavor-and-redundancy lord, not a
+powerhouse, but it does its job at no upkeep cost.
+
+Sources
+-------
+  * Scryfall, Anaba Spirit Crafter:
+    https://scryfall.com/search?q=%21%22Anaba%20Spirit%20Crafter%22+s%3Ahml
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

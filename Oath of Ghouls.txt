@@ -1,0 +1,105 @@
+OATH OF GHOULS
+==============
+
+CARD DETAILS
+------------
+Name:        Oath of Ghouls
+Mana Cost:   {1}{B}
+Type:        Enchantment
+Oracle Text: At the beginning of each player's upkeep, that player chooses target player whose graveyard has fewer creature cards in it than their graveyard does and is their opponent. The first player may return a creature card from their graveyard to their hand.
+First Set:   Exodus (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Oath of Ghouls is one of the five "Oath" cycle enchantments from Exodus. Each
+upkeep, the active player chooses an opponent whose graveyard contains fewer
+creature cards than their own. If such an opponent exists, the active player
+may then return a creature card from their own graveyard to their hand. The
+trigger is per-upkeep, applies to every player including the controller, and
+is a "may" effect for the active player.
+
+Under this oracle, the asymmetry is inverted from what the cycle's "catch-up"
+flavor implies: you only get to recur if you have MORE creature cards in
+your graveyard than at least one opponent. A player who has aggressively
+filled their graveyard -- through self-mill, dredge, sacrifice outlets, or
+just having creatures die -- is rewarded with steady recursion, while a
+player with an empty graveyard (or who is tied with all opponents) gets
+nothing.
+
+In multiplayer Commander, only one opponent needs to have a smaller creature
+graveyard than yours for the trigger to fire. That is a very easy condition
+to meet once any creatures have died. Dedicated graveyard or self-mill
+builds (Stinkweed Imp, Hermit Druid, Buried Alive, Stitcher's Supplier,
+Satyr Wayfinder, Mesmeric Orb) trivially keep the controller's graveyard
+ahead of at least one opponent's at all times, turning Oath of Ghouls into
+a reliable per-turn recursion engine.
+
+Key strengths:
+  * Two-mana recurring recursion effect on a permanent.
+  * Returns to hand rather than the battlefield, so it works with cast
+    triggers, dies-triggers used later, or any "from your hand" payoffs.
+  * Easy to satisfy in any deck that puts creatures into the graveyard,
+    since you only need to be ahead of one opponent.
+  * "May" clause means you can decline if recursion is a tempo loss.
+
+Mechanical drawbacks:
+  * Symmetric trigger -- opponents can also recur on their upkeeps if their
+    graveyards exceed at least one player's.
+  * Slow -- one creature per upkeep is incremental, not immediate.
+  * If all opponents tie or exceed your creature count, you skip your own
+    trigger.
+  * Vulnerable to enchantment removal.
+  * Requires creatures in your graveyard to be useful; an empty bin makes
+    Oath of Ghouls a blank.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Oath of Ghouls is more playable than the Oath cycle's "catch-up" reputation
+suggests. Because the controller benefits when their graveyard is the
+fullest, the card slots naturally into graveyard-stacking strategies in
+mono-black, Golgari, and Sultai. Meren of Clan Nel Toth, Muldrotha the
+Gravetide, Karador, The Gitrog Monster, and similar shells routinely keep
+their graveyards stocked, satisfying the condition almost every turn.
+
+Compared to other recursion staples -- Phyrexian Reclamation (one-mana
+per-use activation, instant speed, no condition), Volrath's Stronghold
+(land-based recursion to top of library), Eternal Witness (one-shot but
+flexible), Sun Titan (battlefield recursion of permanents) -- Oath of
+Ghouls trades flexibility for cost. Two mana once, then free recurrence
+each upkeep, is a strong rate IF the deck reliably triggers it.
+
+The card is still strictly worse than Oath of Druids in raw power, since
+Druids puts creatures directly onto the battlefield while Ghouls returns
+them to hand. But within its niche, Ghouls is a respectable Commander
+engine for graveyard decks willing to embrace the symmetry.
+
+Reserved List status preserves the card from reprint, but demand is
+moderate-to-low. Prices are typically in the single digits to low double
+digits, making it one of the more affordable Reserved List Exodus cards.
+
+CONCLUSION
+----------
+Oath of Ghouls is a quietly solid Commander recursion engine for graveyard
+decks. The current oracle text rewards the player with the largest creature
+graveyard, which makes it a natural fit for Golgari, Sultai, and mono-black
+graveyard shells. Outclassed by Phyrexian Reclamation and Volrath's
+Stronghold in raw efficiency, but a fine flavor and value pick in dedicated
+recursion decks. Reserved List status is more curiosity than commercial
+constraint here.
+
+Sources
+-------
+  * Scryfall, Oath of Ghouls:
+    https://scryfall.com/search?q=%21%22Oath+of+Ghouls%22+s%3Aexo
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,118 @@
+NATURE'S WRATH
+==============
+
+CARD DETAILS
+------------
+Name:        Nature's Wrath
+Mana Cost:   {4}{G}{G}
+Type:        Enchantment
+Oracle Text: At the beginning of your upkeep, sacrifice this enchantment unless you pay {G}.
+             Whenever a player puts an Island or blue permanent onto the battlefield, that player sacrifices an Island or blue permanent of their choice.
+             Whenever a player puts a Swamp or black permanent onto the battlefield, that player sacrifices a Swamp or black permanent of their choice.
+First Set:   Alliances (1996)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Nature's Wrath is a six-mana ({4}{G}{G}) green enchantment with a {G}-per-
+upkeep maintenance cost that punishes blue and black permanents (and the
+basic lands Island and Swamp) by forcing a sacrifice each time one
+enters the battlefield. The two trigger clauses are independent but
+identical in structure: whenever any player puts an Island or any blue
+permanent onto the battlefield, that player sacrifices an Island or
+blue permanent of their choice; same for Swamps and black permanents.
+
+The effect is essentially "for every blue or black permanent you cast,
+you must already have a 'sacrifice fodder' blue or black permanent in
+play, or you immediately lose what you just played." The newly-cast
+permanent itself is a legal sacrifice choice, so an opponent with no
+prior blue/black permanents can simply sacrifice the new card and
+effectively pay nothing -- but they have still lost the spell. The "of
+their choice" wording means the controller picks what to sacrifice, so
+they will pick the worst option (a tapped basic land, a useless
+creature, or the freshly-entered card itself).
+
+Crucially, the triggers fire on ALL players' permanents, including
+yours -- but since the controller of the green deck running this card
+will typically NOT be casting blue or black spells, the effect is
+asymmetric in practice. The "putt onto the battlefield" wording catches
+tokens (a Bitterblossom-style blue Faerie token triggers the clause)
+and reanimated creatures, not just cast spells.
+
+The {G} upkeep is the catch: every turn you pay {G} or sacrifice the
+enchantment. Five or six turns of {G} payments is sustainable in any
+green deck, and you can let it die when its job is done.
+
+Key strengths:
+  * Effectively bans blue and black permanents from staying in play
+    against the right opponents.
+  * Asymmetric in mono-green or green-X (non-blue, non-black) decks.
+  * The "Island" and "Swamp" clauses also punish fetch / land searching
+    into basic Islands or Swamps.
+  * {G} per upkeep is trivially cheap to maintain in any green deck.
+  * Hard-counter to mono-blue control, mono-black reanimator, and Dimir
+    strategies in Commander.
+
+Mechanical drawbacks:
+  * Six mana up front is a steep commitment.
+  * Useless against non-blue, non-black opponents -- a Boros, Naya, or
+    Gruul opponent triggers neither clause.
+  * "Sacrifice of their choice" means the sacrificing player can dump
+    chaff rather than valuable permanents.
+  * The newly-entered permanent itself is a legal sacrifice choice,
+    so opponents who don't yet have a blue/black board state lose
+    only the new spell.
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Nature's Wrath is a heavily meta-dependent prison piece for green
+Commander decks facing blue and black opponents. In a pod with even
+one Dimir, Esper, Grixis, Sultai, or mono-blue or mono-black opponent,
+the enchantment functions as a constant tax on every spell they cast
+that resolves into a blue or black permanent: every counterspell still
+resolves (counterspells go to the graveyard, not the battlefield), but
+every blue creature, every blue enchantment, every blue artifact, every
+Reanimate target, every Animate Dead creature triggers the sacrifice
+clause.
+
+Against a Dimir reanimator deck (Sedris, the Traitor King; Muldrotha,
+the Gravetide; The Mimeoplasm), Nature's Wrath is potentially
+devastating: every reanimated creature must immediately be sacrificed
+(it is itself a black permanent that just entered), so the deck cannot
+keep a board state of reanimated threats.
+
+The strongest legitimate home is a mono-green or Gruul / Selesnya stax
+shell that has zero blue or black permanents of its own. There, the
+card is fully one-sided and very punishing. In a Sultai, Bant, or any
+deck that runs blue or black, the symmetric clause hurts too much.
+
+Compared to passive hosers (Choke vs. Islands, Boil one-shot, Boiling
+Seas), Nature's Wrath is an ongoing trigger that punishes the entire
+table of blue and black plays, not just lands. It is uniquely powerful
+in the right meta.
+
+CONCLUSION
+----------
+Nature's Wrath is a six-mana mono-green hate enchantment that punishes
+the entire table for casting blue or black permanents, with a trivial
+{G} upkeep cost. Devastating against Dimir, mono-blue, or mono-black
+opponents; useless against non-blue, non-black opponents. A real prison
+piece in dedicated green stax shells; meta-dependent elsewhere.
+Reserved List status preserves its scarcity.
+
+Sources
+-------
+  * Scryfall, Nature's Wrath:
+    https://scryfall.com/search?q=%21%22Nature%27s+Wrath%22+s%3Aall
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

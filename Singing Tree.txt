@@ -1,0 +1,99 @@
+SINGING TREE
+============
+
+CARD DETAILS
+------------
+Name:        Singing Tree
+Mana Cost:   {3}{G}
+Type:        Creature — Plant
+Oracle Text: {T}: Target attacking creature has base power 0 until end of turn.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Singing Tree is a 0/3 Plant for {3}{G} with a tap ability that sets an
+attacking creature's base power to 0 for the turn. The "base power"
+wording means modifiers still apply on top: a creature with a +1/+1
+counter or +X/+Y aura keeps that modifier even after the base power
+reset.
+
+The card is essentially a defensive utility creature. As a 0/3 with no
+keyword abilities, it technically can attack but contributes 0 power
+when doing so -- in practice it never attacks, but it lacks the
+defender keyword and so does not interact with "Walls cannot attack" or
+"defender matters" cards. Its only useful role is to tap to neuter an
+incoming attacker each turn. Compared to similar "reset power to 0"
+effects on lands (Island of Wak-Wak), Singing Tree has the advantages
+of being any-target (not just flying creatures) and available for
+repeated use, but it occupies a creature slot, is itself vulnerable to
+removal, and costs four mana to deploy.
+
+In old-school 93/94 Magic, Singing Tree was a respected defensive piece
+in green-based control decks looking to weather aggression. In modern
+Commander, defensive creatures have moved far past this rate -- Wall of
+Omens cantrips, Wall of Blossoms cantrips, and modern defensive
+creatures provide both bodies and card advantage.
+
+Key strengths:
+  * Repeatable any-target attacking-creature shutdown.
+  * Three toughness blocks profitably into most 2- and 3-power early
+    creatures.
+  * Mono-green and only one colored pip, splashable into any green-
+    inclusive shell.
+
+Mechanical drawbacks:
+  * 0 power -- offensively dead text; it can technically attack but
+    deals no damage.
+  * Four mana ({3}{G}) is steep for a defensive 0/3 utility creature.
+  * No defender keyword, so it does NOT trigger Arcades, the Strategist
+    or other defender-matters payoffs.
+  * Doesn't kill the target -- just neutralizes power for one turn.
+  * Vulnerable to creature removal.
+  * Outclassed by modern defensive Walls and by Maze of Ith on a land
+    slot.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Singing Tree is a flavor / niche inclusion in modern Commander. Because
+it does NOT have the defender keyword, it does not benefit from
+Arcades, the Strategist or other defender-matters payoffs -- a real
+loss versus what one might assume from its 0-power profile.
+
+In Commander shells, the Tree is largely unplayable as a generalist
+include. The defensive role is better filled by Wall of Omens (cantrip),
+Wall of Blossoms (cantrip), Sylvan Caryatid (ramp), or Reidane, God of
+the Worthy. Repeatable any-attacker neutralization is also achieved by
+Maze of Ith on a land slot, which is functionally identical without
+costing a creature slot or four mana.
+
+Niche use case: Arabian Nights tribute / flavor decks, where the
+Singing Tree's role is more aesthetic than mechanical.
+
+Price: Reserved List Arabian Nights uncommon, typically mid-double-
+digit to low-three-figure dollars for played copies.
+
+CONCLUSION
+----------
+Singing Tree is a flavorful but mechanically obsolete Reserved List
+creature from Arabian Nights. Its any-target attacking-creature
+neutralization is real but easily outclassed by Maze of Ith (on a land
+slot) and by modern defensive Walls with cantrip text. Lacking the
+defender keyword, it doesn't even slot into Arcades the Strategist
+shells cleanly. Recommended only for Arabian Nights tribute decks.
+
+Sources
+-------
+  * Scryfall, Singing Tree:
+    https://scryfall.com/search?q=%21%22Singing+Tree%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

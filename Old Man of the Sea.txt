@@ -1,0 +1,99 @@
+OLD MAN OF THE SEA
+==================
+
+CARD DETAILS
+------------
+Name:        Old Man of the Sea
+Mana Cost:   {1}{U}{U}
+Type:        Creature — Djinn
+Oracle Text: You may choose not to untap this creature during your untap step.
+             {T}: Gain control of target creature with power less than or equal to this creature's power for as long as this creature remains tapped and that creature's power remains less than or equal to this creature's power.
+First Set:   Arabian Nights (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Old Man of the Sea is a 1/3 Djinn for {1}{U}{U} that can "ride" a creature
+with power equal to or less than its own. The control effect persists as
+long as the Old Man stays tapped AND the controlled creature's power stays
+less than or equal to his. A dedicated clause -- "You may choose not to
+untap this creature during your untap step" -- lets the controller keep
+the Old Man tapped indefinitely, so the lock does not require any external
+effort once established.
+
+The mechanic is essentially a permanent Threaten/Mind Control that ties
+up the Old Man as the "anchor." Pump effects matter on both sides: if you
+boost the Old Man to 3 power, he can steal a 2-power Birds of Paradise or
+a 3-power Llanowar Elves; if your opponent boosts the controlled creature
+above the Old Man's power, you lose control immediately. Because the Old
+Man is only a 1/3, his stealing pool is limited by default to 1-power
+creatures (mana dorks, tokens, utility creatures).
+
+Combos with power-boosting effects: Hot Soup, Empyrial Armor, Bonesplitter,
+Sword of Vengeance, and similar +X/+0 equipment let the Old Man steal
+bigger threats. In a +1/+1 counter shell or a Heroic-style pump deck, he
+can scale into a multi-target controller.
+
+Key strengths:
+  * Open-ended control effect that persists as long as he stays tapped and
+    out-powers the controlled creature.
+  * Built-in "may not untap" clause maintains the lock without external
+    cards like Icy Manipulator or Pemmin's Aura.
+  * Cheap entry cost at {1}{U}{U}.
+  * Iconic flavor (the Sinbad legend).
+
+Mechanical drawbacks:
+  * 1/3 base power only steals 1-power creatures by default.
+  * Old Man must stay tapped, so he's not contributing to combat or
+    blocking while the lock is active.
+  * If he is bounced, exiled, killed, or untapped against your will (Maze
+    of Ith won't untap him, but, e.g., a forced untap effect would break
+    the lock), the stolen creature returns.
+  * Opponent can break the lock by pumping the controlled creature's power
+    above the Old Man's, even temporarily.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Old Man of the Sea has a real niche in modern Commander, particularly in
+blue mono-blue or Bant control decks that want to steal opponents' mana
+dorks, utility creatures, and key 1-power pieces. In a deck running
+auras or equipment that pump power (Sword of Vengeance, Battle Mastery,
+Empyrial Plate), the Old Man scales into a more relevant control engine.
+
+Niche commanders that benefit: Padeem, Consul of Innovation (with
+Equipment to pump power), Saheeli, the Gifted, Yuriko, the Tiger's
+Shadow's reanimation pieces, or simply a Talrand-style blue value pile
+that includes Threaten-style political tools.
+
+Compared to alternatives, Old Man of the Sea is slower than Threaten /
+Act of Treason (sorcery-speed steal for a turn) but is permanent if it
+sticks. Control Magic, Mind Control, and Confiscate offer permanent
+steals without the power-cap restriction; the Old Man's edge is its
+repeatability and its low CMC.
+
+Price: Reserved List Arabian Nights uncommon, typically low-three-figure
+dollars for played copies.
+
+CONCLUSION
+----------
+Old Man of the Sea is a flavorful, mechanically interesting Reserved List
+Commander pick for niche blue decks. The power-cap restriction limits the
+base case to small targets, but pump synergies and the permanent nature
+of the steal give it real utility in dedicated lists. A solid mid-tier
+Arabian Nights Reserved List card for blue Commander players.
+
+Sources
+-------
+  * Scryfall, Old Man of the Sea:
+    https://scryfall.com/search?q=%21%22Old+Man+of+the+Sea%22+s%3Aarn
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

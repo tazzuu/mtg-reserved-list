@@ -1,0 +1,99 @@
+MYSTIC MIGHT
+============
+
+CARD DETAILS
+------------
+Name:        Mystic Might
+Mana Cost:   {U}
+Type:        Enchantment — Aura
+Oracle Text: Enchant land you control
+             Cumulative upkeep {1}{U} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+             Enchanted land has "{T}: Target creature gets +2/+2 until end of turn."
+First Set:   Ice Age (1995)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Mystic Might is a one-mana ({U}) blue Aura that enchants a land you
+control and grants that land a tap-activated pump: "{T}: Target creature
+gets +2/+2 until end of turn." The pump targets any creature -- yours or
+an opponent's -- making the Aura a flexible combat trick or political
+buff at instant speed.
+
+The cost is heavily front-loaded the other way: cumulative upkeep is
+{1}{U}, so on the first upkeep you pay {1}{U}, on the second {2}{U}{U},
+on the third {3}{U}{U}{U}, and so on. After three or four upkeeps the
+tax is prohibitive even for ramp decks, and the Aura is sacrificed.
+
+The land enchantment is mechanically unusual: it gives the land a tap
+ability that doesn't tap for mana. The enchanted land still taps for its
+normal mana, but tapping it to pump precludes also tapping it for mana
+that turn. Each turn you choose: mana, or +2/+2 to a creature.
+
+Key strengths:
+  * One-mana entry cost for a repeatable +2/+2 instant-speed combat trick.
+  * Pumps any creature, including opponents' -- useful politically or as
+    a save (boost a blocker to survive combat).
+  * Grants the ability to a LAND, which is less commonly answered than
+    creatures or enchantments in many decks.
+  * Pairs strongly with Solemnity, which prevents age counters and
+    eliminates the cumulative upkeep entirely.
+
+Mechanical drawbacks:
+  * Cumulative upkeep {1}{U} compounds fast -- third upkeep alone is
+    {3}{U}{U}{U}, and after a few turns the Aura self-destructs.
+  * The enchanted land must tap to activate, so each pump costs a land
+    drop's worth of mana for the turn.
+  * Falls off if the enchanted land is destroyed (and the Aura goes to
+    the graveyard with it).
+  * Removed by ordinary enchantment hate.
+  * One target creature per turn -- not a global anthem.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Mystic Might is a deeply niche Reserved List card. The combination of
+cheap {U} entry and a repeatable land-based combat trick is genuinely
+unique, but the cumulative upkeep prevents long-term value without
+Solemnity. In a Solemnity shell (Solemnity + Phyrexian Unlife is the
+classic combo, but Solemnity alone enables many cumulative-upkeep
+permanents), Mystic Might becomes a permanent one-mana enchant land
+that grants a free recurring +2/+2 each turn on any creature.
+
+Outside Solemnity, the card has limited application. As a budget combat
+trick it is well outclassed by modern instants (Giant Growth at one mana,
+Titanic Growth at two for +4/+4, etc.). As a political card, Giving
+buffs to opponents' creatures (to push damage onto a third player) has
+some chaotic value but is rarely worth a slot.
+
+In a mono-blue or Bant Aura/enchantment-matters shell (Light-Paws,
+Emperor's Voice; Tuvasa the Sunlit), Mystic Might counts as an Aura on
+the battlefield and contributes to enchantment-density triggers. Even
+there, more efficient Auras exist.
+
+Reserved List status keeps it scarce and collectible. Practical play
+value is low except in dedicated Solemnity / cumulative-upkeep theme
+builds.
+
+CONCLUSION
+----------
+Mystic Might is a one-mana Aura granting a land a +2/+2 pump tap ability,
+crippled by cumulative upkeep {1}{U}. Genuinely interesting in Solemnity
+shells where the upkeep is neutralized, and a curiosity elsewhere.
+Reserved List preservation keeps it scarce; play value is low outside
+dedicated builds.
+
+Sources
+-------
+  * Scryfall, Mystic Might:
+    https://scryfall.com/search?q=%21%22Mystic+Might%22+s%3Aice
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

@@ -1,0 +1,100 @@
+GATE TO PHYREXIA
+================
+
+CARD DETAILS
+------------
+Name:        Gate to Phyrexia
+Mana Cost:   {B}{B}
+Type:        Enchantment
+Oracle Text: Sacrifice a creature: Destroy target artifact. Activate only during your upkeep and only once each turn.
+First Set:   Antiquities (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Gate to Phyrexia is a two-mana black enchantment that destroys a target
+artifact at the cost of sacrificing a creature. The activation has no
+mana cost -- just the creature sacrifice -- but is restricted to once
+each turn and can only be activated during the controller's own upkeep.
+That timing restriction is significant: the Gate cannot interact with
+artifacts on opponents' turns, and you must wait until your own upkeep
+to use it rather than activating it freely on your main phase.
+
+In modern terms, this is a "permanent edict against artifacts" engine.
+Black traditionally cannot destroy artifacts at all, so any black-color
+deck has historically relied on splashes (Disenchant, Naturalize) or
+artifact-removal-on-a-creature (Manic Vandal, Trygon Predator) to
+handle artifacts. Gate to Phyrexia is one of the very few mono-black
+ways to deal with artifacts in Magic's history, and it remains
+mechanically unique today.
+
+The sacrifice clause turns the Gate into an aristocrat-style engine in
+sacrifice-themed decks. In a Korvold, Fae-Cursed King; Meren of Clan
+Nel Toth; or Karador, Ghost Chieftain build, the Gate provides recurring
+artifact destruction at the cost of a creature you wanted to sacrifice
+anyway -- often netting value from the sacrificed creature's death
+trigger.
+
+Key strengths:
+  * Mono-black artifact destruction -- a unique color-pie role.
+  * Cheap two-mana enchantment.
+  * Pairs with sacrifice synergies and aristocrats shells.
+  * "Destroy" handles indestructible artifacts that ignore Naturalize-
+    style effects? -- actually no, "destroy" is blocked by indestructible.
+    But it handles most artifacts cleanly.
+
+Mechanical drawbacks:
+  * Requires sacrifice of a creature per use.
+  * Once per turn, AND only during your own upkeep -- a meaningful
+    speed and flexibility restriction. You can't pop a key artifact at
+    instant speed in response to an opponent's combo.
+  * Against multiple artifacts the Gate is slow -- only one per upkeep
+    cycle.
+  * Cannot destroy indestructible artifacts (Darksteel Forge, Darksteel
+    Citadel).
+  * Vulnerable to enchantment removal.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Gate to Phyrexia is a quietly playable Reserved List Commander card,
+especially in mono-black sacrifice / aristocrats decks where access to
+artifact removal is otherwise limited. In Yawgmoth, Thran Physician;
+Korvold, Fae-Cursed King (Korvold is Jund but with sacrifice synergy);
+Meren of Clan Nel Toth; or Toshiro Umezawa builds, the Gate provides
+recurring artifact destruction at the cost of creatures you're already
+sacrificing.
+
+Compared to alternatives: Phyrexian Tribute (sorcery, sacrifice two
+creatures, destroy two artifacts) is a one-shot version. Geth's Verdict
+(black, destroy a creature) doesn't hit artifacts. Modern alternatives
+in colors other than black (Vandalblast, Force of Vigor, Disenchant)
+do more for less mana. Gate to Phyrexia's value is its color identity --
+it's one of a handful of cards that lets mono-black decks deal with
+artifacts repeatedly.
+
+Price: Reserved List Antiquities uncommon, typically mid-double-digit
+to low-three-figure dollars for played copies.
+
+CONCLUSION
+----------
+Gate to Phyrexia fills a unique color-pie role as one of the few
+mono-black sources of repeatable artifact destruction. In sacrifice-
+themed mono-black or black-color Commander decks, it earns a slot as a
+recurring answer to opponents' Sol Rings, equipment, and combo artifacts.
+A solid mid-tier Reserved List Antiquities pick for the right shell.
+
+Sources
+-------
+  * Scryfall, Gate to Phyrexia:
+    https://scryfall.com/search?q=%21%22Gate+to+Phyrexia%22+s%3Aatq
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

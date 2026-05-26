@@ -1,0 +1,103 @@
+ZEPHID
+======
+
+CARD DETAILS
+------------
+Name:        Zephid
+Mana Cost:   {4}{U}{U}
+Type:        Creature — Illusion
+Oracle Text: Flying
+             Shroud (This creature can't be the target of spells or abilities.)
+First Set:   Urza's Saga (1998)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Zephid is a six-mana Illusion creature with flying and shroud. The shroud
+keyword means Zephid cannot be the target of any spells or abilities --
+neither yours nor your opponents'. Combined with flying for evasion,
+Zephid is an evasive beater that ignores all targeted removal: Swords
+to Plowshares, Doom Blade, Path to Exile, Counterspell-on-trigger
+shenanigans, Lightning Bolt, Pongify, and the like all simply cannot
+target it.
+
+The trade-off is that shroud is symmetric -- you also cannot target
+Zephid with your own targeted effects. Auras can't be cast on it,
+Equipment can't be equipped to it (Equipment uses a targeted equip
+ability), and protection-grant spells like Apostle's Blessing or
+Heroic Intervention cannot be used to give it further protection.
+Anthem effects (Glorious Anthem, Coat of Arms-style static
+boosters) still apply because they are not targeted, so the body
+itself can still be pumped through global buffs.
+
+Key strengths:
+  * Untargetable: ignores all single-target removal and disruption.
+  * Flying for evasion, so blocking it is restricted to fliers and
+    reach creatures.
+  * Resilient blue beater that walks past most board-control plans.
+
+Mechanical drawbacks:
+  * Six mana for an evasive creature with shroud is a poor rate by
+    modern standards; six-mana blue fliers like Consecrated Sphinx
+    or Torrential Gearhulk bring far more value to the slot.
+  * Shroud is symmetric: no Auras, no Equipment, no targeted protect-
+    spells from your own side.
+  * Body is still vulnerable to board wipes, edicts, and non-
+    targeting damage (Pyroclasm, Wrath of God, Toxic Deluge).
+  * No keyword evasion beyond flying; trample-bearing or reach
+    blockers can stall it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Zephid is a niche but mechanically clean Reserved List blue creature: a
+flying shrouded beater that simply cannot be removed by targeted
+effects. In a mono-blue or blue-based Commander deck (Talrand, Sky
+Summoner; Empress Galina; Baral, Chief of Compliance), Zephid offers
+an evasive threat that the table's removal can't easily answer one-on-
+one.
+
+Compared to legal alternatives:
+
+  * Consecrated Sphinx ({4}{U}{U}): six-mana 4/6 flier that draws
+    cards off opposing draws. Vastly more impact, no shroud.
+  * Torrential Gearhulk ({4}{U}{U}): six-mana 5/6 flash flier that
+    casts an instant from the graveyard. More tempo, no shroud.
+  * Spellseeker, Aetherling, Mulldrifter: lower-cost blue threats
+    with stronger ETBs and abilities.
+  * True Believer / Leyline of Sanctity-style shroud-for-you:
+    different effect but similar untargetable feel.
+
+Zephid's edge is the combination of flying and shroud on the same
+creature: no other blue card at six mana offers that exact pair, and
+in metas saturated with targeted spot removal it can stick where
+other six-drops die.
+
+In a Voltron build that wants an evasive carrier, the shroud is a
+hard liability -- you cannot attach Auras or Equipment to Zephid,
+so it does not function as a Voltron beater. Its role is purely as
+a self-sufficient body that survives a removal-heavy table.
+
+CONCLUSION
+----------
+Zephid is a six-mana flying Illusion with shroud, an evasive blue
+beater that ignores targeted removal but is also cut off from your own
+targeted buffs. It earns a niche slot in non-Voltron blue Commander
+decks that want a hard-to-remove flier, but is outclassed by stronger
+six-drops with more impactful abilities. A Reserved List collector
+piece with limited but real competitive utility.
+
+Sources
+-------
+  * Scryfall, Zephid:
+    https://scryfall.com/search?q=%21%22Zephid%22+s%3Ausg
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

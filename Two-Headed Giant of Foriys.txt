@@ -1,0 +1,94 @@
+TWO-HEADED GIANT OF FORIYS
+==========================
+
+CARD DETAILS
+------------
+Name:        Two-Headed Giant of Foriys
+Mana Cost:   {4}{R}
+Type:        Creature — Giant
+Oracle Text: Trample
+             This creature can block an additional creature each combat.
+First Set:   Limited Edition Alpha (1993)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Two-Headed Giant of Foriys is a five-mana ({4}{R}) red Giant creature with
+two notable abilities: it has trample (a hallmark red/green keyword), and
+the modern Oracle text "This creature can block an additional creature each
+combat" -- meaning it can block up to two attackers per combat phase. This
+is the present-day rules rendering of the Alpha-era blocking rider that
+once required odd, hand-written-feeling text.
+
+By Alpha standards, the Giant was a solid mid-curve attacker -- 4/4
+trample at five mana with defensive utility. By modern standards, five mana
+for a 4/4 trampling body that blocks two is still below the curve. Modern
+five-drop red creatures include Goldspan Dragon (4/4 flying haste with
+treasures), and the six-drop slot is dominated by Inferno Titan and
+Drakuseth -- all of which provide more impact per mana than the Giant.
+
+The "block up to two creatures" clause is interesting in multiplayer
+Commander -- it makes the Giant a competent defender against multiple
+attackers from one opponent, but it does not block creatures across
+multiple opposing players' attacks (only one player attacks at a time,
+because attacks are designated by attacking player, not by combat phase
+across the table).
+
+Key strengths:
+  * Trample is a relevant keyword for damage-through-blocker situations.
+  * Block-up-to-two-creatures lets it defend against multiple attackers
+    from one opponent.
+  * Giant creature type matters in tribal contexts.
+
+Mechanical drawbacks:
+  * 4/4 for five mana is still below modern rate.
+  * No evasion beyond trample; no haste; no triggers.
+  * Outclassed by modern red five- and six-drops.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Two-Headed Giant of Foriys is legal in Commander but essentially unplayable
+in serious builds. Five-mana red creatures are expected to either provide
+massive immediate impact (Goldspan Dragon's treasures, Glorybringer's
+exert damage) or generate card advantage (Hellkite Tyrant's stealing).
+A vanilla-plus-trample 4/4 with a niche extra-blocker clause meets
+neither bar.
+
+The natural niche is Giant tribal Commander decks (Boldwyr Heavyweights,
+Stonebrow's Reach -- though Giant tribal is poorly supported by modern
+design). Some flavor-focused multiplayer Commander pods enjoy the "block
+up to two creatures" clause as a way to play defensive politics, but the
+mana cost is just too high for the effect.
+
+There is also a tongue-in-cheek connection to the "Two-Headed Giant"
+multiplayer format, where two players share a life total and play as a
+team. The Giant's name and flavor are a nod to that format, but the
+card's mechanics do not interact with the format in any unique way.
+
+Reserved List pricing keeps Two-Headed Giant of Foriys in the modest-
+collector tier -- typically $50-150 for played copies, considerably cheaper
+than dual lands or Power Nine. A flavor pickup for collectors.
+
+CONCLUSION
+----------
+Two-Headed Giant of Foriys is a flavorful, historically significant Alpha
+Giant that modern Commander has comfortably outpaced. Legal, unbanned, but
+not competitive at any meaningful level. A collector and flavor pick, or a
+casual Giant-tribal inclusion. Reserved List status keeps prices nontrivial
+but well below the format's expensive duals.
+
+Sources
+-------
+  * Scryfall, Two-Headed Giant of Foriys:
+    https://scryfall.com/search?q=%21%22Two-Headed+Giant+of+Foriys%22+s%3Alea
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

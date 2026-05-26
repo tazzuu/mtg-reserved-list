@@ -1,0 +1,104 @@
+GOBLIN FLOTILLA
+===============
+
+CARD DETAILS
+------------
+Name:        Goblin Flotilla
+Mana Cost:   {2}{R}
+Type:        Creature — Goblin
+Oracle Text: Islandwalk (This creature can't be blocked as long as defending player controls an Island.)
+             At the beginning of each combat, unless you pay {R}, whenever this creature blocks or becomes blocked by a creature this combat, that creature gains first strike until end of turn.
+First Set:   Fallen Empires (1994)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Goblin Flotilla is a three-mana red Goblin with islandwalk and a costly
+"tax to avoid downside" clause. As long as a defending player controls
+an Island, Flotilla is unblockable -- a real form of evasion in formats
+where blue mana bases are common. The catch is the upkeep-on-combat
+clause: at the beginning of each combat, unless you pay {R}, any
+creature that blocks Flotilla -- or that Flotilla blocks -- gains first
+strike for the combat. That turns Flotilla into a self-sabotaging
+attacker if you're cash-strapped on red mana: a 3/3 (or whatever its
+size is) trying to fight a 2/2 will eat first-strike damage and lose,
+where without the clause it would have won the trade.
+
+The trigger fires at the beginning of each combat, on both your turns
+and opponents' turns. That means you may need to spend {R} as many as
+four times across a full Commander turn rotation just to keep Flotilla
+fighting cleanly. Against opponents with no blockers (or no Islands to
+block, since islandwalk is doing its job), the tax becomes irrelevant
+because there's no combat fight to lose.
+
+Key strengths:
+  * Islandwalk is real evasion in any environment with blue mana bases
+    -- Underground Seas, Tundras, fetch-shock duals, basic Islands all
+    enable it.
+  * Goblin tribal type for Krenko, Mob Boss / Wort, Boggart Auntie /
+    Muxus, Goblin Grandee builds.
+  * No upfront tax needed if it's swinging into open air -- the {R}
+    clause only matters when blocks happen.
+
+Mechanical drawbacks:
+  * Islandwalk is conditional -- against decks with no Islands (which
+    is most non-blue Commander decks), it's just a vanilla 3/3 with a
+    nasty downside.
+  * The {R} tax is per-combat, on EVERY combat, including opponents'
+    turns. In a four-player game that's potentially {R}{R}{R}{R} per
+    turn cycle.
+  * If you skip the tax, blockers (or attackers if Flotilla blocks)
+    gain first strike, which usually kills Flotilla in trades.
+  * No haste, so it can't immediately attack on the turn it enters.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+In a Krenko, Mob Boss or Wort, Boggart Auntie Goblin tribal Commander
+deck, Goblin Flotilla is a marginal include. Islandwalk is conditional
+evasion at best -- many Commander pods don't run a blue player, and even
+when they do, Flotilla can only sneak past that one opponent. The {R}
+tax-per-combat is also a meaningful drain on a mono-red mana base that
+typically wants to be hard-casting threats and burn spells.
+
+Compared to legal alternatives:
+  * Goblin Piledriver (2-mana, Goblin tribal +1/+0 per attacking Goblin
+    and protection from blue).
+  * Mogg Conscripts (1-mana 2/2 haste with tribal restriction).
+  * Krenko's Command (2-mana, two Goblin tokens).
+  * Goblin Rabblemaster (3-mana, generates tokens, forces attacks).
+  * Krenko, Mob Boss (4-mana, generates Goblin tokens).
+
+Goblin Flotilla's argument is the islandwalk clause, which is real in
+matchups with blue opponents but dead in mono-color non-blue pods. The
+{R} tax against blocks is a real cost and pushes the card down the
+priority list relative to cleaner red threats.
+
+For a Goblin tribal Commander player who specifically expects blue
+opponents -- or who values the flavor of Fallen Empires Goblins on
+ships -- it's a fine pet card. Outside that niche it's largely a
+collector piece.
+
+CONCLUSION
+----------
+Goblin Flotilla is a flavor-driven Goblin with conditional islandwalk
+evasion and a per-combat mana tax to avoid handing first strike to its
+combat partners. In a metagame heavy in blue opponents it has utility;
+in most modern Commander pods it's outclassed by cleaner Goblin threats.
+A charming Reserved List Fallen Empires inclusion more than a power
+choice.
+
+Sources
+-------
+  * Scryfall, Goblin Flotilla:
+    https://scryfall.com/search?q=%21%22Goblin+Flotilla%22+s%3Afem
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy

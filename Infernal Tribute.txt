@@ -1,0 +1,91 @@
+INFERNAL TRIBUTE
+================
+
+CARD DETAILS
+------------
+Name:        Infernal Tribute
+Mana Cost:   {B}{B}{B}
+Type:        Enchantment
+Oracle Text: {2}, Sacrifice a nontoken permanent: Draw a card.
+First Set:   Weatherlight (1997)
+Reserved:    Yes (Reserved List)
+
+ANALYSIS OF EFFECTS
+-------------------
+Infernal Tribute is a repeatable sacrifice / card-draw outlet. For {2}
+plus the sacrifice of any nontoken permanent, draw one card. There is no
+scaling -- a Sol Ring, an Eldrazi Titan, your commander, and a basic land
+all draw exactly one card. The value is therefore in repeatability and in
+turning unwanted permanents into cards at the rate of three mana per loop.
+
+The activation is unrestricted (it isn't tied to sorcery speed in the
+current oracle), so you can sacrifice in response to removal, board wipes,
+or steal effects. As an outlet, it is no better than a basic Costly Plunder
+or Bone Splinters per use -- but unlike those one-shot spells, Infernal
+Tribute is a permanent that keeps sacrificing turn after turn.
+
+Key strengths:
+  * Repeatable sacrifice outlet on an enchantment body -- harder to remove
+    than a creature outlet and immune to creature wipes.
+  * Works on ANY nontoken permanent type: creature, artifact, enchantment,
+    land, planeswalker.
+  * No restriction on activation timing, so it can be used to dodge
+    removal or response to opposing effects.
+
+Mechanical drawbacks:
+  * Triple black ({B}{B}{B}) for a three-mana enchantment makes it
+    splash-prohibitive.
+  * Activation costs {2}, so each loop is {2} plus a permanent for just
+    one card -- not card advantage in the absolute sense, only filtration.
+  * Doesn't scale with the value of the sacrificed permanent -- a
+    10-mana Titan and a basic land draw the same one card.
+  * Token permanents are excluded, so most "free fodder" strategies don't
+    interface with it.
+
+COMPETITIVE / FORMAT LEGALITY
+-----------------------------
+  * Vintage:   Legal.
+  * Legacy:    Legal.
+  * Modern:    Not legal.
+  * Pioneer:   Not legal.
+  * Standard:  Not legal.
+  * Commander: Legal.
+
+VIABILITY FOR MODERN PLAY (COMMANDER FOCUS)
+-------------------------------------------
+Infernal Tribute is a modest but reasonable sacrifice outlet in the right
+shell. In any mono-black or heavy-black reanimator or aristocrat deck
+(Meren of Clan Nel Toth; Sheoldred, the Apocalypse commander; Yawgmoth,
+Thran Physician; Tergrid, God of Fright), it functions as another
+permanent-based sac engine that converts unwanted bodies and lingering
+permanents into card flow.
+
+The card doesn't scale, so it lives or dies on volume. In a Meren or
+Korvold list with abundant tokens (which can't be used here, since
+non-token is required) or constantly returning creatures, the {2}-per-card
+filtration rate is mediocre compared to dedicated draw enchantments like
+Phyrexian Arena (1 card per upkeep for free) or Necropotence (life for
+cards, no mana per card).
+
+Compared to Greed (pay {1}{B} and 2 life for a card, instant speed),
+Infernal Tribute is roughly comparable on rate, with the trade-off being
+that Tribute also burns through a permanent. In a deck explicitly trying
+to die-trigger creatures, that "downside" is actually upside. In a deck
+not trying to abuse death triggers, Tribute is strictly worse than Greed
+or Arena.
+
+CONCLUSION
+----------
+Infernal Tribute is a niche Reserved List sacrifice-and-draw enchantment
+that converts a nontoken permanent and {2} into one card. Not a powerful
+card-draw engine in the absolute sense, but a serviceable outlet in
+aristocrats and reanimator shells that already want to throw permanents
+into the graveyard. Outclassed by Phyrexian Arena and Necropotence as
+raw draw; only worth running if death triggers are part of the plan.
+
+Sources
+-------
+  * Scryfall, Infernal Tribute:
+    https://scryfall.com/search?q=%21%22Infernal+Tribute%22+s%3Awth
+  * Wizards of the Coast, Official Reprint Policy:
+    https://magic.wizards.com/en/news/announcements/official-reprint-policy
